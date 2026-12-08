@@ -1,0 +1,54 @@
+{
+  "id": "42d325b2-6f84-4c24-a787-d5da0beed5ae",
+  "slug": "cross-over-with-bands",
+  "source_id": "Cross_Over_-_With_Bands",
+  "created_at": "2026-08-15T19:22:39.399599Z",
+  "updated_at": "2026-08-15T19:22:39.399599Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "biceps",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3bdc9363-47d2-4c26-9570-c58db78cbcc8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bd24c83c-0eee-415f-80ec-c1ccf25a6990",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cross Over - With Bands",
+      "aliases": [],
+      "instructions": [
+        "Secure an exercise band around a stationary post.",
+        "While facing away from the post, grab the handles on both ends of the band and step forward enough to create tension on the band.",
+        "Raise your arms to the sides, parallel to the floor, perpendicular to your torso (your torso and the arms should resemble the letter \"T\") and with the palms facing forward. Have them extended with a slight bend at the elbows. This will be your starting position.",
+        "While keeping your arms straight, bring them across your chest in a semicircular motion to the front as you exhale and flex your pecs. Hold the contraction for a second.",
+        "Slowly return to the starting position as you inhale.",
+        "Perform for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Cruce con bandas elásticas",
+      "instructions": [
+        "Asegura una banda elástica alrededor de un poste fijo.",
+        "De espaldas al poste, toma las manijas de ambos extremos de la banda y da un paso adelante lo suficiente para crear tensión en la banda.",
+        "Eleva los brazos hacia los lados, paralelos al suelo y perpendiculares al torso (el torso y los brazos deben parecerse a la letra \"T\"), con las palmas hacia adelante. Mantenlos extendidos con una ligera flexión en los codos. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos, llévalos cruzando el pecho en un movimiento semicircular hacia el frente mientras exhalas y contraes los pectorales. Mantén la contracción un segundo.",
+        "Vuelve lentamente a la posición inicial mientras inhalas.",
+        "Realiza el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

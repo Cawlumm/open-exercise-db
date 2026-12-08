@@ -1,0 +1,49 @@
+{
+  "id": "40db83eb-ad8c-44a8-b9ea-22fbb8e2c6bf",
+  "slug": "cross-body-hammer-curl",
+  "source_id": "Cross_Body_Hammer_Curl",
+  "created_at": "2026-08-15T19:22:37.490819Z",
+  "updated_at": "2026-08-15T19:22:37.490819Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "809b04dd-0c0a-4332-9d31-87b113be202f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8da37ce6-c8ac-4dab-9a20-60763a233fb8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cross Body Hammer Curl",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight with a dumbbell in each hand. Your hands should be down at your side with your palms facing in.",
+        "While keeping your palms facing in and without twisting your arm, curl the dumbbell of the right arm up towards your left shoulder as you exhale. Touch the top of the dumbbell to your shoulder and hold the contraction for a second.",
+        "Slowly lower the dumbbell along the same path as you inhale and then repeat the same movement for the left arm.",
+        "Continue alternating in this fashion until the recommended amount of repetitions is performed for each arm."
+      ]
+    },
+    "es": {
+      "name": "Curl martillo cruzado",
+      "instructions": [
+        "Párate erguido con una mancuerna en cada mano. Las manos deben estar abajo, a los costados, con las palmas mirando hacia adentro.",
+        "Manteniendo las palmas hacia adentro y sin girar el brazo, sube la mancuerna del brazo derecho hacia el hombro izquierdo mientras exhalas. Toca el hombro con la parte superior de la mancuerna y mantén la contracción un segundo.",
+        "Baja lentamente la mancuerna por el mismo camino mientras inhalas y luego repite el mismo movimiento con el brazo izquierdo.",
+        "Continúa alternando de esta manera hasta completar el número de repeticiones recomendado con cada brazo."
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "b4f36210-f1fd-4d51-a85d-4d7b5d12b8f6",
+  "slug": "decline-barbell-bench-press",
+  "source_id": "Decline_Barbell_Bench_Press",
+  "created_at": "2026-08-15T19:23:00.78022Z",
+  "updated_at": "2026-08-15T19:23:00.78022Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "dea57eb9-f2be-4efa-9d57-45dd9a36a46f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "de4830c1-879e-40aa-9a20-0309e57cbd21",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Barbell Bench Press",
+      "aliases": [],
+      "instructions": [
+        "Secure your legs at the end of the decline bench and slowly lay down on the bench.",
+        "Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. The arms should be perpendicular to the floor. This will be your starting position. Tip: In order to protect your rotator cuff, it is best if you have a spotter help you lift the barbell off the rack.",
+        "As you breathe in, come down slowly until you feel the bar on your lower chest.",
+        "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up).",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ]
+    },
+    "es": {
+      "name": "Press de banca declinado con barra",
+      "instructions": [
+        "Asegura tus piernas en el extremo del banco declinado y acuéstate lentamente sobre el banco.",
+        "Con un agarre de ancho medio (un agarre que forme un ángulo de 90 grados entre los antebrazos y los brazos en la mitad del movimiento), saca la barra del soporte y sostenla recta sobre ti con los brazos bloqueados. Los brazos deben quedar perpendiculares al suelo. Esta será tu posición inicial. Consejo: para proteger el manguito rotador, lo mejor es que un compañero te ayude a sacar la barra del soporte.",
+        "Mientras inhalas, baja lentamente hasta sentir la barra en la parte baja del pecho.",
+        "Tras una pausa de un segundo, regresa la barra a la posición inicial mientras exhalas, empujándola con los músculos del pecho. Bloquea los brazos y aprieta el pecho en la posición contraída, sostén un segundo y luego empieza a bajar lentamente otra vez. Consejo: la bajada debería tardar al menos el doble que la subida.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cuando termines, coloca la barra de nuevo en el soporte."
+      ]
+    }
+  }
+}

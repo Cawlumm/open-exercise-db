@@ -1,0 +1,51 @@
+{
+  "id": "c6c346fb-b17d-4837-93d3-9fbcd1e481d2",
+  "slug": "dumbbell-step-ups",
+  "source_id": "Dumbbell_Step_Ups",
+  "created_at": "2026-08-15T19:24:47.216396Z",
+  "updated_at": "2026-08-15T19:24:47.216396Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6ed81364-2c4b-4305-a373-320db8a5a91d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bd3acf09-98a0-4c37-ba05-b5e348f4af9d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Step Ups",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight while holding a dumbbell on each hand (palms facing the side of your legs).",
+        "Place the right foot on the elevated platform. Step on the platform by extending the hip and the knee of your right leg. Use the heel mainly to lift the rest of your body up and place the foot of the left leg on the platform as well. Breathe out as you execute the force required to come up.",
+        "Step down with the left leg by flexing the hip and knee of the right leg as you inhale. Return to the original standing position by placing the right foot of to next to the left foot on the initial position.",
+        "Repeat with the right leg for the recommended amount of repetitions and then perform with the left leg."
+      ]
+    },
+    "es": {
+      "name": "Subidas al banco con mancuernas",
+      "instructions": [
+        "Párate derecho sosteniendo una mancuerna en cada mano (palmas mirando hacia los lados de las piernas).",
+        "Coloca el pie derecho sobre la plataforma elevada. Sube a la plataforma extendiendo la cadera y la rodilla de la pierna derecha. Usa principalmente el talón para elevar el resto del cuerpo y coloca también el pie de la pierna izquierda sobre la plataforma. Exhala mientras ejerces la fuerza necesaria para subir.",
+        "Baja con la pierna izquierda flexionando la cadera y la rodilla de la pierna derecha mientras inhalas. Regresa a la posición original de pie colocando el pie derecho junto al pie izquierdo en la posición inicial.",
+        "Repite con la pierna derecha el número de repeticiones recomendado y luego hazlo con la pierna izquierda."
+      ]
+    }
+  }
+}

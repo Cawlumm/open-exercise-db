@@ -1,0 +1,42 @@
+{
+  "id": "7ecae578-20ff-411a-81fd-aeb6dc160093",
+  "slug": "upper-back-stretch",
+  "source_id": "Upper_Back_Stretch",
+  "created_at": "2026-08-15T19:38:35.35713Z",
+  "updated_at": "2026-08-15T19:38:35.35713Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "middle-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4417475e-147f-4024-a411-45e403f32d69",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5d8392ba-f733-4a41-b2a4-355806da29dc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Upper Back Stretch",
+      "aliases": [],
+      "instructions": [
+        "Clasp fingers together with your thumbs pointing down, round your shoulders as you reach your hands forward."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de espalda alta",
+      "instructions": [
+        "Entrelaza los dedos con los pulgares hacia abajo y redondea los hombros mientras estiras las manos hacia adelante."
+      ]
+    }
+  }
+}

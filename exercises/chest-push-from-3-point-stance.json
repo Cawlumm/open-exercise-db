@@ -1,0 +1,49 @@
+{
+  "id": "dd31a6d9-0a12-4aaf-8b0c-31376f8adc75",
+  "slug": "chest-push-from-3-point-stance",
+  "source_id": "Chest_Push_from_3_point_stance",
+  "created_at": "2026-08-15T19:21:41.543712Z",
+  "updated_at": "2026-08-15T19:21:41.543712Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "89c2f67e-fc34-4883-8a60-e9f14e0e016b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4a8950f5-4869-4ae1-91eb-3fe6d949a4e4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chest Push from 3 point stance",
+      "aliases": [],
+      "instructions": [
+        "Begin in a three point stance, squatted down with your back flat and one hand on the ground. Place the medicine ball directly in front of you.",
+        "To begin, take your first step as you pull the ball to your chest, positioning both hands to prepare for the throw.",
+        "As you execute the second step, explosively release the ball forward as hard as possible."
+      ]
+    },
+    "es": {
+      "name": "Empuje de pecho con balón desde posición de tres apoyos",
+      "instructions": [
+        "Comienza en posición de tres apoyos, agachado con la espalda plana y una mano en el suelo. Coloca el balón medicinal justo frente a ti.",
+        "Para empezar, da tu primer paso mientras llevas el balón al pecho, colocando ambas manos para prepararte para el lanzamiento.",
+        "Al dar el segundo paso, suelta el balón hacia adelante de forma explosiva, con toda la fuerza posible."
+      ]
+    }
+  }
+}

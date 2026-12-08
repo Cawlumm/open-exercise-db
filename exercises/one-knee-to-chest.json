@@ -1,0 +1,50 @@
+{
+  "id": "488566fe-49a6-4e0c-b2f3-c41170b8ee09",
+  "slug": "one-knee-to-chest",
+  "source_id": "One_Knee_To_Chest",
+  "created_at": "2026-08-15T19:31:17.879304Z",
+  "updated_at": "2026-08-15T19:31:17.879304Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "13612665-3bb3-4c84-b708-bb940a0bf876",
+      "license": "Unlicense"
+    },
+    {
+      "id": "368a1605-c09e-4fc2-b607-4602731009a0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Knee To Chest",
+      "aliases": [],
+      "instructions": [
+        "Start off by lying on the floor.",
+        "Extend one leg straight and pull the other knee to your chest. Hold under the knee joint to protect the kneecap.",
+        "Gently tug that knee toward your nose.",
+        "Switch sides. This stretches the buttocks and lower back of the bent leg and the hip flexor of the straight leg."
+      ]
+    },
+    "es": {
+      "name": "Una rodilla al pecho",
+      "instructions": [
+        "Comienza acostado en el suelo.",
+        "Extiende una pierna recta y lleva la otra rodilla hacia el pecho. Sujeta por debajo de la articulación de la rodilla para proteger la rótula.",
+        "Jala suavemente esa rodilla hacia tu nariz.",
+        "Cambia de lado. Esto estira los glúteos y la zona lumbar de la pierna flexionada y el flexor de la cadera de la pierna extendida."
+      ]
+    }
+  }
+}

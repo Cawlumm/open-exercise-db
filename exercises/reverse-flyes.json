@@ -1,0 +1,51 @@
+{
+  "id": "fe39583e-b085-4b91-aae6-ed79b0a82ead",
+  "slug": "reverse-flyes",
+  "source_id": "Reverse_Flyes",
+  "created_at": "2026-08-15T19:33:01.738337Z",
+  "updated_at": "2026-08-15T19:33:01.738337Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a15e1e21-80e2-4853-944b-8dea2566d37c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c003f41c-3aa6-4c88-aa2b-575d9fb6dbc8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Flyes",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down on an incline bench with the chest and stomach pressing against the incline. Have the dumbbells in each hand with the palms facing each other (neutral grip).",
+        "Extend the arms in front of you so that they are perpendicular to the angle of the bench. The legs should be stationary while applying pressure with the ball of your toes. This is the starting position.",
+        "Maintaining the slight bend of the elbows, move the weights out and away from each other (to the side) in an arc motion while exhaling. Tip: Try to squeeze your shoulder blades together to get the best results from this exercise.",
+        "The arms should be elevated until they are parallel to the floor.",
+        "Feel the contraction and slowly lower the weights back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Aperturas inversas",
+      "instructions": [
+        "Para comenzar, acuéstate boca abajo en un banco inclinado con el pecho y el abdomen apoyados contra el respaldo. Sostén una mancuerna en cada mano con las palmas enfrentadas (agarre neutro).",
+        "Extiende los brazos frente a ti de modo que queden perpendiculares a la inclinación del banco. Las piernas deben permanecer quietas mientras presionas con la punta de los pies. Esta es la posición inicial.",
+        "Manteniendo una ligera flexión de los codos, lleva las mancuernas hacia afuera y separándolas (hacia los lados) en un movimiento de arco mientras exhalas. Consejo: intenta juntar los omóplatos para obtener los mejores resultados de este ejercicio.",
+        "Los brazos deben elevarse hasta quedar paralelos al suelo.",
+        "Siente la contracción y baja lentamente las mancuernas a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

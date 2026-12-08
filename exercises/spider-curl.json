@@ -1,0 +1,53 @@
+{
+  "id": "08a6959c-7e21-4dd4-ab21-580a1ed44059",
+  "slug": "spider-curl",
+  "source_id": "Spider_Curl",
+  "created_at": "2026-08-15T19:36:05.713965Z",
+  "updated_at": "2026-08-15T19:36:05.713965Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "e-z-curl-bar",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "75d7fa09-2e5d-4ea2-86b4-2dda9b71bfbc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "51f75663-feb8-42dc-b6ca-ebcc1c5d59ae",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Spider Curl",
+      "aliases": [],
+      "instructions": [
+        "Start out by setting the bar on the part of the preacher bench that you would normally sit on. Make sure to align the barbell properly so that it is balanced and will not fall off.",
+        "Move to the front side of the preacher bench (the part where the arms usually lay) and position yourself to lay at a 45 degree slant with your torso and stomach pressed against the front side of the preacher bench.",
+        "Make sure that your feet (especially the toes) are well positioned on the floor and place your upper arms on top of the pad located on the inside part of the preacher bench.",
+        "Use your arms to grab the barbell with a supinated grip (palms facing up) at about shoulder width apart or slightly closer from each other.",
+        "Slowly begin to lift the barbell upwards and exhale. Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the barbell back to the starting position as your breathe in. .",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl araña",
+      "instructions": [
+        "Comienza colocando la barra sobre la parte del banco predicador donde normalmente te sentarías. Asegúrate de alinear la barra correctamente para que esté equilibrada y no se caiga.",
+        "Ve al lado frontal del banco predicador (la parte donde normalmente descansan los brazos) y colócate acostado en una inclinación de 45 grados, con el torso y el estómago apoyados contra el frente del banco predicador.",
+        "Asegúrate de que los pies (especialmente los dedos) estén bien apoyados en el suelo y coloca la parte superior de los brazos sobre el cojín situado en el lado interior del banco predicador.",
+        "Usa los brazos para tomar la barra con agarre supino (palmas hacia arriba), separados aproximadamente al ancho de los hombros o un poco más cerca.",
+        "Comienza a levantar lentamente la barra hacia arriba y exhala. Mantén la posición de contracción un segundo mientras aprietas los bíceps.",
+        "Comienza a bajar lentamente la barra a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c7b472ee-7ad7-42e0-b4e9-44f1d7910df6",
+  "slug": "weighted-sit-ups-with-bands",
+  "source_id": "Weighted_Sit-Ups_-_With_Bands",
+  "created_at": "2026-08-15T19:38:57.335369Z",
+  "updated_at": "2026-08-15T19:38:57.335369Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e0abd255-fff0-40ec-a7c0-abe106518ab5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b6ed5c61-58ab-410d-82c3-6130a8ad6076",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Weighted Sit-Ups - With Bands",
+      "aliases": [],
+      "instructions": [
+        "Start out by strapping the bands around the base of the decline bench. Place the handles towards the inside of the decline bench so that when lying down, you can reach for both of them.",
+        "Position your legs through the decline machine until they are secured. Now reach for the exercise bands with both hands. Use a pronated (palms forward) grip to grasp the handles. Position them near your collar bone and rotate your wrist to a neutral grip (palms facing the torso). Note: Your arms should remain stationary throughout the exercise. This is the starting position.",
+        "Move your torso upward until your upper body is perpendicular to the floor while exhaling. Hold the contraction for a second and lower your upper body back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominales con peso y bandas elásticas",
+      "instructions": [
+        "Empieza sujetando las bandas alrededor de la base del banco declinado. Coloca las asas hacia el interior del banco declinado para que, al acostarte, puedas alcanzar ambas.",
+        "Coloca las piernas en el soporte del banco declinado hasta que queden aseguradas. Ahora toma las bandas con ambas manos. Usa un agarre prono (palmas hacia adelante) para tomar las asas. Colócalas cerca de la clavícula y gira las muñecas hasta un agarre neutro (palmas hacia el torso). Nota: los brazos deben permanecer quietos durante todo el ejercicio. Esta es la posición inicial.",
+        "Sube el torso hasta que la parte superior del cuerpo quede perpendicular al suelo mientras exhalas. Mantén la contracción durante un segundo y baja la parte superior del cuerpo de vuelta a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

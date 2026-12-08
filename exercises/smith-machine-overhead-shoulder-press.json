@@ -1,0 +1,51 @@
+{
+  "id": "a52aa2ff-0f63-4463-8cb7-4727f8c33275",
+  "slug": "smith-machine-overhead-shoulder-press",
+  "source_id": "Smith_Machine_Overhead_Shoulder_Press",
+  "created_at": "2026-08-15T19:35:41.371351Z",
+  "updated_at": "2026-08-15T19:35:41.371351Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d8461f29-d611-4408-b27b-1edfea7e23bd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9a1b4057-a3c8-4a3f-96f7-e2961b4ba465",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Overhead Shoulder Press",
+      "aliases": [],
+      "instructions": [
+        "To begin, place a flat bench (or preferably one with back support) underneath a smith machine. Position the barbell at a height so that when seated on the flat bench, the arms must be almost fully extended to reach the barbell.",
+        "Once you have the correct height, sit slightly in behind the barbell so that there is an imaginary straight line from the tip of your nose to the barbell. Your feet should be stationary. Grab the barbell with the palms facing forward, unlock it and lift it up so that your arms are fully extended. This is the starting position.",
+        "Slowly begin to lower the barbell until it is level with your chin while inhaling.",
+        "Then lift the barbell back to the starting position using your shoulders while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros sobre la cabeza en máquina Smith",
+      "instructions": [
+        "Para comenzar, coloca un banco plano (o, de preferencia, uno con respaldo) debajo de una máquina Smith. Pon la barra a una altura tal que, sentado en el banco, tengas que tener los brazos casi totalmente extendidos para alcanzarla.",
+        "Una vez que tengas la altura correcta, siéntate ligeramente por detrás de la barra, de modo que haya una línea recta imaginaria desde la punta de tu nariz hasta la barra. Tus pies deben permanecer quietos. Agarra la barra con las palmas hacia adelante, desbloquéala y levántala hasta que tus brazos queden completamente extendidos. Esta es la posición inicial.",
+        "Baja lentamente la barra hasta que quede a la altura de la barbilla mientras inhalas.",
+        "Luego sube la barra de nuevo a la posición inicial usando los hombros mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

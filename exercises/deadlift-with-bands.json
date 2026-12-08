@@ -1,0 +1,52 @@
+{
+  "id": "ee37f638-b426-4a35-9bdf-c3f7f33ef544",
+  "slug": "deadlift-with-bands",
+  "source_id": "Deadlift_with_Bands",
+  "created_at": "2026-08-15T19:22:56.952697Z",
+  "updated_at": "2026-08-15T19:22:56.952697Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1a47dee3-545e-4ff3-ad67-4c2fcbefba2b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "34a05485-321e-476c-ad21-e6aa8f8bb6b7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Deadlift with Bands",
+      "aliases": [],
+      "instructions": [
+        "To deadlift with short bands, simply loop them over the bar before you start, and step into them to set up. For long bands, they will need to be anchored to a secure base, such as heavy dumbbells or a rack.",
+        "With your feet, and your grip set, take a big breath and then lower your hips and bend the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
+        "Lower the bar by bending at the hips and guiding it to the floor."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con bandas elásticas",
+      "instructions": [
+        "Para hacer peso muerto con bandas cortas, simplemente pásalas por encima de la barra antes de empezar y párate dentro de ellas para prepararte. Las bandas largas deben anclarse a una base segura, como mancuernas pesadas o un rack.",
+        "Con los pies y el agarre en su lugar, toma una gran bocanada de aire y luego baja las caderas y flexiona las rodillas hasta que las espinillas toquen la barra. Mira al frente, mantén el pecho en alto y la espalda arqueada, y empieza a empujar con los talones para mover el peso hacia arriba. Después de que la barra pase las rodillas, jala la barra con fuerza hacia atrás, juntando los omóplatos mientras llevas las caderas hacia adelante contra la barra.",
+        "Baja la barra flexionando las caderas y guiándola hasta el suelo."
+      ]
+    }
+  }
+}

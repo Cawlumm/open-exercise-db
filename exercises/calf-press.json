@@ -1,0 +1,47 @@
+{
+  "id": "39eb7e00-d330-478f-909c-ed9683d08adf",
+  "slug": "calf-press",
+  "source_id": "Calf_Press",
+  "created_at": "2026-08-15T19:21:04.392148Z",
+  "updated_at": "2026-08-15T19:21:04.392148Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1da529e3-a469-414e-abc9-180da2351d40",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5d4d636c-9c38-4f5b-9cac-a91ffad62a28",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Calf Press",
+      "aliases": [],
+      "instructions": [
+        "Adjust the seat so that your legs are only slightly bent in the start position. The balls of your feet should be firmly on the platform.",
+        "Select an appropriate weight, and grasp the handles. This will be your starting position.",
+        "Straighten the legs by extending the knees, just barely lifting the weight from the stack. Your ankle should be fully flexed, toes pointing up. Execute the movement by pressing downward through the balls of your feet as far as possible.",
+        "After a brief pause, reverse the motion and repeat."
+      ]
+    },
+    "es": {
+      "name": "Press de pantorrillas en máquina",
+      "instructions": [
+        "Ajusta el asiento de modo que las piernas queden solo ligeramente flexionadas en la posición inicial. La parte delantera de los pies debe estar firmemente apoyada en la plataforma.",
+        "Elige un peso adecuado y toma las manijas. Esta será tu posición inicial.",
+        "Endereza las piernas extendiendo las rodillas, despegando apenas el peso de la pila. El tobillo debe estar completamente flexionado, con los dedos de los pies apuntando hacia arriba. Realiza el movimiento empujando hacia abajo con la parte delantera de los pies tan lejos como puedas.",
+        "Tras una breve pausa, invierte el movimiento y repite."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5263b5a9-67e7-4ac0-91b6-798c40771ad3",
+  "slug": "kettlebell-seated-press",
+  "source_id": "Kettlebell_Seated_Press",
+  "created_at": "2026-08-15T19:28:13.429573Z",
+  "updated_at": "2026-08-15T19:28:13.429573Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d6a8c67f-bf87-40b8-8aa5-901c187f49cf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "de931881-1400-49b2-98fc-fde1479d8794",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Seated Press",
+      "aliases": [],
+      "instructions": [
+        "Sit on the floor and spread your legs out comfortably.",
+        "Clean one kettlebell to your shoulder.",
+        "Press the kettlebell up and out until it is locked out overhead. Return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Press sentado con kettlebell",
+      "instructions": [
+        "Siéntate en el suelo y separa las piernas de forma cómoda.",
+        "Haz una cargada de una kettlebell hasta el hombro.",
+        "Empuja la kettlebell hacia arriba y hacia afuera hasta bloquearla sobre la cabeza. Regresa a la posición inicial."
+      ]
+    }
+  }
+}

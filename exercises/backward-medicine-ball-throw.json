@@ -1,0 +1,47 @@
+{
+  "id": "099258d5-2614-476a-b800-a02cf7ab4762",
+  "slug": "backward-medicine-ball-throw",
+  "source_id": "Backward_Medicine_Ball_Throw",
+  "created_at": "2026-08-15T19:17:35.590429Z",
+  "updated_at": "2026-08-15T19:17:35.590429Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1b82e2e6-037b-46b9-be24-d350da8c395f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "061ce241-7a12-490d-9bff-c2289f5a3324",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Backward Medicine Ball Throw",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best done with a partner. If you lack a partner, the ball can be thrown and retrieved or thrown against a wall.",
+        "Begin standing a few meters in front of your partner, both facing the same direction. Begin holding the ball between your legs.",
+        "Squat down and then forcefully reverse direction, coming to full extension and you toss the ball over your head to your partner.",
+        "Your partner can then roll the ball back to you. Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento hacia atrás con balón medicinal",
+      "instructions": [
+        "Este ejercicio se hace mejor con un compañero. Si no tienes uno, puedes lanzar el balón y recogerlo, o lanzarlo contra una pared.",
+        "Comienza de pie a unos metros frente a tu compañero, ambos mirando en la misma dirección. Sostén el balón entre las piernas.",
+        "Haz una sentadilla y luego invierte el movimiento con fuerza, llegando a la extensión completa, y lanza el balón por encima de la cabeza hacia tu compañero.",
+        "Tu compañero puede devolverte el balón rodando. Repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

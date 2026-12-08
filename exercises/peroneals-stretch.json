@@ -1,0 +1,42 @@
+{
+  "id": "98089207-d17b-49c2-8735-187815333a8a",
+  "slug": "peroneals-stretch",
+  "source_id": "Peroneals_Stretch",
+  "created_at": "2026-08-15T19:31:43.565144Z",
+  "updated_at": "2026-08-15T19:31:43.565144Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fc427b55-7a4b-4dfb-8cbd-de75ab605840",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5e025b29-d1de-4f7f-a4e5-f6ade8404ac4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Peroneals Stretch",
+      "aliases": [],
+      "instructions": [
+        "In a seated position, loop a belt, rope, or band around one foot. This will be your starting position.",
+        "With the leg extended and the heel off of the ground, pull on the belt so that the foot is inverted, with the inside of the foot being pulled towards you. Hold for 10-20 seconds, and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de peroneos",
+      "instructions": [
+        "Sentado, pasa un cinturón, cuerda o banda elástica alrededor de un pie. Esta será tu posición inicial.",
+        "Con la pierna extendida y el talón despegado del suelo, jala el cinturón de modo que el pie quede en inversión, con el borde interno del pie jalado hacia ti. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

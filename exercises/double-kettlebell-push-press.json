@@ -1,0 +1,49 @@
+{
+  "id": "603fc979-94f3-4d8f-be92-92582c5a3585",
+  "slug": "double-kettlebell-push-press",
+  "source_id": "Double_Kettlebell_Push_Press",
+  "created_at": "2026-08-15T19:23:38.895382Z",
+  "updated_at": "2026-08-15T19:23:38.895382Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "calves",
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0561d868-8acf-4307-b651-96cc82753c0e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b8a75747-ee25-42c8-8851-f1899a5b7a14",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Double Kettlebell Push Press",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells to your shoulders.",
+        "Squat down a few inches and reverse the motion rapidly. Use the momentum from the legs to drive the kettlebells overhead.",
+        "Once the kettlebells are locked out, lower the kettlebells to your shoulders and repeat."
+      ]
+    },
+    "es": {
+      "name": "Push press con dos kettlebells",
+      "instructions": [
+        "Lleva dos kettlebells a los hombros con una cargada.",
+        "Baja en sentadilla unos pocos centímetros e invierte el movimiento rápidamente. Usa el impulso de las piernas para subir las kettlebells por encima de la cabeza.",
+        "Una vez que las kettlebells estén bloqueadas arriba, bájalas a los hombros y repite."
+      ]
+    }
+  }
+}

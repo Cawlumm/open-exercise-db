@@ -1,0 +1,46 @@
+{
+  "id": "5d7b2ecc-461f-41f3-8f9d-6c142fccf315",
+  "slug": "two-arm-kettlebell-row",
+  "source_id": "Two-Arm_Kettlebell_Row",
+  "created_at": "2026-08-15T19:38:31.356977Z",
+  "updated_at": "2026-08-15T19:38:31.356977Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3b3b4cc1-01a7-4878-b23e-506e80354fd6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b1b61e3f-ae9d-40d4-a5f9-8f22e4070c68",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Two-Arm Kettlebell Row",
+      "aliases": [],
+      "instructions": [
+        "Place two kettlebells in front of your feet. Bend your knees slightly and then push your butt out as much as possible as you bend over to get in the starting position.",
+        "Grab both kettlebells and pull them to your stomach, retracting your shoulder blades and flexing the elbows. Keep your back straight. Lower and repeat."
+      ]
+    },
+    "es": {
+      "name": "Remo con dos kettlebells",
+      "instructions": [
+        "Coloca dos kettlebells delante de los pies. Flexiona ligeramente las rodillas y luego saca los glúteos hacia atrás lo más que puedas al inclinarte para tomar la posición inicial.",
+        "Toma ambas kettlebells y llévalas hacia el abdomen, retrayendo las escápulas y flexionando los codos. Mantén la espalda recta. Baja y repite."
+      ]
+    }
+  }
+}

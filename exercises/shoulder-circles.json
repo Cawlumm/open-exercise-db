@@ -1,0 +1,44 @@
+{
+  "id": "7353d5e2-7be2-4e08-986b-267252418c90",
+  "slug": "shoulder-circles",
+  "source_id": "Shoulder_Circles",
+  "created_at": "2026-08-15T19:34:32.183382Z",
+  "updated_at": "2026-08-15T19:34:32.183382Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "traps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "17d845fb-5278-4c9b-9feb-1712e12256a0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "95cc3673-198a-4d78-9d59-8bde372fd3b9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Shoulder Circles",
+      "aliases": [],
+      "instructions": [
+        "With shoulders relaxed and arms resting loosely at your sides (or in your lap if you're seated), gently roll your shoulders forward, up, back, and down.",
+        "Reverse direction. You can do this exercise alternating shoulders or both at the same time."
+      ]
+    },
+    "es": {
+      "name": "Círculos de hombros",
+      "instructions": [
+        "Con los hombros relajados y los brazos descansando sueltos a los lados (o en el regazo si estás sentado), gira suavemente los hombros hacia adelante, arriba, atrás y abajo.",
+        "Invierte la dirección. Puedes hacer este ejercicio alternando los hombros o ambos al mismo tiempo."
+      ]
+    }
+  }
+}

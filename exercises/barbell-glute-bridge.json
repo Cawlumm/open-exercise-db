@@ -1,0 +1,48 @@
+{
+  "id": "c13096df-bf28-4295-97f1-7336d548b15f",
+  "slug": "barbell-glute-bridge",
+  "source_id": "Barbell_Glute_Bridge",
+  "created_at": "2026-08-15T19:18:07.013586Z",
+  "updated_at": "2026-08-15T19:18:07.013586Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "674f86b4-3a06-48bc-ba75-2d89bb0c38eb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6cd8f65a-3ec4-43df-9941-0604e4facb5b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Glute Bridge",
+      "aliases": [],
+      "instructions": [
+        "Begin seated on the ground with a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise. Roll the bar so that it is directly above your hips, and lay down flat on the floor.",
+        "Begin the movement by driving through with your heels, extending your hips vertically through the bar. Your weight should be supported by your upper back and the heels of your feet.",
+        "Extend as far as possible, then reverse the motion to return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Puente de glúteos con barra",
+      "instructions": [
+        "Comienza sentado en el suelo con una barra cargada sobre las piernas. Usar una barra gruesa o colocar un acolchado en la barra puede reducir mucho la molestia de este ejercicio. Rueda la barra hasta que quede justo sobre tu cadera y acuéstate boca arriba en el suelo.",
+        "Inicia el movimiento empujando con los talones, extendiendo la cadera en vertical a través de la barra. Tu peso debe estar apoyado en la parte alta de la espalda y en los talones.",
+        "Extiende lo más que puedas y luego invierte el movimiento para regresar a la posición inicial."
+      ]
+    }
+  }
+}

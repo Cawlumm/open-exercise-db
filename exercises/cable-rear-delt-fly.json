@@ -1,0 +1,47 @@
+{
+  "id": "adf62c2b-12a4-4334-8bd5-9dddde20930e",
+  "slug": "cable-rear-delt-fly",
+  "source_id": "Cable_Rear_Delt_Fly",
+  "created_at": "2026-08-15T19:20:41.892151Z",
+  "updated_at": "2026-08-15T19:20:41.892151Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "cd382fc3-8a82-4155-a4a3-150dbea77632",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2f408ba8-739d-4d9c-abc5-d8507e92216a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Rear Delt Fly",
+      "aliases": [],
+      "instructions": [
+        "Adjust the pulleys to the appropriate height and adjust the weight. The pulleys should be above your head.",
+        "Grab the left pulley with your right hand and the right pulley with your left hand, crossing them in front of you. This will be your starting position.",
+        "Initiate the movement by moving your arms back and outward, keeping your arms straight as you execute the movement.",
+        "Pause at the end of the motion before returning the handles to the start position."
+      ]
+    },
+    "es": {
+      "name": "Aperturas posteriores en polea",
+      "instructions": [
+        "Ajusta las poleas a la altura adecuada y regula el peso. Las poleas deben quedar por encima de tu cabeza.",
+        "Toma la polea izquierda con la mano derecha y la polea derecha con la mano izquierda, cruzándolas frente a ti. Esta será tu posición inicial.",
+        "Inicia el movimiento llevando los brazos hacia atrás y hacia afuera, manteniéndolos rectos mientras lo haces.",
+        "Haz una pausa al final del movimiento antes de devolver las manijas a la posición inicial."
+      ]
+    }
+  }
+}

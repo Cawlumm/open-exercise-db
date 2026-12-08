@@ -1,0 +1,53 @@
+{
+  "id": "3a9c73d5-ea79-462c-8b79-ab533e8d4fd1",
+  "slug": "dumbbell-shoulder-press",
+  "source_id": "Dumbbell_Shoulder_Press",
+  "created_at": "2026-08-15T19:24:37.228212Z",
+  "updated_at": "2026-08-15T19:24:37.228212Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8ef1c942-3c04-47e0-ae34-726da2e58024",
+      "license": "Unlicense"
+    },
+    {
+      "id": "777ec9d4-33ad-4f5d-add7-92f1d67ebc6c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Shoulder Press",
+      "aliases": [],
+      "instructions": [
+        "While holding a dumbbell in each hand, sit on a military press bench or utility bench that has back support. Place the dumbbells upright on top of your thighs.",
+        "Now raise the dumbbells to shoulder height one at a time using your thighs to help propel them up into position.",
+        "Make sure to rotate your wrists so that the palms of your hands are facing forward. This is your starting position.",
+        "Now, exhale and push the dumbbells upward until they touch at the top.",
+        "Then, after a brief pause at the top contracted position, slowly lower the weights back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros con mancuernas",
+      "instructions": [
+        "Sosteniendo una mancuerna en cada mano, siéntate en un banco de press militar o en un banco utilitario con respaldo. Coloca las mancuernas en posición vertical sobre los muslos.",
+        "Ahora sube las mancuernas a la altura de los hombros una a la vez, usando los muslos para ayudarte a impulsarlas a su posición.",
+        "Asegúrate de girar las muñecas para que las palmas de las manos miren hacia adelante. Esta es tu posición inicial.",
+        "Ahora, exhala y empuja las mancuernas hacia arriba hasta que se toquen en la parte alta.",
+        "Luego, tras una breve pausa en la posición contraída arriba, baja lentamente las pesas a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

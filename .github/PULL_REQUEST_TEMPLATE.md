@@ -4,7 +4,7 @@
 
 ## Tests
 
-<!-- What did you run? `cd backend && go test ./...` (needs Postgres: `docker compose up -d postgres`). -->
+<!-- What did you run? `cd backend && go run ./cmd/build-snapshot -check` for data, plus `go test ./...` for code. -->
 
 ## Data contributions
 

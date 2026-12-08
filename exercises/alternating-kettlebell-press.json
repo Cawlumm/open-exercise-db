@@ -1,0 +1,47 @@
+{
+  "id": "55477402-fe79-40b9-b0e2-d6b429feba96",
+  "slug": "alternating-kettlebell-press",
+  "source_id": "Alternating_Kettlebell_Press",
+  "created_at": "2026-08-15T19:17:05.131544Z",
+  "updated_at": "2026-08-15T19:17:05.131544Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7034e99e-1aeb-4d57-a649-d483afaeda3a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e9997bef-75a7-420b-847c-3636a5a2b673",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternating Kettlebell Press",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so.",
+        "Press one directly overhead by extending through the elbow, turning it so the palm faces forward while holding the other kettlebell stationary .",
+        "Lower the pressed kettlebell to the starting position and immediately press with your other arm."
+      ]
+    },
+    "es": {
+      "name": "Press alterno con kettlebell",
+      "instructions": [
+        "Lleva dos kettlebells a los hombros con un clean. Súbelas a los hombros extendiendo las piernas y la cadera mientras las jalas hacia los hombros. Gira las muñecas al hacerlo.",
+        "Presiona una directamente por encima de la cabeza extendiendo el codo, girándola de modo que la palma quede hacia el frente, mientras mantienes la otra kettlebell quieta.",
+        "Baja la kettlebell a la posición inicial e inmediatamente presiona con el otro brazo."
+      ]
+    }
+  }
+}

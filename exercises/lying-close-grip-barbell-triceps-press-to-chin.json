@@ -1,0 +1,49 @@
+{
+  "id": "4ecf738e-1a27-46a2-b459-363cf9f4b873",
+  "slug": "lying-close-grip-barbell-triceps-press-to-chin",
+  "source_id": "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin",
+  "created_at": "2026-08-15T19:29:32.362941Z",
+  "updated_at": "2026-08-15T19:29:32.362941Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "e-z-curl-bar",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7fee7e21-2662-472b-b591-a17bc0e2bb3d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "319718d2-cc5c-4f1c-af83-aabea2cdcf92",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Close-Grip Barbell Triceps Press To Chin",
+      "aliases": [],
+      "instructions": [
+        "While holding a barbell or EZ Curl bar with a pronated grip (palms facing forward), lie on your back on a flat bench with your head off the end of the bench. Tip: If you are holding a barbell grab it using a shoulder-width grip and if you are using an E-Z Bar grab it on the inner handles.",
+        "Extend your arms in front of you as you hold the barbell over your chest. The arms should be perpendicular to your torso (90-degree angle). This will be your starting position.",
+        "As you inhale, lower the bar in a semi-circular motion by bending at the elbows and while keeping the upper arm stationary and elbows in. Keep lowering the bar until it lightly touches your chin.",
+        "As you exhale bring the bar back up to the starting position by pushing the bar up in a semi-circular motion. Contract the triceps hard at the top of the movement for a second. Tip: Again, only the forearms should move. The upper arms should remain stationary at all times.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de tríceps acostado con barra y agarre cerrado hacia la barbilla",
+      "instructions": [
+        "Mientras sostienes una barra o una barra Z con un agarre prono (palmas hacia adelante), acuéstate boca arriba en un banco plano con la cabeza sobresaliendo del extremo del banco. Consejo: Si usas una barra recta, tómala con un agarre al ancho de los hombros; si usas una barra Z, tómala por las asas interiores.",
+        "Extiende los brazos frente a ti mientras sostienes la barra sobre el pecho. Los brazos deben estar perpendiculares al torso (ángulo de 90 grados). Esta será tu posición inicial.",
+        "Mientras inhalas, baja la barra en un movimiento semicircular doblando los codos y manteniendo quieta la parte superior de los brazos y los codos hacia adentro. Sigue bajando la barra hasta que toque ligeramente la barbilla.",
+        "Mientras exhalas, sube la barra de vuelta a la posición inicial empujándola en un movimiento semicircular. Contrae con fuerza los tríceps en la parte alta del movimiento durante un segundo. Consejo: Una vez más, solo deben moverse los antebrazos. La parte superior de los brazos debe permanecer quieta en todo momento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

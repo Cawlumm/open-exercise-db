@@ -1,0 +1,51 @@
+{
+  "id": "3036f28a-9373-4e94-9e83-8abc26e82f8d",
+  "slug": "seated-bent-over-two-arm-dumbbell-triceps-extension",
+  "source_id": "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:33:48.24451Z",
+  "updated_at": "2026-08-15T19:33:48.24451Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "39042255-0d09-41da-8721-077f68352e23",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cb3d1198-117c-4db0-a06d-99d1b7d2d768",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Sit down at the end of a flat bench with a dumbbell in both arms using a neutral grip (palms of the hand facing you).",
+        "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up.",
+        "The upper arms with the dumbbells should be close to the torso and aligned with it (lifted up until they are parallel to the floor while the forearms are pointing towards the floor as the hands hold the weights). Tip: There should be a 90-degree angle between the forearms and the upper arm. This is your starting position.",
+        "Keeping the upper arms stationary, use the triceps to lift the weight as you exhale until the forearms are parallel to the floor and the whole arm is extended. Like many other arm exercises, only the forearm moves.",
+        "After a second contraction at the top, slowly lower the dumbbells back to the starting position as you inhale.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps a dos brazos con mancuernas sentado e inclinado",
+      "instructions": [
+        "Siéntate en el extremo de un banco plano con una mancuerna en cada mano con agarre neutro (las palmas de las manos mirando hacia ti).",
+        "Flexiona ligeramente las rodillas e inclina el torso hacia adelante, doblando la cintura, con la espalda recta hasta que quede casi paralela al suelo. Asegúrate de mantener la cabeza en alto.",
+        "La parte superior de los brazos con las mancuernas debe estar pegada al torso y alineada con él (elevada hasta quedar paralela al suelo, mientras los antebrazos apuntan hacia el suelo y las manos sostienen los pesos). Consejo: debe haber un ángulo de 90 grados entre los antebrazos y la parte superior de los brazos. Esta es tu posición inicial.",
+        "Manteniendo quietas las partes superiores de los brazos, usa los tríceps para subir el peso mientras exhalas, hasta que los antebrazos queden paralelos al suelo y todo el brazo esté extendido. Como en muchos otros ejercicios de brazos, solo se mueve el antebrazo.",
+        "Después de una contracción de un segundo en la parte alta, baja lentamente las mancuernas a la posición inicial mientras inhalas.",
+        "Repite el movimiento el número prescrito de repeticiones."
+      ]
+    }
+  }
+}

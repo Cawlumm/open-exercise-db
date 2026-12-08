@@ -1,0 +1,52 @@
+{
+  "id": "108a86d1-a878-4943-aee6-c1b0f7ed0535",
+  "slug": "barbell-shoulder-press",
+  "source_id": "Barbell_Shoulder_Press",
+  "created_at": "2026-08-15T19:18:27.419115Z",
+  "updated_at": "2026-08-15T19:18:27.419115Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d07ca870-3669-4d6b-8f07-31c0106a093a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4e98c2b7-987e-4b72-ba48-5618ab1e7364",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Shoulder Press",
+      "aliases": [],
+      "instructions": [
+        "Sit on a bench with back support in a squat rack. Position a barbell at a height that is just above your head. Grab the barbell with a pronated grip (palms facing forward).",
+        "Once you pick up the barbell with the correct grip width, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
+        "Lower the bar down to the shoulders slowly as you inhale.",
+        "Lift the bar back up to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros con barra",
+      "instructions": [
+        "Siéntate en un banco con respaldo dentro de un rack de sentadillas. Coloca una barra a una altura justo por encima de tu cabeza. Sujeta la barra con un agarre prono (palmas hacia el frente).",
+        "Una vez que tomes la barra con el ancho de agarre correcto, súbela por encima de la cabeza bloqueando los brazos. Mantenla aproximadamente a la altura de los hombros y ligeramente delante de la cabeza. Esta es tu posición inicial.",
+        "Baja la barra lentamente hasta los hombros mientras inhalas.",
+        "Sube la barra de nuevo a la posición inicial mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "f166b3f9-7dc9-483d-9ca7-df2e7ac245f1",
+  "slug": "knee-circles",
+  "source_id": "Knee_Circles",
+  "created_at": "2026-08-15T19:28:25.06262Z",
+  "updated_at": "2026-08-15T19:28:25.06262Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8e577f94-5fd4-4a85-b0cf-c41ed764fdf5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "05c0c753-e1e1-4afd-9edc-04d6d106a9d4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Knee Circles",
+      "aliases": [],
+      "instructions": [
+        "Stand with your legs together and hands by your waist.",
+        "Now move your knees in a circular motion as you breathe normally.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Círculos de rodilla",
+      "instructions": [
+        "Párate con las piernas juntas y las manos a la altura de la cintura.",
+        "Ahora mueve las rodillas en un movimiento circular mientras respiras con normalidad.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

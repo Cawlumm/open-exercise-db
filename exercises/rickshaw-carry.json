@@ -1,0 +1,50 @@
+{
+  "id": "ec4c7fac-6a04-41f0-996f-4e65160e7212",
+  "slug": "rickshaw-carry",
+  "source_id": "Rickshaw_Carry",
+  "created_at": "2026-08-15T19:33:14.294962Z",
+  "updated_at": "2026-08-15T19:33:14.294962Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5149797f-f387-4378-8b79-af5782d473f4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f3347171-ceb9-4f40-8b56-3a6e44f3b97c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rickshaw Carry",
+      "aliases": [],
+      "instructions": [
+        "Position the frame at the starting point, and load with the appropriate weight. Standing in the center of the frame, begin by gripping the handles and driving through your heels to lift the frame. Ensure your chest and head are up and your back is straight.",
+        "Immediately begin walking briskly with quick, controlled steps. Keep your chest up and head forward, and make sure you continue breathing. Bring the frame to the ground after you have reached the end point."
+      ]
+    },
+    "es": {
+      "name": "Cargada de rickshaw",
+      "instructions": [
+        "Coloca la estructura en el punto de partida y cárgala con el peso adecuado. De pie en el centro de la estructura, agarra las asas y empuja con los talones para levantarla. Asegúrate de mantener el pecho y la cabeza en alto y la espalda recta.",
+        "De inmediato, comienza a caminar con paso rápido, con pasos cortos y controlados. Mantén el pecho en alto y la cabeza al frente, y asegúrate de seguir respirando. Baja la estructura al suelo cuando llegues al punto final."
+      ]
+    }
+  }
+}

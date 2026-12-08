@@ -1,0 +1,53 @@
+{
+  "id": "09a54408-fe12-48d6-b888-27523de452d4",
+  "slug": "reverse-grip-bent-over-rows",
+  "source_id": "Reverse_Grip_Bent-Over_Rows",
+  "created_at": "2026-08-15T19:33:04.600728Z",
+  "updated_at": "2026-08-15T19:33:04.600728Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "37722693-69b2-43ee-9730-5c5c00ededa0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "397a979a-a926-46cd-9ff9-019221dd787b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Grip Bent-Over Rows",
+      "aliases": [],
+      "instructions": [
+        "Stand erect while holding a barbell with a supinated grip (palms facing up).",
+        "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The barbell should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+        "While keeping the torso stationary, lift the barbell as you breathe out, keeping the elbows close to the body and not doing any force with the forearm other than holding the weights. On the top contracted position, squeeze the back muscles and hold for a second.",
+        "Slowly lower the weight again to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo inclinado con agarre supino",
+      "instructions": [
+        "Ponte de pie erguido sosteniendo una barra con un agarre supino (palmas hacia arriba).",
+        "Flexiona ligeramente las rodillas e inclina el torso hacia adelante, doblando la cintura, con la espalda recta hasta que quede casi paralela al suelo. Consejo: asegúrate de mantener la cabeza en alto. La barra debe colgar justo frente a ti, con los brazos perpendiculares al suelo y al torso. Esta es tu posición inicial.",
+        "Mientras mantienes el torso quieto, sube la barra mientras exhalas, manteniendo los codos pegados al cuerpo y sin hacer fuerza con los antebrazos más allá de sostener el peso. En la parte alta, con el músculo contraído, aprieta los músculos de la espalda y mantén durante un segundo.",
+        "Baja lentamente el peso a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

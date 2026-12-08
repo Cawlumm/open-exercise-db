@@ -1,0 +1,52 @@
+{
+  "id": "a3db4eff-1023-4e5e-920f-662b396ec9f1",
+  "slug": "split-jerk",
+  "source_id": "Split_Jerk",
+  "created_at": "2026-08-15T19:36:09.660372Z",
+  "updated_at": "2026-08-15T19:36:09.660372Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d5333b54-6832-4fdc-bb62-cc07885a2cea",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7b5eee7d-0813-42ed-bf2b-c0fb1a09b2fa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Split Jerk",
+      "aliases": [],
+      "instructions": [
+        "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward.",
+        "Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders. At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible.",
+        "In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should be moved to a split stance, one foot forward, one foot back, with the knees partially bent. Receive the bar with the arms locked out overhead.",
+        "Return to a standing position, bringing the feet together."
+      ]
+    },
+    "es": {
+      "name": "Envión con tijera",
+      "instructions": [
+        "De pie, con el peso apoyado en la parte delantera de los hombros, comienza con la flexión. Con los pies justo debajo de las caderas, flexiona las rodillas sin llevar la cadera hacia atrás.",
+        "Baja solo un poco e invierte el movimiento con la mayor potencia posible. Empuja con los talones para generar la mayor velocidad y fuerza posibles, y asegúrate de apartar la cabeza cuando la barra se despegue de los hombros. En ese momento, cuando los pies dejan el suelo, debes llevarlos a la posición de recepción lo más rápido posible.",
+        "En el breve instante en que los pies no empujan activamente contra la plataforma, el esfuerzo del atleta por empujar la barra hacia arriba los llevará hacia abajo. Los pies deben moverse a una postura de tijera, un pie adelante y otro atrás, con las rodillas parcialmente flexionadas. Recibe la barra con los brazos bloqueados sobre la cabeza.",
+        "Vuelve a la posición de pie, juntando los pies."
+      ]
+    }
+  }
+}

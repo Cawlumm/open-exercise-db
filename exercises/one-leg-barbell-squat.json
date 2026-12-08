@@ -1,0 +1,57 @@
+{
+  "id": "14546a5e-3ca6-4565-a23a-85703b731d3e",
+  "slug": "one-leg-barbell-squat",
+  "source_id": "One_Leg_Barbell_Squat",
+  "created_at": "2026-08-15T19:31:19.151547Z",
+  "updated_at": "2026-08-15T19:31:19.151547Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5bc418ec-f057-4a50-a12d-501e604254f1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6b37b036-1600-46a2-aa4d-2942087c6a1e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Leg Barbell Squat",
+      "aliases": [],
+      "instructions": [
+        "Start by standing about 2 to 3 feet in front of a flat bench with your back facing the bench. Have a barbell in front of you on the floor. Tip: Your feet should be shoulder width apart from each other.",
+        "Bend the knees and use a pronated grip with your hands being wider than shoulder width apart from each other to lift the barbell up until you can rest it on your chest.",
+        "Then lift the barbell over your head and rest it on the base of your neck. Move one foot back so that your toe is resting on the flat bench. Your other foot should be stationary in front of you. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. Tip: Make sure your back is straight and chest is out while performing this exercise.",
+        "As you inhale, slowly lower your leg until your thigh is parallel to the floor. At this point, your knee should be over your toes. Your chest should be directly above the middle of your thigh.",
+        "Leading with the chest and hips and contracting the quadriceps, elevate your leg back to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch legs and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con barra a una pierna",
+      "instructions": [
+        "Comienza de pie, a unos 60 a 90 cm frente a un banco plano, de espaldas al banco. Ten una barra frente a ti en el suelo. Consejo: tus pies deben estar separados a la anchura de los hombros.",
+        "Flexiona las rodillas y usa un agarre prono con las manos más separadas que el ancho de los hombros para levantar la barra hasta apoyarla sobre el pecho.",
+        "Luego levanta la barra sobre tu cabeza y apóyala en la base del cuello. Lleva un pie hacia atrás de modo que la punta quede apoyada en el banco plano. El otro pie debe quedar fijo frente a ti. Mantén la cabeza arriba en todo momento, ya que mirar hacia abajo te hará perder el equilibrio, y mantén también la espalda recta. Consejo: asegúrate de tener la espalda recta y el pecho hacia afuera mientras haces este ejercicio.",
+        "Mientras inhalas, baja lentamente la pierna hasta que el muslo quede paralelo al suelo. En este punto, la rodilla debe quedar sobre los dedos del pie. Tu pecho debe quedar justo sobre la mitad del muslo.",
+        "Guiando con el pecho y las caderas y contrayendo los cuádriceps, sube la pierna de vuelta a la posición inicial mientras exhalas.",
+        "Repite el número recomendado de repeticiones.",
+        "Cambia de pierna y repite el movimiento."
+      ]
+    }
+  }
+}

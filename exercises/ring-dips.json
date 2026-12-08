@@ -1,0 +1,50 @@
+{
+  "id": "ff05c133-0ed0-4432-ae7f-7468dddb8fca",
+  "slug": "ring-dips",
+  "source_id": "Ring_Dips",
+  "created_at": "2026-08-15T19:33:16.991711Z",
+  "updated_at": "2026-08-15T19:33:16.991711Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1d74f78f-247e-41df-a0cc-d1584aacfb22",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4d7c8760-e444-4ceb-a83d-136f6c7a8975",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Ring Dips",
+      "aliases": [],
+      "instructions": [
+        "Grip a ring in each hand, and then take a small jump to help you get into the starting position with your arms locked out.",
+        "Begin by flexing the elbow, lowering your body until your arms break 90 degrees. Avoid swinging, and maintain good posture throughout the descent.",
+        "Reverse the motion by extending the elbow, pushing yourself back up into the starting position.",
+        "Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Fondos en anillas",
+      "instructions": [
+        "Agarra una anilla con cada mano y luego da un pequeño salto para ayudarte a llegar a la posición inicial con los brazos extendidos.",
+        "Comienza flexionando los codos y bajando el cuerpo hasta que los brazos pasen de los 90 grados. Evita balancearte y mantén una buena postura durante todo el descenso.",
+        "Invierte el movimiento extendiendo los codos y empujándote de vuelta a la posición inicial.",
+        "Repite el número deseado de repeticiones."
+      ]
+    }
+  }
+}

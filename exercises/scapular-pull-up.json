@@ -1,0 +1,48 @@
+{
+  "id": "54a7fc8e-e38e-47a2-b5af-e2374b5ec5bb",
+  "slug": "scapular-pull-up",
+  "source_id": "Scapular_Pull-Up",
+  "created_at": "2026-08-15T19:33:37.517928Z",
+  "updated_at": "2026-08-15T19:33:37.517928Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [
+    "lats",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "357f14a7-a01e-48ce-be5c-8e559c6cc6c7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6e40cffc-761c-4a55-8888-0fcbdcd92026",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Scapular Pull-Up",
+      "aliases": [],
+      "instructions": [
+        "Take a pronated grip on a pull-up bar.",
+        "From a hanging position, raise yourself a few inches without using your arms. Do this by depressing your shoulder girdle in a reverse shrugging motion.",
+        "Pause at the completion of the movement, and then slowly return to the starting position before performing more repetitions."
+      ]
+    },
+    "es": {
+      "name": "Dominada escapular",
+      "instructions": [
+        "Toma una barra de dominadas con un agarre prono.",
+        "Desde una posición colgado, elévate unos centímetros sin usar los brazos. Hazlo deprimiendo la cintura escapular en un movimiento contrario al de encoger los hombros.",
+        "Haz una pausa al completar el movimiento y luego regresa lentamente a la posición inicial antes de hacer más repeticiones."
+      ]
+    }
+  }
+}

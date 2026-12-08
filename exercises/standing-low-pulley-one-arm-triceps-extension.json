@@ -1,0 +1,52 @@
+{
+  "id": "0892db65-d354-4853-87b2-64dc14f2512a",
+  "slug": "standing-low-pulley-one-arm-triceps-extension",
+  "source_id": "Standing_Low-Pulley_One-Arm_Triceps_Extension",
+  "created_at": "2026-08-15T19:37:03.71898Z",
+  "updated_at": "2026-08-15T19:37:03.71898Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ea0b7f0a-aaa5-41a4-895d-8bf9faf35471",
+      "license": "Unlicense"
+    },
+    {
+      "id": "eebefbf6-d770-44f8-bda0-40f6f00001e2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Low-Pulley One-Arm Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Grab a single handle with your left arm next to the low pulley machine. Turn away from the machine keeping the handle to the side of your body with your arm fully extended. Now use both hands to elevate the single handle directly above the head with the palm facing forward. Keep your upper arm completely vertical (perpendicular to the floor) and put your right hand on your left elbow to help keep it steady. This is the starting position.",
+        "Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the single handle. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps a un brazo en polea baja de pie",
+      "instructions": [
+        "Toma un asa individual con el brazo izquierdo junto a la polea baja. Gírate de espaldas a la máquina manteniendo el asa a un lado del cuerpo con el brazo completamente extendido. Ahora usa ambas manos para elevar el asa directamente sobre la cabeza con la palma hacia adelante. Mantén la parte superior del brazo completamente vertical (perpendicular al suelo) y pon la mano derecha sobre el codo izquierdo para ayudar a mantenerlo estable. Esta es la posición inicial.",
+        "Manteniendo la parte superior de los brazos cerca de la cabeza (codos hacia adentro) y perpendiculares al suelo, baja la resistencia en un movimiento semicircular detrás de la cabeza hasta que los antebrazos toquen los bíceps. Consejo: La parte superior de los brazos debe permanecer quieta y solo deben moverse los antebrazos. Inhala durante este paso.",
+        "Vuelve a la posición inicial usando los tríceps para subir el asa individual. Exhala durante este paso.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

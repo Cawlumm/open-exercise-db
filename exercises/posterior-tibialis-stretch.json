@@ -1,0 +1,42 @@
+{
+  "id": "1305a631-c5fa-4b89-b8b4-e25f752c0241",
+  "slug": "posterior-tibialis-stretch",
+  "source_id": "Posterior_Tibialis_Stretch",
+  "created_at": "2026-08-15T19:31:59.186799Z",
+  "updated_at": "2026-08-15T19:31:59.186799Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "48fe6ee6-f6e4-4d8b-9be5-a235eb8ca7e5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "af625cf4-821e-4c04-8b47-1252cfd3ff5d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Posterior Tibialis Stretch",
+      "aliases": [],
+      "instructions": [
+        "In a seated position, loop a belt, rope, or band around one foot. This will be your starting position.",
+        "With the leg extended and the heel off of the ground, pull on the belt so that the foot is everted, with the outside of the foot being pulled towards you. Hold for 10-20 seconds, and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento del tibial posterior",
+      "instructions": [
+        "Sentado, pasa un cinturón, cuerda o banda elástica alrededor de un pie. Esta será tu posición inicial.",
+        "Con la pierna extendida y el talón despegado del suelo, jala el cinturón de modo que el pie quede en eversión, con el borde externo del pie jalado hacia ti. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

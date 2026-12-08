@@ -1,0 +1,46 @@
+{
+  "id": "0f2d41ba-6f5f-4510-bd02-d67a334bde5d",
+  "slug": "standing-gastrocnemius-calf-stretch",
+  "source_id": "Standing_Gastrocnemius_Calf_Stretch",
+  "created_at": "2026-08-15T19:36:52.006167Z",
+  "updated_at": "2026-08-15T19:36:52.006167Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0ad2a956-07c2-4276-9501-022e2a559ac7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8159e75a-fbd7-4548-93e8-cef1fdcaeeab",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Gastrocnemius Calf Stretch",
+      "aliases": [],
+      "instructions": [
+        "Place your right heel on a step with your knee extended and lean forward to grab your right toe with your right hand. Your left knee should be slightly bent and your back should be straight.",
+        "Support your weight on your left leg and place your left hand on your left thigh.",
+        "Pull your right toes toward your knee until you feel a stretch in your calf."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de pantorrilla (gemelos) de pie",
+      "instructions": [
+        "Coloca el talón derecho sobre un escalón con la rodilla extendida e inclínate hacia adelante para tomar con la mano derecha los dedos del pie derecho. La rodilla izquierda debe estar ligeramente flexionada y la espalda recta.",
+        "Apoya tu peso en la pierna izquierda y coloca la mano izquierda sobre el muslo izquierdo.",
+        "Jala los dedos del pie derecho hacia la rodilla hasta que sientas un estiramiento en la pantorrilla."
+      ]
+    }
+  }
+}

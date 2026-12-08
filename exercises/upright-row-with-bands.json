@@ -1,0 +1,49 @@
+{
+  "id": "25a866d1-a9d0-463c-8ca3-e7f41c0e48f4",
+  "slug": "upright-row-with-bands",
+  "source_id": "Upright_Row_-_With_Bands",
+  "created_at": "2026-08-15T19:38:39.552786Z",
+  "updated_at": "2026-08-15T19:38:39.552786Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b03d209a-02a4-4224-8180-2f9ed64d7fa3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a8dfd270-cf23-4a34-a562-7a8093c7dcb4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Upright Row - With Bands",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand on an exercise band so that tension begins at arm's length. Grasp the handles using a pronated (palms facing your thighs) grip that is slightly less than shoulder width. The handles should be resting on top of your thighs. Your arms should be extended with a slight bend at the elbows and your back should be straight. This will be your starting position.",
+        "Use your side shoulders to lift the handles as you exhale. The handles should be close to the body as you move them up. Continue to lift the handles until they nearly touches your chin. Tip: Your elbows should drive the motion. As you lift the handles, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
+        "Lower the handles back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo al mentón con bandas elásticas",
+      "instructions": [
+        "Para empezar, párate sobre una banda elástica de modo que la tensión comience con los brazos extendidos. Toma las asas con agarre prono (palmas hacia los muslos) a una distancia ligeramente menor que el ancho de los hombros. Las asas deben descansar sobre la parte superior de los muslos. Los brazos deben estar extendidos con una ligera flexión en los codos y la espalda recta. Esta será tu posición inicial.",
+        "Usa los laterales de los hombros para levantar las asas mientras exhalas. Las asas deben ir cerca del cuerpo mientras las subes. Continúa levantándolas hasta que casi toquen el mentón. Consejo: los codos deben dirigir el movimiento. Mientras subes las asas, los codos siempre deben estar más altos que los antebrazos. Además, mantén el torso quieto y haz una pausa de un segundo en la parte alta del movimiento.",
+        "Baja las asas lentamente de vuelta a la posición inicial. Inhala mientras haces esta parte del movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

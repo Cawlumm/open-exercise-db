@@ -1,0 +1,47 @@
+{
+  "id": "84653c0b-bdd3-4db9-886e-be4d42b6d583",
+  "slug": "standing-pelvic-tilt",
+  "source_id": "Standing_Pelvic_Tilt",
+  "created_at": "2026-08-15T19:37:18.857042Z",
+  "updated_at": "2026-08-15T19:37:18.857042Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "00fc706a-7207-4407-ba1a-932c45e82e8b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "86c02649-9c92-4a0e-99af-814a39c66ffe",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Pelvic Tilt",
+      "aliases": [],
+      "instructions": [
+        "Start off with your feet hip-distance apart.",
+        "Bend your knees slightly to keep them soft and springy.",
+        "You may want to move your pelvis forward and backward and back few times before holding the tailbone forward in this stretch."
+      ]
+    },
+    "es": {
+      "name": "Inclinación pélvica de pie",
+      "instructions": [
+        "Empieza con los pies separados al ancho de las caderas.",
+        "Flexiona ligeramente las rodillas para mantenerlas relajadas y con algo de resorte.",
+        "Puedes mover la pelvis hacia adelante y hacia atrás unas cuantas veces antes de mantener el coxis hacia adelante en este estiramiento."
+      ]
+    }
+  }
+}

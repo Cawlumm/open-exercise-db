@@ -1,0 +1,45 @@
+{
+  "id": "22d6f714-4aa7-4105-bd69-d5fca2ce2046",
+  "slug": "ankle-circles",
+  "source_id": "Ankle_Circles",
+  "created_at": "2026-08-15T19:17:11.693312Z",
+  "updated_at": "2026-08-15T19:17:11.693312Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "39a1d1b9-def7-4371-8e20-6592fd2f54d1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b38a33d0-17fb-471c-90ee-35c42144dc99",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Ankle Circles",
+      "aliases": [],
+      "instructions": [
+        "Use a sturdy object like a squat rack to hold yourself.",
+        "Lift the right leg in the air (just around 2 inches from the floor) and perform a circular motion with the big toe. Pretend that you are drawing a big circle with it. Tip: One circle equals 1 repetition. Breathe normally as you perform the movement.",
+        "When you are done with the right foot, then repeat with the left leg."
+      ]
+    },
+    "es": {
+      "name": "Círculos de tobillo",
+      "instructions": [
+        "Usa un objeto firme, como un rack de sentadillas, para sostenerte.",
+        "Levanta la pierna derecha en el aire (unas 2 pulgadas del suelo) y haz un movimiento circular con el dedo gordo del pie. Imagina que dibujas un círculo grande con él. Consejo: un círculo equivale a 1 repetición. Respira con normalidad mientras realizas el movimiento.",
+        "Cuando termines con el pie derecho, repite con la pierna izquierda."
+      ]
+    }
+  }
+}

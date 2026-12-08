@@ -1,0 +1,49 @@
+{
+  "id": "ea3fe820-40db-473f-bd91-2ac9663f4dab",
+  "slug": "standing-dumbbell-reverse-curl",
+  "source_id": "Standing_Dumbbell_Reverse_Curl",
+  "created_at": "2026-08-15T19:36:44.284719Z",
+  "updated_at": "2026-08-15T19:36:44.284719Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "74524413-bccb-4c47-9be0-29bf7e882749",
+      "license": "Unlicense"
+    },
+    {
+      "id": "684b3a6f-e9eb-459e-95a4-864671026b63",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Dumbbell Reverse Curl",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand straight with a dumbbell in each hand using a pronated grip (palms facing down). Your arms should be fully extended while your feet are shoulder width apart from each other. This is the starting position.",
+        "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
+        "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl inverso con mancuernas de pie",
+      "instructions": [
+        "Para comenzar, párate recto con una mancuerna en cada mano usando un agarre prono (palmas hacia abajo). Tus brazos deben estar completamente extendidos y los pies separados al ancho de los hombros. Esta es la posición inicial.",
+        "Manteniendo quietos los brazos, haz el curl con los pesos mientras contraes los bíceps y exhalas. Solo deben moverse los antebrazos. Continúa el movimiento hasta que los bíceps estén completamente contraídos y las mancuernas queden a la altura de los hombros. Mantén la posición de contracción un segundo mientras aprietas el músculo.",
+        "Comienza a bajar lentamente las mancuernas a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

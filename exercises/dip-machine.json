@@ -1,0 +1,52 @@
+{
+  "id": "65b494b2-6724-4646-924e-d444ef03e251",
+  "slug": "dip-machine",
+  "source_id": "Dip_Machine",
+  "created_at": "2026-08-15T19:23:27.262072Z",
+  "updated_at": "2026-08-15T19:23:27.262072Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "da418a60-562b-4a2b-ab1e-6ca1f502bc2c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c3590801-fa30-4788-a911-8da664641eea",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dip Machine",
+      "aliases": [],
+      "instructions": [
+        "Sit securely in a dip machine, select the weight and firmly grasp the handles.",
+        "Now keep your elbows in at your sides in order to place emphasis on the triceps. The elbows should be bent at a 90 degree angle.",
+        "As you contract the triceps, extend your arms downwards as you exhale. Tip: At the bottom of the movement, focus on keeping a little bend in your arms to keep tension on the triceps muscle.",
+        "Now slowly let your arms come back up to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Máquina de fondos",
+      "instructions": [
+        "Siéntate firmemente en una máquina de fondos, selecciona el peso y agarra las asas con firmeza.",
+        "Ahora mantén los codos pegados a los costados para dar énfasis a los tríceps. Los codos deben estar flexionados en un ángulo de 90 grados.",
+        "Mientras contraes los tríceps, extiende los brazos hacia abajo y exhala. Consejo: en la parte baja del movimiento, procura mantener una ligera flexión en los brazos para conservar la tensión en los tríceps.",
+        "Ahora deja que los brazos vuelvan lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

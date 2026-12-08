@@ -1,0 +1,50 @@
+{
+  "id": "4c81e799-48c8-43cd-ba4d-33057f3cd171",
+  "slug": "kettlebell-turkish-get-up-lunge-style",
+  "source_id": "Kettlebell_Turkish_Get-Up_Lunge_style",
+  "created_at": "2026-08-15T19:28:18.696357Z",
+  "updated_at": "2026-08-15T19:28:18.696357Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals",
+    "hamstrings",
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7c434159-1cb7-4c57-b37e-a8946168f7cc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "26afb565-2e0c-4444-8f36-a7777626eb5d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Turkish Get-Up (Lunge style)",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back on the floor and press a kettlebell to the top position by extending the elbow. Bend the knee on the same side as the kettlebell.",
+        "Keeping the kettlebell locked out at all times, pivot to the opposite side and use your non- working arm to assist you in driving forward to the lunge position. Using your free hand, push yourself to a seated position, then progressing to one knee.",
+        "While looking up at the kettlebell, slowly stand up. Reverse the motion back to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Levantamiento turco con kettlebell (estilo zancada)",
+      "instructions": [
+        "Acuéstate boca arriba en el suelo y empuja una kettlebell hasta la posición alta extendiendo el codo. Flexiona la rodilla del mismo lado que la kettlebell.",
+        "Manteniendo la kettlebell bloqueada en todo momento, pivota hacia el lado opuesto y usa el brazo que no trabaja para ayudarte a avanzar hacia la posición de zancada. Con la mano libre, empújate hasta quedar sentado y luego pasa a apoyar una rodilla.",
+        "Mirando la kettlebell, ponte de pie lentamente. Invierte el movimiento hasta la posición inicial y repite."
+      ]
+    }
+  }
+}

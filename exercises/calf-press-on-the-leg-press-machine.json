@@ -1,0 +1,49 @@
+{
+  "id": "7c29fdbc-87b9-4f75-b96a-4eb5d73690a5",
+  "slug": "calf-press-on-the-leg-press-machine",
+  "source_id": "Calf_Press_On_The_Leg_Press_Machine",
+  "created_at": "2026-08-15T19:21:06.378928Z",
+  "updated_at": "2026-08-15T19:21:06.378928Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "35c0750e-ad1a-4a92-98b4-0ab8276a2e80",
+      "license": "Unlicense"
+    },
+    {
+      "id": "505fef1c-f8a5-4f63-9c4c-6c10504cb99f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Calf Press On The Leg Press Machine",
+      "aliases": [],
+      "instructions": [
+        "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance.",
+        "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you without locking your knees. (Note: In some leg press units you can leave the safety bars on for increased safety. If your leg press unit allows for this, then this is the preferred method of performing the exercise.) Your torso and the legs should make perfect 90-degree angle. Now carefully place your toes and balls of your feet on the lower portion of the platform with the heels extending off. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
+        "Press on the platform by raising your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de pantorrillas en la máquina de prensa de piernas",
+      "instructions": [
+        "En una máquina de prensa de piernas, siéntate y coloca los pies en la plataforma justo frente a ti, con una postura media (al ancho de los hombros).",
+        "Baja las barras de seguridad que sujetan la plataforma con peso y empuja la plataforma hasta arriba hasta que las piernas queden completamente extendidas frente a ti sin bloquear las rodillas. (Nota: en algunas máquinas de prensa de piernas puedes dejar puestas las barras de seguridad para mayor seguridad. Si tu máquina lo permite, ese es el método preferido para hacer el ejercicio.) El torso y las piernas deben formar un ángulo perfecto de 90 grados. Ahora coloca con cuidado los dedos y la parte delantera de los pies en la parte inferior de la plataforma, con los talones fuera de ella. Los dedos deben apuntar al frente, hacia afuera o hacia adentro, según lo descrito al comienzo del capítulo. Esta será tu posición inicial.",
+        "Empuja la plataforma elevando los talones mientras exhalas, extendiendo los tobillos lo más alto posible y contrayendo las pantorrillas. Asegúrate de mantener la rodilla quieta en todo momento. No debe haber flexión en ningún momento. Mantén la posición de contracción un segundo antes de empezar a bajar.",
+        "Vuelve lentamente a la posición inicial mientras inhalas, bajando los talones y flexionando los tobillos hasta estirar las pantorrillas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

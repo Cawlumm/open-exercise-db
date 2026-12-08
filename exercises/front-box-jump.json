@@ -1,0 +1,53 @@
+{
+  "id": "40d995b3-d494-4e20-bb69-7f85910a43a6",
+  "slug": "front-box-jump",
+  "source_id": "Front_Box_Jump",
+  "created_at": "2026-08-15T19:26:05.267592Z",
+  "updated_at": "2026-08-15T19:26:05.267592Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e642559f-3da6-4cb6-88a3-a94c0ab9cc59",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8de4eebd-9992-4889-b486-930f5ebc1b0a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Box Jump",
+      "aliases": [],
+      "instructions": [
+        "Begin with a box of an appropriate height 1-2 feet in front of you. Stand with your feet should width apart. This will be your starting position.",
+        "Perform a short squat in preparation for jumping, swinging your arms behind you.",
+        "Rebound out of this position, extending through the hips, knees, and ankles to jump as high as possible. Swing your arms forward and up.",
+        "Land on the box with the knees bent, absorbing the impact through the legs. You can jump from the box back to the ground, or preferably step down one leg at a time."
+      ]
+    },
+    "es": {
+      "name": "Salto frontal al cajón",
+      "instructions": [
+        "Comienza con un cajón de una altura adecuada a 30-60 cm frente a ti. Párate con los pies separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Haz una sentadilla corta como preparación para saltar, balanceando los brazos hacia atrás.",
+        "Rebota desde esta posición, extendiendo caderas, rodillas y tobillos para saltar lo más alto posible. Balancea los brazos hacia adelante y arriba.",
+        "Aterriza sobre el cajón con las rodillas flexionadas, absorbiendo el impacto con las piernas. Puedes saltar del cajón de regreso al suelo o, preferiblemente, bajar con un pie a la vez."
+      ]
+    }
+  }
+}

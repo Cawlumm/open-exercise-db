@@ -1,0 +1,50 @@
+{
+  "id": "a250c6a9-9215-4691-83ab-db6d093c6713",
+  "slug": "bent-over-two-dumbbell-row-with-palms-in",
+  "source_id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In",
+  "created_at": "2026-08-15T19:19:20.985891Z",
+  "updated_at": "2026-08-15T19:19:20.985891Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "73006549-3bc5-4d28-b44a-a7161cfab54c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ae54bb10-624b-4ab3-94fc-06bd6716954d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bent Over Two-Dumbbell Row With Palms In",
+      "aliases": [],
+      "instructions": [
+        "With a dumbbell in each hand (palms facing each other), bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The weights should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+        "While keeping the torso stationary, lift the dumbbells to your side as you breathe out, squeezing your shoulder blades together. On the top contracted position, squeeze the back muscles and hold for a second.",
+        "Slowly lower the weight again to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo inclinado con dos mancuernas, palmas hacia adentro",
+      "instructions": [
+        "Con una mancuerna en cada mano (palmas mirándose entre sí), flexiona ligeramente las rodillas e inclina el torso hacia adelante por la cintura, manteniendo la espalda recta hasta quedar casi paralelo al suelo. Consejo: asegúrate de mantener la cabeza en alto. Las pesas deben colgar justo frente a ti, con los brazos perpendiculares al suelo y al torso. Esta es tu posición inicial.",
+        "Manteniendo el torso quieto, sube las mancuernas hacia tus costados mientras exhalas, juntando las escápulas. En la posición contraída arriba, aprieta los músculos de la espalda y mantén un segundo.",
+        "Baja lentamente el peso de nuevo a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

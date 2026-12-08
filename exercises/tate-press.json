@@ -1,0 +1,52 @@
+{
+  "id": "f3ab5131-2e74-4329-a83c-89ea41b96c02",
+  "slug": "tate-press",
+  "source_id": "Tate_Press",
+  "created_at": "2026-08-15T19:38:02.523651Z",
+  "updated_at": "2026-08-15T19:38:02.523651Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3e46a85b-011d-4d72-82d1-8e7c8de12c0b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8450416b-60f4-4b95-8c7b-2adcb1b81493",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Tate Press",
+      "aliases": [],
+      "instructions": [
+        "Lie down on a flat bench with a dumbbell in each hand on top of your thighs. The palms of your hand will be facing each other.",
+        "By using your thighs to help you get the dumbbells up, clean the dumbbells one arm at a time so that you can hold them in front of you at shoulder width. Note: when holding the dumbbells in front of you, make sure your arms are wider than shoulder width apart from each other using a pronated (palms forward) grip. Allow your elbows to point out. This is your starting position.",
+        "Keeping the upper arms stationary, slowly move the dumbbells in and down in a semi circular motion until they touch the upper chest while inhaling. Keep full control of the dumbbells at all times and do not move the upper arms nor rest the dumbbells on the chest.",
+        "As you breathe out, move the dumbbells up using your triceps and the same semi-circular motion but in reverse. Attempt to keep the dumbbells together as they move up. Lock your arms in the contracted position, hold for a second and then start coming down again slowly again. Tip: It should take at least twice as long to go down than to come up.",
+        "Repeat the movement for the prescribed amount of repetitions of your training program."
+      ]
+    },
+    "es": {
+      "name": "Press Tate",
+      "instructions": [
+        "Acuéstate en un banco plano con una mancuerna en cada mano sobre los muslos. Las palmas de las manos deben mirarse entre sí.",
+        "Usando los muslos para ayudarte a subir las mancuernas, llévalas arriba una mano a la vez para sostenerlas frente a ti al ancho de los hombros. Nota: al sostener las mancuernas frente a ti, asegúrate de que los brazos estén más separados que el ancho de los hombros, con agarre prono (palmas hacia adelante). Deja que los codos apunten hacia afuera. Esta es tu posición inicial.",
+        "Manteniendo los brazos superiores quietos, mueve lentamente las mancuernas hacia adentro y hacia abajo en un movimiento semicircular hasta que toquen la parte alta del pecho mientras inhalas. Mantén el control total de las mancuernas en todo momento y no muevas los brazos superiores ni apoyes las mancuernas en el pecho.",
+        "Mientras exhalas, sube las mancuernas usando los tríceps y el mismo movimiento semicircular, pero a la inversa. Intenta mantener las mancuernas juntas mientras suben. Bloquea los brazos en la posición de contracción, mantén un segundo y luego vuelve a bajar lentamente. Consejo: bajar debe tardar al menos el doble que subir.",
+        "Repite el movimiento el número de repeticiones indicado en tu programa de entrenamiento."
+      ]
+    }
+  }
+}

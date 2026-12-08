@@ -8,15 +8,15 @@ public issue or pull request for something exploitable.
 
 ## What is in scope
 
-- The API (authentication, app credentials, rate limiting, submission and moderation flows,
-  image upload).
-- The GitHub Actions workflows, particularly the deploy workflow and anything that handles
-  cloud credentials.
-- Data integrity: ways to get unreviewed or tampered content published, or to corrupt or
-  delete existing data.
+- The GitHub Actions workflows, particularly the publish workflow that pushes the `catalog`
+  branch.
+- The builder (`backend/cmd/build-snapshot`): ways to get data published that CI did not
+  validate, or to change a published file in place.
+- Data integrity: ways to get tampered content published, or to corrupt or remove published
+  data.
 
-Out of scope: volumetric denial-of-service, findings that need a compromised maintainer
-account, and the third-party services we run on (report those to the provider).
+The hosted API was retired in December 2026 and is out of scope. Also out of scope: findings
+that need a compromised maintainer account, and GitHub itself (report those to GitHub).
 
 ## What to expect
 

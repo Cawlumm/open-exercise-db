@@ -1,0 +1,59 @@
+{
+  "id": "2646e32b-7a70-4d07-a97a-b1c4d79cf0a4",
+  "slug": "bosu-ball-cable-crunch-with-side-bends",
+  "source_id": "Bosu_Ball_Cable_Crunch_With_Side_Bends",
+  "created_at": "2026-08-15T19:19:43.018966Z",
+  "updated_at": "2026-08-15T19:19:43.018966Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "34cb472b-b641-4329-be0d-8d28e8faa4a7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "70b7ee59-2d63-47e6-818e-36e031312104",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bosu Ball Cable Crunch With Side Bends",
+      "aliases": [],
+      "instructions": [
+        "Connect a standard handle to each arm of a cable machine, and position them in the most downward position.",
+        "Grab a Bosu Ball and position it in front and center of the cable machine.",
+        "Lie down on the Bosu Ball with the small of your back arched around the ball. Your rear end should be close to the floor without touching it.",
+        "With both hands, reach back and grab the handle of each cable.",
+        "With your feet positioned in a wide stance, extend your arms straight out in front of you and in between your knees. Your hands should be at knee level.",
+        "Keep your arms straight and in-line with the upward angle of the cable. Elevate your torso in a crunching motion without dropping or bending your arms.",
+        "Maintain the rigid position with your arms. Slowly descend back to the starting position with your back arched around the Bosu Ball and your abdominals elongated.",
+        "Repeat the same series of movements to failure.",
+        "Once you reach failure, keep your abs tight and raise your torso into plank position so your back is elevated off the Bosu Ball.",
+        "Lower your arms down to your side; keep them straight. Start doing alternating side bends; reach for your heels! This finishing movement will focus on your obliques."
+      ]
+    },
+    "es": {
+      "name": "Crunch en polea sobre Bosu con flexiones laterales",
+      "instructions": [
+        "Conecta un asa estándar a cada brazo de una máquina de poleas y colócalas en la posición más baja.",
+        "Toma un Bosu y colócalo frente a la máquina de poleas, en el centro.",
+        "Acuéstate sobre el Bosu con la parte baja de la espalda arqueada alrededor del balón. Los glúteos deben quedar cerca del suelo sin tocarlo.",
+        "Con ambas manos, estira los brazos hacia atrás y sujeta el asa de cada polea.",
+        "Con los pies en una postura amplia, extiende los brazos rectos al frente y entre las rodillas. Las manos deben quedar a la altura de las rodillas.",
+        "Mantén los brazos rectos y alineados con el ángulo ascendente del cable. Eleva el torso en un movimiento de crunch sin bajar ni flexionar los brazos.",
+        "Mantén los brazos rígidos. Regresa lentamente a la posición inicial con la espalda arqueada alrededor del Bosu y los abdominales alargados.",
+        "Repite la misma serie de movimientos hasta el fallo.",
+        "Cuando llegues al fallo, mantén los abdominales apretados y eleva el torso hasta la posición de plancha, de modo que la espalda quede separada del Bosu.",
+        "Baja los brazos a los costados, manteniéndolos rectos. Empieza a hacer flexiones laterales alternadas; ¡intenta alcanzar los talones! Este movimiento final trabajará los oblicuos."
+      ]
+    }
+  }
+}

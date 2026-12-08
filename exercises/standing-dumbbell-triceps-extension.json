@@ -1,0 +1,49 @@
+{
+  "id": "de6d8774-eeeb-4955-a317-7806d4bf9a41",
+  "slug": "standing-dumbbell-triceps-extension",
+  "source_id": "Standing_Dumbbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:36:46.866695Z",
+  "updated_at": "2026-08-15T19:36:46.866695Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a1e26311-ef15-4776-b8a8-7e0d0a21e72d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "35472e36-175e-4777-b2ee-392632509ae5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Dumbbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand up with a dumbbell held by both hands. Your feet should be about shoulder width apart from each other. Slowly use both hands to grab the dumbbell and lift it over your head until both arms are fully extended.",
+        "The resistance should be resting in the palms of your hands with your thumbs around it. The palm of the hands should be facing up towards the ceiling. This will be your starting position.",
+        "Keeping your upper arms close to your head with elbows in and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps con mancuerna de pie",
+      "instructions": [
+        "Para comenzar, párate con una mancuerna sostenida con ambas manos. Tus pies deben estar separados aproximadamente al ancho de los hombros. Toma lentamente la mancuerna con ambas manos y súbela sobre la cabeza hasta que ambos brazos queden completamente extendidos.",
+        "El peso debe descansar sobre las palmas de las manos, con los pulgares alrededor. Las palmas deben mirar hacia el techo. Esta será tu posición inicial.",
+        "Manteniendo la parte superior de los brazos cerca de la cabeza, con los codos hacia adentro y perpendiculares al suelo, baja el peso en un movimiento semicircular detrás de la cabeza hasta que los antebrazos toquen los bíceps. Consejo: La parte superior de los brazos debe permanecer quieta y solo deben moverse los antebrazos. Inhala durante este paso.",
+        "Vuelve a la posición inicial usando los tríceps para subir la mancuerna. Exhala durante este paso.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

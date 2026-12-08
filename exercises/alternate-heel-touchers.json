@@ -1,0 +1,49 @@
+{
+  "id": "a15771ec-517b-4f21-a1b2-1e21160ff89c",
+  "slug": "alternate-heel-touchers",
+  "source_id": "Alternate_Heel_Touchers",
+  "created_at": "2026-08-15T19:16:50.568125Z",
+  "updated_at": "2026-08-15T19:16:50.568125Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e11edd1f-9e86-4829-88a8-c79fda1831b8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e24daf19-b2ff-48ed-bf11-cb07a773d3cd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternate Heel Touchers",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor with the knees bent and the feet on the floor around 18-24 inches apart. Your arms should be extended by your side. This will be your starting position.",
+        "Crunch over your torso forward and up about 3-4 inches to the right side and touch your right heel as you hold the contraction for a second. Exhale while performing this movement.",
+        "Now go back slowly to the starting position as you inhale.",
+        "Now crunch over your torso forward and up around 3-4 inches to the left side and touch your left heel as you hold the contraction for a second. Exhale while performing this movement and then go back to the starting position as you inhale. Now that both heels have been touched, that is considered 1 repetition.",
+        "Continue alternating sides in this manner until all prescribed repetitions are done."
+      ]
+    },
+    "es": {
+      "name": "Toques de talón alternos",
+      "instructions": [
+        "Acuéstate en el suelo con las rodillas flexionadas y los pies apoyados, separados unas 18-24 pulgadas. Los brazos deben estar extendidos a los lados. Esta será tu posición inicial.",
+        "Contrae el torso hacia adelante y arriba unas 3-4 pulgadas hacia el lado derecho y toca el talón derecho, manteniendo la contracción un segundo. Exhala mientras realizas este movimiento.",
+        "Ahora regresa lentamente a la posición inicial mientras inhalas.",
+        "Ahora contrae el torso hacia adelante y arriba unas 3-4 pulgadas hacia el lado izquierdo y toca el talón izquierdo, manteniendo la contracción un segundo. Exhala mientras realizas este movimiento y luego regresa a la posición inicial mientras inhalas. Cuando hayas tocado ambos talones, cuenta como 1 repetición.",
+        "Continúa alternando los lados de esta manera hasta completar todas las repeticiones indicadas."
+      ]
+    }
+  }
+}

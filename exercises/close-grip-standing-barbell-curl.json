@@ -1,0 +1,51 @@
+{
+  "id": "bb35a51d-70b5-4073-9e3b-6ce5931a33ef",
+  "slug": "close-grip-standing-barbell-curl",
+  "source_id": "Close-Grip_Standing_Barbell_Curl",
+  "created_at": "2026-08-15T19:22:27.356075Z",
+  "updated_at": "2026-08-15T19:22:27.356075Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "082f128c-5dd2-4979-9345-9891649520d4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "057e0aaf-ab7f-45ff-8603-4a37d98b2fad",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Close-Grip Standing Barbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Hold a barbell with both hands, palms up and a few inches apart.",
+        "Stand with your torso straight and your head up. Your feet should be about shoulder width and your elbows close to your torso. This will be your starting position. Tip: You will keep your upper arms and elbows stationary throughout the movement.",
+        "Curl the bar up in a semicircular motion until the forearms touch your biceps. Exhale as you perform this portion of the movement and contract your biceps hard for a second at the top. Tip: Avoid bending the back or using swinging motions as you lift the weight. Only the forearms should move.",
+        "Slowly go back down to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps de pie con barra y agarre cerrado",
+      "instructions": [
+        "Sostén una barra con ambas manos, con las palmas hacia arriba y separadas unos centímetros.",
+        "Párate con el torso recto y la cabeza en alto. Los pies deben quedar aproximadamente al ancho de los hombros y los codos cerca del torso. Esta será tu posición inicial. Consejo: mantendrás quietos los brazos y los codos durante todo el movimiento.",
+        "Sube la barra en un movimiento semicircular hasta que los antebrazos toquen los bíceps. Exhala durante esta parte del movimiento y contrae fuerte los bíceps durante un segundo arriba. Consejo: evita arquear la espalda o usar balanceos al levantar el peso. Solo los antebrazos deben moverse.",
+        "Baja lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

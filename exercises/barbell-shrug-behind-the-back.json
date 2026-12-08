@@ -1,0 +1,50 @@
+{
+  "id": "6c6d7fed-434e-442b-8673-1e441dcfc6f7",
+  "slug": "barbell-shrug-behind-the-back",
+  "source_id": "Barbell_Shrug_Behind_The_Back",
+  "created_at": "2026-08-15T19:18:31.219858Z",
+  "updated_at": "2026-08-15T19:18:31.219858Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [
+    "forearms",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f40c3fd0-9fcf-4372-bc00-f670120194df",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4186bec3-c841-4440-b97f-15fd71fe5be4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Shrug Behind The Back",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight with your feet at shoulder width as you hold a barbell with both hands behind your back using a pronated grip (palms facing back). Tip: Your hands should be a little wider than shoulder width apart. You can use wrist wraps for this exercise for better grip. This will be your starting position.",
+        "Raise your shoulders up as far as you can go as you breathe out and hold the contraction for a second. Tip: Refrain from trying to lift the barbell by using your biceps. The arms should remain stretched out at all times.",
+        "Slowly return to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Encogimientos con barra detrás de la espalda",
+      "instructions": [
+        "Ponte de pie, derecho, con los pies al ancho de los hombros, sosteniendo una barra con ambas manos detrás de la espalda con un agarre prono (palmas hacia atrás). Consejo: las manos deben estar un poco más separadas que el ancho de los hombros. Puedes usar muñequeras para tener mejor agarre. Esta será tu posición inicial.",
+        "Sube los hombros tanto como puedas mientras exhalas y mantén la contracción un segundo. Consejo: evita intentar subir la barra con los bíceps. Los brazos deben permanecer estirados en todo momento.",
+        "Regresa lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

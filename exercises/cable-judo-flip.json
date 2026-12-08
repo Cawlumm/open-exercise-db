@@ -1,0 +1,49 @@
+{
+  "id": "d53f8ce9-c434-4dc8-943c-36f0f15d1433",
+  "slug": "cable-judo-flip",
+  "source_id": "Cable_Judo_Flip",
+  "created_at": "2026-08-15T19:20:33.231778Z",
+  "updated_at": "2026-08-15T19:20:33.231778Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fd59d847-e421-4f9e-b4a9-ce8ec7c50a73",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d05d820a-7b34-4c95-9f81-e7fa6af9cb51",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Judo Flip",
+      "aliases": [],
+      "instructions": [
+        "Connect a rope attachment to a tower, and move the cable to the lowest pulley position. Stand with your side to the cable with a wide stance, and grab the rope with both hands.",
+        "Twist your body away from the pulley as you bring the rope over your shoulder like you're performing a judo flip.",
+        "Shift your weight between your feet as you twist and crunch forward, pulling the cable downward.",
+        "Return to the starting position and repeat until failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Giro de judo en polea",
+      "instructions": [
+        "Engancha un agarre de cuerda a una torre y lleva el cable a la posición de polea más baja. Colócate de lado al cable con una postura amplia y toma la cuerda con ambas manos.",
+        "Gira el cuerpo alejándote de la polea mientras llevas la cuerda por encima del hombro, como si hicieras una proyección de judo.",
+        "Cambia el peso entre los pies mientras giras y haces un crunch hacia adelante, jalando el cable hacia abajo.",
+        "Vuelve a la posición inicial y repite hasta el fallo.",
+        "Luego, cambia de posición y repite la misma serie de movimientos del lado opuesto."
+      ]
+    }
+  }
+}

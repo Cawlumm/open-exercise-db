@@ -1,0 +1,49 @@
+{
+  "id": "2457a809-74cb-4a90-9fc8-db7c6b4c980f",
+  "slug": "crunch-hands-overhead",
+  "source_id": "Crunch_-_Hands_Overhead",
+  "created_at": "2026-08-15T19:22:45.386418Z",
+  "updated_at": "2026-08-15T19:22:45.386418Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bcf029df-ce8f-47c9-ae23-a8045b8e8adb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "66527e1b-4ed6-4407-8026-140aeeda1e49",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Crunch - Hands Overhead",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor with your back flat and knees bent with around a 60-degree angle between the hamstrings and the calves.",
+        "Keep your feet flat on the floor and stretch your arms overhead with your palms crossed. This will be your starting position.",
+        "Curl your upper body forward and bring your shoulder blades just off the floor. At all times, keep your arms aligned with your head, neck and shoulder. Don't move them forward from that position. Exhale as you perform this portion of the movement and hold the contraction for a second.",
+        "Slowly lower down to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Crunch con manos sobre la cabeza",
+      "instructions": [
+        "Acuéstate en el suelo con la espalda plana y las rodillas flexionadas, con un ángulo de unos 60 grados entre los isquiotibiales y las pantorrillas.",
+        "Mantén los pies apoyados en el suelo y estira los brazos por encima de la cabeza con las palmas cruzadas. Esta será tu posición inicial.",
+        "Enrolla la parte superior del cuerpo hacia adelante y despega los omóplatos del suelo. En todo momento, mantén los brazos alineados con la cabeza, el cuello y los hombros. No los muevas hacia adelante desde esa posición. Exhala durante esta parte del movimiento y mantén la contracción un segundo.",
+        "Baja lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "6efb0070-c071-4b7b-9236-a792bfabf172",
+  "slug": "fast-skipping",
+  "source_id": "Fast_Skipping",
+  "created_at": "2026-08-15T19:25:28.706925Z",
+  "updated_at": "2026-08-15T19:25:28.706925Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e2919062-58a9-4a06-ba33-a504ac0b5089",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d231a245-1c09-40e2-85dc-c08bf95caa91",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Fast Skipping",
+      "aliases": [],
+      "instructions": [
+        "Start in a relaxed position with one leg slightly forward. This will be your starting position.",
+        "Skip by executing a step-hop pattern of right-right-step to left-left-step, and so on, alternating back and forth.",
+        "Perform fast skips by maintaining close contact with the ground and reduce air time, moving as quickly as possible."
+      ]
+    },
+    "es": {
+      "name": "Skipping rápido",
+      "instructions": [
+        "Empieza en una posición relajada con una pierna ligeramente adelantada. Esta será tu posición inicial.",
+        "Haz skipping ejecutando un patrón de paso y salto: derecha-derecha-paso a izquierda-izquierda-paso, y así sucesivamente, alternando de un lado a otro.",
+        "Realiza el skipping rápido manteniendo un contacto cercano con el suelo y reduciendo el tiempo en el aire, moviéndote lo más rápido posible."
+      ]
+    }
+  }
+}

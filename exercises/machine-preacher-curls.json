@@ -1,0 +1,49 @@
+{
+  "id": "78b9ca29-dd76-4522-a75d-c3d22fa992a7",
+  "slug": "machine-preacher-curls",
+  "source_id": "Machine_Preacher_Curls",
+  "created_at": "2026-08-15T19:29:56.390968Z",
+  "updated_at": "2026-08-15T19:29:56.390968Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d2f92341-0e09-474f-8071-6bc9c5e2e49a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d1a3d6fa-c9d7-47ad-a30b-abfa0ece1415",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Machine Preacher Curls",
+      "aliases": [],
+      "instructions": [
+        "Sit down on the Preacher Curl Machine and select the weight.",
+        "Place the back of your upper arms (your triceps) on the preacher pad provided and grab the handles using an underhand grip (palms facing up). Tip: Make sure that when you place the arms on the pad you keep the elbows in. This will be your starting position.",
+        "Now lift the handles as you exhale and you contract the biceps. At the top of the position make sure that you hold the contraction for a second. Tip: Only the forearms should move. The upper arms should remain stationary and on the pad at all times.",
+        "Lower the handles slowly back to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl predicador en máquina",
+      "instructions": [
+        "Siéntate en la máquina de curl predicador y selecciona el peso.",
+        "Apoya la parte posterior de la parte superior de los brazos (los tríceps) en la almohadilla del predicador y sujeta las asas con un agarre supino (palmas hacia arriba). Consejo: Asegúrate de mantener los codos hacia adentro al colocar los brazos en la almohadilla. Esta será tu posición inicial.",
+        "Ahora sube las asas mientras exhalas y contraes los bíceps. En la parte alta de la posición, asegúrate de mantener la contracción durante un segundo. Consejo: Solo deben moverse los antebrazos. La parte superior de los brazos debe permanecer quieta y apoyada en la almohadilla en todo momento.",
+        "Baja las asas lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

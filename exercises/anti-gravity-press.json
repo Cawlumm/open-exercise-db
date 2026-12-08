@@ -1,0 +1,51 @@
+{
+  "id": "daf98042-b9dd-4d03-8499-cf0af3a2d4f2",
+  "slug": "anti-gravity-press",
+  "source_id": "Anti-Gravity_Press",
+  "created_at": "2026-08-15T19:17:17.549234Z",
+  "updated_at": "2026-08-15T19:17:17.549234Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "middle-back",
+    "traps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f38a69c9-ae79-4aa7-8212-80c8c9535854",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a38fc0bc-cbeb-4d2b-a8fe-1f7cc63b49f0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Anti-Gravity Press",
+      "aliases": [],
+      "instructions": [
+        "Place a bar on the ground behind the head of an incline bench.",
+        "Lay on the bench face down. With a pronated grip, pick the barbell up from the floor. Flex the elbows, performing a reverse curl to bring the bar near your chest. This will be your starting position.",
+        "To begin, press the barbell out in front of your head by extending your elbows. Keep your arms parallel to the ground throughout the movement.",
+        "Return to the starting position and repeat to complete the set."
+      ]
+    },
+    "es": {
+      "name": "Press antigravedad",
+      "instructions": [
+        "Coloca una barra en el suelo, detrás de la cabecera de un banco inclinado.",
+        "Acuéstate boca abajo en el banco. Con agarre prono, levanta la barra del suelo. Flexiona los codos, haciendo un curl inverso para acercar la barra al pecho. Esta será tu posición inicial.",
+        "Para comenzar, presiona la barra hacia el frente de tu cabeza extendiendo los codos. Mantén los brazos paralelos al suelo durante todo el movimiento.",
+        "Regresa a la posición inicial y repite hasta completar la serie."
+      ]
+    }
+  }
+}

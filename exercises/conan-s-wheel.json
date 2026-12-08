@@ -1,0 +1,50 @@
+{
+  "id": "f61394af-df90-4dad-94b3-fffbe94c8160",
+  "slug": "conan-s-wheel",
+  "source_id": "Conans_Wheel",
+  "created_at": "2026-08-15T19:22:31.215173Z",
+  "updated_at": "2026-08-15T19:22:31.215173Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "biceps",
+    "calves",
+    "forearms",
+    "lower-back",
+    "shoulders",
+    "traps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d1cc98b2-b630-4052-86e6-a101c2e32c4c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "82c506be-1c52-474a-acf5-ae9d825857c8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Conan's Wheel",
+      "aliases": [],
+      "instructions": [
+        "With the weight loaded, take a zurcher hold on the end of the implement. Place the bar in the crook of the elbow and hold onto your wrist. Try to keep the weight off of the forearms.",
+        "Begin by lifting the weight from the ground. Keep a tight, upright posture as you being to walk, taking short, fast steps. Look up and away as you turn in a circle. Do not hold your breath during the event. Continue walking until you complete one or more complete turns."
+      ]
+    },
+    "es": {
+      "name": "Rueda de Conan",
+      "instructions": [
+        "Con el peso cargado, toma un agarre zurcher en el extremo del implemento. Coloca la barra en el pliegue del codo y sujeta tu muñeca. Intenta mantener el peso fuera de los antebrazos.",
+        "Comienza levantando el peso del suelo. Mantén una postura firme y erguida mientras empiezas a caminar, dando pasos cortos y rápidos. Mira hacia arriba y hacia afuera mientras giras en círculo. No contengas la respiración durante la prueba. Sigue caminando hasta completar una o más vueltas completas."
+      ]
+    }
+  }
+}

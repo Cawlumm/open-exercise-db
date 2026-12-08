@@ -1,0 +1,53 @@
+{
+  "id": "709df222-6092-41b1-bfbe-03378049f328",
+  "slug": "wide-grip-rear-pull-up",
+  "source_id": "Wide-Grip_Rear_Pull-Up",
+  "created_at": "2026-08-15T19:39:06.422439Z",
+  "updated_at": "2026-08-15T19:39:06.422439Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4c31fddd-1f54-4b91-8ece-810863a9d7bd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5254f7ec-fcef-4faa-94da-4e838112b286",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wide-Grip Rear Pull-Up",
+      "aliases": [],
+      "instructions": [
+        "Grab the pull-up bar with the palms facing forward using a wide grip.",
+        "As you have both arms extended in front of you holding the bar, bring your torso forward and head so that there is an imaginary line from the pull-up bar to the back of your neck. This is your starting position.",
+        "Pull your torso up until the bar is near the back of your neck. To do this, draw the shoulders and upper arms down and back while slightly leaning your head forward. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+        "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Dominadas tras nuca con agarre amplio",
+      "instructions": [
+        "Toma la barra de dominadas con las palmas hacia adelante usando un agarre amplio.",
+        "Con ambos brazos extendidos frente a ti sosteniendo la barra, lleva el torso y la cabeza hacia adelante de modo que haya una línea imaginaria desde la barra de dominadas hasta la parte posterior del cuello. Esta es tu posición inicial.",
+        "Sube el torso hasta que la barra quede cerca de la parte posterior del cuello. Para ello, lleva los hombros y los brazos superiores hacia abajo y atrás mientras inclinas ligeramente la cabeza hacia adelante. Exhala mientras haces esta parte del movimiento. Consejo: concéntrate en apretar los músculos de la espalda al llegar a la contracción total. La parte superior del torso debe permanecer quieta mientras se desplaza en el espacio y solo deben moverse los brazos. Los antebrazos no deben hacer más trabajo que sostener la barra.",
+        "Después de un segundo en la posición de contracción, empieza a inhalar y baja lentamente el torso de vuelta a la posición inicial, con los brazos totalmente extendidos y los dorsales totalmente estirados.",
+        "Repite este movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "d2bfeacc-943f-4e19-b7a5-0c5255915229",
+  "slug": "wide-grip-standing-barbell-curl",
+  "source_id": "Wide-Grip_Standing_Barbell_Curl",
+  "created_at": "2026-08-15T19:39:07.68461Z",
+  "updated_at": "2026-08-15T19:39:07.68461Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a611cddc-4bd2-47e6-a62c-b2a7091b65b9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "02117bd7-4095-41f0-975e-afd5adb2b68c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wide-Grip Standing Barbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Stand up with your torso upright while holding a barbell at the wide outer handle. The palm of your hands should be facing forward. The elbows should be close to the torso. This will be your starting position.",
+        "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Tip: Only the forearms should move.",
+        "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
+        "Slowly begin to bring the bar back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps con barra de pie y agarre amplio",
+      "instructions": [
+        "Ponte de pie con el torso erguido sosteniendo una barra por el asa exterior ancha. Las palmas de las manos deben mirar hacia adelante. Los codos deben estar cerca del torso. Esta será tu posición inicial.",
+        "Manteniendo los brazos superiores quietos, sube el peso en un curl hacia adelante contrayendo los bíceps mientras exhalas. Consejo: solo deben moverse los antebrazos.",
+        "Continúa el movimiento hasta que los bíceps estén totalmente contraídos y la barra quede a la altura de los hombros. Mantén la posición de contracción durante un segundo y aprieta fuerte los bíceps.",
+        "Empieza a bajar lentamente la barra de vuelta a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

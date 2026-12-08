@@ -1,0 +1,47 @@
+{
+  "id": "c8b6ff8e-4fa1-42fa-a8ec-2d2b7c915e79",
+  "slug": "recumbent-bike",
+  "source_id": "Recumbent_Bike",
+  "created_at": "2026-08-15T19:32:44.740263Z",
+  "updated_at": "2026-08-15T19:32:44.740263Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4a4984b6-4d7c-4b99-aa24-f785406f3216",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7ef3f4f6-a60a-4e91-a72b-80e9a2c56c9e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Recumbent Bike",
+      "aliases": [],
+      "instructions": [
+        "To begin, seat yourself on the bike and adjust the seat to your height.",
+        "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+        "Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running."
+      ]
+    },
+    "es": {
+      "name": "Bicicleta reclinada",
+      "instructions": [
+        "Para comenzar, siéntate en la bicicleta y ajusta el asiento a tu estatura.",
+        "Selecciona la opción deseada en el menú. Es posible que tengas que empezar a pedalear para encenderla. Puedes usar el modo manual o elegir un programa. Normalmente, puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. El nivel de resistencia se puede cambiar durante el entrenamiento. Las manijas se pueden usar para monitorear tu frecuencia cardíaca y ayudarte a mantener una intensidad adecuada.",
+        "Las bicicletas reclinadas ofrecen comodidad, beneficios cardiovasculares y tienen menos impacto que otras actividades. Una persona de 68 kg (150 lb) quemará unas 230 calorías pedaleando a un ritmo moderado durante 30 minutos, frente a 450 calorías o más corriendo."
+      ]
+    }
+  }
+}

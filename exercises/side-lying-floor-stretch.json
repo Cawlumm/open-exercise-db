@@ -1,0 +1,42 @@
+{
+  "id": "f1d55073-f037-4148-b692-9fb36969bfe6",
+  "slug": "side-lying-floor-stretch",
+  "source_id": "Side-Lying_Floor_Stretch",
+  "created_at": "2026-08-15T19:34:37.275266Z",
+  "updated_at": "2026-08-15T19:34:37.275266Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4f2dabaf-4076-414f-be92-54813995e79c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7a4befaa-c93d-4fad-9728-aa09d6ddcdf5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side-Lying Floor Stretch",
+      "aliases": [],
+      "instructions": [
+        "First lie on your left side, bending your left knee in front of you to stabilize your torso (use your abdominal muscles as well to hold you upright).",
+        "Straighten your right leg and rest the right foot on the floor behind your left. Straighten your right arm over your head and gently pull on your right wrist to stretch the entire right side of the body. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento lateral acostado en el suelo",
+      "instructions": [
+        "Primero acuéstate sobre el lado izquierdo, flexionando la rodilla izquierda frente a ti para estabilizar el torso (usa también los abdominales para mantenerte erguido).",
+        "Estira la pierna derecha y apoya el pie derecho en el suelo detrás del izquierdo. Estira el brazo derecho por encima de la cabeza y tira suavemente de la muñeca derecha para estirar todo el costado derecho del cuerpo. Cambia de lado."
+      ]
+    }
+  }
+}

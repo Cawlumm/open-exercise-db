@@ -1,0 +1,53 @@
+{
+  "id": "a9f3aa8b-a1e5-459b-89d9-81e7c3a7305a",
+  "slug": "standing-military-press",
+  "source_id": "Standing_Military_Press",
+  "created_at": "2026-08-15T19:37:05.274048Z",
+  "updated_at": "2026-08-15T19:37:05.274048Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3cb2ac3f-d65a-4c76-997c-360cad04cb4c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "35d6a65f-2b14-4c30-8d4e-e4c95e747733",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Military Press",
+      "aliases": [],
+      "instructions": [
+        "Start by placing a barbell that is about chest high on a squat rack. Once you have selected the weights, grab the barbell using a pronated (palms facing forward) grip. Make sure to grip the bar wider than shoulder width apart from each other.",
+        "Slightly bend the knees and place the barbell on your collar bone. Lift the barbell up keeping it lying on your chest. Take a step back and position your feet shoulder width apart from each other.",
+        "Once you pick up the barbell with the correct grip length, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
+        "Lower the bar down to the collarbone slowly as you inhale.",
+        "Lift the bar back up to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press militar de pie",
+      "instructions": [
+        "Comienza colocando una barra a la altura aproximada del pecho en un rack para sentadillas. Una vez seleccionado el peso, toma la barra con un agarre prono (palmas hacia adelante). Asegúrate de tomar la barra con las manos más separadas que el ancho de los hombros.",
+        "Flexiona ligeramente las rodillas y apoya la barra sobre la clavícula. Levanta la barra manteniéndola apoyada sobre el pecho. Da un paso atrás y coloca los pies separados al ancho de los hombros.",
+        "Una vez que tengas la barra con el agarre correcto, súbela sobre la cabeza extendiendo los brazos. Mantenla aproximadamente a la altura de los hombros y ligeramente frente a la cabeza. Esta es tu posición inicial.",
+        "Baja la barra lentamente hasta la clavícula mientras inhalas.",
+        "Vuelve a subir la barra a la posición inicial mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

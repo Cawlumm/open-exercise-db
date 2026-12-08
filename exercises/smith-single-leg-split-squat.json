@@ -1,0 +1,57 @@
+{
+  "id": "1d995630-3cb2-407c-8712-ea3b66e17a25",
+  "slug": "smith-single-leg-split-squat",
+  "source_id": "Smith_Single-Leg_Split_Squat",
+  "created_at": "2026-08-15T19:35:49.188071Z",
+  "updated_at": "2026-08-15T19:35:49.188071Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a0c345fb-72e9-4cb1-bbb1-f57e8c3ca32e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0d8bce8c-9b17-4fb3-b7ee-72575c04eb48",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Single-Leg Split Squat",
+      "aliases": [],
+      "instructions": [
+        "To begin, place a flat bench 2-3 feet behind the smith machine. Then, set the bar on the height that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side (palms facing forward), unlock it and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Position your legs by placing one foot slightly forward under the bar and extending your other leg back and place the top of your foot on the bench. This will be your starting position",
+        "Begin to slowly lower the bar by bending the knee as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calf becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knee should make an imaginary straight line with the toes that is perpendicular to the front. If your knee is past that imaginary line (if it is past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot mainly as you straighten your leg again and go back to the starting position.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch legs and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla dividida a una pierna en máquina Smith",
+      "instructions": [
+        "Para comenzar, coloca un banco plano de 60 a 90 cm detrás de la máquina Smith. Luego, ajusta la barra a la altura que mejor se adapte a tu estatura. Una vez elegida la altura correcta y cargada la barra, colócate debajo y apoya la parte posterior de los hombros (ligeramente por debajo del cuello) sobre ella.",
+        "Sujeta la barra con ambas manos a cada lado (palmas hacia adelante), desbloquéala y sácala del soporte empujando primero con las piernas y enderezando el torso al mismo tiempo.",
+        "Coloca las piernas poniendo un pie ligeramente adelante, debajo de la barra, y extendiendo la otra pierna hacia atrás con el empeine apoyado en el banco. Esta será tu posición inicial.",
+        "Comienza a bajar lentamente la barra flexionando la rodilla mientras mantienes una postura recta con la cabeza arriba. Continúa hasta que el ángulo entre el muslo y la pantorrilla sea ligeramente menor a 90 grados (el punto en que el muslo queda por debajo del paralelo con el suelo). Inhala durante esta parte del movimiento. Consejo: Si realizaste el ejercicio correctamente, el frente de la rodilla debe formar una línea recta imaginaria con los dedos de los pies, perpendicular al frente. Si tu rodilla pasa esa línea imaginaria (si sobrepasa los dedos de los pies), estás ejerciendo un estrés excesivo sobre la rodilla y el ejercicio se ha realizado de forma incorrecta.",
+        "Comienza a subir la barra mientras exhalas, empujando el suelo principalmente con el talón y enderezando la pierna de nuevo hasta volver a la posición inicial.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de pierna y repite el movimiento."
+      ]
+    }
+  }
+}

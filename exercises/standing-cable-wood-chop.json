@@ -1,0 +1,57 @@
+{
+  "id": "c50a6d98-35bf-483d-a099-bece58dd7866",
+  "slug": "standing-cable-wood-chop",
+  "source_id": "Standing_Cable_Wood_Chop",
+  "created_at": "2026-08-15T19:36:37.80546Z",
+  "updated_at": "2026-08-15T19:36:37.80546Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "60ead138-561c-422d-9162-1a686895229b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f7af1642-ad09-418c-af53-24af317243a7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Cable Wood Chop",
+      "aliases": [],
+      "instructions": [
+        "Connect a standard handle to a tower, and move the cable to the highest pulley position.",
+        "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
+        "With your feet positioned shoulder width apart, reach upward with your other hand and grab the handle with both hands. Your arms should still be fully extended.",
+        "In one motion, pull the handle down and across your body to your front knee while rotating your torso.",
+        "Keep your back and arms straight and core tight while you pivot your back foot and bend your knees to get a full range of motion.",
+        "Maintain your stance and straight arms. Return to the neutral position in a slow and controlled manner.",
+        "Repeat to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Leñador en polea de pie",
+      "instructions": [
+        "Conecta un asa estándar a una torre y mueve el cable a la posición de polea más alta.",
+        "Con el costado hacia el cable, toma el asa con una mano y aléjate de la torre. Debes quedar aproximadamente a un brazo de distancia de la polea, con la tensión del peso en el cable. Tu brazo extendido debe estar alineado con el cable.",
+        "Con los pies separados al ancho de los hombros, estira la otra mano hacia arriba y toma el asa con ambas manos. Tus brazos deben seguir completamente extendidos.",
+        "En un solo movimiento, jala el asa hacia abajo y a través del cuerpo hasta la rodilla delantera mientras rotas el torso.",
+        "Mantén la espalda y los brazos rectos y el core firme mientras pivotas el pie trasero y flexionas las rodillas para lograr un rango de movimiento completo.",
+        "Mantén tu postura y los brazos rectos. Vuelve a la posición neutral de forma lenta y controlada.",
+        "Repite hasta el fallo.",
+        "Luego, cámbiate de posición y repite la misma serie de movimientos del lado opuesto."
+      ]
+    }
+  }
+}

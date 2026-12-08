@@ -1,0 +1,47 @@
+{
+  "id": "f8c757da-92c1-4516-aad3-e7f2a9b07162",
+  "slug": "two-arm-dumbbell-preacher-curl",
+  "source_id": "Two-Arm_Dumbbell_Preacher_Curl",
+  "created_at": "2026-08-15T19:38:26.275892Z",
+  "updated_at": "2026-08-15T19:38:26.275892Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7e80fd3d-388e-4f73-88a6-f0b09b082aad",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4d7fd6a7-4c6a-42da-b076-97273a3becaa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Two-Arm Dumbbell Preacher Curl",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell with each arm and place the upper arms on top of the preacher bench or the incline bench. The dumbbell should be held at shoulder length. This will be your starting position.",
+        "As you breathe in, slowly lower the dumbbells until your upper arm is extended and the biceps is fully stretched.",
+        "As you exhale, use the biceps to curl the weights up until your biceps is fully contracted and the dumbbells are at shoulder height.",
+        "Squeeze the biceps hard for a second at the contracted position and repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl predicador con mancuernas a dos brazos",
+      "instructions": [
+        "Toma una mancuerna con cada mano y apoya los brazos superiores sobre el banco predicador o el banco inclinado. La mancuerna debe quedar a la altura de los hombros. Esta será tu posición inicial.",
+        "Mientras inhalas, baja lentamente las mancuernas hasta que el brazo superior quede extendido y el bíceps totalmente estirado.",
+        "Mientras exhalas, usa los bíceps para subir los pesos en un curl hasta que el bíceps esté totalmente contraído y las mancuernas queden a la altura de los hombros.",
+        "Aprieta fuerte los bíceps durante un segundo en la posición de contracción y repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

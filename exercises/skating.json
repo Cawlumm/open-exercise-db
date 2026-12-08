@@ -1,0 +1,47 @@
+{
+  "id": "059875dd-0946-46e7-a594-ecaec0709417",
+  "slug": "skating",
+  "source_id": "Skating",
+  "created_at": "2026-08-15T19:35:14.188953Z",
+  "updated_at": "2026-08-15T19:35:14.188953Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "other",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "493e1717-6b56-4e48-a5b9-14bd7dc6b133",
+      "license": "Unlicense"
+    },
+    {
+      "id": "489b8810-7a86-4f4d-863f-b031e278464e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Skating",
+      "aliases": [],
+      "instructions": [
+        "Roller skating is a fun activity which can be effective in improving cardiorespiratory fitness and muscular endurance. It requires relatively good balance and coordination. It is necessary to learn the basics of skating including turning and stopping and to wear protective gear to avoid possible injury.",
+        "You can skate at a comfortable pace for 30 minutes straight. If you want a cardio challenge, do interval skating — speed skate two minutes of every five minutes, using the remaining three minutes to recover. A 150 lb person will typically burn about 175 calories in 30 minutes skating at a comfortable pace, similar to brisk walking."
+      ]
+    },
+    "es": {
+      "name": "Patinaje",
+      "instructions": [
+        "Patinar sobre ruedas es una actividad divertida que puede mejorar la capacidad cardiorrespiratoria y la resistencia muscular. Requiere un buen equilibrio y coordinación. Es necesario aprender lo básico del patinaje, incluyendo cómo girar y frenar, y usar equipo de protección para evitar lesiones.",
+        "Puedes patinar a un ritmo cómodo durante 30 minutos seguidos. Si buscas un reto cardiovascular, haz patinaje por intervalos: patina a toda velocidad dos de cada cinco minutos y usa los tres minutos restantes para recuperarte. Una persona de 150 lb quema normalmente unas 175 calorías en 30 minutos patinando a un ritmo cómodo, similar a caminar a paso rápido."
+      ]
+    }
+  }
+}

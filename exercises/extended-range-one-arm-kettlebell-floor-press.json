@@ -1,0 +1,46 @@
+{
+  "id": "9972a5bb-8cf0-47d2-b9b8-421c02b3e6ba",
+  "slug": "extended-range-one-arm-kettlebell-floor-press",
+  "source_id": "Extended_Range_One-Arm_Kettlebell_Floor_Press",
+  "created_at": "2026-08-15T19:25:15.565953Z",
+  "updated_at": "2026-08-15T19:25:15.565953Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "400c52e5-378a-4c49-91ba-efd3e2309128",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c96e8fce-031f-438d-86de-662e2355b4f4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Extended Range One-Arm Kettlebell Floor Press",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor and position a kettlebell for one arm to press. The kettlebell should be held by the handle. The leg on the same side that you are pressing should be bent, with the knee crossing over the midline of the body.",
+        "Press the kettlebell by extending the elbow and adducting the arm, pressing it above your body. Return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Press de suelo a un brazo con kettlebell y rango extendido",
+      "instructions": [
+        "Acuéstate en el suelo y coloca una kettlebell para presionar con un brazo. La kettlebell debe sostenerse por el asa. La pierna del mismo lado con el que presionas debe estar flexionada, con la rodilla cruzando la línea media del cuerpo.",
+        "Presiona la kettlebell extendiendo el codo y aduciendo el brazo, empujándola por encima de tu cuerpo. Regresa a la posición inicial."
+      ]
+    }
+  }
+}

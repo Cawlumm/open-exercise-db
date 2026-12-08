@@ -1,0 +1,50 @@
+{
+  "id": "f4f0ab28-3488-4a84-832f-3f1cf4779bd6",
+  "slug": "decline-push-up",
+  "source_id": "Decline_Push-Up",
+  "created_at": "2026-08-15T19:23:17.266069Z",
+  "updated_at": "2026-08-15T19:23:17.266069Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a80ae3b0-68a5-4c3a-932e-9ab87897295b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "92d1b0b5-a817-4a89-9ad1-a346bfe858c7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Push-Up",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length. Move your feet up to a box or bench. This will be your starting position.",
+        "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+        "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+        "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+      ]
+    },
+    "es": {
+      "name": "Flexiones declinadas",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo y coloca las manos separadas unos 90 centímetros mientras sostienes el torso con los brazos extendidos. Sube los pies a un cajón o banco. Esta será tu posición inicial.",
+        "A continuación, baja el cuerpo hasta que el pecho casi toque el suelo mientras inhalas.",
+        "Ahora exhala y empuja la parte superior del cuerpo de vuelta a la posición inicial mientras aprietas el pecho.",
+        "Después de una breve pausa en la posición contraída arriba, puedes empezar a bajar de nuevo para hacer las repeticiones que necesites."
+      ]
+    }
+  }
+}

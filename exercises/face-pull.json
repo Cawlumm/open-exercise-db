@@ -1,0 +1,43 @@
+{
+  "id": "d7fc928c-9ac7-4df2-932e-d638eb481f35",
+  "slug": "face-pull",
+  "source_id": "Face_Pull",
+  "created_at": "2026-08-15T19:25:24.509522Z",
+  "updated_at": "2026-08-15T19:25:24.509522Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "33e4023b-b6d4-4fa5-8a63-08cc18984bcf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1267a898-02a1-466e-93db-6de7e4bf196f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Face Pull",
+      "aliases": [],
+      "instructions": [
+        "Facing a high pulley with a rope or dual handles attached, pull the weight directly towards your face, separating your hands as you do so. Keep your upper arms parallel to the ground."
+      ]
+    },
+    "es": {
+      "name": "Face pull",
+      "instructions": [
+        "De frente a una polea alta con una cuerda o dos asas, jala el peso directamente hacia tu cara, separando las manos al hacerlo. Mantén los brazos paralelos al suelo."
+      ]
+    }
+  }
+}

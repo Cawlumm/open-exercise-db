@@ -1,0 +1,53 @@
+{
+  "id": "11ce6f68-edfd-40ce-8fb9-4e280c32c6be",
+  "slug": "dead-bug",
+  "source_id": "Dead_Bug",
+  "created_at": "2026-08-15T19:22:55.029653Z",
+  "updated_at": "2026-08-15T19:22:55.029653Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9a7f4368-013a-4b92-a07e-c8a314571304",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f9766154-acb8-4433-aaf8-3fd994234750",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dead Bug",
+      "aliases": [],
+      "instructions": [
+        "Begin lying on your back with your hands extended above you toward the ceiling.",
+        "Bring your feet, knees, and hips up to 90 degrees.",
+        "Exhale hard to bring your ribcage down and flatten your back onto the floor, rotating your pelvis up and squeezing your glutes. Hold this position throughout the movement. This will be your starting position.",
+        "Initiate the exercise by extending one leg, straightening the knee and hip to bring the leg just above the ground.",
+        "Maintain the position of your lumbar and pelvis as you perform the movement, as your back is going to want to arch.",
+        "Stay tight and return the working leg to the starting position.",
+        "Repeat on the opposite side, alternating until the set is complete."
+      ]
+    },
+    "es": {
+      "name": "Bicho muerto",
+      "instructions": [
+        "Comienza acostado boca arriba con las manos extendidas hacia el techo.",
+        "Lleva los pies, las rodillas y las caderas hasta 90 grados.",
+        "Exhala con fuerza para bajar la caja torácica y aplanar la espalda contra el suelo, rotando la pelvis hacia arriba y apretando los glúteos. Mantén esta posición durante todo el movimiento. Esta será tu posición inicial.",
+        "Inicia el ejercicio extendiendo una pierna, estirando la rodilla y la cadera para llevarla justo por encima del suelo.",
+        "Mantén la posición de la zona lumbar y la pelvis mientras haces el movimiento, ya que la espalda tenderá a arquearse.",
+        "Mantente firme y devuelve la pierna que trabaja a la posición inicial.",
+        "Repite del lado opuesto, alternando hasta completar la serie."
+      ]
+    }
+  }
+}

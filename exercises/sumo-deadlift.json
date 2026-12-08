@@ -1,0 +1,55 @@
+{
+  "id": "f4f1ce6d-fb91-4126-a600-eef2e2169c77",
+  "slug": "sumo-deadlift",
+  "source_id": "Sumo_Deadlift",
+  "created_at": "2026-08-15T19:37:43.114991Z",
+  "updated_at": "2026-08-15T19:37:43.114991Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "adductors",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "334ce160-03f2-4c95-9173-ad1b23d96845",
+      "license": "Unlicense"
+    },
+    {
+      "id": "566e91a4-4f53-4304-9a66-f31fd5a9be21",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sumo Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Begin with a bar loaded on the ground. Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip. Relax the shoulders, which in effect lengthens your arms.",
+        "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
+        "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
+        "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto sumo",
+      "instructions": [
+        "Empieza con una barra cargada en el suelo. Acércate a la barra de modo que quede sobre el medio de los pies. Los pies deben estar muy separados, cerca de los topes. Flexiona la cadera para tomar la barra. Los brazos deben quedar justo debajo de los hombros, por dentro de las piernas, y puedes usar agarre prono, agarre mixto o agarre de gancho. Relaja los hombros, lo que en la práctica alarga los brazos.",
+        "Toma aire y luego baja la cadera, mirando al frente con la cabeza y el pecho arriba. Empuja contra el suelo abriendo los pies hacia afuera, con el peso en la mitad trasera de los pies. Extiende la cadera y las rodillas.",
+        "Cuando la barra pase las rodillas, inclínate hacia atrás y lleva la cadera hacia la barra, juntando las escápulas.",
+        "Devuelve el peso al suelo flexionando la cadera y controlando el peso durante el descenso."
+      ]
+    }
+  }
+}

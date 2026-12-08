@@ -1,0 +1,43 @@
+{
+  "id": "30a1aa65-da55-4818-8171-0f1533be7e53",
+  "slug": "latissimus-dorsi-smr",
+  "source_id": "Latissimus_Dorsi-SMR",
+  "created_at": "2026-08-15T19:28:48.703116Z",
+  "updated_at": "2026-08-15T19:28:48.703116Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9ab8214e-8b80-486f-be71-7950d3c105fa",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8a7a9729-f113-43d4-8215-86cc2fb6869b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Latissimus Dorsi-SMR",
+      "aliases": [],
+      "instructions": [
+        "While lying on the floor, place a foam roll under your back and to one side, just behind your arm pit. This will be your starting position.",
+        "Keep the arm of the side being stretched behind and to the side of you as you shift your weight onto your lats, keeping your upper body off of the ground. Hold for 10-30 seconds, and switch sides."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de dorsales",
+      "instructions": [
+        "Acostado en el suelo, coloca un rodillo de espuma debajo de tu espalda y hacia un lado, justo detrás de la axila. Esta será tu posición inicial.",
+        "Mantén el brazo del lado que estás estirando hacia atrás y hacia un lado mientras trasladas tu peso a los dorsales, manteniendo la parte superior del cuerpo despegada del suelo. Mantén durante 10-30 segundos y cambia de lado."
+      ]
+    }
+  }
+}

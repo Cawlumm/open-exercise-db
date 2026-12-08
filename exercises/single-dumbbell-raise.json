@@ -1,0 +1,47 @@
+{
+  "id": "1a4251ac-6ea6-46c7-aa97-bd507e1293c6",
+  "slug": "single-dumbbell-raise",
+  "source_id": "Single_Dumbbell_Raise",
+  "created_at": "2026-08-15T19:35:06.069597Z",
+  "updated_at": "2026-08-15T19:35:06.069597Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "forearms",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7e4e89a2-6b21-4939-921b-bd6aacb2b982",
+      "license": "Unlicense"
+    },
+    {
+      "id": "be1c094b-4f9e-4f54-8ac4-70990f8a887a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single Dumbbell Raise",
+      "aliases": [],
+      "instructions": [
+        "With a wide stance, hold a dumbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
+        "Raise the weight until it is above shoulder level, keeping your arms extended. Your torso and hips should remain stationary throughout the movement.",
+        "Return to the starting position and repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación con una sola mancuerna",
+      "instructions": [
+        "Con una postura amplia, sostén una mancuerna con ambas manos, agarrando la cabeza de la mancuerna en lugar del mango. Los brazos deben estar extendidos y colgando a la altura de la cintura. Esta será tu posición inicial.",
+        "Sube el peso hasta que quede por encima de la altura de los hombros, manteniendo los brazos extendidos. El torso y la cadera deben permanecer quietos durante todo el movimiento.",
+        "Regresa a la posición inicial y repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "e1140f9f-0cc1-4ec4-acd5-05f6b88abf12",
+  "slug": "spinal-stretch",
+  "source_id": "Spinal_Stretch",
+  "created_at": "2026-08-15T19:36:07.072761Z",
+  "updated_at": "2026-08-15T19:36:07.072761Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "lats",
+    "lower-back",
+    "neck",
+    "traps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e7c67589-8b0f-4d35-90db-50081d7f4b5b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "56b2b953-5da2-4a97-8693-507376ed6fc2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Spinal Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit in a chair so your back is straight and your feet planted on the floor.",
+        "Interlace your fingers behind your head, elbows out and your chin down.",
+        "Twist your upper body to one side about 3 times as far as you can. Then lean forward and twist your torso to reach your elbow to the floor on the inside of your knee.",
+        "Return to upright position and then repeat for your other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de columna",
+      "instructions": [
+        "Siéntate en una silla con la espalda recta y los pies firmes en el suelo.",
+        "Entrelaza los dedos detrás de la cabeza, con los codos hacia afuera y la barbilla hacia abajo.",
+        "Gira la parte superior del cuerpo hacia un lado unas 3 veces tanto como puedas. Luego inclínate hacia adelante y gira el torso para llevar el codo al suelo, por el lado interior de la rodilla.",
+        "Vuelve a la posición erguida y repite hacia el otro lado."
+      ]
+    }
+  }
+}

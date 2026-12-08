@@ -1,0 +1,51 @@
+{
+  "id": "42907f45-13d0-4b0c-9bcb-c2dae1cd644b",
+  "slug": "toe-touchers",
+  "source_id": "Toe_Touchers",
+  "created_at": "2026-08-15T19:38:09.836336Z",
+  "updated_at": "2026-08-15T19:38:09.836336Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ec2c48d7-9cdf-4b29-a188-68f1bac566aa",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ae4ca1b9-8ad3-40f2-a1a7-9d7e250a37ff",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Toe Touchers",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down on the floor or an exercise mat with your back pressed against the floor. Your arms should be lying across your sides with the palms facing down.",
+        "Your legs should be touching each other. Slowly elevate your legs up in the air until they are almost perpendicular to the floor with a slight bend at the knees. Your feet should be parallel to the floor.",
+        "Move your arms so that they are fully extended at a 45 degree angle from the floor. This is the starting position.",
+        "While keeping your lower back pressed against the floor, slowly lift your torso and use your hands to try and touch your toes. Remember to exhale while perform this part of the exercise.",
+        "Slowly begin to lower your torso and arms back down to the starting position while inhaling. Remember to keep your arms straight out pointing towards your toes.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Toques de punta de pie acostado",
+      "instructions": [
+        "Para empezar, acuéstate en el suelo o en una colchoneta con la espalda pegada al suelo. Los brazos deben estar a los costados con las palmas hacia abajo.",
+        "Las piernas deben estar juntas. Eleva lentamente las piernas en el aire hasta que queden casi perpendiculares al suelo, con una ligera flexión en las rodillas. Los pies deben quedar paralelos al suelo.",
+        "Mueve los brazos de modo que queden totalmente extendidos formando un ángulo de 45 grados con el suelo. Esta es la posición inicial.",
+        "Manteniendo la zona lumbar pegada al suelo, levanta lentamente el torso y usa las manos para intentar tocarte la punta de los pies. Recuerda exhalar mientras haces esta parte del ejercicio.",
+        "Empieza a bajar lentamente el torso y los brazos de vuelta a la posición inicial mientras inhalas. Recuerda mantener los brazos rectos apuntando hacia los pies.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "0c43b013-0b09-499f-b38c-4472e4ab3af8",
+  "slug": "incline-push-up",
+  "source_id": "Incline_Push-Up",
+  "created_at": "2026-08-15T19:27:30.443669Z",
+  "updated_at": "2026-08-15T19:27:30.443669Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1f64bef6-a852-40a3-b2fa-52e2be8ae149",
+      "license": "Unlicense"
+    },
+    {
+      "id": "643432ba-f354-401f-bb42-a497294e2c4f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Push-Up",
+      "aliases": [],
+      "instructions": [
+        "Stand facing bench or sturdy elevated platform. Place hands on edge of bench or platform, slightly wider than shoulder width.",
+        "Position forefoot back from bench or platform with arms and body straight. Arms should be perpendicular to body. Keeping body straight, lower chest to edge of box or platform by bending arms.",
+        "Push body up until arms are extended. Repeat."
+      ]
+    },
+    "es": {
+      "name": "Flexiones inclinadas",
+      "instructions": [
+        "Párate frente a un banco o una plataforma elevada y firme. Coloca las manos en el borde del banco o la plataforma, un poco más anchas que los hombros.",
+        "Coloca la punta de los pies hacia atrás, lejos del banco o la plataforma, con los brazos y el cuerpo rectos. Los brazos deben quedar perpendiculares al cuerpo. Manteniendo el cuerpo recto, baja el pecho hasta el borde del cajón o la plataforma flexionando los brazos.",
+        "Empuja el cuerpo hacia arriba hasta que los brazos queden extendidos. Repite."
+      ]
+    }
+  }
+}

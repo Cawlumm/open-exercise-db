@@ -1,0 +1,52 @@
+{
+  "id": "11d54a3c-157f-4b6a-9270-ea761717b664",
+  "slug": "jm-press",
+  "source_id": "JM_Press",
+  "created_at": "2026-08-15T19:27:52.470177Z",
+  "updated_at": "2026-08-15T19:27:52.470177Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e36dbd73-ca5f-44ff-802d-15e133405c2a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "adde13d3-fce4-4a30-9d0a-dece8ace0706",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "JM Press",
+      "aliases": [],
+      "instructions": [
+        "Start the exercise the same way you would a close grip bench press. You will lie on a flat bench while holding a barbell at arms length (fully extended) with the elbows in. However, instead of having the arms perpendicular to the torso, make sure the bar is set in a direct line above the upper chest. This will be your starting position.",
+        "Now beginning from a fully extended position lower the bar down as if performing a lying triceps extension. Inhale as you perform this movement. When you reach the half way point, let the bar roll back about one inch by moving the upper arms towards your legs until they are perpendicular to the torso. Tip: Keep the bend at the elbows constant as you bring the upper arms forward.",
+        "As you exhale, press the bar back up by using the triceps to perform a close grip bench press.",
+        "Now go back to the starting position and start over.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press JM",
+      "instructions": [
+        "Comienza el ejercicio como lo harías en un press de banca con agarre cerrado. Acuéstate en un banco plano sosteniendo una barra con los brazos extendidos (completamente estirados) y los codos hacia adentro. Sin embargo, en lugar de tener los brazos perpendiculares al torso, asegúrate de que la barra quede en línea directa sobre la parte alta del pecho. Esta será tu posición inicial.",
+        "Ahora, partiendo de una posición completamente extendida, baja la barra como si hicieras una extensión de tríceps acostado. Inhala mientras realizas este movimiento. Al llegar a la mitad del recorrido, deja que la barra ruede hacia atrás unos dos centímetros moviendo la parte superior de los brazos hacia las piernas hasta que queden perpendiculares al torso. Consejo: mantén constante la flexión de los codos mientras llevas los brazos hacia adelante.",
+        "Mientras exhalas, empuja la barra de vuelta hacia arriba usando los tríceps para realizar un press de banca con agarre cerrado.",
+        "Ahora regresa a la posición inicial y empieza de nuevo.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

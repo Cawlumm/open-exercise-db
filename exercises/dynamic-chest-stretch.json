@@ -1,0 +1,44 @@
+{
+  "id": "ef68b06d-eeb7-4154-beba-50f0f00dc742",
+  "slug": "dynamic-chest-stretch",
+  "source_id": "Dynamic_Chest_Stretch",
+  "created_at": "2026-08-15T19:24:53.049427Z",
+  "updated_at": "2026-08-15T19:24:53.049427Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "middle-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9a135d41-4c3a-4779-9732-b7697d881d9a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5a2bac31-c9dd-4555-bbb2-b111c51593bb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dynamic Chest Stretch",
+      "aliases": [],
+      "instructions": [
+        "Stand with your hands together, arms extended directly in front of you. This will be your starting position.",
+        "Keeping your arms straight, quickly move your arms back as far as possible and back in again, similar to an exaggerated clapping motion. Repeat 5-10 times, increasing speed as you do so."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento dinámico de pecho",
+      "instructions": [
+        "Párate con las manos juntas y los brazos extendidos directamente frente a ti. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos, llévalos rápidamente hacia atrás lo más lejos posible y vuelve a juntarlos, de forma similar a un aplauso exagerado. Repite de 5 a 10 veces, aumentando la velocidad."
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "4cc12be1-b7b2-4fe7-9ab9-57c521f7abb9",
+  "slug": "ankle-on-the-knee",
+  "source_id": "Ankle_On_The_Knee",
+  "created_at": "2026-08-15T19:17:13.64912Z",
+  "updated_at": "2026-08-15T19:17:13.64912Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "93e7aee5-5e7a-46a1-8e96-bb7c93f7b221",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6f7ad4bd-3154-4565-98f6-46556dee1713",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Ankle On The Knee",
+      "aliases": [],
+      "instructions": [
+        "From a lying position, bend your knees and keep your feet on the floor.",
+        "Place your ankle of one foot on your opposite knee.",
+        "Grasp the thigh or knee of the bottom leg and pull both of your legs into the chest. Relax your neck and shoulders. Hold for 10-20 seconds and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Tobillo sobre la rodilla",
+      "instructions": [
+        "Desde una posición acostada, flexiona las rodillas y mantén los pies en el suelo.",
+        "Coloca el tobillo de un pie sobre la rodilla opuesta.",
+        "Sujeta el muslo o la rodilla de la pierna de abajo y jala ambas piernas hacia el pecho. Relaja el cuello y los hombros. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

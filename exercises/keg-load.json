@@ -1,0 +1,58 @@
+{
+  "id": "e94b5d80-a11f-447e-a7af-633609608e10",
+  "slug": "keg-load",
+  "source_id": "Keg_Load",
+  "created_at": "2026-08-15T19:28:01.728912Z",
+  "updated_at": "2026-08-15T19:28:01.728912Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "abdominals",
+    "biceps",
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "middle-back",
+    "quadriceps",
+    "shoulders",
+    "traps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6f5abd9a-403b-42e2-a04f-54bc0aeb8ffd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "86728b56-72e9-4073-a71b-40db2d9daf83",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Keg Load",
+      "aliases": [],
+      "instructions": [
+        "To load kegs, place the desired number a distance from the loading platform, typically 30-50 feet.",
+        "Begin by grabbing the close handle of the first keg, tilting it onto its side to grab the opposite edge of the bottom of the keg. Lift the keg up to your chest.",
+        "The higher you can place the keg, the faster you should be able to move to the platform. Shouldering is usually not allowed. Be sure to keep a firm hold on the keg. Move as quickly as possible to the platform, and load it, extending through your hips, knees, and ankles to get it as high as possible.",
+        "Return to the starting position to retrieve the next keg, and repeat until the event is completed."
+      ]
+    },
+    "es": {
+      "name": "Carga de barriles",
+      "instructions": [
+        "Para cargar los barriles, colócalos a cierta distancia de la plataforma de carga, normalmente de 30 a 50 pies.",
+        "Comienza tomando el asa cercana del primer barril, inclinándolo de lado para agarrar el borde opuesto de la base del barril. Levanta el barril hasta el pecho.",
+        "Mientras más alto puedas sostener el barril, más rápido deberías poder desplazarte hacia la plataforma. Normalmente no se permite apoyarlo en el hombro. Asegúrate de mantener un agarre firme del barril. Muévete lo más rápido posible hacia la plataforma y cárgalo, extendiendo la cadera, las rodillas y los tobillos para subirlo lo más alto posible.",
+        "Regresa a la posición inicial para recoger el siguiente barril y repite hasta completar la prueba."
+      ]
+    }
+  }
+}

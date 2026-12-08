@@ -1,0 +1,51 @@
+{
+  "id": "5c70bd1f-9d9b-429e-9b0c-1bea33f406e1",
+  "slug": "wrist-roller",
+  "source_id": "Wrist_Roller",
+  "created_at": "2026-08-15T19:39:16.843152Z",
+  "updated_at": "2026-08-15T19:39:16.843152Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2f1cd01f-9c9b-4f9e-a785-37beaf3a0fc9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2a2bfcec-4de7-4619-aaa0-e92763f81079",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wrist Roller",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand straight up grabbing a wrist roller using a pronated grip (palms facing down). Your feet should be shoulder width apart.",
+        "Slowly lift both arms until they are fully extended and parallel to the floor in front of you. Note: Make sure the rope is not wrapped around the roller. Your entire body should be stationary except for the forearms. This is the starting position.",
+        "Rotate one wrist at a time in an upward motion to bring the weight up to the bar by rolling the rope around the roller.",
+        "Once the weight has reached the bar, slowly begin to lower the weight back down by rotating the wrist in a downward motion until the weight reaches the starting position.",
+        "Repeat for the prescribed amount of repetitions in your program."
+      ]
+    },
+    "es": {
+      "name": "Rodillo de muñeca",
+      "instructions": [
+        "Para empezar, párate derecho sujetando un rodillo de muñeca con agarre prono (palmas hacia abajo). Los pies deben estar separados al ancho de los hombros.",
+        "Levanta lentamente ambos brazos hasta que estén totalmente extendidos y paralelos al suelo frente a ti. Nota: asegúrate de que la cuerda no esté enrollada en el rodillo. Todo el cuerpo debe permanecer quieto excepto los antebrazos. Esta es la posición inicial.",
+        "Rota una muñeca a la vez en un movimiento hacia arriba para subir el peso hasta la barra, enrollando la cuerda alrededor del rodillo.",
+        "Una vez que el peso llegue a la barra, empieza a bajarlo lentamente rotando las muñecas en un movimiento hacia abajo hasta que el peso vuelva a la posición inicial.",
+        "Repite el número de repeticiones indicado en tu programa."
+      ]
+    }
+  }
+}

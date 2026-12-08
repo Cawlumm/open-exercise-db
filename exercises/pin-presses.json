@@ -1,0 +1,57 @@
+{
+  "id": "0c272a55-fcfa-475e-9cab-70e8d95b7a52",
+  "slug": "pin-presses",
+  "source_id": "Pin_Presses",
+  "created_at": "2026-08-15T19:31:46.623548Z",
+  "updated_at": "2026-08-15T19:31:46.623548Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "forearms",
+    "lats",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bc494802-37e1-4d16-8080-fa3ccd8dc2c9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0f8df442-eed0-4ca1-869a-5c590aa5bfab",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pin Presses",
+      "aliases": [],
+      "instructions": [
+        "Pin presses remove the eccentric phase of the bench press, developing starting strength. They also allow you to train a desired range of motion.",
+        "The bench should be set up in a power rack. Set the pins to the desired point in your range of motion, whether it just be lockout or an inch off of your chest. The bar should be moved to the pins and prepared for lifting.",
+        "Begin by lying on the bench, with the bar directly above the contact point during your regular bench. Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement.",
+        "You can take a standard bench grip, or shoulder width to focus on the triceps. The bar, wrist, and elbow should stay in line at all times. Focus on squeezing the bar and trying to pull it apart.",
+        "Drive the bar up with as much force as possible. The elbows should be tucked in until lockout.",
+        "Return the bar to the pins, pausing before beginning the next repetition."
+      ]
+    },
+    "es": {
+      "name": "Press con pines",
+      "instructions": [
+        "El press con pines elimina la fase excéntrica del press de banca, desarrollando la fuerza de arranque. También te permite entrenar el rango de movimiento deseado.",
+        "El banco debe colocarse dentro de un rack de potencia. Ajusta los pines al punto deseado de tu rango de movimiento, ya sea solo el bloqueo o a unos 2,5 cm del pecho. La barra debe colocarse sobre los pines y quedar lista para levantarse.",
+        "Comienza acostándote en el banco, con la barra justo sobre el punto de contacto de tu press de banca habitual. Mete los pies debajo de ti y arquea la espalda. Usando la barra para ayudarte a sostener tu peso, despega los hombros del banco y retráelos, juntando los omóplatos. Usa los pies para clavar los trapecios en el banco. Mantén esta postura firme durante todo el movimiento.",
+        "Puedes usar un agarre estándar de press de banca, o a la anchura de los hombros para enfocarte en los tríceps. La barra, la muñeca y el codo deben mantenerse alineados en todo momento. Concéntrate en apretar la barra e intentar partirla.",
+        "Empuja la barra hacia arriba con tanta fuerza como sea posible. Los codos deben mantenerse pegados hasta el bloqueo.",
+        "Regresa la barra a los pines, haciendo una pausa antes de empezar la siguiente repetición."
+      ]
+    }
+  }
+}

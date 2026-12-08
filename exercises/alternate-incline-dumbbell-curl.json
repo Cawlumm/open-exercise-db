@@ -1,0 +1,51 @@
+{
+  "id": "973a9d2f-a368-486e-8839-4b1eaa3848b6",
+  "slug": "alternate-incline-dumbbell-curl",
+  "source_id": "Alternate_Incline_Dumbbell_Curl",
+  "created_at": "2026-08-15T19:16:52.514483Z",
+  "updated_at": "2026-08-15T19:16:52.514483Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "869cc55b-2202-4176-8879-25b83bafb831",
+      "license": "Unlicense"
+    },
+    {
+      "id": "376b98f1-7f64-4e60-b889-3c3cf1fb8780",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternate Incline Dumbbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Sit down on an incline bench with a dumbbell in each hand being held at arms length. Tip: Keep the elbows close to the torso.This will be your starting position.",
+        "While holding the upper arm stationary, curl the right weight forward while contracting the biceps as you breathe out. As you do so, rotate the hand so that the palm is facing up. Continue the movement until your biceps is fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps. Tip: Only the forearms should move.",
+        "Slowly begin to bring the dumbbell back to starting position as your breathe in.",
+        "Repeat the movement with the left hand. This equals one repetition.",
+        "Continue alternating in this manner for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl alterno con mancuernas en banco inclinado",
+      "instructions": [
+        "Siéntate en un banco inclinado con una mancuerna en cada mano, con los brazos extendidos. Consejo: mantén los codos pegados al torso. Esta será tu posición inicial.",
+        "Manteniendo quieto el brazo, sube la mancuerna derecha hacia adelante contrayendo el bíceps mientras exhalas. Al hacerlo, gira la mano de modo que la palma quede hacia arriba. Continúa el movimiento hasta que el bíceps esté totalmente contraído y las mancuernas estén a la altura del hombro. Mantén la contracción un segundo mientras aprietas el bíceps. Consejo: solo deben moverse los antebrazos.",
+        "Comienza a bajar lentamente la mancuerna a la posición inicial mientras inhalas.",
+        "Repite el movimiento con la mano izquierda. Esto equivale a una repetición.",
+        "Continúa alternando de esta manera el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

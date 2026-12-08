@@ -1,0 +1,56 @@
+{
+  "id": "ba171890-231e-4018-895d-921b8136bbd8",
+  "slug": "elevated-cable-rows",
+  "source_id": "Elevated_Cable_Rows",
+  "created_at": "2026-08-15T19:25:06.808424Z",
+  "updated_at": "2026-08-15T19:25:06.808424Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "middle-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ce2a3d88-22d3-472a-af0e-c909a0b7c663",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d4082771-86da-46bd-a255-9cb2687f078c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Elevated Cable Rows",
+      "aliases": [],
+      "instructions": [
+        "Get a platform of some sort (it can be an aerobics or calf raise platform) that is around 4-6 inches in height.",
+        "Place it on the seat of the cable row machine.",
+        "Sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+        "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
+        "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
+        "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo en polea elevado",
+      "instructions": [
+        "Consigue una plataforma de algún tipo (puede ser una plataforma de aeróbicos o de elevación de pantorrillas) de unos 10-15 cm de altura.",
+        "Colócala sobre el asiento de la máquina de remo en polea.",
+        "Siéntate en la máquina y coloca los pies en la plataforma frontal o en la barra transversal provista, asegurándote de que las rodillas estén ligeramente flexionadas y no bloqueadas.",
+        "Inclínate hacia adelante manteniendo la alineación natural de la espalda y toma las asas de la barra en V.",
+        "Con los brazos extendidos, jala hacia atrás hasta que el torso forme un ángulo de 90 grados con las piernas. La espalda debe estar ligeramente arqueada y el pecho hacia afuera. Deberías sentir un buen estiramiento en los dorsales mientras sostienes la barra frente a ti. Esta es la posición inicial del ejercicio.",
+        "Manteniendo el torso quieto, jala las asas hacia el torso manteniendo los brazos cerca de él hasta tocar los abdominales. Exhala mientras realizas ese movimiento. En ese punto debes estar apretando los músculos de la espalda con fuerza. Mantén esa contracción un segundo y regresa lentamente a la posición original mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

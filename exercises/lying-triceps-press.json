@@ -1,0 +1,49 @@
+{
+  "id": "2dd1df71-496a-44fc-9ee6-870f942e69f6",
+  "slug": "lying-triceps-press",
+  "source_id": "Lying_Triceps_Press",
+  "created_at": "2026-08-15T19:29:52.40167Z",
+  "updated_at": "2026-08-15T19:29:52.40167Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "e-z-curl-bar",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3e120725-6497-4d42-9341-ac375f6705c8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "56ebcd80-7abb-4450-9a48-211b1ca850c8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Triceps Press",
+      "aliases": [],
+      "instructions": [
+        "Lie on a flat bench with either an e-z bar (my preference) or a straight bar placed on the floor behind your head and your feet on the floor.",
+        "Grab the bar behind you, using a medium overhand (pronated) grip, and raise the bar in front of you at arms length. Tip: The arms should be perpendicular to the torso and the floor. The elbows should be tucked in. This is the starting position.",
+        "As you breathe in, slowly lower the weight until the bar lightly touches your forehead while keeping the upper arms and elbows stationary.",
+        "At that point, use the triceps to bring the weight back up to the starting position as you breathe out.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de tríceps acostado",
+      "instructions": [
+        "Acuéstate en un banco plano con una barra Z (mi preferencia) o una barra recta colocada en el suelo detrás de tu cabeza y los pies en el suelo.",
+        "Sujeta la barra detrás de ti, con un agarre prono (por encima) medio, y levántala frente a ti con los brazos extendidos. Consejo: Los brazos deben estar perpendiculares al torso y al suelo. Los codos deben estar hacia adentro. Esta es la posición inicial.",
+        "Mientras inhalas, baja lentamente el peso hasta que la barra toque ligeramente la frente, manteniendo quietos la parte superior de los brazos y los codos.",
+        "En ese punto, usa los tríceps para subir el peso de vuelta a la posición inicial mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

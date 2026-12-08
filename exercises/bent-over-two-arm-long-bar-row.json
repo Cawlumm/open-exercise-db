@@ -1,0 +1,54 @@
+{
+  "id": "519ffe69-49ec-4eea-b830-54c893c73bf7",
+  "slug": "bent-over-two-arm-long-bar-row",
+  "source_id": "Bent_Over_Two-Arm_Long_Bar_Row",
+  "created_at": "2026-08-15T19:19:16.992434Z",
+  "updated_at": "2026-08-15T19:19:16.992434Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6daa615d-beef-40fc-9ca0-3d53d7e292ec",
+      "license": "Unlicense"
+    },
+    {
+      "id": "61239839-4cad-49d5-8102-6c673625ac5f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bent Over Two-Arm Long Bar Row",
+      "aliases": [],
+      "instructions": [
+        "Put weight on one of the ends of an Olympic barbell. Make sure that you either place the other end of the barbell in the corner of two walls; or put a heavy object on the ground so the barbell cannot slide backward.",
+        "Bend forward until your torso is as close to parallel with the floor as you can and keep your knees slightly bent.",
+        "Now grab the bar with both arms just behind the plates on the side where the weight was placed and put your other hand on your knee. This will be your starting position.",
+        "Pull the bar straight up with your elbows in (to maximize back stimulation) until the plates touch your lower chest. Squeeze the back muscles as you lift the weight up and hold for a second at the top of the movement. Breathe out as you lift the weight. Tip: Use a stirrup or double handle cable attachment by hooking it under the end of the bar.",
+        "Slowly lower the bar to the starting position getting a nice stretch on the lats. Tip: Do not let the plates touch the floor. To ensure the best range of motion, I recommend using small plates (25-lb ones) as opposed to larger plates (like 35-45lb ones).",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo inclinado a dos brazos con barra larga",
+      "instructions": [
+        "Coloca peso en uno de los extremos de una barra olímpica. Asegúrate de colocar el otro extremo de la barra en la esquina formada por dos paredes, o pon un objeto pesado en el suelo para que la barra no pueda deslizarse hacia atrás.",
+        "Inclínate hacia adelante hasta que el torso quede lo más paralelo al suelo que puedas y mantén las rodillas ligeramente flexionadas.",
+        "Ahora sujeta la barra con ambos brazos justo detrás de los discos, del lado donde pusiste el peso, y apoya la otra mano en la rodilla. Esta será tu posición inicial.",
+        "Jala la barra recta hacia arriba con los codos pegados (para maximizar el trabajo de la espalda) hasta que los discos toquen la parte baja del pecho. Aprieta los músculos de la espalda al subir el peso y mantén un segundo en la parte alta del movimiento. Exhala mientras subes el peso. Consejo: usa un estribo o un accesorio de polea de doble asa enganchándolo debajo del extremo de la barra.",
+        "Baja lentamente la barra a la posición inicial, logrando un buen estiramiento de los dorsales. Consejo: no dejes que los discos toquen el suelo. Para asegurar el mejor rango de movimiento, recomiendo usar discos pequeños (de 25 lbs) en lugar de discos más grandes (como los de 35-45 lbs).",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

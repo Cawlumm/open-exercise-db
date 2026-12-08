@@ -1,0 +1,53 @@
+{
+  "id": "83780811-21c9-4835-a07f-dacaf2604390",
+  "slug": "double-leg-butt-kick",
+  "source_id": "Double_Leg_Butt_Kick",
+  "created_at": "2026-08-15T19:23:44.429499Z",
+  "updated_at": "2026-08-15T19:23:44.429499Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3271393e-4872-4134-8dbc-084c1d767349",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6df13431-3a26-4905-bd7f-84769b20a0c2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Double Leg Butt Kick",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with your knees slightly bent.",
+        "Quickly squat a short distance, flexing the hips and knees, and immediately extend to jump for maximum vertical height.",
+        "As you go up, tuck your heels by flexing the knees, attempting to touch the buttocks.",
+        "Finish the motion by landing with the knees only partially bent, using your legs to absorb the impact."
+      ]
+    },
+    "es": {
+      "name": "Talones a glúteos con salto a dos piernas",
+      "instructions": [
+        "Comienza de pie con las rodillas ligeramente flexionadas.",
+        "Baja rápidamente en una sentadilla corta, flexionando caderas y rodillas, y extiende de inmediato para saltar lo más alto posible.",
+        "Mientras subes, recoge los talones flexionando las rodillas, intentando tocar los glúteos.",
+        "Termina el movimiento aterrizando con las rodillas solo parcialmente flexionadas, usando las piernas para absorber el impacto."
+      ]
+    }
+  }
+}

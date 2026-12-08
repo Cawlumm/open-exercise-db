@@ -1,0 +1,51 @@
+{
+  "id": "1f71371f-00c8-48ab-95e9-5134b5339144",
+  "slug": "kettlebell-turkish-get-up-squat-style",
+  "source_id": "Kettlebell_Turkish_Get-Up_Squat_style",
+  "created_at": "2026-08-15T19:28:19.926423Z",
+  "updated_at": "2026-08-15T19:28:19.926423Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "hamstrings",
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "87c468bc-d437-4612-983b-78a104534000",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9e0346e1-9e09-40e4-9396-2d775f42f1a6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Turkish Get-Up (Squat style)",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back on the floor and press a kettlebell to the top position by extending the elbow. Bend the knee on the same side as the kettlebell.",
+        "Keeping the kettlebell locked out at all times, pivot to the opposite side and use your non- working arm to assist you in driving forward to the lunge position.",
+        "Using your free hand, push yourself to a seated position, then progressing to your feet. While looking up at the kettlebell, slowly stand up. Reverse the motion back to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Levantamiento turco con kettlebell (estilo sentadilla)",
+      "instructions": [
+        "Acuéstate boca arriba en el suelo y empuja una kettlebell hasta la posición alta extendiendo el codo. Flexiona la rodilla del mismo lado que la kettlebell.",
+        "Manteniendo la kettlebell bloqueada en todo momento, pivota hacia el lado opuesto y usa el brazo que no trabaja para ayudarte a avanzar hacia la posición de zancada.",
+        "Con la mano libre, empújate hasta quedar sentado y luego ponte de pie. Mirando la kettlebell, levántate lentamente. Invierte el movimiento hasta la posición inicial y repite."
+      ]
+    }
+  }
+}

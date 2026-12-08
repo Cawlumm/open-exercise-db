@@ -1,0 +1,53 @@
+{
+  "id": "c7144e79-44af-4ab8-b850-2be02a8f26a7",
+  "slug": "incline-push-up-medium",
+  "source_id": "Incline_Push-Up_Medium",
+  "created_at": "2026-08-15T19:27:34.12441Z",
+  "updated_at": "2026-08-15T19:27:34.12441Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "186d4874-c3ab-4192-bc08-a6d324043aa1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c838337a-eef2-49fe-8f96-73b729dfd0ec",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Push-Up Medium",
+      "aliases": [],
+      "instructions": [
+        "Stand facing a Smith machine bar or sturdy elevated platform at an appropriate height.",
+        "Place your hands on the bar, with your hands about shoulder width apart.",
+        "Position your feet back from the bar with arms and body straight. This will be your starting position.",
+        "Keeping your body straight, lower your chest to the bar by bending the arms.",
+        "Return to the starting position by extending the elbows, pressing yourself back up."
+      ]
+    },
+    "es": {
+      "name": "Flexiones inclinadas con agarre medio",
+      "instructions": [
+        "Párate frente a la barra de una máquina Smith o una plataforma elevada y firme, a una altura adecuada.",
+        "Coloca las manos sobre la barra, separadas aproximadamente al ancho de los hombros.",
+        "Coloca los pies hacia atrás, lejos de la barra, con los brazos y el cuerpo rectos. Esta será tu posición inicial.",
+        "Manteniendo el cuerpo recto, baja el pecho hasta la barra flexionando los brazos.",
+        "Regresa a la posición inicial extendiendo los codos y empujándote hacia arriba."
+      ]
+    }
+  }
+}

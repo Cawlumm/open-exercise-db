@@ -1,0 +1,51 @@
+{
+  "id": "6add582a-32a9-4c95-b7be-76661ceb9624",
+  "slug": "cable-reverse-crunch",
+  "source_id": "Cable_Reverse_Crunch",
+  "created_at": "2026-08-15T19:20:43.831703Z",
+  "updated_at": "2026-08-15T19:20:43.831703Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fc41a91e-4d30-4e79-ad3e-3183314a9fef",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9eccf79e-760a-4594-943e-b171933746e3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Reverse Crunch",
+      "aliases": [],
+      "instructions": [
+        "Connect an ankle strap attachment to a low pulley cable and position a mat on the floor in front of it.",
+        "Sit down with your feet toward the pulley and attach the cable to your ankles.",
+        "Lie down, elevate your legs and bend your knees at a 90-degree angle. Your legs and the cable should be aligned. If not, adjust the pulley up or down until they are.",
+        "With your hands behind your head, bring your knees inward to your torso and elevate your hips off the floor.",
+        "Pause for a moment and in a slow and controlled manner drop your hips and bring your legs back to the starting 90-degree angle. You should still have tension on your abs in the resting position.",
+        "Repeat the same movement to failure."
+      ]
+    },
+    "es": {
+      "name": "Crunch inverso en polea",
+      "instructions": [
+        "Conecta una tobillera a un cable de polea baja y coloca una colchoneta en el suelo frente a ella.",
+        "Siéntate con los pies hacia la polea y engancha el cable a los tobillos.",
+        "Acuéstate, eleva las piernas y flexiona las rodillas a un ángulo de 90 grados. Las piernas y el cable deben estar alineados. Si no lo están, sube o baja la polea hasta que lo estén.",
+        "Con las manos detrás de la cabeza, lleva las rodillas hacia el torso y eleva las caderas del suelo.",
+        "Haz una pausa y, de forma lenta y controlada, baja las caderas y devuelve las piernas al ángulo inicial de 90 grados. Debes seguir sintiendo tensión en los abdominales en la posición de descanso.",
+        "Repite el mismo movimiento hasta el fallo."
+      ]
+    }
+  }
+}

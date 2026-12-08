@@ -1,0 +1,50 @@
+{
+  "id": "dc303950-d703-4bbe-aa48-ae0b1c05f1b9",
+  "slug": "band-pull-apart",
+  "source_id": "Band_Pull_Apart",
+  "created_at": "2026-08-15T19:17:49.152678Z",
+  "updated_at": "2026-08-15T19:17:49.152678Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "middle-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "78d91e91-8a34-402d-a34d-119977f411e2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c163406f-f7b6-4d0d-92dd-8190ddeee566",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Band Pull Apart",
+      "aliases": [],
+      "instructions": [
+        "Begin with your arms extended straight out in front of you, holding the band with both hands.",
+        "Initiate the movement by performing a reverse fly motion, moving your hands out laterally to your sides.",
+        "Keep your elbows extended as you perform the movement, bringing the band to your chest. Ensure that you keep your shoulders back during the exercise.",
+        "Pause as you complete the movement, returning to the starting position under control."
+      ]
+    },
+    "es": {
+      "name": "Separación de banda elástica",
+      "instructions": [
+        "Comienza con los brazos extendidos al frente, sosteniendo la banda con ambas manos.",
+        "Inicia el movimiento haciendo una apertura inversa, llevando las manos hacia los lados.",
+        "Mantén los codos extendidos mientras realizas el movimiento, llevando la banda hacia el pecho. Asegúrate de mantener los hombros hacia atrás durante el ejercicio.",
+        "Haz una pausa al completar el movimiento y regresa a la posición inicial de forma controlada."
+      ]
+    }
+  }
+}

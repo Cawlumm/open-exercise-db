@@ -1,0 +1,43 @@
+{
+  "id": "295496cf-828f-42ee-93a5-71c822afde1a",
+  "slug": "looking-at-ceiling",
+  "source_id": "Looking_At_Ceiling",
+  "created_at": "2026-08-15T19:29:15.711044Z",
+  "updated_at": "2026-08-15T19:29:15.711044Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "86cad63b-b965-4722-a3bf-8edca9184143",
+      "license": "Unlicense"
+    },
+    {
+      "id": "eec3cd64-f888-4606-b315-4724ea76a312",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Looking At Ceiling",
+      "aliases": [],
+      "instructions": [
+        "Kneel on the floor, holding your heels with both hands.",
+        "Lift your buttocks up and forward while bringing your head back to look up at the ceiling, to give an arch in your back."
+      ]
+    },
+    "es": {
+      "name": "Mirar al techo",
+      "instructions": [
+        "Arrodíllate en el suelo, sujetando los talones con ambas manos.",
+        "Levanta los glúteos hacia arriba y hacia adelante mientras llevas la cabeza hacia atrás para mirar al techo, de modo que la espalda forme un arco."
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "f0b0e662-492f-424b-a6f6-eb7dffbe9788",
+  "slug": "leg-over-floor-press",
+  "source_id": "Leg-Over_Floor_Press",
+  "created_at": "2026-08-15T19:28:49.994757Z",
+  "updated_at": "2026-08-15T19:28:49.994757Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3e211831-b2d4-4cb9-a9ed-6f838f4a6d19",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c88aba4f-ddfe-41ef-9843-7971fbdf9811",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leg-Over Floor Press",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor with one kettlebell in place on your chest, holding it by the handle. Extend leg on working side over leg on non-working side.Your free arm can be extended out to your side for support.",
+        "Press the kettlebll into a locked out position.",
+        "Lower the weight until the elbow touches the ground, keeping the kettlebell above the elbow. Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press en el suelo con pierna cruzada",
+      "instructions": [
+        "Acuéstate en el suelo con una kettlebell sobre el pecho, sujetándola por el asa. Cruza la pierna del lado que trabaja sobre la pierna del lado que no trabaja. El brazo libre puede extenderse hacia un lado para apoyarte.",
+        "Empuja la kettlebell hasta dejar el brazo completamente extendido.",
+        "Baja el peso hasta que el codo toque el suelo, manteniendo la kettlebell por encima del codo. Repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

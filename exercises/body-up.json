@@ -1,0 +1,50 @@
+{
+  "id": "aa45e972-539b-4b94-949d-aa16261fc167",
+  "slug": "body-up",
+  "source_id": "Body-Up",
+  "created_at": "2026-08-15T19:19:30.615178Z",
+  "updated_at": "2026-08-15T19:19:30.615178Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "abdominals",
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fe637fc8-3e7a-4182-be97-ed5c4b328b31",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8a468a16-efe7-4062-adba-2ee09ab6679b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Body-Up",
+      "aliases": [],
+      "instructions": [
+        "Assume a plank position on the ground. You should be supporting your bodyweight on your toes and forearms, keeping your torso straight. Your forearms should be shoulder-width apart. This will be your starting position.",
+        "Pressing your palms firmly into the ground, extend through the elbows to raise your body from the ground. Keep your torso rigid as you perform the movement.",
+        "Slowly lower your forearms back to the ground by allowing the elbows to flex.",
+        "Repeat."
+      ]
+    },
+    "es": {
+      "name": "Body-up",
+      "instructions": [
+        "Adopta una posición de plancha en el suelo. Debes sostener el peso del cuerpo sobre las puntas de los pies y los antebrazos, manteniendo el torso recto. Los antebrazos deben estar separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Presionando firmemente las palmas contra el suelo, extiende los codos para levantar el cuerpo del suelo. Mantén el torso rígido mientras realizas el movimiento.",
+        "Baja lentamente los antebrazos de vuelta al suelo permitiendo que los codos se flexionen.",
+        "Repite."
+      ]
+    }
+  }
+}

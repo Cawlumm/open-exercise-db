@@ -1,0 +1,50 @@
+{
+  "id": "f83767aa-cfff-4df4-aa97-7f941f16fb12",
+  "slug": "side-hop-sprint",
+  "source_id": "Side_Hop-Sprint",
+  "created_at": "2026-08-15T19:34:40.033063Z",
+  "updated_at": "2026-08-15T19:34:40.033063Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d14aa2f9-9580-499f-b2e8-c16f95cc4661",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a0f7c484-1406-4ad6-9b35-2b34ace37208",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Hop-Sprint",
+      "aliases": [],
+      "instructions": [
+        "Stand to the side of a cone or hurdle.",
+        "Begin this drill by hopping sideways over the obstacle, rebounding out of your landing to hop back to where you started.",
+        "Hop for a prescribed number or repetitions as quickly as possible, and finish this drill by sprinting a short distance upon landing the last hop."
+      ]
+    },
+    "es": {
+      "name": "Salto lateral con sprint",
+      "instructions": [
+        "Párate a un lado de un cono o una valla.",
+        "Comienza este ejercicio saltando de lado sobre el obstáculo, rebotando al aterrizar para saltar de vuelta al punto de partida.",
+        "Salta el número prescrito de repeticiones lo más rápido posible y termina este ejercicio haciendo un sprint corto después de aterrizar el último salto."
+      ]
+    }
+  }
+}

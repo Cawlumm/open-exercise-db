@@ -1,0 +1,49 @@
+{
+  "id": "fa5fb71b-9203-4949-9cb7-ab27a8f6d4c2",
+  "slug": "hammer-curls",
+  "source_id": "Hammer_Curls",
+  "created_at": "2026-08-15T19:26:38.461155Z",
+  "updated_at": "2026-08-15T19:26:38.461155Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7a9da265-fe08-46c0-90a3-67a2910d5a94",
+      "license": "Unlicense"
+    },
+    {
+      "id": "62bb353d-681f-4e11-beb2-6fed87e402e8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hammer Curls",
+      "aliases": [],
+      "instructions": [
+        "Stand up with your torso upright and a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
+        "The palms of the hands should be facing your torso. This will be your starting position.",
+        "Now, while holding your upper arm stationary, exhale and curl the weight forward while contracting the biceps. Continue to raise the weight until the biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a brief moment as you squeeze the biceps. Tip: Focus on keeping the elbow stationary and only moving your forearm.",
+        "After the brief pause, inhale and slowly begin the lower the dumbbells back down to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl martillo",
+      "instructions": [
+        "Párate con el torso erguido y una mancuerna en cada mano, con los brazos extendidos. Los codos deben estar cerca del torso.",
+        "Las palmas de las manos deben mirar hacia tu torso. Esta será tu posición inicial.",
+        "Ahora, manteniendo inmóvil la parte superior del brazo, exhala y flexiona el peso hacia adelante contrayendo los bíceps. Continúa subiendo el peso hasta que los bíceps estén totalmente contraídos y la mancuerna esté a la altura del hombro. Mantén la posición contraída un breve momento mientras aprietas los bíceps. Consejo: concéntrate en mantener el codo inmóvil y mover solo el antebrazo.",
+        "Después de la breve pausa, inhala y comienza a bajar lentamente las mancuernas hasta la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

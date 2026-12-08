@@ -1,0 +1,49 @@
+{
+  "id": "8a6532c9-d03e-4714-9ca4-cc883b45fdad",
+  "slug": "medicine-ball-scoop-throw",
+  "source_id": "Medicine_Ball_Scoop_Throw",
+  "created_at": "2026-08-15T19:30:03.144682Z",
+  "updated_at": "2026-08-15T19:30:03.144682Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9c0481c8-ef1d-46a9-8ac7-1365632aba1b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ccd7d564-e912-46b3-8473-e12b65a707ed",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Medicine Ball Scoop Throw",
+      "aliases": [],
+      "instructions": [
+        "Assume a semisquat stance with a medicine ball in your hands. Your arms should hang so the ball is near your feet.",
+        "Begin by thrusting the hips forward as you extend through the legs, jumping up.",
+        "As you do, swing your arms up and over your head, keeping them extended, releasing the ball at the peak of your movement. The goal is to throw the ball the greatest distance behind you."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento de balón medicinal desde abajo",
+      "instructions": [
+        "Adopta una postura de media sentadilla con un balón medicinal en las manos. Los brazos deben colgar de modo que el balón quede cerca de tus pies.",
+        "Comienza empujando las caderas hacia adelante mientras extiendes las piernas, saltando hacia arriba.",
+        "Mientras lo haces, balancea los brazos hacia arriba y por encima de la cabeza, manteniéndolos extendidos, y suelta el balón en el punto más alto de tu movimiento. El objetivo es lanzar el balón la mayor distancia posible hacia atrás."
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "e90b1892-848d-4ccd-9883-ebb568df341a",
+  "slug": "seated-floor-hamstring-stretch",
+  "source_id": "Seated_Floor_Hamstring_Stretch",
+  "created_at": "2026-08-15T19:34:05.740302Z",
+  "updated_at": "2026-08-15T19:34:05.740302Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a3f05fb5-1c48-46b0-a5c1-58b105503a43",
+      "license": "Unlicense"
+    },
+    {
+      "id": "52adba6c-bbe5-483b-aa10-d466ae01756d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Floor Hamstring Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit on a mat with your right leg extended in front of you and your left leg bent with your foot against your right inner thigh.",
+        "Lean forward from your hips and reach for your ankle until you feel a stretch in your hamstring. Hold for 15 seconds, then repeat for your other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de isquiotibiales sentado en el suelo",
+      "instructions": [
+        "Siéntate en una colchoneta con la pierna derecha extendida frente a ti y la pierna izquierda flexionada, con el pie contra la parte interna del muslo derecho.",
+        "Inclínate hacia adelante desde la cadera y alcanza el tobillo hasta sentir un estiramiento en el isquiotibial. Mantén 15 segundos y luego repite del otro lado."
+      ]
+    }
+  }
+}

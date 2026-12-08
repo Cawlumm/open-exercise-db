@@ -1,0 +1,53 @@
+{
+  "id": "e61e867a-0d26-4da5-892c-f3c38747bf87",
+  "slug": "romanian-deadlift",
+  "source_id": "Romanian_Deadlift",
+  "created_at": "2026-08-15T19:33:21.980654Z",
+  "updated_at": "2026-08-15T19:33:21.980654Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "89e0630f-596d-4f70-8b1a-1ae259ca9376",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c6b32701-4c28-4a32-8c75-63f2acd12425",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Romanian Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Put a barbell in front of you on the ground and grab it using a pronated (palms facing down) grip that a little wider than shoulder width. Tip: Depending on the weight used, you may need wrist wraps to perform the exercise and also a raised platform in order to allow for better range of motion.",
+        "Bend the knees slightly and keep the shins vertical, hips back and back straight. This will be your starting position.",
+        "Keeping your back and arms completely straight at all times, use your hips to lift the bar as you exhale. Tip: The movement should not be fast but steady and under control.",
+        "Once you are standing completely straight up, lower the bar by pushing the hips back, only slightly bending the knees, unlike when squatting. Tip: Take a deep breath at the start of the movement and keep your chest up. Hold your breath as you lower and exhale as you complete the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto rumano",
+      "instructions": [
+        "Coloca una barra frente a ti en el suelo y agárrala con un agarre prono (palmas hacia abajo) ligeramente más ancho que los hombros. Consejo: dependiendo del peso utilizado, quizá necesites muñequeras y también una plataforma elevada para lograr un mejor rango de movimiento.",
+        "Flexiona ligeramente las rodillas y mantén las espinillas verticales, la cadera hacia atrás y la espalda recta. Esta será tu posición inicial.",
+        "Manteniendo la espalda y los brazos completamente rectos en todo momento, usa la cadera para levantar la barra mientras exhalas. Consejo: el movimiento no debe ser rápido, sino constante y controlado.",
+        "Una vez que estés completamente erguido, baja la barra llevando la cadera hacia atrás, flexionando solo ligeramente las rodillas, a diferencia de cuando haces una sentadilla. Consejo: toma una respiración profunda al inicio del movimiento y mantén el pecho en alto. Contén la respiración mientras bajas y exhala al completar el movimiento.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

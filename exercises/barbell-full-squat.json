@@ -1,0 +1,56 @@
+{
+  "id": "5a5f0f0f-0863-44cb-bc56-c157f596116a",
+  "slug": "barbell-full-squat",
+  "source_id": "Barbell_Full_Squat",
+  "created_at": "2026-08-15T19:18:04.970963Z",
+  "updated_at": "2026-08-15T19:18:04.970963Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f8f4f341-cd7f-4452-94da-9de5b32ae1f4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5d99702b-34f6-47b9-a6e4-93c4783d6f76",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Full Squat",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just above shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder-width medium stance with the toes slightly pointed out. Keep your head up at all times and maintain a straight back. This will be your starting position.",
+        "Begin to slowly lower the bar by bending the knees and sitting back with your hips as you maintain a straight posture with the head up. Continue down until your hamstrings are on your calves. Inhale as you perform this portion of the movement.",
+        "Begin to raise the bar as you exhale by pushing the floor with the heel or middle of your foot as you straighten the legs and extend the hips to go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla completa con barra",
+      "instructions": [
+        "Este ejercicio se hace mejor dentro de un rack de sentadillas por seguridad. Para comenzar, coloca la barra en un rack justo por encima de la altura de los hombros. Una vez elegida la altura correcta y cargada la barra, métete debajo de ella y apóyala sobre la parte posterior de los hombros (ligeramente por debajo del cuello).",
+        "Sujeta la barra con ambos brazos a cada lado y sácala del rack empujando primero con las piernas y enderezando al mismo tiempo el torso.",
+        "Aléjate del rack y coloca las piernas con una postura media, al ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Mantén la cabeza en alto en todo momento y la espalda recta. Esta será tu posición inicial.",
+        "Comienza a bajar lentamente la barra flexionando las rodillas y llevando la cadera hacia atrás, manteniendo una postura recta con la cabeza en alto. Continúa hacia abajo hasta que los isquiotibiales queden sobre las pantorrillas. Inhala mientras realizas esta parte del movimiento.",
+        "Comienza a subir la barra mientras exhalas, empujando el suelo con el talón o la parte media del pie, estirando las piernas y extendiendo la cadera para volver a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "e2ed997e-7ac2-42a0-becc-db65d6c31b3d",
+  "slug": "standing-low-pulley-deltoid-raise",
+  "source_id": "Standing_Low-Pulley_Deltoid_Raise",
+  "created_at": "2026-08-15T19:37:02.401218Z",
+  "updated_at": "2026-08-15T19:37:02.401218Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8fdcff1b-28b2-47f3-bec3-ebddb846145f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "05e62130-e525-4825-9c8c-ff94962c9287",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Low-Pulley Deltoid Raise",
+      "aliases": [],
+      "instructions": [
+        "Start by standing to the right side of a low pulley row. Use your left hand to come across the body and grab a single handle attached to the low pulley with a pronated grip (palms facing down). Rest your arm in front of you. Your right hand should grab the machine for better support and balance.",
+        "Make sure that your back is erect and your feet are shoulder width apart from each other. This is the starting position.",
+        "Begin to use the left hand and come across your body out until it is elevated to shoulder height while exhaling.",
+        "Feel the contraction at the top for a second and begin to slowly lower the handle back down to the original starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Elevación de deltoides en polea baja de pie",
+      "instructions": [
+        "Comienza parado a la derecha de una polea baja. Con la mano izquierda, cruza el cuerpo y toma un asa individual conectada a la polea baja con un agarre prono (palmas hacia abajo). Deja el brazo descansando frente a ti. La mano derecha debe sujetarse de la máquina para mayor apoyo y equilibrio.",
+        "Asegúrate de que tu espalda esté erguida y los pies separados al ancho de los hombros. Esta es la posición inicial.",
+        "Comienza a usar la mano izquierda para cruzar el cuerpo hacia afuera hasta elevarla a la altura del hombro mientras exhalas.",
+        "Siente la contracción arriba durante un segundo y comienza a bajar lentamente el asa a la posición inicial original mientras inhalas.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

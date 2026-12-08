@@ -1,0 +1,49 @@
+{
+  "id": "97953b0e-614b-4b26-9043-fff97b030e03",
+  "slug": "standing-hip-circles",
+  "source_id": "Standing_Hip_Circles",
+  "created_at": "2026-08-15T19:36:54.497421Z",
+  "updated_at": "2026-08-15T19:36:54.497421Z",
+  "muscle_group": "abductors",
+  "secondary_muscles": [
+    "adductors"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "eb11e6a8-d79d-45fa-aee4-4e12f4ccefad",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1ba0127a-77e4-4d26-8742-cd5807097033",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Hip Circles",
+      "aliases": [],
+      "instructions": [
+        "Begin standing on one leg, holding to a vertical support.",
+        "Raise the unsupported knee to 90 degrees. This will be your starting position.",
+        "Open the hip as far as possible, attempting to make a big circle with your knee.",
+        "Perform this movement slowly for a number of repetitions, and repeat on the other side."
+      ]
+    },
+    "es": {
+      "name": "Círculos de cadera de pie",
+      "instructions": [
+        "Comienza de pie sobre una pierna, sujetándote de un apoyo vertical.",
+        "Levanta la rodilla de la pierna sin apoyo a 90 grados. Esta será tu posición inicial.",
+        "Abre la cadera lo más que puedas, intentando dibujar un círculo grande con la rodilla.",
+        "Realiza este movimiento lentamente durante varias repeticiones y repite del otro lado."
+      ]
+    }
+  }
+}

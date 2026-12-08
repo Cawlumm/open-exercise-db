@@ -1,0 +1,46 @@
+{
+  "id": "9f586c3e-23ea-4b86-b1e7-33faffbb4f71",
+  "slug": "adductor-groin",
+  "source_id": "Adductor_Groin",
+  "created_at": "2026-08-15T19:16:40.145442Z",
+  "updated_at": "2026-08-15T19:16:40.145442Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "72c42023-1296-4975-bf5e-2cf15e1bec71",
+      "license": "Unlicense"
+    },
+    {
+      "id": "165b4dce-2727-46fc-8f4c-2be354d22840",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Adductor/Groin",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back with your feet raised towards the ceiling.",
+        "Have your partner hold your feet or ankles. Abduct your legs as far as you can. This will be your starting position.",
+        "Attempt to squeeze your legs together for 10 or more seconds, while your partner prevents you from doing so.",
+        "Now, relax the muscles in your legs as your partner pushes your feet apart, stretching as far as is comfortable for you. Be sure to let your partner know when the stretch is adequate to prevent overstretching or injury."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de aductores/ingle",
+      "instructions": [
+        "Acuéstate boca arriba con los pies elevados hacia el techo.",
+        "Pide a tu compañero que sujete tus pies o tobillos. Separa las piernas (abducción) tanto como puedas. Esta será tu posición inicial.",
+        "Intenta juntar las piernas apretando durante 10 segundos o más, mientras tu compañero te lo impide.",
+        "Ahora relaja los músculos de las piernas mientras tu compañero separa tus pies, estirando hasta donde te resulte cómodo. Avísale cuando el estiramiento sea suficiente para evitar un estiramiento excesivo o una lesión."
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "fd23fc0b-8c1e-4906-8b0f-dd22024b1f79",
+  "slug": "runner-s-stretch",
+  "source_id": "Runners_Stretch",
+  "created_at": "2026-08-15T19:33:32.219579Z",
+  "updated_at": "2026-08-15T19:33:32.219579Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d393c037-1c62-4074-81b9-60f992a92091",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f688ff8f-66a3-4d6b-985c-6f5c1d6be525",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Runner's Stretch",
+      "aliases": [],
+      "instructions": [
+        "It's easiest to get into this stretch if you start standing up, put one leg behind you, and slowly lower your torso down to the floor.",
+        "Keep the front heel on the floor (if it lifts up, scoot your other leg further back).",
+        "Place your hands on either side of your front leg. To get more out of this stretch, push your butt up toward the ceiling, and then gradually lower it back toward the floor. You'll Stretch the hip flexor of the back leg and the hamstring and buttocks of the front."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento del corredor",
+      "instructions": [
+        "Es más fácil adoptar este estiramiento si empiezas de pie, llevas una pierna hacia atrás y bajas lentamente el torso hacia el suelo.",
+        "Mantén el talón delantero en el suelo (si se levanta, aleja más la otra pierna hacia atrás).",
+        "Coloca las manos a ambos lados de la pierna delantera. Para sacarle más provecho a este estiramiento, empuja los glúteos hacia el techo y luego bájalos gradualmente hacia el suelo. Estirarás el flexor de la cadera de la pierna trasera y los isquiotibiales y glúteos de la pierna delantera."
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "31fbdd6a-9f98-4877-9b12-12bb2233aaa5",
+  "slug": "kettlebell-figure-8",
+  "source_id": "Kettlebell_Figure_8",
+  "created_at": "2026-08-15T19:28:05.489416Z",
+  "updated_at": "2026-08-15T19:28:05.489416Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "45e0cce9-a5a5-4674-8588-b744e2a32a09",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fe5eed6e-8f8e-4ed5-9c18-8cf2a04aba00",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Figure 8",
+      "aliases": [],
+      "instructions": [
+        "Place one kettlebell between your legs and take a wider than shoulder width stance. Bend over by pushing your butt out and keeping your back flat.",
+        "Pick up a kettlebell and pass it to your other hand between your legs. The receiving hand should reach from behind the legs. Go back and forth for several repetitions."
+      ]
+    },
+    "es": {
+      "name": "Ochos con kettlebell",
+      "instructions": [
+        "Coloca una kettlebell entre tus piernas y adopta una postura más ancha que los hombros. Inclínate llevando los glúteos hacia atrás y manteniendo la espalda plana.",
+        "Toma una kettlebell y pásala a la otra mano por entre las piernas. La mano que la recibe debe llegar desde detrás de las piernas. Repite de un lado a otro durante varias repeticiones."
+      ]
+    }
+  }
+}

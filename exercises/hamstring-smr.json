@@ -1,0 +1,45 @@
+{
+  "id": "530d339f-8e6e-4d92-9662-faa67c09457e",
+  "slug": "hamstring-smr",
+  "source_id": "Hamstring-SMR",
+  "created_at": "2026-08-15T19:26:41.118947Z",
+  "updated_at": "2026-08-15T19:26:41.118947Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "afc4ffce-a1c3-4561-bc8d-11d36e062ce1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "21808730-d754-4e79-9398-57119244199c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hamstring-SMR",
+      "aliases": [],
+      "instructions": [
+        "In a seated position, extend your legs over a foam roll so that it is position on the back of the upper legs. Place your hands to the side or behind you to help support your weight. This will be your starting position.",
+        "Using your hands, lift your hips off of the floor and shift your weight on the foam roll to one leg. Relax the hamstrings of the leg you are stretching.",
+        "Roll over the foam from below the hip to above the back of the knee, pausing at points of tension for 10-30 seconds. Repeat for the other leg."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de isquiotibiales (rodillo)",
+      "instructions": [
+        "Sentado, extiende las piernas sobre un rodillo de espuma de modo que quede en la parte posterior de los muslos. Coloca las manos a los lados o detrás de ti para ayudar a sostener tu peso. Esta será tu posición inicial.",
+        "Con las manos, levanta la cadera del suelo y traslada tu peso sobre el rodillo a una pierna. Relaja los isquiotibiales de la pierna que estás estirando.",
+        "Rueda sobre el rodillo desde debajo de la cadera hasta por encima de la parte posterior de la rodilla, haciendo pausas de 10 a 30 segundos en los puntos de tensión. Repite con la otra pierna."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "50e4ec01-2235-4ad4-9e7e-5e64f19061e7",
+  "slug": "smith-machine-upright-row",
+  "source_id": "Smith_Machine_Upright_Row",
+  "created_at": "2026-08-15T19:35:47.885017Z",
+  "updated_at": "2026-08-15T19:35:47.885017Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "68b08351-45a0-4391-a6d5-51f5ab42659f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "651a6994-0e46-4879-898c-9686ae4c756b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Upright Row",
+      "aliases": [],
+      "instructions": [
+        "To begin, set the bar on the smith machine to a height that is around the middle of your thighs. Once the correct height is chosen and the bar is loaded, grasp the bar using a pronated (palms forward) grip that is shoulder width apart. You may need some wrist wraps if using a significant amount of weight.",
+        "Lift the barbell up and fully extend your arms with your back straight. There should be a slight bend at the elbows. This is the starting position.",
+        "Use your side shoulders to lift the bar as you exhale. The bar should be close to the body as you move it up. Continue to lift it until it nearly touches your chin. Tip: Your elbows should drive the motion. As you lift the bar, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
+        "Lower the bar back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo al mentón en máquina Smith",
+      "instructions": [
+        "Para comenzar, ajusta la barra de la máquina Smith a una altura aproximada de la mitad de tus muslos. Una vez elegida la altura correcta y cargada la barra, toma la barra con agarre prono (palmas hacia adelante) al ancho de los hombros. Es posible que necesites correas para las muñecas si usas bastante peso.",
+        "Levanta la barra y extiende por completo los brazos con la espalda recta. Debe haber una ligera flexión en los codos. Esta es la posición inicial.",
+        "Usa la parte lateral de los hombros para subir la barra mientras exhalas. La barra debe ir cerca del cuerpo al subir. Continúa subiéndola hasta que casi toque la barbilla. Consejo: Los codos deben guiar el movimiento. Al subir la barra, los codos siempre deben estar más altos que los antebrazos. Además, mantén el torso quieto y haz una pausa de un segundo en la parte alta del movimiento.",
+        "Baja la barra lentamente de vuelta a la posición inicial. Inhala durante esta parte del movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,481 +1,337 @@
 package snapshot
 
 import (
-	"context"
+	"bytes"
 	"encoding/json"
-	"fmt"
-	"net/http"
-	"net/http/httptest"
+	"image"
+	"image/color"
+	"image/png"
 	"os"
 	"path/filepath"
 	"strings"
-	"sync/atomic"
 	"testing"
 	"time"
-
-	"github.com/Cawlumm/open-exercise-db/internal/api"
 )
 
-type fakeAPI struct {
-	en         []string
-	locales    map[string][]string // non-en code -> ids
-	status     int                 // non-zero: every request answers this
-	total      map[string]int      // override reported totals
-	fail429    int32               // number of initial 429s
-	badStatus  string
-	fail5xx    int32
-	retryHdr   string
-	noStatus   bool
-	noLocTotal bool
-	hits       int32
-	uas        []string
+const (
+	idA  = "00000000-0000-4000-8000-00000000000a"
+	idB  = "00000000-0000-4000-8000-00000000000b"
+	imgA = "10000000-0000-4000-8000-00000000000a"
+	imgB = "10000000-0000-4000-8000-00000000000b"
+)
+
+const taxonomyJSON = `{
+  "locales": ["en", "es"],
+  "muscle_group": [{"slug": "chest", "label": "Chest"}, {"slug": "triceps", "label": "Triceps"}],
+  "equipment": [{"slug": "barbell", "label": "Barbell"}],
+  "category": [{"slug": "strength", "label": "Strength"}],
+  "mechanic": [{"slug": "compound", "label": "Compound"}],
+  "force": [{"slug": "push", "label": "Push"}],
+  "level": [{"slug": "beginner", "label": "Beginner"}]
+}`
+
+func exerciseJSON(id, slug, img string) string {
+	return `{
+  "id": "` + id + `",
+  "slug": "` + slug + `",
+  "created_at": "2026-08-15T19:16:06.960184Z",
+  "updated_at": "2026-08-15T19:16:06.960184Z",
+  "muscle_group": "chest",
+  "secondary_muscles": ["triceps"],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "license": "Unlicense",
+  "images": [{"id": "` + img + `", "license": "Unlicense"}],
+  "translations": {
+    "en": {"name": "Bench ` + slug + `", "aliases": [], "instructions": ["Lie down.", "Press & hold <up>."]},
+    "es": {"name": "Press ` + slug + `", "name_machine_origin": true}
+  }
+}`
 }
 
-func ex(id string) string {
-	return fmt.Sprintf(`{"id":%q,"status":"published","name":"n-%s","images":[{"url":"/api/v1/images/%s"}]}`, id, id, id)
-}
-
-func (f *fakeAPI) handler() http.Handler {
-	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		atomic.AddInt32(&f.hits, 1)
-		f.uas = append(f.uas, r.Header.Get("User-Agent"))
-		if f.status != 0 {
-			w.WriteHeader(f.status)
-			return
-		}
-		if atomic.LoadInt32(&f.fail5xx) > 0 {
-			atomic.AddInt32(&f.fail5xx, -1)
-			w.WriteHeader(503)
-			return
-		}
-		if atomic.LoadInt32(&f.fail429) > 0 {
-			atomic.AddInt32(&f.fail429, -1)
-			hdr := f.retryHdr
-			if hdr == "" {
-				hdr = "999"
-			}
-			w.Header().Set("Retry-After", hdr)
-			w.WriteHeader(429)
-			return
-		}
-		body := func(ids []string, key string, total int) {
-			var parts []string
-			for _, id := range ids {
-				if f.noStatus {
-					parts = append(parts, strings.Replace(ex(id), `"status":"published",`, "", 1))
-				} else if f.badStatus != "" {
-					parts = append(parts, strings.Replace(ex(id), "published", f.badStatus, 1))
-				} else {
-					parts = append(parts, ex(id))
-				}
-			}
-			if t, ok := f.total[key]; ok {
-				total = t
-			}
-			fmt.Fprintf(w, `{"$schema":"x","exercises":[%s],"total":%d,"page":1,"per_page":100,"generated_at":"t"}`, strings.Join(parts, ","), total)
-		}
-		switch r.URL.Path {
-		case "/api/v1/meta/locales":
-			var ls []string
-			ls = append(ls, `{"code":"en"}`)
-			for c := range f.locales {
-				ls = append(ls, fmt.Sprintf(`{"code":%q}`, c))
-			}
-			if f.noLocTotal {
-				fmt.Fprintf(w, `{"locales":[%s]}`, strings.Join(ls, ","))
-				return
-			}
-			fmt.Fprintf(w, `{"locales":[%s],"total":%d}`, strings.Join(ls, ","), len(ls))
-		case "/api/v1/exercises/export":
-			body(f.en, "en", len(f.en))
-		case "/api/v1/exercises":
-			code := r.URL.Query().Get("locale")
-			ids := f.locales[code]
-			page := 1
-			fmt.Sscan(r.URL.Query().Get("page"), &page)
-			per := 2 // force pagination
-			lo, hi := (page-1)*per, page*per
-			if lo > len(ids) {
-				lo = len(ids)
-			}
-			if hi > len(ids) {
-				hi = len(ids)
-			}
-			body(ids[lo:hi], code, len(ids))
-		default:
-			w.WriteHeader(404)
-		}
-	})
-}
-
-func run(t *testing.T, f *fakeAPI, out string, confirm bool) (*Result, *Config, error) {
+func pngBytes(t *testing.T, w, h int, c uint8) []byte {
 	t.Helper()
-	srv := httptest.NewServer(f.handler())
-	t.Cleanup(srv.Close)
-	var slept []time.Duration
-	cfg := &Config{
-		API: srv.URL, Out: out, ConfirmRemovals: confirm,
-		Now:   func() time.Time { return time.Date(2026, 1, 2, 3, 4, 5, 0, time.UTC) },
-		Sleep: func(_ context.Context, d time.Duration) error { slept = append(slept, d); return nil },
-	}
-	res, err := Build(context.Background(), cfg)
-	t.Logf("slept=%v", slept)
-	return res, cfg, err
-}
-
-func newAPI() *fakeAPI {
-	return &fakeAPI{en: []string{"c", "a", "b"}, locales: map[string][]string{"es": {"b", "c", "a"}}}
-}
-
-func listFiles(t *testing.T, out string) []string {
-	t.Helper()
-	var names []string
-	filepath.Walk(out, func(p string, i os.FileInfo, err error) error {
-		if err == nil && !i.IsDir() {
-			rel, _ := filepath.Rel(out, p)
-			names = append(names, rel)
-		}
-		return nil
-	})
-	return names
-}
-
-func TestHappyPathAndDeterminism(t *testing.T) {
-	out := t.TempDir()
-	f := newAPI()
-	res, cfg, err := run(t, f, out, false)
-	if err != nil || !res.Changed {
-		t.Fatalf("first run: changed=%v err=%v", res != nil && res.Changed, err)
-	}
-	if cfg.Requests != 4 {
-		t.Fatalf("expected paged fetches, got %d requests", cfg.Requests)
-	}
-	if _, err := os.Stat(filepath.Join(out, ".nojekyll")); err != nil {
+	img := image.NewGray(image.Rect(0, 0, w, h))
+	img.Set(0, 0, color.Gray{Y: c})
+	var b bytes.Buffer
+	if err := png.Encode(&b, img); err != nil {
 		t.Fatal(err)
 	}
-	mb, _ := os.ReadFile(filepath.Join(out, "v1/manifest.json"))
+	return b.Bytes()
+}
+
+type repo struct {
+	t    *testing.T
+	root string
+}
+
+func newRepo(t *testing.T) *repo {
+	t.Helper()
+	r := &repo{t: t, root: t.TempDir()}
+	r.write("taxonomy.json", []byte(taxonomyJSON))
+	r.write("exercises/bench-a.json", []byte(exerciseJSON(idA, "bench-a", imgA)))
+	r.write("exercises/bench-b.json", []byte(exerciseJSON(idB, "bench-b", imgB)))
+	r.write("images/"+imgA+".png", pngBytes(t, 4, 3, 1))
+	r.write("images/"+imgB+".png", pngBytes(t, 2, 5, 2))
+	return r
+}
+
+func (r *repo) write(rel string, b []byte) {
+	r.t.Helper()
+	p := filepath.Join(r.root, rel)
+	if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
+		r.t.Fatal(err)
+	}
+	if err := os.WriteFile(p, b, 0o644); err != nil {
+		r.t.Fatal(err)
+	}
+}
+
+func (r *repo) load() *Data {
+	r.t.Helper()
+	d, err := Load(r.root)
+	if err != nil {
+		r.t.Fatalf("Load: %v", err)
+	}
+	return d
+}
+
+func readJSON(t *testing.T, p string, v any) {
+	t.Helper()
+	b, err := os.ReadFile(p)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := json.Unmarshal(b, v); err != nil {
+		t.Fatal(err)
+	}
+}
+
+type page struct {
+	Exercises []Exercise `json:"exercises"`
+	Total     int        `json:"total"`
+}
+
+func build(t *testing.T, d *Data, out string, now time.Time) *Result {
+	t.Helper()
+	res, err := Build(&Config{Data: d, Out: out, Now: func() time.Time { return now }})
+	if err != nil {
+		t.Fatalf("Build: %v", err)
+	}
+	return res
+}
+
+var t0 = time.Date(2026, 12, 1, 12, 0, 0, 0, time.UTC)
+
+func TestBuildPublishesCatalog(t *testing.T) {
+	r := newRepo(t)
+	out := t.TempDir()
+	res := build(t, r.load(), out, t0)
+	if !res.Changed || res.NewImages != 2 {
+		t.Fatalf("res = %+v", res)
+	}
 	var m Manifest
-	if err := json.Unmarshal(mb, &m); err != nil {
+	readJSON(t, filepath.Join(out, manifestRelPath), &m)
+	if m.Source != DefaultSource || m.GeneratedAt != "2026-12-01T12:00:00Z" || len(m.Locales) != 2 || m.Locales[0].Code != "en" {
+		t.Fatalf("manifest = %+v", m)
+	}
+	var en, es page
+	readJSON(t, filepath.Join(out, "v1", m.Locales[0].File), &en)
+	readJSON(t, filepath.Join(out, "v1", m.Locales[1].File), &es)
+	if en.Total != 2 || en.Exercises[0].ID != idA || en.Exercises[1].ID != idB {
+		t.Fatalf("en = %+v", en)
+	}
+	e := en.Exercises[0]
+	wantURL := DefaultImageBase + "/" + imgA + ".png"
+	if e.Status != "published" || len(e.Images) != 1 || e.Images[0].URL != wantURL || *e.Images[0].Width != 4 || *e.Images[0].Height != 3 ||
+		e.Images[0].ContentType != "image/png" || e.Images[0].Variants[0].URL != wantURL || e.VideoIDs == nil {
+		t.Fatalf("en item = %+v", e)
+	}
+	if e.Translation.RequestedLocale != "en" || e.Translation.Instructions[1] != "Press & hold <up>." || e.Translation.Aliases == nil {
+		t.Fatalf("en translation = %+v", e.Translation)
+	}
+	s := es.Exercises[0].Translation
+	if s.RequestedLocale != "es" || s.Name != "Press bench-a" || s.NameLocale != "es" || !s.NameMachineOrigin ||
+		s.InstructionsLocale != "en" || s.Instructions[0] != "Lie down." || s.AliasesLocale != "en" {
+		t.Fatalf("es translation = %+v", s)
+	}
+	raw, _ := os.ReadFile(filepath.Join(out, "v1", m.Locales[0].File))
+	if bytes.Contains(raw, []byte("\\u0026")) {
+		t.Fatalf("HTML-escaped output; the API served & literally: %s", raw)
+	}
+	img, err := os.ReadFile(filepath.Join(out, imagesRelDir, imgA+".png"))
+	if err != nil || !bytes.Equal(img, pngBytes(t, 4, 3, 1)) {
+		t.Fatalf("published image: %v", err)
+	}
+	if _, err := os.Stat(filepath.Join(out, taxonomyRelPath)); err != nil {
 		t.Fatal(err)
-	}
-	if m.SchemaVersion != 1 || m.GeneratedAt != "2026-01-02T03:04:05Z" || len(m.Locales) != 2 || m.Locales[0].Code != "en" || m.Locales[1].Code != "es" {
-		t.Fatalf("bad manifest: %s", mb)
-	}
-	if !strings.HasSuffix(string(mb), "}\n") || !strings.Contains(string(mb), "\n  ") {
-		t.Fatalf("manifest not pretty with trailing newline")
-	}
-	en, _ := os.ReadFile(filepath.Join(out, "v1", m.Locales[0].File))
-	if !strings.HasPrefix(m.Locales[0].File, "exercises.en."+m.Locales[0].SHA256[:16]) || !strings.HasSuffix(string(en), "}\n") {
-		t.Fatalf("bad en file name/ending: %s", m.Locales[0].File)
-	}
-	var doc struct {
-		Exercises []struct{ ID string } `json:"exercises"`
-		Total     int
-	}
-	if err := json.Unmarshal(en, &doc); err != nil || doc.Total != 3 || doc.Exercises[0].ID != "a" || doc.Exercises[2].ID != "c" {
-		t.Fatalf("en content wrong: %v %s", err, en)
-	}
-	if strings.Contains(string(en), "$schema") || strings.Contains(string(en), "generated_at") || strings.Contains(string(en), "per_page") {
-		t.Fatal("wrapper fields leaked")
-	}
-	for _, ua := range f.uas {
-		if ua != UserAgent {
-			t.Fatalf("UA %q", ua)
-		}
-	}
-
-	before := map[string][]byte{}
-	for _, n := range listFiles(t, out) {
-		before[n], _ = os.ReadFile(filepath.Join(out, n))
-	}
-	cfg2 := &Config{API: cfg.API, Out: out, Now: func() time.Time { return time.Date(2026, 1, 2, 4, 0, 0, 0, time.UTC) }}
-	res2, err := Build(context.Background(), cfg2)
-	if err != nil || res2.Changed {
-		t.Fatalf("second run should be unchanged: %v", err)
-	}
-	for n, b := range before {
-		got, _ := os.ReadFile(filepath.Join(out, n))
-		if string(got) != string(b) {
-			t.Fatalf("%s changed", n)
-		}
-	}
-	if len(listFiles(t, out)) != len(before) {
-		t.Fatal("extra files written")
 	}
 }
 
-func TestChangedCatalogKeepsOldDataFiles(t *testing.T) {
+func TestBuildIsDeterministicAndHeartbeats(t *testing.T) {
+	r := newRepo(t)
 	out := t.TempDir()
-	f := newAPI()
-	run(t, f, out, false)
-	n := len(listFiles(t, out))
-	f.en = append(f.en, "d")
-	f.locales["es"] = append(f.locales["es"], "d")
-	res, _, err := run(t, f, out, false)
-	if err != nil || !res.Changed {
-		t.Fatal(err)
+	build(t, r.load(), out, t0)
+	before, _ := os.ReadFile(filepath.Join(out, manifestRelPath))
+
+	if res := build(t, r.load(), out, t0.Add(5*time.Hour)); res.Changed {
+		t.Fatal("unchanged data within hours rewrote the manifest")
 	}
-	if got := len(listFiles(t, out)); got != n+2 {
-		t.Fatalf("expected old files kept (%d), got %d", n+2, got)
+	after, _ := os.ReadFile(filepath.Join(out, manifestRelPath))
+	if !bytes.Equal(before, after) {
+		t.Fatal("manifest bytes changed")
+	}
+
+	res := build(t, r.load(), out, t0.Add(23*time.Hour))
+	if !res.Changed || res.GeneratedAt != "2026-12-01T12:00:00Z" || res.PublishedAt != "2026-12-02T11:00:00Z" {
+		t.Fatalf("heartbeat res = %+v", res)
 	}
 }
 
-func TestRefusals(t *testing.T) {
-	cases := map[string]func(f *fakeAPI){
-		"http error":       func(f *fakeAPI) { f.status = 500 },
-		"count != total":   func(f *fakeAPI) { f.total = map[string]int{"en": 5} },
-		"zero exercises":   func(f *fakeAPI) { f.en = nil; f.locales = map[string][]string{} },
-		"duplicate ids":    func(f *fakeAPI) { f.en = []string{"a", "a", "b"} },
-		"locale id drift":  func(f *fakeAPI) { f.locales["es"] = []string{"a", "b", "zzz"} },
-		"locale missing":   func(f *fakeAPI) { f.locales["es"] = []string{"a", "b"} },
-		"unpublished":      func(f *fakeAPI) { f.badStatus = "draft" },
-		"status missing":   func(f *fakeAPI) { f.noStatus = true },
-		"locales no total": func(f *fakeAPI) { f.noLocTotal = true },
+func TestRevisionIDFollowsContent(t *testing.T) {
+	d := newRepo(t).load()
+	a := RevisionID(d.Exercises[0])
+	if a != RevisionID(d.Exercises[0]) || len(a) != 36 || !uuidRe.MatchString(a) {
+		t.Fatalf("revision %q", a)
 	}
-	for name, mut := range cases {
-		t.Run(name, func(t *testing.T) {
-			out := t.TempDir()
-			f := newAPI()
-			mut(f)
-			_, _, err := run(t, f, out, false)
-			if err == nil {
-				t.Fatal("expected refusal")
-			}
-			if len(listFiles(t, out)) != 0 {
-				t.Fatalf("wrote files despite refusal: %v", listFiles(t, out))
-			}
-		})
+	ex := d.Exercises[0]
+	ex.Equipment = "barbell2"
+	if RevisionID(ex) == a {
+		t.Fatal("revision did not change with content")
 	}
 }
 
-func TestValidationFailureRetriesOnce(t *testing.T) {
-	f := newAPI()
-	f.locales["es"] = []string{"a", "b"}
-	_, cfg, err := run(t, f, t.TempDir(), false)
-	if err == nil {
-		t.Fatal("expected failure")
-	}
-	// one pass = 1 locales + 1 export + 2 es pages(+empty/none) ; two passes doubles it
-	if cfg.Requests%2 != 0 || cfg.Requests < 6 {
-		t.Fatalf("expected whole collection twice, requests=%d", cfg.Requests)
-	}
-}
-
-func Test429RetryAfter(t *testing.T) {
-	f := newAPI()
-	f.fail429 = 2
-	srv := httptest.NewServer(f.handler())
-	defer srv.Close()
-	var slept []time.Duration
-	cfg := &Config{API: srv.URL, Out: t.TempDir(), Sleep: func(_ context.Context, d time.Duration) error { slept = append(slept, d); return nil }}
-	if _, err := Build(context.Background(), cfg); err != nil {
-		t.Fatal(err)
-	}
-	if len(slept) != 2 || slept[0] != 60*time.Second {
-		t.Fatalf("Retry-After not honoured/capped: %v", slept)
-	}
-
-	f2 := newAPI()
-	f2.fail429 = 99
-	srv2 := httptest.NewServer(f2.handler())
-	defer srv2.Close()
-	cfg2 := &Config{API: srv2.URL, Out: t.TempDir(), Sleep: func(context.Context, time.Duration) error { return nil }}
-	if _, err := Build(context.Background(), cfg2); err == nil || f2.hits != 3 {
-		t.Fatalf("expected failure after 3 tries, hits=%d err=%v", f2.hits, err)
-	}
-}
-
-func TestLocaleWithNoTranslationsStillEmitted(t *testing.T) {
-	// A listed locale with no translations: API returns the exercises untranslated? No:
-	// it returns an empty list. That is a refusal (id set != en), not a silent skip.
-	f := newAPI()
-	f.locales["fr"] = []string{}
-	if _, _, err := run(t, f, t.TempDir(), false); err == nil {
-		t.Fatal("empty non-en locale must be refused as an id mismatch")
-	}
-}
-
-func TestLocaleWithUntranslatedFallbackEmitted(t *testing.T) {
-	f := newAPI()
-	f.locales["fr"] = []string{"a", "b", "c"}
+func TestEditChangesGeneratedAt(t *testing.T) {
+	r := newRepo(t)
 	out := t.TempDir()
-	res, _, err := run(t, f, out, false)
-	if err != nil || len(res.Locales) != 3 || res.Locales[2].Code != "fr" {
-		t.Fatalf("fr not emitted: %v", err)
+	build(t, r.load(), out, t0)
+	r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), "Lie down.", "Lie flat.", 1)))
+	res := build(t, r.load(), out, t0.Add(time.Hour))
+	if !res.Changed || res.GeneratedAt != "2026-12-01T13:00:00Z" {
+		t.Fatalf("res = %+v", res)
 	}
 }
 
 func TestShrinkGuard(t *testing.T) {
+	r := newRepo(t)
 	out := t.TempDir()
-	f := &fakeAPI{en: []string{"a", "b", "c", "d"}, locales: map[string][]string{}}
-	if _, _, err := run(t, f, out, false); err != nil {
+	build(t, r.load(), out, t0)
+	// Pretend 10 were published, so 2 is under half.
+	var m Manifest
+	readJSON(t, filepath.Join(out, manifestRelPath), &m)
+	m.Locales[0].Total = 10
+	b, _ := json.Marshal(m)
+	os.WriteFile(filepath.Join(out, manifestRelPath), b, 0o644)
+
+	_, err := Build(&Config{Data: r.load(), Out: out, Now: func() time.Time { return t0 }})
+	if err == nil || !strings.Contains(err.Error(), "less than half") {
+		t.Fatalf("err = %v", err)
+	}
+	if _, err := Build(&Config{Data: r.load(), Out: out, ConfirmRemovals: true, Now: func() time.Time { return t0 }}); err != nil {
 		t.Fatal(err)
-	}
-	f.en = []string{"a"}
-	_, _, err := run(t, f, out, false)
-	if err == nil || !strings.Contains(err.Error(), "confirm-removals") {
-		t.Fatalf("expected shrink refusal, got %v", err)
-	}
-	f.en = []string{"a", "b"} // exactly half is allowed
-	if _, _, err := run(t, f, out, false); err != nil {
-		t.Fatalf("half should pass: %v", err)
-	}
-	f.en = []string{"a"}
-	res, _, err := run(t, f, out, true)
-	if err != nil || !res.Changed {
-		t.Fatalf("confirm flag should allow: %v", err)
-	}
-}
-
-func TestUserAgentMatchesAPIPolicy(t *testing.T) {
-	if !api.IsIdentifiedUA(UserAgent) {
-		t.Fatalf("UA %q is not accepted as identified by the API", UserAgent)
-	}
-	if UserAgent != "open-exercise-db-snapshot/1 (+https://github.com/Cawlumm/open-exercise-db)" {
-		t.Fatal("UA changed; update the docs")
-	}
-}
-
-func TestPublishedAtHeartbeat(t *testing.T) {
-	out := t.TempDir()
-	f := newAPI()
-	srv := httptest.NewServer(f.handler())
-	defer srv.Close()
-	t0 := time.Date(2026, 1, 2, 3, 4, 5, 0, time.UTC)
-	build := func(now time.Time) *Result {
-		t.Helper()
-		res, err := Build(context.Background(), &Config{API: srv.URL, Out: out, Now: func() time.Time { return now }})
-		if err != nil {
-			t.Fatal(err)
-		}
-		return res
-	}
-	read := func() Manifest {
-		var m Manifest
-		b, _ := os.ReadFile(filepath.Join(out, "v1/manifest.json"))
-		if err := json.Unmarshal(b, &m); err != nil {
-			t.Fatal(err)
-		}
-		return m
-	}
-	if r := build(t0); !r.Changed {
-		t.Fatal("first run must write")
-	}
-	m := read()
-	if m.GeneratedAt != m.PublishedAt || m.PublishedAt != "2026-01-02T03:04:05Z" {
-		t.Fatalf("first run must set both: %+v", m)
-	}
-	before, _ := os.ReadFile(filepath.Join(out, "v1/manifest.json"))
-	if r := build(t0.Add(23 * time.Hour)); r.Changed {
-		t.Fatal("under 24h must be unchanged")
-	}
-	after, _ := os.ReadFile(filepath.Join(out, "v1/manifest.json"))
-	if string(before) != string(after) {
-		t.Fatal("manifest rewritten under 24h")
-	}
-	t1 := t0.Add(25 * time.Hour)
-	if r := build(t1); !r.Changed {
-		t.Fatal("over 24h must bump")
-	}
-	m = read()
-	if m.GeneratedAt != "2026-01-02T03:04:05Z" || m.PublishedAt != t1.Format(time.RFC3339) {
-		t.Fatalf("heartbeat must bump published_at only: %+v", m)
-	}
-	f.en = append(f.en, "d")
-	f.locales["es"] = append(f.locales["es"], "d")
-	t2 := t1.Add(time.Hour)
-	build(t2)
-	m = read()
-	if m.GeneratedAt != t2.Format(time.RFC3339) || m.PublishedAt != m.GeneratedAt {
-		t.Fatalf("content change must bump both: %+v", m)
-	}
-}
-
-func manifestPath(out string) string { return filepath.Join(out, "v1", "manifest.json") }
-
-func TestUnreadableManifestRefuses(t *testing.T) {
-	out := t.TempDir()
-	os.MkdirAll(filepath.Join(out, "v1"), 0o755)
-	os.WriteFile(manifestPath(out), []byte("{not json"), 0o644)
-	if _, _, err := run(t, newAPI(), out, true); err == nil || !strings.Contains(err.Error(), "unreadable") {
-		t.Fatalf("expected refusal even with confirm, got %v", err)
-	}
-	os.Remove(manifestPath(out))
-	os.Mkdir(manifestPath(out), 0o755) // exists but cannot be read as a file
-	if _, _, err := run(t, newAPI(), out, false); err == nil {
-		t.Fatal("expected refusal for unreadable manifest path")
 	}
 }
 
 func TestDroppedLocaleRefused(t *testing.T) {
+	r := newRepo(t)
 	out := t.TempDir()
-	f := newAPI()
-	if _, _, err := run(t, f, out, false); err != nil {
-		t.Fatal(err)
+	build(t, r.load(), out, t0)
+	r.write("taxonomy.json", []byte(strings.Replace(taxonomyJSON, `["en", "es"]`, `["en"]`, 1)))
+	for _, x := range []struct{ id, slug, img string }{{idA, "bench-a", imgA}, {idB, "bench-b", imgB}} {
+		s := exerciseJSON(x.id, x.slug, x.img)
+		s = strings.Replace(s, `,
+    "es": {"name": "Press `+x.slug+`", "name_machine_origin": true}`, "", 1)
+		r.write("exercises/"+x.slug+".json", []byte(s))
 	}
-	f.locales = map[string][]string{}
-	_, _, err := run(t, f, out, false)
+	_, err := Build(&Config{Data: r.load(), Out: out, Now: func() time.Time { return t0 }})
 	if err == nil || !strings.Contains(err.Error(), "locale es") {
-		t.Fatalf("expected dropped-locale refusal, got %v", err)
-	}
-	res, _, err := run(t, f, out, true)
-	if err != nil || !res.Changed || len(res.Locales) != 1 {
-		t.Fatalf("confirm should allow: %v", err)
+		t.Fatalf("err = %v", err)
 	}
 }
 
-func TestTransient5xxRetriedOnce(t *testing.T) {
-	f := newAPI()
-	f.fail5xx = 1
-	if _, _, err := run(t, f, t.TempDir(), false); err != nil {
-		t.Fatalf("one 5xx should be retried: %v", err)
-	}
-	f2 := newAPI()
-	f2.fail5xx = 2
-	srv := httptest.NewServer(f2.handler())
-	defer srv.Close()
-	cfg := &Config{API: srv.URL, Out: t.TempDir(), Sleep: func(context.Context, time.Duration) error { return nil }}
-	if _, err := Build(context.Background(), cfg); err == nil || f2.hits != 2 {
-		t.Fatalf("two 5xx in a row should fail after one retry, hits=%d err=%v", f2.hits, err)
+func TestPublishedImageIsImmutable(t *testing.T) {
+	r := newRepo(t)
+	out := t.TempDir()
+	build(t, r.load(), out, t0)
+	r.write("images/"+imgA+".png", pngBytes(t, 4, 3, 9))
+	_, err := Build(&Config{Data: r.load(), Out: out, Now: func() time.Time { return t0 }})
+	if err == nil || !strings.Contains(err.Error(), "needs a new id") {
+		t.Fatalf("err = %v", err)
 	}
 }
 
-func TestNetworkErrorRetriedOnce(t *testing.T) {
-	var n int32
-	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if atomic.AddInt32(&n, 1) == 1 {
-			hj, _ := w.(http.Hijacker)
-			c, _, _ := hj.Hijack()
-			c.Close()
-			return
-		}
-		fmt.Fprint(w, `{"locales":[],"total":0}`)
-	}))
-	defer srv.Close()
-	var dst listBody
-	cfg := &Config{API: srv.URL, Client: srv.Client(), Now: time.Now, Log: os.Stderr, Sleep: func(context.Context, time.Duration) error { return nil }}
-	if err := getJSON(context.Background(), cfg, "/x", &dst); err != nil || n != 2 {
-		t.Fatalf("n=%d err=%v", n, err)
+func TestRemovedImageStaysPublished(t *testing.T) {
+	r := newRepo(t)
+	out := t.TempDir()
+	build(t, r.load(), out, t0)
+	os.Remove(filepath.Join(r.root, "exercises", "bench-b.json"))
+	os.Remove(filepath.Join(r.root, "images", imgB+".png"))
+	build(t, r.load(), out, t0)
+	if _, err := os.Stat(filepath.Join(out, imagesRelDir, imgB+".png")); err != nil {
+		t.Fatal("a removed image was unpublished; installed clients may hold its URL")
 	}
 }
 
-func TestRetryAfterHTTPDate(t *testing.T) {
-	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
-	if d := retryAfter(now.Add(30*time.Second).Format(http.TimeFormat), now); d != 30*time.Second {
-		t.Fatalf("got %v", d)
+func TestLoadRejects(t *testing.T) {
+	cases := []struct {
+		name string
+		edit func(r *repo)
+		want string
+	}{
+		{"unknown field", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), `"license"`, `"licence"`, 1)))
+		}, "unknown field"},
+		{"slug mismatch", func(r *repo) {
+			r.write("exercises/bench-c.json", []byte(exerciseJSON("00000000-0000-4000-8000-00000000000c", "bench-a", imgA)))
+		}, "match the file name"},
+		{"duplicate id", func(r *repo) {
+			r.write("exercises/bench-b.json", []byte(exerciseJSON(idA, "bench-b", imgB)))
+		}, "is also used by"},
+		{"bad uuid", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(exerciseJSON("not-a-uuid", "bench-a", imgA)))
+		}, "not a lowercase UUID"},
+		{"bad taxonomy", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), `"equipment": "barbell"`, `"equipment": "spoon"`, 1)))
+		}, `equipment "spoon"`},
+		{"bad secondary", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), `["triceps"]`, `["toes"]`, 1)))
+		}, `muscle_group "toes"`},
+		{"missing image file", func(r *repo) {
+			os.Remove(filepath.Join(r.root, "images", imgA+".png"))
+		}, "has no file under images/"},
+		{"orphan image", func(r *repo) {
+			r.write("images/20000000-0000-4000-8000-00000000000a.png", pngBytes(r.t, 1, 1, 0))
+		}, "not used by any exercise"},
+		{"shared image", func(r *repo) {
+			r.write("exercises/bench-b.json", []byte(exerciseJSON(idB, "bench-b", imgA)))
+			os.Remove(filepath.Join(r.root, "images", imgB+".png"))
+		}, "is also used by bench-a.json"},
+		{"corrupt image", func(r *repo) {
+			r.write("images/"+imgA+".png", pngBytes(r.t, 4, 3, 1)[:40])
+		}, "not a readable image"},
+		{"wrong extension", func(r *repo) {
+			os.Remove(filepath.Join(r.root, "images", imgA+".png"))
+			r.write("images/"+imgA+".jpg", pngBytes(r.t, 4, 3, 1))
+		}, "extension says"},
+		{"no english name", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), `"name": "Bench bench-a", `, "", 1)))
+		}, "translations.en needs"},
+		{"unknown locale", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), `"es": {`, `"fr": {`, 1)))
+		}, `locale "fr"`},
+		{"bad time", func(r *repo) {
+			r.write("exercises/bench-a.json", []byte(strings.Replace(exerciseJSON(idA, "bench-a", imgA), `"created_at": "2026-08-15T19:16:06.960184Z"`, `"created_at": "yesterday"`, 1)))
+		}, "created_at"},
 	}
-	if d := retryAfter(now.Add(time.Hour).Format(http.TimeFormat), now); d != 60*time.Second {
-		t.Fatalf("cap: %v", d)
-	}
-	if d := retryAfter("junk", now); d != time.Second {
-		t.Fatalf("junk: %v", d)
-	}
-}
-
-func TestSleepIsContextAware(t *testing.T) {
-	ctx, cancel := context.WithCancel(context.Background())
-	cancel()
-	if err := sleepCtx(ctx, time.Hour); err == nil {
-		t.Fatal("cancelled sleep must return")
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			r := newRepo(t)
+			c.edit(r)
+			_, err := Load(r.root)
+			if err == nil || !strings.Contains(err.Error(), c.want) {
+				t.Fatalf("err = %v, want %q", err, c.want)
+			}
+		})
 	}
 }

@@ -1,0 +1,42 @@
+{
+  "id": "039e6015-4a01-4855-b974-66158fe32ecc",
+  "slug": "lower-back-curl",
+  "source_id": "Lower_Back_Curl",
+  "created_at": "2026-08-15T19:29:21.900107Z",
+  "updated_at": "2026-08-15T19:29:21.900107Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6d46fdc2-ebda-41d6-86f2-5199d4cd9d57",
+      "license": "Unlicense"
+    },
+    {
+      "id": "41b24edc-f186-4a29-9422-74fb3fde8ff9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lower Back Curl",
+      "aliases": [],
+      "instructions": [
+        "Lie on your stomach with your arms out to your sides. This will be your starting position.",
+        "Using your lower back muscles, extend your spine lifting your chest off of the ground. Do not use your arms to push yourself up. Keep your head up during the movement. Repeat for 10-20 repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de zona lumbar",
+      "instructions": [
+        "Acuéstate boca abajo con los brazos extendidos a los lados. Esta será tu posición inicial.",
+        "Usando los músculos de la zona lumbar, extiende la columna levantando el pecho del suelo. No uses los brazos para impulsarte. Mantén la cabeza en alto durante el movimiento. Repite de 10 a 20 repeticiones."
+      ]
+    }
+  }
+}

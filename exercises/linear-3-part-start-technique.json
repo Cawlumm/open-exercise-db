@@ -1,0 +1,50 @@
+{
+  "id": "863f9d9a-62c1-4d05-b213-443f8ab24ca0",
+  "slug": "linear-3-part-start-technique",
+  "source_id": "Linear_3-Part_Start_Technique",
+  "created_at": "2026-08-15T19:29:08.852211Z",
+  "updated_at": "2026-08-15T19:29:08.852211Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f302499a-53c7-415a-9a94-8bb61e492da7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5dfff18e-c411-4256-9fa3-55b405fcf876",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Linear 3-Part Start Technique",
+      "aliases": [],
+      "instructions": [
+        "This drill helps you accelerate as quickly as possible into a sprint from a dead stop. It helps to use a line to start from. Begin with two feet on the line. Place your left foot with the toe next to your right ankle. Place your right foot 4-6 inches behind the left.",
+        "Place your right hand onto the line, and thing bring your nose close to your left knee.",
+        "Squat down as you lean foward, your head being lower than your hips and your weight loaded onto the left leg. This will be your starting position.",
+        "Take your left hand up so that it is parallel to the ground, pointing behind you, and explode out when ready."
+      ]
+    },
+    "es": {
+      "name": "Técnica de salida lineal en 3 fases",
+      "instructions": [
+        "Este ejercicio te ayuda a acelerar lo más rápido posible hacia un sprint desde una posición detenida. Ayuda usar una línea como punto de partida. Comienza con los dos pies en la línea. Coloca el pie izquierdo con la punta junto al tobillo derecho. Coloca el pie derecho 10-15 cm detrás del izquierdo.",
+        "Coloca la mano derecha sobre la línea y luego acerca la nariz a la rodilla izquierda.",
+        "Agáchate mientras te inclinas hacia adelante, con la cabeza más baja que las caderas y el peso cargado sobre la pierna izquierda. Esta será tu posición inicial.",
+        "Levanta la mano izquierda de modo que quede paralela al suelo, apuntando hacia atrás, y sal disparado de forma explosiva cuando estés listo."
+      ]
+    }
+  }
+}

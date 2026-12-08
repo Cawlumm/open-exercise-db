@@ -1,0 +1,47 @@
+{
+  "id": "4b05d66c-af52-4350-bd76-a7596b5cf3c3",
+  "slug": "child-s-pose",
+  "source_id": "Childs_Pose",
+  "created_at": "2026-08-15T19:21:51.141252Z",
+  "updated_at": "2026-08-15T19:21:51.141252Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes",
+    "middle-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f67526c9-2eae-426d-b557-fb448f49aeed",
+      "license": "Unlicense"
+    },
+    {
+      "id": "14b2fe0f-102b-4917-af20-92401b0017dd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Child's Pose",
+      "aliases": [],
+      "instructions": [
+        "Get on your hands and knees, walk your hands in front of you.",
+        "Lower your buttocks down to sit on your heels. Let your arms drag along the floor as you sit back to stretch your entire spine.",
+        "Once you settle onto your heels, bring your hands next to your feet and relax. \"breathe\" into your back. Rest your forehead on the floor. Avoid this position if you have knee problems."
+      ]
+    },
+    "es": {
+      "name": "Postura del niño",
+      "instructions": [
+        "Colócate a cuatro apoyos, sobre manos y rodillas, y camina con las manos hacia adelante.",
+        "Baja los glúteos para sentarte sobre los talones. Deja que los brazos se deslicen por el suelo mientras te sientas hacia atrás para estirar toda la columna.",
+        "Una vez que te asientes sobre los talones, lleva las manos junto a los pies y relájate. \"Respira\" hacia la espalda. Apoya la frente en el suelo. Evita esta posición si tienes problemas de rodillas."
+      ]
+    }
+  }
+}

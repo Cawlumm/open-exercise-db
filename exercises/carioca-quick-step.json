@@ -1,0 +1,50 @@
+{
+  "id": "0d1b9175-b32d-41cf-aecb-13120e6b721c",
+  "slug": "carioca-quick-step",
+  "source_id": "Carioca_Quick_Step",
+  "created_at": "2026-08-15T19:21:21.861385Z",
+  "updated_at": "2026-08-15T19:21:21.861385Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [
+    "abdominals",
+    "abductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "dd258d0d-cf63-40f5-a329-b20c1a69db2a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1e555f90-496d-4bce-9227-43559b8d8788",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Carioca Quick Step",
+      "aliases": [],
+      "instructions": [
+        "Begin with your feet a few inches apart and your left arm up in a relaxed, athletic position.",
+        "With your right foot, quick step behind and pull the knee up.",
+        "Fire your arms back up when you pull the right knee, being sure that your knee goes straight up and down. Avoid turning your feet as you move and continue to look forward as you move to the side."
+      ]
+    },
+    "es": {
+      "name": "Paso rápido carioca",
+      "instructions": [
+        "Comienza con los pies separados unos centímetros y el brazo izquierdo arriba, en una posición atlética y relajada.",
+        "Con el pie derecho, da un paso rápido por detrás y sube la rodilla.",
+        "Lanza los brazos hacia arriba al subir la rodilla derecha, asegurándote de que la rodilla suba y baje en línea recta. Evita girar los pies mientras te mueves y sigue mirando al frente mientras te desplazas hacia el lado."
+      ]
+    }
+  }
+}

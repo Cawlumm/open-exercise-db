@@ -1,0 +1,49 @@
+{
+  "id": "be0d23f4-c492-488a-8dcb-31928d7e9606",
+  "slug": "chair-leg-extended-stretch",
+  "source_id": "Chair_Leg_Extended_Stretch",
+  "created_at": "2026-08-15T19:21:31.968496Z",
+  "updated_at": "2026-08-15T19:21:31.968496Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "adductors"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f6871f96-2828-4392-ab04-a298285bef34",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b403b666-1284-4729-9cb2-0ed6f2f4c8e4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chair Leg Extended Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit upright in a chair and grip the seat on the sides.",
+        "Raise one leg, extending the knee, flexing the ankle as you do so.",
+        "Slowly move that leg outward as far as you can, and then back to the center and down.",
+        "Repeat for your other leg."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de pierna extendida en silla",
+      "instructions": [
+        "Siéntate erguido en una silla y sujeta el asiento por los lados.",
+        "Eleva una pierna, extendiendo la rodilla y flexionando el tobillo al hacerlo.",
+        "Mueve lentamente esa pierna hacia afuera tanto como puedas, y luego vuelve al centro y baja.",
+        "Repite con la otra pierna."
+      ]
+    }
+  }
+}

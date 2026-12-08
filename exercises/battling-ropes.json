@@ -1,0 +1,50 @@
+{
+  "id": "e74ce821-b536-4c22-b3fe-ca487230d6a5",
+  "slug": "battling-ropes",
+  "source_id": "Battling_Ropes",
+  "created_at": "2026-08-15T19:18:45.649739Z",
+  "updated_at": "2026-08-15T19:18:45.649739Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "459f6223-4643-4f76-b5f2-a2cc437190d7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b5cd496e-93b9-428c-9306-c448397f7070",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Battling Ropes",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need a heavy rope anchored at its center 15-20 feet away. Standing in front of the rope, take an end in each hand with your arms extended at your side. This will be your starting position.",
+        "Initiate the movement by rapidly raising one arm to shoulder level as quickly as you can.",
+        "As you let that arm drop to the starting position, raise the opposite side.",
+        "Continue alternating your left and right arms, whipping the ropes up and down as fast as you can."
+      ]
+    },
+    "es": {
+      "name": "Cuerdas de batalla",
+      "instructions": [
+        "Para este ejercicio necesitarás una cuerda pesada anclada por su centro a 15-20 pies de distancia. De pie frente a la cuerda, toma un extremo en cada mano con los brazos extendidos a los lados. Esta será tu posición inicial.",
+        "Inicia el movimiento subiendo rápidamente un brazo hasta la altura del hombro tan rápido como puedas.",
+        "Mientras dejas caer ese brazo a la posición inicial, sube el lado opuesto.",
+        "Continúa alternando los brazos izquierdo y derecho, azotando las cuerdas hacia arriba y hacia abajo tan rápido como puedas."
+      ]
+    }
+  }
+}

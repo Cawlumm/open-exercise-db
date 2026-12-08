@@ -1,0 +1,52 @@
+{
+  "id": "40be5d95-4009-4af6-8fc0-0a68740fd8e4",
+  "slug": "stride-jump-crossover",
+  "source_id": "Stride_Jump_Crossover",
+  "created_at": "2026-08-15T19:37:41.726923Z",
+  "updated_at": "2026-08-15T19:37:41.726923Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4bec7b67-a5c6-48d9-b6f8-46ddf7650ba2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f7a8302e-16f7-4584-a821-27084fbd18a2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Stride Jump Crossover",
+      "aliases": [],
+      "instructions": [
+        "Stand to the side of a box with your inside foot on top of it, close to the edge.",
+        "Begin by swinging the arms upward as you push through the top leg, jumping upward as high as possible. Attempt to drive the opposite knee upward.",
+        "Land in the opposite position that you started, on the opposite side of the box. The foot that was initially on the box will now be on the ground, with the opposite foot now on the box.",
+        "Repeat the movement, crossing back over to the other side."
+      ]
+    },
+    "es": {
+      "name": "Salto lateral cruzado sobre cajón",
+      "instructions": [
+        "Párate al lado de un cajón con el pie interior encima de él, cerca del borde.",
+        "Comienza lanzando los brazos hacia arriba mientras empujas con la pierna de arriba, saltando lo más alto posible. Intenta subir con fuerza la rodilla contraria.",
+        "Aterriza en la posición opuesta a la inicial, del otro lado del cajón. El pie que estaba al principio sobre el cajón ahora estará en el suelo, y el pie contrario estará sobre el cajón.",
+        "Repite el movimiento, cruzando de vuelta al otro lado."
+      ]
+    }
+  }
+}

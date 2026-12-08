@@ -1,0 +1,48 @@
+{
+  "id": "1a5206ba-62ad-4897-a54e-b22f454159ab",
+  "slug": "bodyweight-mid-row",
+  "source_id": "Bodyweight_Mid_Row",
+  "created_at": "2026-08-15T19:19:36.654711Z",
+  "updated_at": "2026-08-15T19:19:36.654711Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a77aad4e-bd1d-470a-85bf-ece643b945b1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "94014d18-1157-430e-8ac8-c7fb5a64ac00",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bodyweight Mid Row",
+      "aliases": [],
+      "instructions": [
+        "Begin by taking a medium to wide grip on a pull-up apparatus with your palms facing away from you. From a hanging position, tuck your knees to your chest, leaning back and getting your legs over your side of the pull-up apparatus. This will be your starting position.",
+        "Beginning with your arms straight, flex the elbows and retract the shoulder blades to raise your body up until your legs contact the pull-up apparatus.",
+        "After a brief pause, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Remo medio con peso corporal",
+      "instructions": [
+        "Comienza tomando un agarre medio a amplio en un aparato de dominadas con las palmas alejadas de ti. Desde una posición colgada, lleva las rodillas al pecho, inclinándote hacia atrás y pasando las piernas por encima de tu lado del aparato de dominadas. Esta será tu posición inicial.",
+        "Empezando con los brazos rectos, flexiona los codos y retrae las escápulas para subir el cuerpo hasta que las piernas hagan contacto con el aparato de dominadas.",
+        "Después de una breve pausa, regresa a la posición inicial."
+      ]
+    }
+  }
+}

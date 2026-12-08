@@ -1,0 +1,57 @@
+{
+  "id": "e6a600ba-d9d5-48a4-b6b5-e363e54532f2",
+  "slug": "seated-two-arm-palms-up-low-pulley-wrist-curl",
+  "source_id": "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl",
+  "created_at": "2026-08-15T19:34:28.366621Z",
+  "updated_at": "2026-08-15T19:34:28.366621Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e774dc9e-9954-4907-af6d-e87ffad3f241",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8666400c-4e7a-4b7d-a608-e55007ebebba",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Two-Arm Palms-Up Low-Pulley Wrist Curl",
+      "aliases": [],
+      "instructions": [
+        "Put a bench in front of a low pulley machine that has a barbell or EZ Curl attachment on it.",
+        "Move the bench far enough away so that when you bring the handle to the top of your thighs tension is created on the cable due to the weight stack being moved up.",
+        "Now hold the handle with both hands, palms up, using a shoulder-width grip.",
+        "Step back and sit on the bench with your feet about shoulder width apart, firmly on the floor.",
+        "Lean forward and place the forearms on your thighs with the back of your wrists over your knees. This will be your starting position.",
+        "Lower the bar as far as possible, while inhaling and keeping a tight grip.",
+        "Now curl the bar up as high as possible while contracting the forearms. Tip: Only the wrist should move; not the forearms.",
+        "After a second contraction at the top go back to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de muñeca sentado a dos brazos en polea baja, palmas hacia arriba",
+      "instructions": [
+        "Coloca un banco frente a una máquina de polea baja que tenga una barra o un accesorio de barra Z.",
+        "Aleja el banco lo suficiente para que, al llevar el asa a la parte alta de los muslos, se genere tensión en el cable porque la pila de pesas se ha levantado.",
+        "Ahora sujeta el asa con ambas manos, palmas hacia arriba, con un agarre a la anchura de los hombros.",
+        "Da un paso atrás y siéntate en el banco con los pies separados aproximadamente a la anchura de los hombros, firmes en el suelo.",
+        "Inclínate hacia adelante y apoya los antebrazos sobre los muslos con la parte posterior de las muñecas sobre las rodillas. Esta será tu posición inicial.",
+        "Baja la barra lo más que puedas, mientras inhalas y mantienes un agarre firme.",
+        "Ahora sube la barra lo más alto posible contrayendo los antebrazos. Consejo: solo debe moverse la muñeca; no los antebrazos.",
+        "Después de una contracción de un segundo en la parte alta, regresa a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

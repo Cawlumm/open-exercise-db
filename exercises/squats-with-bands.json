@@ -1,0 +1,54 @@
+{
+  "id": "1f222c8d-e353-4457-acd9-cc66c13603c4",
+  "slug": "squats-with-bands",
+  "source_id": "Squats_-_With_Bands",
+  "created_at": "2026-08-15T19:36:21.426758Z",
+  "updated_at": "2026-08-15T19:36:21.426758Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "462e14b5-104d-4791-bff4-171e3cf7add5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4514757e-f11a-488b-87b5-90987b3f9168",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Squats - With Bands",
+      "aliases": [],
+      "instructions": [
+        "To start out, make sure that the exercise band is at an even split between both the left and right side of the body. To do this, use your hands to grab both sides of the band and place both feet in the middle of the band. Your feet should be shoulder width apart from each other.",
+        "When holding the bands, they should be the same height on each side. You should be using a pronated grip (palms facing forward) and have the handles of the bands next to your face for this exercise. This is the starting position.",
+        "Slowly start to bend the knees and lower the legs so that your thighs are parallel to the floor while exhaling.",
+        "Use the heel of your feet to push your body up to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadillas con bandas elásticas",
+      "instructions": [
+        "Para empezar, asegúrate de que la banda elástica esté repartida de forma pareja entre el lado izquierdo y el derecho del cuerpo. Para ello, toma ambos lados de la banda con las manos y coloca ambos pies en el centro de la banda. Tus pies deben estar separados al ancho de los hombros.",
+        "Al sostener las bandas, deben quedar a la misma altura de cada lado. Debes usar un agarre prono (palmas hacia adelante) y tener las asas de las bandas junto a la cara en este ejercicio. Esta es la posición inicial.",
+        "Comienza a flexionar lentamente las rodillas y a bajar el cuerpo hasta que los muslos queden paralelos al suelo mientras exhalas.",
+        "Usa el talón para empujar el cuerpo hacia arriba hasta la posición inicial mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

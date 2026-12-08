@@ -1,0 +1,52 @@
+{
+  "id": "a6f2eeb7-9f73-4c14-9c44-0409201c7b34",
+  "slug": "clean-deadlift",
+  "source_id": "Clean_Deadlift",
+  "created_at": "2026-08-15T19:22:00.714611Z",
+  "updated_at": "2026-08-15T19:22:00.714611Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "lower-back",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "16b3337c-53e0-4b7a-ad4e-ce902d487675",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a4ea0485-cc6b-4ba8-b096-59330d3f213b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Clean Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with a barbell close to your shins. Your feet should be directly under your hips with your feet turned out slightly. Grip the bar with a double overhand grip or hook grip, about shoulder width apart. Squat down to the bar. Your spine should be in full extension, with a back angle that places your shoulders in front of the bar and your back as vertical as possible.",
+        "Begin by driving through the floor through the front of your heels. As the bar travels upward, maintain a constant back angle. Flare your knees out to the side to help keep them out of the bar's path.",
+        "After the bar crosses the knees, complete the lift by driving the hips into the bar until your hips and knees are extended."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto de cargada",
+      "instructions": [
+        "Comienza de pie con una barra cerca de las espinillas. Los pies deben quedar justo debajo de las caderas y ligeramente girados hacia afuera. Toma la barra con agarre prono doble o de gancho, aproximadamente al ancho de los hombros. Baja en sentadilla hasta la barra. La columna debe estar en extensión completa, con un ángulo de espalda que ponga los hombros por delante de la barra y la espalda lo más vertical posible.",
+        "Comienza empujando el suelo con la parte delantera de los talones. Mientras la barra sube, mantén un ángulo de espalda constante. Abre las rodillas hacia los lados para ayudar a mantenerlas fuera de la trayectoria de la barra.",
+        "Después de que la barra pase las rodillas, completa el levantamiento llevando las caderas hacia la barra hasta que caderas y rodillas queden extendidas."
+      ]
+    }
+  }
+}

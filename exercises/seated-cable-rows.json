@@ -1,0 +1,53 @@
+{
+  "id": "6a0bf722-cc2e-4841-b358-bd35ad20e89d",
+  "slug": "seated-cable-rows",
+  "source_id": "Seated_Cable_Rows",
+  "created_at": "2026-08-15T19:33:50.986441Z",
+  "updated_at": "2026-08-15T19:33:50.986441Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "53ef8e37-557f-40ae-8cae-090a949cda1e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "039f3e89-a523-4971-8ff4-ba89ac576f6c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Cable Rows",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need access to a low pulley row machine with a V-bar. Note: The V-bar will enable you to have a neutral grip where the palms of your hands face each other. To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+        "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
+        "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
+        "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo sentado en polea",
+      "instructions": [
+        "Para este ejercicio necesitarás una máquina de remo con polea baja y una barra en V. Nota: la barra en V te permite tener un agarre neutro, con las palmas de las manos enfrentadas. Para llegar a la posición inicial, primero siéntate en la máquina y coloca los pies en la plataforma frontal o en el travesaño, asegurándote de que las rodillas estén ligeramente flexionadas y no bloqueadas.",
+        "Inclínate hacia adelante manteniendo la alineación natural de la espalda y agarra las asas de la barra en V.",
+        "Con los brazos extendidos, tira hacia atrás hasta que el torso forme un ángulo de 90 grados con las piernas. La espalda debe estar ligeramente arqueada y el pecho hacia afuera. Deberías sentir un buen estiramiento en los dorsales mientras sostienes la barra frente a ti. Esta es la posición inicial del ejercicio.",
+        "Manteniendo el torso quieto, tira de las asas hacia el torso, manteniendo los brazos pegados a él, hasta tocar los abdominales. Exhala mientras realizas ese movimiento. En ese punto deberías estar apretando con fuerza los músculos de la espalda. Mantén esa contracción durante un segundo y regresa lentamente a la posición original mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

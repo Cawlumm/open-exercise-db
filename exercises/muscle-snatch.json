@@ -1,0 +1,51 @@
+{
+  "id": "2f23ef62-d444-4c1a-a33e-a352f8baae5e",
+  "slug": "muscle-snatch",
+  "source_id": "Muscle_Snatch",
+  "created_at": "2026-08-15T19:30:12.466751Z",
+  "updated_at": "2026-08-15T19:30:12.466751Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ac6d7d30-2b1c-4563-8f39-2dcc5ba533ac",
+      "license": "Unlicense"
+    },
+    {
+      "id": "294f5a4a-7b25-4b64-a235-284dc3a780d9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Muscle Snatch",
+      "aliases": [],
+      "instructions": [
+        "Begin with a loaded barbell held at the mid thigh position with a wide grip. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar. This will be the starting position.",
+        "Begin the pull by driving through the front of the heels, raising the bar. Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body.",
+        "Continue raising the bar to the overhead position, without rebending the knees."
+      ]
+    },
+    "es": {
+      "name": "Arranque de potencia sin flexión",
+      "instructions": [
+        "Comienza con una barra cargada sostenida a la altura media del muslo con un agarre amplio. Los pies deben estar justo debajo de las caderas, con las puntas hacia afuera según sea necesario. Baja las caderas, con el pecho en alto y la cabeza mirando al frente. Los hombros deben quedar justo por delante de la barra. Esta será la posición inicial.",
+        "Inicia el jalón empujando con la parte delantera de los talones, subiendo la barra. Pasa al segundo jalón extendiendo las caderas, las rodillas y los tobillos, impulsando la barra hacia arriba lo más rápido posible. La barra debe permanecer cerca del cuerpo.",
+        "Continúa subiendo la barra hasta la posición sobre la cabeza, sin volver a doblar las rodillas."
+      ]
+    }
+  }
+}

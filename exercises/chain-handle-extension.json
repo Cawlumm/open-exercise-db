@@ -1,0 +1,45 @@
+{
+  "id": "81676820-929f-48bc-bd71-60c9f5bba629",
+  "slug": "chain-handle-extension",
+  "source_id": "Chain_Handle_Extension",
+  "created_at": "2026-08-15T19:21:28.17028Z",
+  "updated_at": "2026-08-15T19:21:28.17028Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "powerlifting",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ca962478-b35f-4e65-90d9-7c32b19dcb7b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8e96c991-da25-4f2b-b6d7-cf9e2677ed0d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chain Handle Extension",
+      "aliases": [],
+      "instructions": [
+        "You will need two cable handle attachments and a flat bench, as well as chains, for this exercise. Clip the middle of the chains to the handles, and position yourself on the flat bench. Your elbows should be pointing straight up.",
+        "Begin by extending through the elbow, keeping your upper arm still, with your wrists pronated.",
+        "Pause at the lockout, and reverse the motion to return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Extensión con cadenas y manijas",
+      "instructions": [
+        "Para este ejercicio necesitarás dos manijas de polea, un banco plano y cadenas. Engancha el centro de las cadenas a las manijas y colócate en el banco plano. Los codos deben apuntar rectos hacia arriba.",
+        "Comienza extendiendo los codos, manteniendo quieta la parte superior del brazo, con las muñecas en pronación.",
+        "Haz una pausa en el bloqueo e invierte el movimiento para volver a la posición inicial."
+      ]
+    }
+  }
+}

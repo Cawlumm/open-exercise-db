@@ -1,0 +1,44 @@
+{
+  "id": "47299b72-17fa-4740-a3a1-95d1ea9dd23d",
+  "slug": "rhomboids-smr",
+  "source_id": "Rhomboids-SMR",
+  "created_at": "2026-08-15T19:33:12.994042Z",
+  "updated_at": "2026-08-15T19:33:12.994042Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "traps"
+  ],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ba242ada-f1de-45d2-8b64-8580eb6d5c34",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b965815a-d93b-4bd2-a74b-3725ebdaf7a4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rhomboids-SMR",
+      "aliases": [],
+      "instructions": [
+        "Lay down with your back on the floor. Place a foam roll underneath your upper back, and cross your arms in front of you, protracting your shoulders. This will be your starting position.",
+        "Raise your hips off of the ground, placing your weight onto the foam roll. Shift your weight to one side at a time, rolling over your middle and upper back. Pause at points of tension for 10-30 seconds."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de romboides con rodillo",
+      "instructions": [
+        "Acuéstate de espaldas en el suelo. Coloca un rodillo de espuma debajo de la parte alta de la espalda y cruza los brazos frente a ti, llevando los hombros hacia adelante. Esta será tu posición inicial.",
+        "Levanta la cadera del suelo, apoyando tu peso sobre el rodillo de espuma. Traslada el peso de un lado al otro, rodando sobre la espalda media y alta. Haz una pausa de 10 a 30 segundos en los puntos de tensión."
+      ]
+    }
+  }
+}

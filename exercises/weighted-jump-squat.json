@@ -1,0 +1,52 @@
+{
+  "id": "fb441e93-dd30-4ac8-b0b0-db25977cf3b1",
+  "slug": "weighted-jump-squat",
+  "source_id": "Weighted_Jump_Squat",
+  "created_at": "2026-08-15T19:38:53.15177Z",
+  "updated_at": "2026-08-15T19:38:53.15177Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "35aa7b53-59f4-471b-a110-36f23ab97c29",
+      "license": "Unlicense"
+    },
+    {
+      "id": "25351c62-44d9-4f92-9bb7-eecb89e9cfe2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Weighted Jump Squat",
+      "aliases": [],
+      "instructions": [
+        "Position a lightly loaded barbell across the back of your shoulders. You could also use a weighted vest, sandbag, or other type of resistance for this exercise.",
+        "The weight should be light enough that it doesn't slow you down significantly. Your feet should be just outside of shoulder width with your head and chest up. This will be your starting position.",
+        "Using a countermovement, squat partially down and immediately reverse your direction to explode off of the ground, extending through your hips, knees, and ankles. Maintain good posture throughout the jump.",
+        "As you return to the ground, absorb the impact through your legs."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con salto y peso",
+      "instructions": [
+        "Coloca una barra con poco peso sobre la parte posterior de los hombros. También puedes usar un chaleco con peso, un saco de arena u otro tipo de resistencia para este ejercicio.",
+        "El peso debe ser lo bastante ligero para que no te frene de forma significativa. Los pies deben quedar justo por fuera del ancho de los hombros, con la cabeza y el pecho arriba. Esta será tu posición inicial.",
+        "Usando un contramovimiento, baja parcialmente en sentadilla e invierte de inmediato la dirección para despegar del suelo con fuerza, extendiendo la cadera, las rodillas y los tobillos. Mantén buena postura durante todo el salto.",
+        "Al volver al suelo, absorbe el impacto con las piernas."
+      ]
+    }
+  }
+}

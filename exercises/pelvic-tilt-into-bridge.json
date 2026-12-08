@@ -1,0 +1,45 @@
+{
+  "id": "70cbf4f7-046d-45a6-bf31-22aad26e3d95",
+  "slug": "pelvic-tilt-into-bridge",
+  "source_id": "Pelvic_Tilt_Into_Bridge",
+  "created_at": "2026-08-15T19:31:40.661481Z",
+  "updated_at": "2026-08-15T19:31:40.661481Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "93ad40e8-cdf5-4b57-8cf2-56ab01693fc7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3b6bb23d-ed79-4c4f-887d-55badc1cee49",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pelvic Tilt Into Bridge",
+      "aliases": [],
+      "instructions": [
+        "Lie down with your feet on the floor, heels directly under your knees.",
+        "Lift only your tailbone to the ceiling to stretch your lower back. (Don't lift the entire spine yet.) Pull in your stomach.",
+        "To go into a bridge, lift the entire spine except the neck."
+      ]
+    },
+    "es": {
+      "name": "Inclinación pélvica hacia puente",
+      "instructions": [
+        "Acuéstate con los pies en el suelo y los talones justo debajo de las rodillas.",
+        "Levanta solo el coxis hacia el techo para estirar la zona lumbar. (Todavía no levantes toda la columna.) Mete el abdomen.",
+        "Para pasar a un puente, levanta toda la columna excepto el cuello."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "7da044b3-b853-4ed6-822d-5df4f314534d",
+  "slug": "leg-lift",
+  "source_id": "Leg_Lift",
+  "created_at": "2026-08-15T19:28:54.020515Z",
+  "updated_at": "2026-08-15T19:28:54.020515Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f5729e7a-e829-4639-a215-47df73d9befc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bd17523d-6eaf-4b25-af61-d457feab6037",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leg Lift",
+      "aliases": [],
+      "instructions": [
+        "While standing up straight with both feet next to each other at around shoulder width, grab a sturdy surface such as the sides of a squat rack or the top of a chair to brace yourself and keep balance.",
+        "With or without an ankle weight, lift one leg behind you as if performing a leg curl but standing up while keeping the other leg straight. Breathe out as you perform this movement.",
+        "Slowly bring the raised leg back to the floor as you breathe in.",
+        "Repeat for the recommended amount of repetitions.",
+        "Repeat the movement with the opposite leg."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pierna",
+      "instructions": [
+        "De pie y erguido, con ambos pies juntos a aproximadamente el ancho de los hombros, sujétate de una superficie firme, como los lados de un rack de sentadillas o el respaldo de una silla, para apoyarte y mantener el equilibrio.",
+        "Con o sin tobillera con peso, levanta una pierna hacia atrás como si hicieras un curl de pierna, pero de pie, mientras mantienes la otra pierna recta. Exhala mientras realizas este movimiento.",
+        "Baja lentamente la pierna levantada hasta el suelo mientras inhalas.",
+        "Repite el número de repeticiones recomendado.",
+        "Repite el movimiento con la pierna opuesta."
+      ]
+    }
+  }
+}

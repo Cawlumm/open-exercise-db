@@ -1,0 +1,45 @@
+{
+  "id": "277bca26-b7db-435c-8555-b81f30a08d0c",
+  "slug": "two-arm-kettlebell-jerk",
+  "source_id": "Two-Arm_Kettlebell_Jerk",
+  "created_at": "2026-08-15T19:38:28.921409Z",
+  "updated_at": "2026-08-15T19:38:28.921409Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "calves",
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "38671a14-5661-4436-b237-6d99497dfc18",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e83ebf06-4b4c-4375-8813-b9b79cfcff41",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Two-Arm Kettlebell Jerk",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you swing the kettlebells towards your shoulders. Rotate your wrists as you do so, so that the palms face forward. Squat down a few inches and reverse the motion rapidly driving both kettlebells overhead. Immediately after the initial push, squat down again and get under the kettlebells. Once the kettlebells are locked out, stand upright to complete the exercise."
+      ]
+    },
+    "es": {
+      "name": "Envión con dos kettlebells",
+      "instructions": [
+        "Lleva dos kettlebells a los hombros. Súbelas a los hombros extendiendo las piernas y la cadera mientras las balanceas hacia los hombros. Rota las muñecas al hacerlo, de modo que las palmas miren hacia adelante. Baja unos centímetros en sentadilla e invierte el movimiento rápidamente, empujando ambas kettlebells por encima de la cabeza. Inmediatamente después del impulso inicial, vuelve a bajar en sentadilla y colócate debajo de las kettlebells. Una vez que las kettlebells estén bloqueadas arriba, ponte de pie para completar el ejercicio."
+      ]
+    }
+  }
+}

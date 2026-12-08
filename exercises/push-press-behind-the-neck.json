@@ -1,0 +1,49 @@
+{
+  "id": "993b67c2-face-4e44-aa80-c5286ea5afa1",
+  "slug": "push-press-behind-the-neck",
+  "source_id": "Push_Press_-_Behind_the_Neck",
+  "created_at": "2026-08-15T19:32:26.625865Z",
+  "updated_at": "2026-08-15T19:32:26.625865Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "calves",
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "230f4bae-93c1-422c-bdae-63e31ef69cd3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f41030ac-5513-4aac-ade2-0d08d6096902",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Push Press - Behind the Neck",
+      "aliases": [],
+      "instructions": [
+        "Standing with the weight racked on the back of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, moving the bar in a vertical path.",
+        "Using the momentum generated, finish pressing the weight overhead be extending through the arms.",
+        "Return to the starting position, using your legs to absorb the impact."
+      ]
+    },
+    "es": {
+      "name": "Push press tras nuca",
+      "instructions": [
+        "De pie, con el peso apoyado en la parte trasera de los hombros, comienza con el dip. Con los pies directamente debajo de las caderas, flexiona las rodillas sin mover las caderas hacia atrás. Baja solo un poco e invierte la dirección con la mayor potencia posible. Empuja con los talones para generar la mayor velocidad y fuerza posibles, moviendo la barra en una trayectoria vertical.",
+        "Usando el impulso generado, termina de presionar el peso sobre la cabeza extendiendo los brazos.",
+        "Regresa a la posición inicial, usando las piernas para absorber el impacto."
+      ]
+    }
+  }
+}

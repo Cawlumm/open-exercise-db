@@ -1,0 +1,49 @@
+{
+  "id": "2c22916f-a275-4ce3-8987-d59510216ec6",
+  "slug": "standing-front-barbell-raise-over-head",
+  "source_id": "Standing_Front_Barbell_Raise_Over_Head",
+  "created_at": "2026-08-15T19:36:50.805373Z",
+  "updated_at": "2026-08-15T19:36:50.805373Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "023ba377-619e-4d01-ad6c-11e86a004659",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8367aa03-ccbf-4418-a745-12040b059dce",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Front Barbell Raise Over Head",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand straight with a barbell in your hands. You should grip the bar with palms facing down and a closer than shoulder width grip apart from each other.",
+        "Your feet should be shoulder width apart from each other. Your elbows should be slightly bent. This is the starting position.",
+        "Lift the barbell up until it is directly over your head while exhaling. Make sure to keep your elbows slightly bent when performing each repetition.",
+        "Once you feel the contraction, begin to lower the barbell back down to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación frontal con barra sobre la cabeza de pie",
+      "instructions": [
+        "Para comenzar, párate recto con una barra en las manos. Debes tomar la barra con las palmas hacia abajo y un agarre más cerrado que el ancho de los hombros.",
+        "Tus pies deben estar separados al ancho de los hombros. Los codos deben estar ligeramente flexionados. Esta es la posición inicial.",
+        "Levanta la barra hasta que quede directamente sobre tu cabeza mientras exhalas. Asegúrate de mantener los codos ligeramente flexionados en cada repetición.",
+        "Cuando sientas la contracción, comienza a bajar la barra de vuelta a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

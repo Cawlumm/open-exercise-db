@@ -1,0 +1,51 @@
+{
+  "id": "77c6717c-893d-4cdf-9729-cbcc1945950d",
+  "slug": "dumbbell-lying-pronation",
+  "source_id": "Dumbbell_Lying_Pronation",
+  "created_at": "2026-08-15T19:24:13.420178Z",
+  "updated_at": "2026-08-15T19:24:13.420178Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "68f4dcc4-6d00-432e-8462-5c79cf9df475",
+      "license": "Unlicense"
+    },
+    {
+      "id": "021b2bb2-c5c8-4e20-88ad-01f2d9d76683",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Lying Pronation",
+      "aliases": [],
+      "instructions": [
+        "Lie on a flat bench face down with one arm holding a dumbbell and the other hand on top of the bench folded so that you can rest your head on it.",
+        "Bend the elbows of the arm holding the dumbbell so that it creates a 90-degree angle between the upper arm and the forearm.",
+        "Now raise the upper arm so that the forearm is perpendicular to the floor and the upper arm is perpendicular to your torso. Tip: The upper arm should be parallel to the floor and also creating a 90-degree angle with your torso. This will be your starting position.",
+        "As you breathe out, externally rotate your forearm so that the dumbbell is lifted forward as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is parallel to the floor. At this point you will hold the contraction for a second.",
+        "As you breathe in, slowly go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Pronación acostado con mancuerna",
+      "instructions": [
+        "Acuéstate boca abajo en un banco plano con un brazo sosteniendo una mancuerna y la otra mano sobre el banco, doblada de modo que puedas apoyar la cabeza en ella.",
+        "Flexiona el codo del brazo que sostiene la mancuerna para que forme un ángulo de 90 grados entre el brazo y el antebrazo.",
+        "Ahora sube el brazo de modo que el antebrazo quede perpendicular al suelo y el brazo perpendicular a tu torso. Consejo: el brazo debe quedar paralelo al suelo y también formar un ángulo de 90 grados con tu torso. Esta será tu posición inicial.",
+        "Mientras exhalas, rota el antebrazo hacia afuera para que la mancuerna se levante hacia adelante, manteniendo el ángulo de 90 grados entre el brazo y el antebrazo. Continuarás esta rotación externa hasta que el antebrazo quede paralelo al suelo. En ese punto mantén la contracción un segundo.",
+        "Mientras inhalas, regresa lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

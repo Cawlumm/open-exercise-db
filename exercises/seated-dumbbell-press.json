@@ -1,0 +1,53 @@
+{
+  "id": "9c76df6b-d835-4135-b10d-3d011b6379d2",
+  "slug": "seated-dumbbell-press",
+  "source_id": "Seated_Dumbbell_Press",
+  "created_at": "2026-08-15T19:34:03.061139Z",
+  "updated_at": "2026-08-15T19:34:03.061139Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "014cecbf-f8e2-442b-9bd3-6d69eee155d4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "38d58a55-3054-45de-be48-4e65c4d375ad",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Dumbbell Press",
+      "aliases": [],
+      "instructions": [
+        "Grab a couple of dumbbells and sit on a military press bench or a utility bench that has a back support on it as you place the dumbbells upright on top of your thighs.",
+        "Clean the dumbbells up one at a time by using your thighs to bring the dumbbells up to shoulder height at each side.",
+        "Rotate the wrists so that the palms of your hands are facing forward. This is your starting position.",
+        "As you exhale, push the dumbbells up until they touch at the top.",
+        "After a second pause, slowly come down back to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press sentado con mancuernas",
+      "instructions": [
+        "Toma un par de mancuernas y siéntate en un banco de press militar o en un banco multiusos con respaldo, colocando las mancuernas en vertical sobre los muslos.",
+        "Sube las mancuernas de una en una, ayudándote de los muslos, hasta la altura de los hombros a cada lado.",
+        "Gira las muñecas para que las palmas de las manos miren hacia adelante. Esta es tu posición inicial.",
+        "Al exhalar, empuja las mancuernas hacia arriba hasta que se toquen en la parte alta.",
+        "Después de una pausa de un segundo, baja lentamente a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

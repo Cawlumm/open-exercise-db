@@ -1,0 +1,59 @@
+{
+  "id": "1fae4c55-83bf-4b18-b4cf-d19442b9493d",
+  "slug": "jefferson-squats",
+  "source_id": "Jefferson_Squats",
+  "created_at": "2026-08-15T19:27:56.423681Z",
+  "updated_at": "2026-08-15T19:27:56.423681Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e1bfd3ab-159a-4f66-b669-909bb7ac1131",
+      "license": "Unlicense"
+    },
+    {
+      "id": "868f3dbc-0826-4807-b12c-3aa1bc91c70d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Jefferson Squats",
+      "aliases": [],
+      "instructions": [
+        "Place a barbell on the floor.",
+        "Stand in the middle of the bar length wise.",
+        "Bend down by bending at the knees and keeping your back straight and grasp the front of the bar with your right hand. Your palm should be in (neutral grip) facing the left side.",
+        "Grasp the rear of the bar with your left hand. The palm of your hand should be in neutral grip alignment (palms facing the right side). Tip: Ensure that your grip is even on the bar. Your torso should be positioned right in the middle of the bar and the distance between your torso and your right hand (which should be at the front) should be the same as the distance between your torso and your left hand (which should be to your back).",
+        "Now stand straight up with the weight. Tip: Your feet should be shoulder width apart and your toes slightly pointed out.",
+        "Squat down by bending at the knees and keeping your back straight until your upper thighs are parallel with the floor. Tip: Keep your back as vertical as possible with the floor and your head up. Also remember to not let your knees go past your toes. Inhale during this portion of the movement.",
+        "Now drive yourself back up to the starting position by pushing with the feet . Tip: Keep the bar hanging at arm's length and your elbows locked with a slight bend. The arms only serve as hooks. Avoid doing any lifting with them. Do the lifting with your thighs; not your arms."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla Jefferson",
+      "instructions": [
+        "Coloca una barra en el suelo.",
+        "Párate en el centro de la barra, a lo largo de ella.",
+        "Agáchate flexionando las rodillas y manteniendo la espalda recta, y toma la parte delantera de la barra con la mano derecha. La palma debe mirar hacia adentro (agarre neutro), hacia el lado izquierdo.",
+        "Toma la parte trasera de la barra con la mano izquierda. La palma de la mano debe quedar en agarre neutro (palmas mirando hacia el lado derecho). Consejo: asegúrate de que el agarre sea parejo en la barra. Tu torso debe quedar justo en el centro de la barra y la distancia entre tu torso y tu mano derecha (que debe estar al frente) debe ser la misma que entre tu torso y tu mano izquierda (que debe estar atrás).",
+        "Ahora ponte de pie con el peso. Consejo: tus pies deben estar separados al ancho de los hombros y las puntas ligeramente hacia afuera.",
+        "Baja en sentadilla flexionando las rodillas y manteniendo la espalda recta hasta que la parte superior de los muslos quede paralela al suelo. Consejo: mantén la espalda lo más vertical posible respecto al suelo y la cabeza arriba. Recuerda también no dejar que las rodillas sobrepasen los dedos de los pies. Inhala durante esta parte del movimiento.",
+        "Ahora impúlsate de vuelta a la posición inicial empujando con los pies. Consejo: mantén la barra colgando a la distancia de los brazos y los codos bloqueados con una ligera flexión. Los brazos solo sirven como ganchos. Evita levantar con ellos. Haz el trabajo con los muslos, no con los brazos."
+      ]
+    }
+  }
+}

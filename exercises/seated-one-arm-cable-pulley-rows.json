@@ -1,0 +1,55 @@
+{
+  "id": "eb570c73-a25f-4a59-a396-b1816815dcbf",
+  "slug": "seated-one-arm-cable-pulley-rows",
+  "source_id": "Seated_One-arm_Cable_Pulley_Rows",
+  "created_at": "2026-08-15T19:34:20.235383Z",
+  "updated_at": "2026-08-15T19:34:20.235383Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7b857d6d-6e58-4efc-8140-a691f93c771d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ba2fe8f3-2b11-402c-ac8e-fba1d16735bd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated One-arm Cable Pulley Rows",
+      "aliases": [],
+      "instructions": [
+        "To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+        "Lean over as you keep the natural alignment of your back and grab the single handle attachment with your left arm using a palms-down grip.",
+        "With your arm extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lat as you hold the bar in front of you. The right arm can be kept by the waist. This is the starting position of the exercise.",
+        "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it as you rotate the wrist, so that by the time your hand is by your abdominals it is in a neutral position (palms facing the torso). Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard.",
+        "Hold that contraction for a second and slowly go back to the original position while breathing in. Tip: Remember to rotate the wrist as you go back to the starting position so that the palms are facing down again.",
+        "Repeat for the recommended amount of repetitions and then perform the same movement with the right hand."
+      ]
+    },
+    "es": {
+      "name": "Remo sentado a un brazo en polea",
+      "instructions": [
+        "Para llegar a la posición inicial, primero siéntate en la máquina y coloca los pies en la plataforma frontal o en el travesaño, asegurándote de que las rodillas estén ligeramente flexionadas y no bloqueadas.",
+        "Inclínate hacia adelante manteniendo la alineación natural de la espalda y agarra el accesorio de asa individual con el brazo izquierdo usando un agarre prono (palma hacia abajo).",
+        "Con el brazo extendido, tira hacia atrás hasta que el torso forme un ángulo de 90 grados con las piernas. La espalda debe estar ligeramente arqueada y el pecho hacia afuera. Deberías sentir un buen estiramiento en el dorsal mientras sostienes la barra frente a ti. El brazo derecho puede mantenerse junto a la cintura. Esta es la posición inicial del ejercicio.",
+        "Manteniendo el torso quieto, tira del asa hacia el torso manteniendo el brazo pegado a él mientras giras la muñeca, de modo que cuando la mano esté junto a los abdominales quede en posición neutra (palma hacia el torso). Exhala mientras realizas ese movimiento. En ese punto deberías estar apretando con fuerza los músculos de la espalda.",
+        "Mantén esa contracción durante un segundo y regresa lentamente a la posición original mientras inhalas. Consejo: recuerda girar la muñeca al volver a la posición inicial para que las palmas miren hacia abajo de nuevo.",
+        "Repite el número recomendado de repeticiones y luego realiza el mismo movimiento con la mano derecha."
+      ]
+    }
+  }
+}

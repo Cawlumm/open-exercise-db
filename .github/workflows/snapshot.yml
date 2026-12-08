@@ -1,23 +1,35 @@
-# Publishes the static catalog snapshot to the `catalog` branch (GitHub Pages
-# source). See docs/DEPLOYMENT.md, "Static catalog snapshot".
+# Publishes the catalog to the `catalog` branch (the GitHub Pages source). See
+# docs/DEPLOYMENT.md.
 #
-# It reads the PUBLIC HTTP API, not the database, so Actions holds no DB
-# credentials or secrets: the only token is the built-in GITHUB_TOKEN, used to
-# push the branch.
+# Built from the data files in this repository (exercises/, images/, taxonomy.json);
+# no server, database or secret is involved. The only token is the built-in
+# GITHUB_TOKEN, used to push the branch.
 #
-# cmd/build-snapshot refuses to write (job fails, live snapshot untouched) on
-# any HTTP error, a count that disagrees with the API's total, zero exercises,
-# duplicate ids, a locale whose ids differ from en, or an en catalog under half
-# the published size (override: run manually with confirm_removals).
+# Runs on every merge to main that touches the data or the builder, and daily: the
+# daily run rewrites nothing but the manifest's published_at heartbeat, which Lyftr
+# v1.0.0-beta.10/11 need (they refuse a manifest whose published_at is over 48 h
+# old). It also keeps the repository active, so GitHub does not disable the schedule.
+#
+# cmd/build-snapshot refuses to write (job fails, live catalog untouched) on invalid
+# data, an en catalog under half the published size or a dropped locale (override:
+# run manually with confirm_removals), or a published image whose bytes changed.
 name: Snapshot
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'exercises/**'
+      - 'images/**'
+      - 'taxonomy.json'
+      - 'backend/**'
+      - '.github/workflows/snapshot.yml'
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 3 * * *'
   workflow_dispatch:
     inputs:
       confirm_removals:
-        description: 'Publish even if the en catalog shrank to under half of what is published'
+        description: 'Publish even if the en catalog shrank to under half of what is published, or a locale was dropped'
         type: boolean
         default: false
 
@@ -31,7 +43,7 @@ jobs:
   snapshot:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     permissions:
       contents: write
     env:
@@ -56,7 +68,7 @@ jobs:
           rc=0
           git_auth ls-remote --exit-code --heads "$REPO_URL" catalog >/dev/null || rc=$?
           if [ "$rc" -eq 0 ]; then
-            git_auth clone --branch catalog --single-branch "$REPO_URL" catalog
+            git_auth clone --depth 1 --branch catalog --single-branch "$REPO_URL" catalog
           elif [ "$rc" -eq 2 ]; then
             echo "catalog branch does not exist yet; starting it"
             git init --initial-branch=catalog catalog

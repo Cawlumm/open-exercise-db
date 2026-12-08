@@ -1,0 +1,56 @@
+{
+  "id": "b7236f35-4708-41cc-a843-d26305088d0d",
+  "slug": "one-arm-floor-press",
+  "source_id": "One_Arm_Floor_Press",
+  "created_at": "2026-08-15T19:31:05.904785Z",
+  "updated_at": "2026-08-15T19:31:05.904785Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4de8f84a-8b36-42ce-aa25-0f69711aad31",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8d3f59bd-3df1-41ed-94c1-9942d8298357",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Arm Floor Press",
+      "aliases": [],
+      "instructions": [
+        "Lie down on a flat surface with your back pressing against the floor or an exercise mat. Make sure your knees are bent.",
+        "Have a partner hand you the bar on one hand. When starting, your arm should be just about fully extended, similar to the starting position of a barbell bench press. However, this time your grip will be neutral (palms facing your torso).",
+        "Make sure the hand you are not using to lift the weight is placed by your side.",
+        "Begin the exercise by lowering the barbell until your elbow touches the ground. Make sure to breathe in as this is the eccentric (lowering part of the exercise).",
+        "Then start lifting the barbell back up to the original starting position. Remember to breathe out during the concentric (lifting part of the exercise).",
+        "Repeat until you have performed your recommended repetitions.",
+        "Switch arms and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Press de suelo a un brazo",
+      "instructions": [
+        "Acuéstate sobre una superficie plana con la espalda apoyada en el suelo o en una colchoneta. Asegúrate de tener las rodillas flexionadas.",
+        "Pide a un compañero que te pase la barra en una mano. Al empezar, el brazo debe estar casi completamente extendido, similar a la posición inicial de un press de banca con barra. Sin embargo, esta vez tu agarre será neutro (palmas hacia el torso).",
+        "Asegúrate de que la mano con la que no levantas el peso quede apoyada a tu costado.",
+        "Comienza el ejercicio bajando la barra hasta que el codo toque el suelo. Inhala durante esta fase, que es la excéntrica (la parte de bajada del ejercicio).",
+        "Luego empieza a subir la barra de nuevo a la posición inicial. Recuerda exhalar durante la fase concéntrica (la parte de subida del ejercicio).",
+        "Repite hasta completar las repeticiones recomendadas.",
+        "Cambia de brazo y repite el movimiento."
+      ]
+    }
+  }
+}

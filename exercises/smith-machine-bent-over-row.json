@@ -1,0 +1,55 @@
+{
+  "id": "fcc2183a-0784-4898-a3fb-de0b46d578e3",
+  "slug": "smith-machine-bent-over-row",
+  "source_id": "Smith_Machine_Bent_Over_Row",
+  "created_at": "2026-08-15T19:35:28.773331Z",
+  "updated_at": "2026-08-15T19:35:28.773331Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c8e6d99d-9e2f-4265-a21e-28f2feda9a41",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6335eb52-8459-4083-89ba-8b5551626370",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Bent Over Row",
+      "aliases": [],
+      "instructions": [
+        "Set the barbell attached to the smith machine to a height that is about 2 inches below your knees.",
+        "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up.",
+        "Now grasp the barbell using an overhand (pronated) grip and unlock it from the smith machine rack. Then let it hang directly in front of you as your arms hang extended perpendicular to the floor and your torso. This is your starting position.",
+        "While keeping the torso stationary, lift the barbell as you breathe out, keeping the elbows close to the body and not doing any force with the forearm other than holding the weights. On the top contracted position, squeeze the back muscles and hold for a second.",
+        "Slowly lower the weight again to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo inclinado hacia adelante en máquina Smith",
+      "instructions": [
+        "Coloca la barra de la máquina Smith a una altura de unos 5 cm por debajo de las rodillas.",
+        "Flexiona ligeramente las rodillas e inclina el torso hacia adelante, doblándote por la cintura y manteniendo la espalda recta, hasta que quede casi paralela al suelo. Consejo: Asegúrate de mantener la cabeza arriba.",
+        "Ahora toma la barra con agarre prono (palmas hacia abajo) y desbloquéala del soporte de la máquina Smith. Déjala colgar justo frente a ti, con los brazos extendidos perpendiculares al suelo y al torso. Esta es tu posición inicial.",
+        "Manteniendo el torso quieto, levanta la barra mientras exhalas, con los codos cerca del cuerpo y sin hacer fuerza con el antebrazo más que para sostener el peso. En la posición alta de contracción, aprieta los músculos de la espalda y mantén un segundo.",
+        "Baja lentamente el peso de nuevo a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

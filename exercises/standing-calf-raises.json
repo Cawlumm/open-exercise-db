@@ -1,0 +1,49 @@
+{
+  "id": "6db7da93-ba38-45f4-a7f6-a0c257e7e35b",
+  "slug": "standing-calf-raises",
+  "source_id": "Standing_Calf_Raises",
+  "created_at": "2026-08-15T19:36:39.131963Z",
+  "updated_at": "2026-08-15T19:36:39.131963Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2e5f14e0-4490-428e-a8a5-bd249d358cd6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "22b734dd-0f6d-41eb-9d9e-633041d41c7b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Calf Raises",
+      "aliases": [],
+      "instructions": [
+        "Adjust the padded lever of the calf raise machine to fit your height.",
+        "Place your shoulders under the pads provided and position your toes facing forward (or using any of the two other positions described at the beginning of the chapter). The balls of your feet should be secured on top of the calf block with the heels extending off it. Push the lever up by extending your hips and knees until your torso is standing erect. The knees should be kept with a slight bend; never locked. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
+        "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas de pie",
+      "instructions": [
+        "Ajusta la palanca acolchada de la máquina de elevación de pantorrillas a tu estatura.",
+        "Coloca los hombros debajo de las almohadillas y los dedos de los pies hacia adelante (o usa cualquiera de las otras dos posiciones descritas al inicio del capítulo). La parte delantera de los pies debe quedar apoyada sobre el bloque, con los talones fuera de él. Empuja la palanca hacia arriba extendiendo caderas y rodillas hasta quedar erguido. Las rodillas deben mantenerse ligeramente flexionadas, nunca bloqueadas. Los dedos de los pies deben mirar hacia adelante, hacia afuera o hacia adentro, según lo descrito al inicio del capítulo. Esta será tu posición inicial.",
+        "Eleva los talones mientras exhalas, extendiendo los tobillos lo más alto posible y contrayendo la pantorrilla. Asegúrate de mantener la rodilla quieta en todo momento. No debe haber flexión en ningún momento. Mantén la posición de contracción un segundo antes de empezar a bajar.",
+        "Regresa despacio a la posición inicial mientras inhalas, bajando los talones y flexionando los tobillos hasta que las pantorrillas queden estiradas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

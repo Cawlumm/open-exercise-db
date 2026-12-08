@@ -1,0 +1,51 @@
+{
+  "id": "9ad464a3-d4d5-4c70-a5bf-a63654b11a49",
+  "slug": "box-jump-multiple-response",
+  "source_id": "Box_Jump_Multiple_Response",
+  "created_at": "2026-08-15T19:19:48.736119Z",
+  "updated_at": "2026-08-15T19:19:48.736119Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d69ac950-ce5c-4f8b-8f08-e2914a8a698a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e938278e-8875-491a-bacf-817468223ac1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Box Jump (Multiple Response)",
+      "aliases": [],
+      "instructions": [
+        "Assume a relaxed stance facing the box or platform approximately an arm's length away. Arms should be down at the sides and legs slightly bent.",
+        "Using the arms to aid in the initial burst, jump upward and forward, landing with feet simultaneously on top of the box or platform.",
+        "Immediately drop or jump back down to the original starting place; then repeat the sequence."
+      ]
+    },
+    "es": {
+      "name": "Salto al cajón (respuesta múltiple)",
+      "instructions": [
+        "Adopta una postura relajada frente al cajón o plataforma, a aproximadamente un brazo de distancia. Los brazos deben quedar a los costados y las piernas ligeramente flexionadas.",
+        "Usa los brazos para ayudarte en el impulso inicial, salta hacia arriba y hacia adelante, y aterriza con ambos pies a la vez sobre el cajón o la plataforma.",
+        "Baja o salta de inmediato hacia atrás al punto de partida; luego repite la secuencia."
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "9e094cc2-5f14-4fda-a97c-d505805a0e88",
+  "slug": "power-snatch",
+  "source_id": "Power_Snatch",
+  "created_at": "2026-08-15T19:32:06.073489Z",
+  "updated_at": "2026-08-15T19:32:06.073489Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e5944d3b-2ac7-41db-a3f7-9402177d2452",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a5416d88-ed96-4735-b854-893ba16fbe11",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Power Snatch",
+      "aliases": [],
+      "instructions": [
+        "Begin with a loaded barbell on the floor. The bar should be close to or touching the shins, and a wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar. This will be the starting position.",
+        "Begin the first pull by driving through the front of the heels, raising the bar from the ground. The back angle should stay the same until the bar passes the knees.",
+        "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+        "As you move your feet into the receiving position, a slightly wider position, pull yourself below the bar as you elevate the bar overhead. The bar should be received in a partial squat. Continue raising the bar to the overhead position, receiving the bar locked out overhead.",
+        "Return to a standing position with the weight over head."
+      ]
+    },
+    "es": {
+      "name": "Power snatch",
+      "instructions": [
+        "Comienza con una barra cargada en el suelo. La barra debe estar cerca de las espinillas o tocándolas, y debes tomarla con un agarre amplio. Los pies deben estar directamente debajo de las caderas, con las puntas hacia afuera según necesites. Baja las caderas, con el pecho arriba y la cabeza mirando al frente. Los hombros deben quedar justo por delante de la barra. Esta será la posición inicial.",
+        "Comienza el primer jalón empujando con la parte delantera de los talones, levantando la barra del suelo. El ángulo de la espalda debe mantenerse igual hasta que la barra pase las rodillas.",
+        "Pasa al segundo jalón extendiendo las caderas, las rodillas y los tobillos, impulsando la barra hacia arriba lo más rápido posible. La barra debe mantenerse cerca del cuerpo. En la extensión máxima, encoge los hombros y deja que los codos se flexionen hacia los lados.",
+        "Mientras llevas los pies a la posición de recepción, ligeramente más amplia, mete el cuerpo debajo de la barra mientras la elevas sobre la cabeza. La barra debe recibirse en una sentadilla parcial. Continúa subiendo la barra a la posición sobre la cabeza, recibiéndola con los brazos bloqueados arriba.",
+        "Vuelve a la posición de pie con el peso sobre la cabeza."
+      ]
+    }
+  }
+}

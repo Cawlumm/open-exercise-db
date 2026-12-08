@@ -1,0 +1,43 @@
+{
+  "id": "40ee4d89-a4a5-49e4-8f06-8832bfa10d68",
+  "slug": "one-arm-against-wall",
+  "source_id": "One_Arm_Against_Wall",
+  "created_at": "2026-08-15T19:31:00.606Z",
+  "updated_at": "2026-08-15T19:31:00.606Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7a033943-724f-499f-9433-91ef3227f1f1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ceab1a5e-00bc-4492-b4a2-232e5ccf8b06",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Arm Against Wall",
+      "aliases": [],
+      "instructions": [
+        "From a standing position, place a bent arm against a wall or doorway.",
+        "Slowly lean toward your arm until you feel a stretch in your lats."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de dorsales a un brazo contra la pared",
+      "instructions": [
+        "De pie, apoya un brazo doblado contra una pared o el marco de una puerta.",
+        "Inclínate lentamente hacia el brazo hasta que sientas un estiramiento en los dorsales."
+      ]
+    }
+  }
+}

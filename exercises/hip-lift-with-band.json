@@ -1,0 +1,50 @@
+{
+  "id": "9654e79c-ef59-4eb2-b3f6-8b9583d053d8",
+  "slug": "hip-lift-with-band",
+  "source_id": "Hip_Lift_with_Band",
+  "created_at": "2026-08-15T19:27:02.371996Z",
+  "updated_at": "2026-08-15T19:27:02.371996Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "powerlifting",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4a13e11d-90bb-45b4-8980-0447ecf0e7a1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8ae5a3f5-1cb1-4050-9f94-79b02209358e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hip Lift with Band",
+      "aliases": [],
+      "instructions": [
+        "After choosing a suitable band, lay down in the middle of the rack, after securing the band on either side of you. If your rack doesn't have pegs, the band can be secured using heavy dumbbells or similar objects, just ensure they won't move.",
+        "Adjust your position so that the band is directly over your hips. Bend your knees and place your feet flat on the floor. Your hands can be on the floor or holding the band in position.",
+        "Keeping your shoulders on the ground, drive through your heels to raise your hips, pushing into the band as high as you can.",
+        "Pause at the top of the motion, and return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Elevación de cadera con banda elástica",
+      "instructions": [
+        "Después de elegir una banda adecuada, acuéstate en medio del rack, tras fijar la banda a ambos lados de ti. Si tu rack no tiene clavijas, la banda se puede fijar con mancuernas pesadas u objetos similares; solo asegúrate de que no se muevan.",
+        "Ajusta tu posición para que la banda quede directamente sobre tu cadera. Flexiona las rodillas y apoya los pies planos en el suelo. Tus manos pueden estar en el suelo o sujetando la banda en su lugar.",
+        "Manteniendo los hombros en el suelo, empuja con los talones para elevar la cadera, empujando contra la banda lo más alto que puedas.",
+        "Haz una pausa en la parte alta del movimiento y regresa a la posición inicial."
+      ]
+    }
+  }
+}

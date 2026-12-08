@@ -1,0 +1,48 @@
+{
+  "id": "ea25eadd-f7cc-4bfd-8f76-2af1c320bd42",
+  "slug": "rocket-jump",
+  "source_id": "Rocket_Jump",
+  "created_at": "2026-08-15T19:33:18.23765Z",
+  "updated_at": "2026-08-15T19:33:18.23765Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7790329a-0065-4e4d-b59d-c0a145294c5a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "90259a74-8f0c-4441-97c3-a017b2f6b4b4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rocket Jump",
+      "aliases": [],
+      "instructions": [
+        "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
+        "To initiate the move, squat down halfway and explode back up as high as possible.",
+        "Fully extend your entire body, reaching overhead as far as possible. As you land, absorb your impact through the legs."
+      ]
+    },
+    "es": {
+      "name": "Salto cohete",
+      "instructions": [
+        "Comienza en una postura relajada con los pies separados a la anchura de los hombros y los brazos pegados al cuerpo.",
+        "Para iniciar el movimiento, haz una media sentadilla y salta de forma explosiva lo más alto posible.",
+        "Extiende todo el cuerpo, estirando los brazos por encima de la cabeza tanto como puedas. Al aterrizar, amortigua el impacto con las piernas."
+      ]
+    }
+  }
+}

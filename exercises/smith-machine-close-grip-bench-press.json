@@ -1,0 +1,52 @@
+{
+  "id": "8347f4c4-065d-49d0-b599-f3252d3e758e",
+  "slug": "smith-machine-close-grip-bench-press",
+  "source_id": "Smith_Machine_Close-Grip_Bench_Press",
+  "created_at": "2026-08-15T19:35:31.352765Z",
+  "updated_at": "2026-08-15T19:35:31.352765Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7937782f-afd5-42fa-900d-7550651ea23e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "329ef0df-0820-4306-9337-5c3e8f092c86",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Close-Grip Bench Press",
+      "aliases": [],
+      "instructions": [
+        "Place a flat bench underneath the smith machine. Place the barbell at a height that you can reach when lying down and your arms are almost fully extended. Once the weight you need is selected, lie down on the flat bench. Using a close and pronated grip (palms facing forward) that is around shoulder width, unlock the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+        "As you breathe in, come down slowly until you feel the bar on your middle chest. Tip: Make sure that as opposed to a regular bench press, you keep the elbows close to the torso at all times in order to maximize triceps involvement.",
+        "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your triceps muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, lock the bar back in the rack."
+      ]
+    },
+    "es": {
+      "name": "Press de banca con agarre cerrado en máquina Smith",
+      "instructions": [
+        "Coloca un banco plano debajo de la máquina Smith. Pon la barra a una altura que alcances acostado con los brazos casi totalmente extendidos. Una vez seleccionado el peso, acuéstate en el banco plano. Con un agarre cerrado y prono (palmas hacia adelante) de aproximadamente el ancho de los hombros, desbloquea la barra del soporte y sostenla recta sobre ti con los brazos extendidos. Esta será tu posición inicial.",
+        "Al inhalar, baja despacio hasta sentir la barra en la parte media del pecho. Consejo: A diferencia de un press de banca normal, mantén los codos cerca del torso en todo momento para maximizar la participación del tríceps.",
+        "Tras una pausa de un segundo, regresa la barra a la posición inicial mientras exhalas y empujas la barra con los tríceps. Extiende los brazos en la posición de contracción, mantén un segundo y comienza a bajar lentamente otra vez. Consejo: Bajar debe tomar al menos el doble de tiempo que subir.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cuando termines, bloquea la barra de nuevo en el soporte."
+      ]
+    }
+  }
+}

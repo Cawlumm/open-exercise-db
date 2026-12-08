@@ -1,0 +1,55 @@
+{
+  "id": "8d9c25f6-cbf3-4561-830e-90ca9c75c404",
+  "slug": "rocky-pull-ups-pulldowns",
+  "source_id": "Rocky_Pull-Ups_Pulldowns",
+  "created_at": "2026-08-15T19:33:20.726963Z",
+  "updated_at": "2026-08-15T19:33:20.726963Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "12ed9b71-8b42-4f7b-a426-08c0f420598b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "db572756-3736-42ae-aa86-6f3d3c75ae67",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rocky Pull-Ups/Pulldowns",
+      "aliases": [],
+      "instructions": [
+        "Grab the pull-up bar with the palms facing forward using a wide grip.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "Pull your torso up until the bar touches your upper chest by drawing the shoulders and the upper arms down and back. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+        "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
+        "Now repeat the same movements as described above except this time your torso will remain straight as you go up and the bar will touch the back of the neck instead of the upper chest. Tip: Use the head to lean forward slightly as it will help you properly execute this portion of the exercise.",
+        "Once you have lowered yourself back down to the starting position, repeat the exercise for the prescribed amount of repetitions in your program."
+      ]
+    },
+    "es": {
+      "name": "Dominadas Rocky",
+      "instructions": [
+        "Agarra la barra de dominadas con las palmas hacia adelante y un agarre amplio.",
+        "Con ambos brazos extendidos frente a ti sosteniendo la barra con el ancho de agarre elegido, lleva el torso hacia atrás unos 30 grados, creando una curvatura en la zona lumbar y sacando el pecho. Esta es tu posición inicial.",
+        "Sube el torso hasta que la barra toque la parte alta del pecho, llevando los hombros y la parte superior de los brazos hacia abajo y atrás. Exhala mientras realizas esta parte del movimiento. Consejo: concéntrate en apretar los músculos de la espalda cuando llegues a la posición de máxima contracción. La parte superior del torso debe permanecer quieta mientras se desplaza en el espacio y solo deben moverse los brazos. Los antebrazos no deben hacer más trabajo que sostener la barra.",
+        "Después de un segundo en la posición de contracción, empieza a inhalar y baja lentamente el torso a la posición inicial, cuando los brazos estén completamente extendidos y los dorsales completamente estirados.",
+        "Ahora repite los mismos movimientos descritos antes, pero esta vez el torso permanecerá recto al subir y la barra tocará la nuca en lugar de la parte alta del pecho. Consejo: inclina la cabeza ligeramente hacia adelante, ya que te ayudará a ejecutar correctamente esta parte del ejercicio.",
+        "Una vez que hayas bajado a la posición inicial, repite el ejercicio el número de repeticiones prescrito en tu programa."
+      ]
+    }
+  }
+}

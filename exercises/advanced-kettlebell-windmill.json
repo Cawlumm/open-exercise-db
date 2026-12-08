@@ -1,0 +1,51 @@
+{
+  "id": "8ac32641-488c-4929-9c32-3431bbeaed66",
+  "slug": "advanced-kettlebell-windmill",
+  "source_id": "Advanced_Kettlebell_Windmill",
+  "created_at": "2026-08-15T19:16:42.460487Z",
+  "updated_at": "2026-08-15T19:16:42.460487Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a3ac01b4-6536-4769-a0cc-b6e57bcaf9ee",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6fcb600e-3f2c-4a3b-9bae-ff58049a03fa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Advanced Kettlebell Windmill",
+      "aliases": [],
+      "instructions": [
+        "Clean and press a kettlebell overhead with one arm.",
+        "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Keep the non-working arm behind your back and turn your feet out at a forty-five degree angle from the arm with the kettlebell.",
+        "Lower yourself as far as possible.",
+        "Pause for a second and reverse the motion back to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Molino con kettlebell avanzado",
+      "instructions": [
+        "Haz un clean y un press con una kettlebell por encima de la cabeza con un brazo.",
+        "Manteniendo la kettlebell con el brazo bloqueado en todo momento, lleva la cadera hacia afuera en dirección a la kettlebell. Mantén el brazo que no trabaja detrás de la espalda y gira los pies hacia afuera a cuarenta y cinco grados respecto al brazo que sostiene la kettlebell.",
+        "Baja tanto como te sea posible.",
+        "Haz una pausa de un segundo e invierte el movimiento hasta la posición inicial."
+      ]
+    }
+  }
+}

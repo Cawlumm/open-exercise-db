@@ -1,0 +1,51 @@
+{
+  "id": "43966818-63cb-47a5-b158-2dfa2fab4b00",
+  "slug": "machine-shoulder-military-press",
+  "source_id": "Machine_Shoulder_Military_Press",
+  "created_at": "2026-08-15T19:29:57.696716Z",
+  "updated_at": "2026-08-15T19:29:57.696716Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e55b0ade-0bab-4fdc-a0c0-07ba74a2edae",
+      "license": "Unlicense"
+    },
+    {
+      "id": "57984947-20d3-4ef3-8480-67e2d86efbf7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Machine Shoulder (Military) Press",
+      "aliases": [],
+      "instructions": [
+        "Sit down on the Shoulder Press Machine and select the weight.",
+        "Grab the handles to your sides as you keep the elbows bent and in line with your torso. This will be your starting position.",
+        "Now lift the handles as you exhale and you extend the arms fully. At the top of the position make sure that you hold the contraction for a second.",
+        "Lower the handles slowly back to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press militar de hombros en máquina",
+      "instructions": [
+        "Siéntate en la máquina de press de hombros y selecciona el peso.",
+        "Sujeta las asas a tus costados manteniendo los codos doblados y alineados con el torso. Esta será tu posición inicial.",
+        "Ahora sube las asas mientras exhalas y extiendes los brazos por completo. En la parte alta de la posición, asegúrate de mantener la contracción durante un segundo.",
+        "Baja las asas lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

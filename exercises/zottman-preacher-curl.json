@@ -1,0 +1,53 @@
+{
+  "id": "19958f63-fe8d-4d7a-8b8d-64fc3d6fc13e",
+  "slug": "zottman-preacher-curl",
+  "source_id": "Zottman_Preacher_Curl",
+  "created_at": "2026-08-15T19:39:23.535702Z",
+  "updated_at": "2026-08-15T19:39:23.535702Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fd518b5e-f49f-4a2a-bb03-af1453b9d12b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "91d48d16-c09b-4913-8644-a29f344279b9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Zottman Preacher Curl",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell in each hand and place your upper arms on top of the preacher bench or the incline bench. The dumbbells should be held at shoulder height and the elbows should be flexed. Hold the dumbbells with the palms of your hands facing down. This will be your starting position.",
+        "As you breathe in, slowly lower the dumbbells keeping the palms down until your upper arm is extended and your biceps are fully stretched.",
+        "Now rotate your wrists once you are at the bottom of the movement so that the palms of the hands are facing up.",
+        "As you exhale, use your biceps to curl the weights up until they are fully contracted and the dumbbells are at shoulder height. Again, remember that to ensure full contraction you need to bring that small finger higher than the thumb.",
+        "Squeeze the biceps hard for a second at the contracted position and rotate your wrists so that the palms are facing down again.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl predicador Zottman",
+      "instructions": [
+        "Toma una mancuerna en cada mano y apoya los brazos superiores sobre el banco predicador o el banco inclinado. Las mancuernas deben quedar a la altura de los hombros y los codos flexionados. Sostén las mancuernas con las palmas de las manos hacia abajo. Esta será tu posición inicial.",
+        "Mientras inhalas, baja lentamente las mancuernas manteniendo las palmas hacia abajo hasta que el brazo superior quede extendido y los bíceps totalmente estirados.",
+        "Ahora rota las muñecas al llegar a la parte baja del movimiento, de modo que las palmas de las manos miren hacia arriba.",
+        "Mientras exhalas, usa los bíceps para subir los pesos en un curl hasta que estén totalmente contraídos y las mancuernas queden a la altura de los hombros. Recuerda de nuevo que, para asegurar la contracción total, debes llevar el meñique más alto que el pulgar.",
+        "Aprieta fuerte los bíceps durante un segundo en la posición de contracción y rota las muñecas para que las palmas vuelvan a mirar hacia abajo.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "dc02eb1a-d58b-44c3-9119-5e736b69c7d7",
+  "slug": "natural-glute-ham-raise",
+  "source_id": "Natural_Glute_Ham_Raise",
+  "created_at": "2026-08-15T19:30:19.075796Z",
+  "updated_at": "2026-08-15T19:30:19.075796Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "21e1ad84-e118-461c-b43c-13261a358adc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e429ed6c-c7ca-4be7-84ec-8ad39dc6b4c2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Natural Glute Ham Raise",
+      "aliases": [],
+      "instructions": [
+        "Using the leg pad of a lat pulldown machine or a preacher bench, position yourself so that your ankles are under the pads, knees on the seat, and you are facing away from the machine. You should be upright and maintaining good posture.",
+        "This will be your starting position. Lower yourself under control until your knees are almost completely straight.",
+        "Remaining in control, raise yourself back up to the starting position.",
+        "If you are unable to complete a rep, use a band, a partner, or push off of a box to aid in completing a repetition."
+      ]
+    },
+    "es": {
+      "name": "Elevación glúteo-isquiotibial natural",
+      "instructions": [
+        "Usando el soporte para las piernas de una máquina de jalón al pecho o un banco predicador, colócate de modo que los tobillos queden bajo las almohadillas, las rodillas sobre el asiento y mirando hacia afuera de la máquina. Debes estar erguido y mantener una buena postura.",
+        "Esta será tu posición inicial. Bájate con control hasta que las rodillas estén casi completamente rectas.",
+        "Manteniendo el control, vuelve a subir hasta la posición inicial.",
+        "Si no puedes completar una repetición, usa una banda elástica, a un compañero o impúlsate con las manos en un cajón para ayudarte a completarla."
+      ]
+    }
+  }
+}

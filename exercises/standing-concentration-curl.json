@@ -1,0 +1,49 @@
+{
+  "id": "57201595-78fe-47fa-a1f4-040e6ad2b1f4",
+  "slug": "standing-concentration-curl",
+  "source_id": "Standing_Concentration_Curl",
+  "created_at": "2026-08-15T19:36:40.326238Z",
+  "updated_at": "2026-08-15T19:36:40.326238Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "84ae9f5a-92f6-481b-a9c8-da64c6e0ca41",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ac6071f8-0e74-4fba-8cf0-6ed0b56f0499",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Concentration Curl",
+      "aliases": [],
+      "instructions": [
+        "Taking a dumbbell in your working hand, lean forward. Allow your working arm to hang perpendicular to the ground with the elbow pointing out. This will be your starting position.",
+        "Flex the elbow to curl the weight, keeping the upper arm stationary. At the top of the repetition, flex the biceps and pause.",
+        "Lower the dumbbell back to the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de concentración de pie",
+      "instructions": [
+        "Toma una mancuerna con la mano de trabajo e inclínate hacia adelante. Deja que el brazo de trabajo cuelgue perpendicular al suelo con el codo apuntando hacia afuera. Esta será tu posición inicial.",
+        "Flexiona el codo para hacer el curl con el peso, manteniendo quieta la parte superior del brazo. En la parte alta de la repetición, contrae el bíceps y haz una pausa.",
+        "Baja la mancuerna de vuelta a la posición inicial.",
+        "Repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

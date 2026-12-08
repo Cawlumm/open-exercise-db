@@ -1,0 +1,50 @@
+{
+  "id": "203dc5f8-616a-44b2-afb9-5885ba211866",
+  "slug": "push-ups-close-triceps-position",
+  "source_id": "Push-Ups_-_Close_Triceps_Position",
+  "created_at": "2026-08-15T19:32:21.153863Z",
+  "updated_at": "2026-08-15T19:32:21.153863Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "02996a1c-54d3-4f47-af02-2817526c7fb7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f3d105c0-4dfe-4a3c-8427-3a9239766678",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Push-Ups - Close Triceps Position",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor face down and place your hands closer than shoulder width for a close hand position. Make sure that you are holding your torso up at arms' length.",
+        "Lower yourself until your chest almost touches the floor as you inhale.",
+        "Using your triceps and some of your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+        "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Flexiones con agarre cerrado para tríceps",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo y coloca las manos más juntas que el ancho de los hombros, en una posición de manos cerrada. Asegúrate de sostener el torso con los brazos extendidos.",
+        "Baja hasta que el pecho casi toque el suelo mientras inhalas.",
+        "Usando los tríceps y parte de los músculos pectorales, empuja la parte superior del cuerpo de vuelta a la posición inicial y aprieta el pecho. Exhala mientras haces este paso.",
+        "Después de una pausa de un segundo en la posición de contracción, repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "95518714-40ad-43bc-85e7-3cd48b4f8823",
+  "slug": "dumbbell-clean",
+  "source_id": "Dumbbell_Clean",
+  "created_at": "2026-08-15T19:23:59.927422Z",
+  "updated_at": "2026-08-15T19:23:59.927422Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "52da08ca-dd9f-4bc7-9b48-15857a405297",
+      "license": "Unlicense"
+    },
+    {
+      "id": "48942fdf-7866-4390-992a-aa802c92a1f0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Clean",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with a dumbbell in each hand with your feet shoulder width apart.",
+        "Lower the weights to the floor by flexing at the hips and knees, pushing your hips back until the dumbbells reach the floor. This will be your starting position.",
+        "To initiate the movement, violently jump upward by extending the hips, knees, and ankles to acclerate the weights upward. Maintaining a neutral grip on the dumbbells, keep the arms straight until full extension is reached.",
+        "After full extension, rebend the hips and knees to receive the weight in a squat position. Allow the arms to bend, guiding the dumbbells to your shoulders.",
+        "Upon receiving the weight in the squat position, extend the hips and knees to finish in a standing position with the weights on your shoulders."
+      ]
+    },
+    "es": {
+      "name": "Cargada con mancuernas",
+      "instructions": [
+        "Comienza de pie con una mancuerna en cada mano y los pies separados al ancho de los hombros.",
+        "Baja las pesas al suelo flexionando caderas y rodillas, empujando las caderas hacia atrás hasta que las mancuernas lleguen al suelo. Esta será tu posición inicial.",
+        "Para iniciar el movimiento, salta con fuerza hacia arriba extendiendo caderas, rodillas y tobillos para acelerar las pesas hacia arriba. Manteniendo un agarre neutro en las mancuernas, mantén los brazos rectos hasta alcanzar la extensión completa.",
+        "Tras la extensión completa, vuelve a flexionar caderas y rodillas para recibir el peso en posición de sentadilla. Permite que los brazos se flexionen, guiando las mancuernas hacia los hombros.",
+        "Al recibir el peso en la posición de sentadilla, extiende caderas y rodillas para terminar de pie con las pesas sobre los hombros."
+      ]
+    }
+  }
+}

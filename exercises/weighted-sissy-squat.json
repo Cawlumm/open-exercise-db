@@ -1,0 +1,51 @@
+{
+  "id": "fca459f5-9340-4082-9887-5bed084e6cd9",
+  "slug": "weighted-sissy-squat",
+  "source_id": "Weighted_Sissy_Squat",
+  "created_at": "2026-08-15T19:38:56.047864Z",
+  "updated_at": "2026-08-15T19:38:56.047864Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e26eb9c7-d091-4293-b6c1-a1e15ce93d58",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2fc3dd83-2c86-4292-a7c8-f6eb460fd881",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Weighted Sissy Squat",
+      "aliases": [],
+      "instructions": [
+        "Standing upright, with feet at shoulder width and toes raised, use one hand to hold onto the beams of a squat rack and the opposite arm to hold a plate on top of your chest. This is your starting position.",
+        "As you use one arm to hold yourself, bend at the knees and slowly lower your torso toward the ground by bringing your pelvis and knees forward. Inhale as you go down and stop when your upper and lower legs almost create a 90-degree angle. Hold the stretch position for a second.",
+        "After your one second hold, use your thigh muscles to bring your torso back up to the starting position. Exhale as you move up.",
+        "Repeat for the recommended amount of times."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla sissy con peso",
+      "instructions": [
+        "De pie, con los pies al ancho de los hombros y los dedos de los pies levantados, usa una mano para sujetarte de los soportes de un rack de sentadillas y el brazo opuesto para sostener un disco sobre el pecho. Esta es tu posición inicial.",
+        "Mientras te sujetas con un brazo, flexiona las rodillas y baja lentamente el torso hacia el suelo llevando la pelvis y las rodillas hacia adelante. Inhala mientras bajas y detente cuando la parte superior e inferior de las piernas formen casi un ángulo de 90 grados. Mantén la posición de estiramiento durante un segundo.",
+        "Después de ese segundo, usa los músculos de los muslos para subir el torso de vuelta a la posición inicial. Exhala mientras subes.",
+        "Repite el número de veces recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "5871b5d4-72b2-431f-afa9-a4bcf84adf33",
+  "slug": "superman",
+  "source_id": "Superman",
+  "created_at": "2026-08-15T19:37:46.998932Z",
+  "updated_at": "2026-08-15T19:37:46.998932Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d49cbd79-80b7-4d3a-9746-1b0321dc7a9b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5ab3ae9e-ad7e-4d28-8c6b-87a59a7515df",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Superman",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie straight and face down on the floor or exercise mat. Your arms should be fully extended in front of you. This is the starting position.",
+        "Simultaneously raise your arms, legs, and chest off of the floor and hold this contraction for 2 seconds. Tip: Squeeze your lower back to get the best results from this exercise. Remember to exhale during this movement. Note: When holding the contracted position, you should look like superman when he is flying.",
+        "Slowly begin to lower your arms, legs and chest back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions prescribed in your program."
+      ]
+    },
+    "es": {
+      "name": "Superman",
+      "instructions": [
+        "Para empezar, acuéstate boca abajo, estirado, en el suelo o en una colchoneta. Los brazos deben estar totalmente extendidos frente a ti. Esta es la posición inicial.",
+        "Eleva simultáneamente los brazos, las piernas y el pecho del suelo y mantén esta contracción durante 2 segundos. Consejo: aprieta la zona lumbar para obtener los mejores resultados de este ejercicio. Recuerda exhalar durante este movimiento. Nota: al mantener la posición de contracción, debes verte como Superman cuando vuela.",
+        "Empieza a bajar lentamente los brazos, las piernas y el pecho de vuelta a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones indicado en tu programa."
+      ]
+    }
+  }
+}

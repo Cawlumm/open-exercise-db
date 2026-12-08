@@ -1,0 +1,51 @@
+{
+  "id": "adcd54d1-d813-4de7-9b78-f5b50f7460af",
+  "slug": "smith-machine-decline-press",
+  "source_id": "Smith_Machine_Decline_Press",
+  "created_at": "2026-08-15T19:35:32.723884Z",
+  "updated_at": "2026-08-15T19:35:32.723884Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f5307de6-486c-486d-9683-a5d935dfec75",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6aa8d5cd-0563-4e7a-b837-1e7223710f15",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Decline Press",
+      "aliases": [],
+      "instructions": [
+        "Position a decline bench in the rack so that the bar will be above your chest. Load an appropriate weight and take your place on the bench.",
+        "Rotate the bar to unhook it from the rack and fully extend your arms. Your back should be slightly arched and your shoulder blades retracted. This will be your starting position.",
+        "Begin the movement by flexing your arms, lowering the bar to your chest.",
+        "Pause briefly, and then extend your arms to push the weight back to the starting position.",
+        "After completing the desired number of repetitions, rotate the bar to rack the weight."
+      ]
+    },
+    "es": {
+      "name": "Press declinado en máquina Smith",
+      "instructions": [
+        "Coloca un banco declinado en el rack de modo que la barra quede sobre tu pecho. Carga un peso adecuado y acomódate en el banco.",
+        "Gira la barra para desengancharla del soporte y extiende por completo los brazos. Tu espalda debe estar ligeramente arqueada y los omóplatos retraídos. Esta será tu posición inicial.",
+        "Comienza el movimiento flexionando los brazos y bajando la barra hacia el pecho.",
+        "Haz una breve pausa y luego extiende los brazos para empujar el peso de vuelta a la posición inicial.",
+        "Después de completar el número de repeticiones deseado, gira la barra para colocar el peso en el soporte."
+      ]
+    }
+  }
+}

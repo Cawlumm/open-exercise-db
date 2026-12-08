@@ -1,0 +1,49 @@
+{
+  "id": "8af35fc7-1a81-48c8-aa7d-0bbf2b4c4171",
+  "slug": "body-tricep-press",
+  "source_id": "Body_Tricep_Press",
+  "created_at": "2026-08-15T19:19:33.000938Z",
+  "updated_at": "2026-08-15T19:19:33.000938Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "83c7fcb4-d9d9-4ae1-a5d4-13c2dd7b1cf1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "698a7b7a-42af-452d-835a-0e137a833ada",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Body Tricep Press",
+      "aliases": [],
+      "instructions": [
+        "Position a bar in a rack at chest height.",
+        "Standing, take a shoulder width grip on the bar and step a yard or two back, feet together and arms extended so that you are leaning on the bar. This will be your starting position.",
+        "Begin by flexing the elbow, lowering yourself towards the bar.",
+        "Pause, and then reverse the motion by extending the elbows.",
+        "Progress from bodyweight by adding chains over your shoulders."
+      ]
+    },
+    "es": {
+      "name": "Press de tríceps con peso corporal",
+      "instructions": [
+        "Coloca una barra en un rack a la altura del pecho.",
+        "De pie, sujeta la barra con un agarre al ancho de los hombros y da uno o dos pasos hacia atrás, con los pies juntos y los brazos extendidos de modo que quedes apoyado en la barra. Esta será tu posición inicial.",
+        "Comienza flexionando los codos, bajando el cuerpo hacia la barra.",
+        "Haz una pausa y luego invierte el movimiento extendiendo los codos.",
+        "Para progresar desde el peso corporal, añade cadenas sobre los hombros."
+      ]
+    }
+  }
+}

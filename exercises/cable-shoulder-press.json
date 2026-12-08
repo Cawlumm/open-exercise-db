@@ -1,0 +1,49 @@
+{
+  "id": "9243a053-8565-449b-83dd-9887b75d2fbf",
+  "slug": "cable-shoulder-press",
+  "source_id": "Cable_Shoulder_Press",
+  "created_at": "2026-08-15T19:20:56.190372Z",
+  "updated_at": "2026-08-15T19:20:56.190372Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e753acd0-4e80-4f56-8408-c28102efdb43",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c8adeea3-35ad-4129-bf37-c5e9065ebc17",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Shoulder Press",
+      "aliases": [],
+      "instructions": [
+        "Move the cables to the bottom of the towers and select an appropriate weight.",
+        "Stand directly in between the uprights. Grasp the cables and hold them at shoulder height, palms facing forward. This will be your starting position.",
+        "Keeping your head and chest up, extend through the elbow to press the handles directly over head.",
+        "After pausing at the top, return to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros en polea",
+      "instructions": [
+        "Lleva las poleas a la parte inferior de las torres y elige un peso adecuado.",
+        "Párate justo en el centro, entre los soportes. Toma los cables y sostenlos a la altura de los hombros, con las palmas hacia adelante. Esta será tu posición inicial.",
+        "Con la cabeza y el pecho en alto, extiende los codos para empujar las manijas directamente por encima de la cabeza.",
+        "Después de hacer una pausa arriba, vuelve a la posición inicial y repite."
+      ]
+    }
+  }
+}

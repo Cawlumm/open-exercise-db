@@ -1,0 +1,54 @@
+{
+  "id": "77ad93c8-9f83-4237-91ce-616728395947",
+  "slug": "hyperextensions-back-extensions",
+  "source_id": "Hyperextensions_Back_Extensions",
+  "created_at": "2026-08-15T19:27:08.344435Z",
+  "updated_at": "2026-08-15T19:27:08.344435Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bdc32b4d-72da-4260-8434-50d4af77bae9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1572a08a-d0d3-4645-9c48-e1a432d826c1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hyperextensions (Back Extensions)",
+      "aliases": [],
+      "instructions": [
+        "Lie face down on a hyperextension bench, tucking your ankles securely under the footpads.",
+        "Adjust the upper pad if possible so your upper thighs lie flat across the wide pad, leaving enough room for you to bend at the waist without any restriction.",
+        "With your body straight, cross your arms in front of you (my preference) or behind your head. This will be your starting position. Tip: You can also hold a weight plate for extra resistance in front of you under your crossed arms.",
+        "Start bending forward slowly at the waist as far as you can while keeping your back flat. Inhale as you perform this movement. Keep moving forward until you feel a nice stretch on the hamstrings and you can no longer keep going without a rounding of the back. Tip: Never round the back as you perform this exercise. Also, some people can go farther than others. The key thing is that you go as far as your body allows you to without rounding the back.",
+        "Slowly raise your torso back to the initial position as you inhale. Tip: Avoid the temptation to arch your back past a straight line. Also, do not swing the torso at any time in order to protect the back from injury.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Hiperextensiones (extensiones de espalda)",
+      "instructions": [
+        "Acuéstate boca abajo en un banco de hiperextensiones, colocando los tobillos de forma segura bajo los rodillos.",
+        "Si es posible, ajusta la almohadilla superior de modo que la parte alta de los muslos quede plana sobre la almohadilla ancha, dejando suficiente espacio para flexionar la cintura sin restricción.",
+        "Con el cuerpo recto, cruza los brazos frente a ti (mi preferencia) o detrás de la cabeza. Esta será tu posición inicial. Consejo: también puedes sostener un disco frente a ti, bajo los brazos cruzados, para añadir resistencia.",
+        "Comienza a inclinarte hacia adelante lentamente por la cintura tanto como puedas, manteniendo la espalda plana. Inhala mientras realizas este movimiento. Sigue avanzando hasta sentir un buen estiramiento en los isquiotibiales y no puedas continuar sin redondear la espalda. Consejo: nunca redondees la espalda al hacer este ejercicio. Además, algunas personas pueden llegar más lejos que otras. Lo importante es que bajes hasta donde tu cuerpo te lo permita sin redondear la espalda.",
+        "Sube lentamente el torso hasta la posición inicial mientras inhalas. Consejo: evita la tentación de arquear la espalda más allá de una línea recta. Además, no balancees el torso en ningún momento para proteger la espalda de lesiones.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

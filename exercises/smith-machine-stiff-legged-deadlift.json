@@ -1,0 +1,52 @@
+{
+  "id": "74a477cd-2d08-4756-84b6-29cc4728f636",
+  "slug": "smith-machine-stiff-legged-deadlift",
+  "source_id": "Smith_Machine_Stiff-Legged_Deadlift",
+  "created_at": "2026-08-15T19:35:46.537269Z",
+  "updated_at": "2026-08-15T19:35:46.537269Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9b06bb4f-bf67-4424-9e91-59ecd6260590",
+      "license": "Unlicense"
+    },
+    {
+      "id": "19e915d8-6f69-44a4-976c-b3766969084c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Stiff-Legged Deadlift",
+      "aliases": [],
+      "instructions": [
+        "To begin, set the bar on the smith machine to a height that is around the middle of your thighs. Once the correct height is chosen and the bar is loaded, grasp the bar using a pronated (palms forward) grip that is shoulder width apart. You may need some wrist wraps if using a significant amount of weight.",
+        "Lift the bar up by fully extending your arms while keeping your back straight. Stand with your torso straight and your legs spaced using a shoulder width or narrower stance. The knees should be slightly bent. This is your starting position.",
+        "Keeping the knees stationary, lower the barbell to over the top of your feet by bending at the waist while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Exhale as you perform this movement",
+        "Start bringing your torso up straight again as soon as you feel the hamstrings stretch by extending your hips and waist until you are back at the starting position. Inhale as you perform this movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con piernas rígidas en máquina Smith",
+      "instructions": [
+        "Para comenzar, ajusta la barra de la máquina Smith a una altura aproximada de la mitad de tus muslos. Una vez elegida la altura correcta y cargada la barra, toma la barra con agarre prono (palmas hacia adelante) al ancho de los hombros. Es posible que necesites correas para las muñecas si usas bastante peso.",
+        "Levanta la barra extendiendo por completo los brazos y manteniendo la espalda recta. Párate con el torso recto y las piernas separadas al ancho de los hombros o menos. Las rodillas deben estar ligeramente flexionadas. Esta es tu posición inicial.",
+        "Manteniendo las rodillas quietas, baja la barra hasta pasar por encima de los pies doblándote por la cintura y manteniendo la espalda recta. Sigue avanzando como si fueras a recoger algo del suelo hasta que sientas un estiramiento en los isquiotibiales. Exhala durante este movimiento.",
+        "Empieza a subir el torso de nuevo en cuanto sientas el estiramiento de los isquiotibiales, extendiendo caderas y cintura hasta volver a la posición inicial. Inhala durante este movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

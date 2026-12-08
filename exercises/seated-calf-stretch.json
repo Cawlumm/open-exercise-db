@@ -1,0 +1,49 @@
+{
+  "id": "722320f3-f6e5-4ed9-87ac-7e47ae29dcae",
+  "slug": "seated-calf-stretch",
+  "source_id": "Seated_Calf_Stretch",
+  "created_at": "2026-08-15T19:33:55.181251Z",
+  "updated_at": "2026-08-15T19:33:55.181251Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ef7eb71c-560b-477a-b2f0-3477b4241a00",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e1fa90ab-a99b-44cd-86e3-3441467b1b46",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Calf Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit up straight on an exercise mat.",
+        "Bend one knee and put that foot on the floor to stabilize the torso.",
+        "Straighten your other leg and flex your ankle.",
+        "Using a band, towel, or your hand if you can reach, pull the toes toward you. Hold for 10 to 20 seconds, then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de pantorrillas sentado",
+      "instructions": [
+        "Siéntate derecho sobre una colchoneta de ejercicio.",
+        "Flexiona una rodilla y apoya ese pie en el suelo para estabilizar el torso.",
+        "Estira la otra pierna y flexiona el tobillo.",
+        "Usando una banda elástica, una toalla o tu mano si alcanzas, tira de los dedos de los pies hacia ti. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "e3a2e597-8b91-4ace-b7d0-81264ce32c6d",
+  "slug": "double-kettlebell-snatch",
+  "source_id": "Double_Kettlebell_Snatch",
+  "created_at": "2026-08-15T19:23:40.656549Z",
+  "updated_at": "2026-08-15T19:23:40.656549Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4ad0e0f7-0fb9-40d1-87fb-c6c5ca28f284",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ff4b8069-df21-4308-bafa-9a6c5a2377e4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Double Kettlebell Snatch",
+      "aliases": [],
+      "instructions": [
+        "Place two kettlebells behind your feet. Bend your knees and sit back to pick up the kettlebells.",
+        "Swing the kettlebells between your legs forcefully and reverse the direction.",
+        "Drive through with your hips and lock the ketttlebells overhead in one uninterrupted motion."
+      ]
+    },
+    "es": {
+      "name": "Arranque con dos kettlebells",
+      "instructions": [
+        "Coloca dos kettlebells detrás de tus pies. Flexiona las rodillas y siéntate hacia atrás para recoger las kettlebells.",
+        "Balancea las kettlebells con fuerza entre las piernas e invierte la dirección.",
+        "Empuja con las caderas y bloquea las kettlebells por encima de la cabeza en un solo movimiento continuo."
+      ]
+    }
+  }
+}

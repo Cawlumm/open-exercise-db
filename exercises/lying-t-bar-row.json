@@ -1,0 +1,54 @@
+{
+  "id": "fb0faa96-01c8-4b93-a061-c586ed8945ea",
+  "slug": "lying-t-bar-row",
+  "source_id": "Lying_T-Bar_Row",
+  "created_at": "2026-08-15T19:29:51.136231Z",
+  "updated_at": "2026-08-15T19:29:51.136231Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c3abd3b6-d5be-4622-bd20-25ca6a60e0ac",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4a73ffa1-8a74-4ab2-8a4b-ce59f112815f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying T-Bar Row",
+      "aliases": [],
+      "instructions": [
+        "Load up the T-bar Row Machine with the desired weight and adjust the leg height so that your upper chest is at the top of the pad. Tip: In some machines all you can do is stand on the appropriate step that allows you to be at a height that has the upper chest at the top of the pad.",
+        "Lay face down on the pad and grab the handles. You can either use a palms down, palms up, or palms in position depending on what part of your back you want to emphasize.",
+        "Lift the bar off the rack and extend your arms in front of you. This will be your starting position.",
+        "As you exhale slowly pull the weight up and squeeze your back at the top of the movement. Tip: Keep the upper arms as close to the torso as possible throughout the movement in order to better engage the back muscles. Also, do not lift your body off of the pad at any time and refrain from using the biceps to lift the weight.",
+        "After a second contraction at the top of the movement, as you inhale, slowly go back down to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo en barra T acostado",
+      "instructions": [
+        "Carga la máquina de remo en barra T con el peso deseado y ajusta la altura de las piernas de modo que la parte alta del pecho quede en el borde superior de la almohadilla. Consejo: En algunas máquinas solo puedes pararte en el escalón adecuado que te deje a una altura en la que la parte alta del pecho quede en el borde superior de la almohadilla.",
+        "Acuéstate boca abajo sobre la almohadilla y sujeta las asas. Puedes usar un agarre con las palmas hacia abajo, hacia arriba o hacia adentro, según la parte de la espalda que quieras enfatizar.",
+        "Levanta la barra del soporte y extiende los brazos frente a ti. Esta será tu posición inicial.",
+        "Mientras exhalas, jala el peso lentamente hacia arriba y aprieta la espalda en la parte alta del movimiento. Consejo: Mantén la parte superior de los brazos lo más cerca posible del torso durante todo el movimiento para activar mejor los músculos de la espalda. Además, no despegues el cuerpo de la almohadilla en ningún momento y evita usar los bíceps para levantar el peso.",
+        "Después de una contracción de un segundo en la parte alta del movimiento, mientras inhalas, vuelve lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

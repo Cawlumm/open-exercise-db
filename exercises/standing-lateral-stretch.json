@@ -1,0 +1,46 @@
+{
+  "id": "63e60cc0-2d6c-445b-97b3-ef88edfb5056",
+  "slug": "standing-lateral-stretch",
+  "source_id": "Standing_Lateral_Stretch",
+  "created_at": "2026-08-15T19:36:58.478776Z",
+  "updated_at": "2026-08-15T19:36:58.478776Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8b453d37-f979-4ace-b801-db3c3e558721",
+      "license": "Unlicense"
+    },
+    {
+      "id": "dd445047-9743-45fc-975e-fd1f872ea242",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Lateral Stretch",
+      "aliases": [],
+      "instructions": [
+        "Take a slightly wider than hip distance stance with your knees slightly bent.",
+        "Place your right hand on your right hip to support the spine.",
+        "Raise your left arm in a vertical line and place your left hand behind your head. Keep it there as you incline your torso to the right.",
+        "Keep your weight evenly distributed between both legs (don't lean into your left hip). Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento lateral de pie",
+      "instructions": [
+        "Adopta una postura un poco más ancha que la cadera, con las rodillas ligeramente flexionadas.",
+        "Coloca la mano derecha sobre la cadera derecha para sostener la columna.",
+        "Levanta el brazo izquierdo en línea vertical y coloca la mano izquierda detrás de la cabeza. Mantenla ahí mientras inclinas el torso hacia la derecha.",
+        "Mantén el peso repartido por igual entre ambas piernas (no te apoyes en la cadera izquierda). Cambia de lado."
+      ]
+    }
+  }
+}

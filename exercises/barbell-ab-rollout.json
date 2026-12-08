@@ -1,0 +1,50 @@
+{
+  "id": "090e3c2e-9cd9-40d6-ba78-62ca30a49f89",
+  "slug": "barbell-ab-rollout",
+  "source_id": "Barbell_Ab_Rollout",
+  "created_at": "2026-08-15T19:17:53.331732Z",
+  "updated_at": "2026-08-15T19:17:53.331732Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "lower-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "42a7e6fc-74cd-4ccf-9f3b-2ca8f4f0d738",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c6e40add-06d7-43f6-a9ed-2c22d6755a0a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Ab Rollout",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need to get into a pushup position, but instead of having your hands of the floor, you will be grabbing on to an Olympic barbell (loaded with 5-10 lbs on each side) instead. This will be your starting position.",
+        "While keeping a slight arch on your back, lift your hips and roll the barbell towards your feet as you exhale. Tip: As you perform the movement, your glutes should be coming up, you should be keeping the abs tight and should maintain your back posture at all times. Also your arms should be staying perpendicular to the floor throughout the movement. If you don't, you will work out your shoulders and back more than the abs.",
+        "After a second contraction at the top, start to roll the barbell back forward to the starting position slowly as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Rueda abdominal con barra",
+      "instructions": [
+        "Para este ejercicio debes adoptar una posición de flexión de brazos, pero en lugar de apoyar las manos en el suelo, sujetarás una barra olímpica (cargada con 5-10 lbs de cada lado). Esta será tu posición inicial.",
+        "Manteniendo un ligero arco en la espalda, levanta la cadera y rueda la barra hacia tus pies mientras exhalas. Consejo: al hacer el movimiento, los glúteos deben subir, debes mantener los abdominales apretados y conservar la postura de la espalda en todo momento. Además, los brazos deben permanecer perpendiculares al suelo durante todo el movimiento. Si no lo haces, trabajarás más los hombros y la espalda que los abdominales.",
+        "Después de una contracción de un segundo arriba, comienza a rodar la barra de vuelta hacia adelante hasta la posición inicial lentamente mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

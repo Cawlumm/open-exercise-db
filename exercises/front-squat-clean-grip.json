@@ -1,0 +1,51 @@
+{
+  "id": "b6f36d68-838b-4daa-826b-e93ed77ea5d0",
+  "slug": "front-squat-clean-grip",
+  "source_id": "Front_Squat_Clean_Grip",
+  "created_at": "2026-08-15T19:26:19.611239Z",
+  "updated_at": "2026-08-15T19:26:19.611239Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c2b8c93c-1aab-4016-9afc-662689f53a4a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9769d123-f598-4280-939c-80f535c6a988",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Squat (Clean Grip)",
+      "aliases": [],
+      "instructions": [
+        "To begin, first set the bar in a rack slightly below shoulder level. Rest the bar on top of the deltoids, pushing into the clavicles, and lightly touching the throat. Your hands should be in a clean grip, touching the bar only with your fingers to help keep it in position.",
+        "Lift the bar off the rack by first pushing with your legs and at the same time straightening your torso. Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head and elbows up at all times. This will be your starting position.",
+        "Bend at the knees, sitting down between your legs. Continue down until your hamstrings are on your calves. Keep your knees aligned with your feet by consciously using your abductors to push your knees out as you squat.",
+        "Begin to raise the bar as you exhale by pushing the floor mainly with the heel or middle of your foot as you straighten the legs again and return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla frontal (agarre de cargada)",
+      "instructions": [
+        "Para empezar, coloca la barra en un rack un poco por debajo del nivel de los hombros. Apoya la barra sobre los deltoides, presionando contra las clavículas y rozando ligeramente la garganta. Tus manos deben estar en agarre de cargada, tocando la barra solo con los dedos para ayudar a mantenerla en posición.",
+        "Saca la barra del rack empujando primero con las piernas y enderezando el torso al mismo tiempo. Da un paso atrás y coloca las piernas con una postura media, al ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Mantén la cabeza y los codos arriba en todo momento. Esta será tu posición inicial.",
+        "Flexiona las rodillas, sentándote entre las piernas. Continúa hacia abajo hasta que los isquiotibiales toquen las pantorrillas. Mantén las rodillas alineadas con los pies usando conscientemente los abductores para empujar las rodillas hacia afuera mientras haces la sentadilla.",
+        "Comienza a subir la barra mientras exhalas, empujando el suelo principalmente con el talón o la parte media del pie, mientras enderezas las piernas de nuevo y regresas a la posición inicial."
+      ]
+    }
+  }
+}

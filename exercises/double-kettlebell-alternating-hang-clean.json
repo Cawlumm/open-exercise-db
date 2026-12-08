@@ -1,0 +1,53 @@
+{
+  "id": "e33fe2c7-58e1-4650-942e-097b924c75bc",
+  "slug": "double-kettlebell-alternating-hang-clean",
+  "source_id": "Double_Kettlebell_Alternating_Hang_Clean",
+  "created_at": "2026-08-15T19:23:34.988088Z",
+  "updated_at": "2026-08-15T19:23:34.988088Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "biceps",
+    "calves",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "11a44d5b-fc9d-474f-8e12-0697b0e0e91e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "eeb6f49a-3ceb-44f9-bc6a-570b773ed75c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Double Kettlebell Alternating Hang Clean",
+      "aliases": [],
+      "instructions": [
+        "Place two kettlebells between your feet. To get in the starting position, push your butt back and look straight ahead.",
+        "Clean one kettlebell to your shoulder and hold on to the other kettlebell.",
+        "With a fluid motion, lower the top kettlebell while driving the bottom kettlebell up."
+      ]
+    },
+    "es": {
+      "name": "Cargada colgante alterna con dos kettlebells",
+      "instructions": [
+        "Coloca dos kettlebells entre tus pies. Para llegar a la posición inicial, empuja los glúteos hacia atrás y mira al frente.",
+        "Lleva una kettlebell al hombro con una cargada y sostén la otra kettlebell.",
+        "Con un movimiento fluido, baja la kettlebell de arriba mientras subes la de abajo."
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "c79d1d5e-4375-4240-a5bb-739b4f6c696f",
+  "slug": "kettlebell-one-legged-deadlift",
+  "source_id": "Kettlebell_One-Legged_Deadlift",
+  "created_at": "2026-08-15T19:28:08.045499Z",
+  "updated_at": "2026-08-15T19:28:08.045499Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c2d77244-99dc-40c1-89a1-81686eaefa8b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d69fd166-ae42-436c-86e9-a27b56ddd8e9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell One-Legged Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Hold a kettlebell by the handle in one hand. Stand on one leg, on the same side that you hold the kettlebell.",
+        "Keeping that knee slightly bent, perform a stiff legged deadlift by bending at the hip, extending your free leg behind you for balance.",
+        "Continue lowering the kettlebell until you are parallel to the ground, and then return to the upright position."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto a una pierna con kettlebell",
+      "instructions": [
+        "Sostén una kettlebell por el asa con una mano. Párate sobre una pierna, la del mismo lado en que sostienes la kettlebell.",
+        "Manteniendo esa rodilla ligeramente flexionada, realiza un peso muerto con piernas rígidas flexionando la cadera y extendiendo la pierna libre hacia atrás para mantener el equilibrio.",
+        "Continúa bajando la kettlebell hasta quedar paralelo al suelo y luego regresa a la posición erguida."
+      ]
+    }
+  }
+}

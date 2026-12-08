@@ -1,0 +1,56 @@
+{
+  "id": "191f15c3-b074-4ed7-bcb8-8ce58f1bfcab",
+  "slug": "incline-bench-pull",
+  "source_id": "Incline_Bench_Pull",
+  "created_at": "2026-08-15T19:27:17.463355Z",
+  "updated_at": "2026-08-15T19:27:17.463355Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "lats",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "28102132-8388-42f8-badb-9b55347440ab",
+      "license": "Unlicense"
+    },
+    {
+      "id": "de3b4d53-f1eb-42d2-becc-45c055bcd776",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Bench Pull",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell in each hand and lie face down on an incline bench that is set to an incline that is approximately 30 degrees.",
+        "Let the arms hang to your sides fully extended as they point to the floor.",
+        "Turn the wrists until your hands have a pronated (palms down) grip.",
+        "Now flare the elbows out. This will be your starting position.",
+        "As you breathe out, start to pull the dumbbells up as if you are doing a reverse bench press. You will do this by bending at the elbows and bringing the upper arms up as you let the forearms hang. Continue this motion until the upper arms are at the same level as your back. Tip: The elbows will come out to the side and your upper arms and torso should make the letter \"T\" at the top of the movement. Hold the contraction at the top for a second.",
+        "Slowly go back down to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo en banco inclinado",
+      "instructions": [
+        "Toma una mancuerna en cada mano y acuéstate boca abajo en un banco inclinado ajustado a aproximadamente 30 grados.",
+        "Deja que los brazos cuelguen a los costados, totalmente extendidos y apuntando hacia el suelo.",
+        "Gira las muñecas hasta que las manos tengan un agarre prono (palmas hacia abajo).",
+        "Ahora abre los codos hacia afuera. Esta será tu posición inicial.",
+        "Mientras exhalas, comienza a jalar las mancuernas hacia arriba como si hicieras un press de banca invertido. Lo harás flexionando los codos y subiendo la parte superior de los brazos mientras dejas que los antebrazos cuelguen. Continúa este movimiento hasta que la parte superior de los brazos esté al mismo nivel que la espalda. Consejo: los codos saldrán hacia los lados y la parte superior de los brazos y el torso deben formar la letra \"T\" en la parte alta del movimiento. Mantén la contracción arriba durante un segundo.",
+        "Regresa lentamente a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

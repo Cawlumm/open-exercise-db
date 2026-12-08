@@ -1,0 +1,48 @@
+{
+  "id": "67aecedc-6cac-477d-a9f6-18942f7b7d7c",
+  "slug": "bodyweight-squat",
+  "source_id": "Bodyweight_Squat",
+  "created_at": "2026-08-15T19:19:38.498448Z",
+  "updated_at": "2026-08-15T19:19:38.498448Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "758408da-37f3-4f5b-90ef-b84cd948f9cf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "897b001c-0be8-4320-a6b4-c4fb79107523",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bodyweight Squat",
+      "aliases": [],
+      "instructions": [
+        "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
+        "Begin the movement by flexing your knees and hips, sitting back with your hips.",
+        "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con peso corporal",
+      "instructions": [
+        "Párate con los pies separados al ancho de los hombros. Puedes colocar las manos detrás de la cabeza. Esta será tu posición inicial.",
+        "Inicia el movimiento flexionando las rodillas y la cadera, llevando la cadera hacia atrás.",
+        "Continúa hacia abajo hasta la profundidad completa si puedes, e invierte el movimiento con rapidez hasta volver a la posición inicial. Al hacer la sentadilla, mantén la cabeza y el pecho en alto y empuja las rodillas hacia afuera."
+      ]
+    }
+  }
+}

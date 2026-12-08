@@ -1,0 +1,53 @@
+{
+  "id": "ea724ef3-44ce-4b36-a763-62f1afd0b390",
+  "slug": "smith-machine-pistol-squat",
+  "source_id": "Smith_Machine_Pistol_Squat",
+  "created_at": "2026-08-15T19:35:42.499966Z",
+  "updated_at": "2026-08-15T19:35:42.499966Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c6ff2983-834d-4543-bda7-46fb309b9055",
+      "license": "Unlicense"
+    },
+    {
+      "id": "33b93305-743b-4b0b-8b05-a56220ef4583",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Pistol Squat",
+      "aliases": [],
+      "instructions": [
+        "To begin, first set the bar to a position that best matches your height. Step under it and position the bar across the back of your shoulders.",
+        "Take the bar with your hands facing forward, unlock it and lift it off the rack by extending your legs. 3",
+        "Move one foot forward about 12 inches in front of the bar. Extend the other leg out in front of you, holding it off the ground. Look forward at all times and maintain a neutral or slightly arched spine. This will be your starting position.",
+        "Maintaining good posture, lower yourself by flexing the knee and hip, going down as far as flexibility allows.",
+        "Pause briefly at the bottom and then return to the starting position by driving through the heel of your foot, extending the knee and hip."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla pistola en máquina Smith",
+      "instructions": [
+        "Para comenzar, ajusta primero la barra a la posición que mejor se adapte a tu estatura. Colócate debajo de ella y apoya la barra sobre la parte posterior de los hombros.",
+        "Toma la barra con las manos hacia adelante, desbloquéala y sácala del soporte extendiendo las piernas.",
+        "Adelanta un pie unos 30 cm frente a la barra. Extiende la otra pierna hacia adelante, manteniéndola en el aire. Mira al frente en todo momento y mantén la columna neutra o ligeramente arqueada. Esta será tu posición inicial.",
+        "Manteniendo una buena postura, baja flexionando rodilla y cadera, descendiendo hasta donde te lo permita tu flexibilidad.",
+        "Haz una breve pausa abajo y regresa a la posición inicial empujando con el talón, extendiendo rodilla y cadera."
+      ]
+    }
+  }
+}

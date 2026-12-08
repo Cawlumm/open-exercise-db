@@ -1,0 +1,63 @@
+{
+  "id": "4365689a-b7f1-4731-adf3-834a295bf277",
+  "slug": "clean-and-jerk",
+  "source_id": "Clean_and_Jerk",
+  "created_at": "2026-08-15T19:22:06.466399Z",
+  "updated_at": "2026-08-15T19:22:06.466399Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "quadriceps",
+    "traps",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "869730a3-fc3f-47d8-81e9-a47828466758",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b7b22e1b-b6cf-495f-b094-16984a85d897",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Clean and Jerk",
+      "aliases": [],
+      "instructions": [
+        "With a barbell on the floor close to the shins, take an overhand or hook grip just outside the legs. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
+        "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. Move the weight with control as you continue to above the knees.",
+        "Next comes the second pull, the main source of acceleration for the clean. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward. There should be no need to actively pull through the arms to accelerate the weight; at the end of the second pull, the body should be fully extended, leaning slightly back, with the arms still extended.",
+        "As full extension is achieved, transition into the third pull by aggressively shrugging and flexing the arms with the elbows up and out. At peak extension, aggressively pull yourself down, rotating your elbows under the bar as you do so. Receive the bar in a front squat position, the depth of which is dependent upon the height of the bar at the end of the third pull. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed. Continue to descend to the bottom squat position, which will help in the recovery.",
+        "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position.",
+        "The second phase is the jerk, which raises the weight overhead. Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible.",
+        "Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
+        "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athletes effort to push the bar up will drive them down. The feet should be split, with one foot forward, and one foot back. Receive the bar with the arms locked out overhead. Return to a standing position."
+      ]
+    },
+    "es": {
+      "name": "Cargada y envión",
+      "instructions": [
+        "Con una barra en el suelo cerca de las espinillas, toma la barra con agarre prono o de gancho justo por fuera de las piernas. Baja las caderas con el peso en los talones, la espalda recta, la cabeza mirando al frente, el pecho en alto y los hombros justo por delante de la barra. Esta será tu posición inicial.",
+        "Comienza el primer tirón empujando con los talones y extendiendo las rodillas. El ángulo de la espalda debe mantenerse igual y los brazos deben permanecer rectos. Mueve el peso con control hasta pasar las rodillas.",
+        "Luego viene el segundo tirón, la principal fuente de aceleración de la cargada. Cuando la barra se acerque a la posición de mitad del muslo, empieza a extender las caderas. En un movimiento de salto, acelera extendiendo caderas, rodillas y tobillos, usando la velocidad para subir la barra. No debería ser necesario jalar activamente con los brazos para acelerar el peso; al final del segundo tirón, el cuerpo debe estar completamente extendido, ligeramente inclinado hacia atrás, con los brazos aún extendidos.",
+        "Cuando logres la extensión completa, pasa al tercer tirón encogiendo los hombros con fuerza y flexionando los brazos con los codos arriba y hacia afuera. En el punto máximo de extensión, jálate hacia abajo con fuerza, rotando los codos por debajo de la barra. Recibe la barra en una posición de sentadilla frontal, cuya profundidad depende de la altura de la barra al final del tercer tirón. La barra debe quedar apoyada sobre los hombros protraídos, rozando ligeramente la garganta, con las manos relajadas. Continúa bajando hasta la posición inferior de la sentadilla, lo que ayudará en la recuperación.",
+        "Recupérate de inmediato empujando con los talones, manteniendo el torso erguido y los codos arriba. Continúa hasta ponerte de pie.",
+        "La segunda fase es el envión, que lleva el peso por encima de la cabeza. De pie, con la barra apoyada en la parte frontal de los hombros, comienza con el impulso hacia abajo. Con los pies justo debajo de las caderas, flexiona las rodillas sin mover las caderas hacia atrás. Baja solo un poco e invierte la dirección con toda la potencia posible.",
+        "Empuja con los talones para generar la mayor velocidad y fuerza posibles, y asegúrate de apartar la cabeza del camino cuando la barra se separe de los hombros.",
+        "En este momento, cuando los pies dejan el suelo, debes colocarlos en la posición de recepción lo más rápido posible. En el breve instante en que los pies no empujan activamente contra la plataforma, el esfuerzo del atleta por subir la barra los empujará hacia abajo. Los pies deben quedar separados, uno adelante y otro atrás. Recibe la barra con los brazos bloqueados por encima de la cabeza. Vuelve a ponerte de pie."
+      ]
+    }
+  }
+}

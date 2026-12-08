@@ -1,0 +1,47 @@
+{
+  "id": "aed1e7a0-4e76-4e6d-87a3-9286f9f21b48",
+  "slug": "one-arm-kettlebell-floor-press",
+  "source_id": "One-Arm_Kettlebell_Floor_Press",
+  "created_at": "2026-08-15T19:30:37.804121Z",
+  "updated_at": "2026-08-15T19:30:37.804121Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d30142b3-8acd-405b-838c-ab46d426780c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9181ffbb-0ff7-4ac5-b725-107a192ac1ee",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Floor Press",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor holding a kettlebell with one hand, with your upper arm supported by the floor. The palm should be facing in.",
+        "Press the kettlebell straight up toward the ceiling, rotating your wrist.",
+        "Lower the kettlebell back to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Press de suelo con kettlebell a un brazo",
+      "instructions": [
+        "Acuéstate en el suelo sosteniendo una kettlebell con una mano, con la parte superior del brazo apoyada en el suelo. La palma debe mirar hacia adentro.",
+        "Empuja la kettlebell en línea recta hacia el techo, rotando la muñeca.",
+        "Baja la kettlebell de vuelta a la posición inicial y repite."
+      ]
+    }
+  }
+}

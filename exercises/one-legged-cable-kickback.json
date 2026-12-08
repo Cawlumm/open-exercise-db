@@ -1,0 +1,53 @@
+{
+  "id": "c51f6ef7-9341-4da7-8ba2-6188788f40d4",
+  "slug": "one-legged-cable-kickback",
+  "source_id": "One-Legged_Cable_Kickback",
+  "created_at": "2026-08-15T19:30:59.299471Z",
+  "updated_at": "2026-08-15T19:30:59.299471Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "02b64f04-d963-4150-b655-c714e4fff4b3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "61d73e18-2c10-461e-b4cd-b89877f42c76",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Legged Cable Kickback",
+      "aliases": [],
+      "instructions": [
+        "Hook a leather ankle cuff to a low cable pulley and then attach the cuff to your ankle.",
+        "Face the weight stack from a distance of about two feet, grasping the steel frame for support.",
+        "While keeping your knees and hips bent slightly and your abs tight, contract your glutes to slowly \"kick\" the working leg back in a semicircular arc as high as it will comfortably go as you breathe out. Tip: At full extension, squeeze your glutes for a second in order to achieve a peak contraction.",
+        "Now slowly bring your working leg forward, resisting the pull of the cable until you reach the starting position.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch legs and repeat the movement for the other side."
+      ]
+    },
+    "es": {
+      "name": "Patada de glúteo en polea a una pierna",
+      "instructions": [
+        "Engancha una tobillera de cuero a una polea baja y luego colócala en tu tobillo.",
+        "Ponte de frente a la pila de pesas, a una distancia de unos 60 cm, sujetándote del marco de acero para tener soporte.",
+        "Manteniendo las rodillas y las caderas ligeramente flexionadas y el abdomen apretado, contrae los glúteos para \"patear\" lentamente la pierna de trabajo hacia atrás en un arco semicircular, lo más alto que puedas cómodamente, mientras exhalas. Consejo: en la extensión completa, aprieta los glúteos durante un segundo para lograr una contracción máxima.",
+        "Ahora lleva lentamente la pierna de trabajo hacia adelante, resistiendo el tirón del cable hasta llegar a la posición inicial.",
+        "Repite el número recomendado de repeticiones.",
+        "Cambia de pierna y repite el movimiento del otro lado."
+      ]
+    }
+  }
+}

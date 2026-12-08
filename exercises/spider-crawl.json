@@ -1,0 +1,49 @@
+{
+  "id": "90048971-b2ae-4e96-b53b-d6e64b3bafe0",
+  "slug": "spider-crawl",
+  "source_id": "Spider_Crawl",
+  "created_at": "2026-08-15T19:36:04.403661Z",
+  "updated_at": "2026-08-15T19:36:04.403661Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f9120434-979c-4a97-a201-44d18afb3c64",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a53d571f-617f-486c-9e27-1864ee5afe94",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Spider Crawl",
+      "aliases": [],
+      "instructions": [
+        "Begin in a prone position on the floor. Support your weight on your hands and toes, with your feet together and your body straight. Your arms should be bent to 90 degrees. This will be your starting position.",
+        "Initiate the movement by raising one foot off of the ground. Externally rotate the leg and bring the knee toward your elbow, as far forward as possible.",
+        "Return this leg to the starting position and repeat on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Gateo de araña",
+      "instructions": [
+        "Comienza boca abajo en el suelo. Apoya tu peso en las manos y las puntas de los pies, con los pies juntos y el cuerpo recto. Tus brazos deben estar flexionados a 90 grados. Esta será tu posición inicial.",
+        "Inicia el movimiento levantando un pie del suelo. Rota la pierna hacia afuera y lleva la rodilla hacia el codo, lo más adelante posible.",
+        "Regresa esta pierna a la posición inicial y repite con el lado opuesto."
+      ]
+    }
+  }
+}

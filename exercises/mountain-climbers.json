@@ -1,0 +1,47 @@
+{
+  "id": "c97d4bae-8ba2-4999-b5b9-56748ae6bcf6",
+  "slug": "mountain-climbers",
+  "source_id": "Mountain_Climbers",
+  "created_at": "2026-08-15T19:30:09.806012Z",
+  "updated_at": "2026-08-15T19:30:09.806012Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "chest",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "031cac34-a5ef-4afe-9cb5-a9bdef1f6a93",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f420f39f-8fd4-4c31-93e3-8c58c47f61fa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Mountain Climbers",
+      "aliases": [],
+      "instructions": [
+        "Begin in a pushup position, with your weight supported by your hands and toes. Flexing the knee and hip, bring one leg until the knee is approximately under the hip. This will be your starting position.",
+        "Explosively reverse the positions of your legs, extending the bent leg until the leg is straight and supported by the toe, and bringing the other foot up with the hip and knee flexed. Repeat in an alternating fashion for 20-30 seconds."
+      ]
+    },
+    "es": {
+      "name": "Escaladores",
+      "instructions": [
+        "Comienza en posición de flexión, con tu peso apoyado en las manos y las puntas de los pies. Flexionando la rodilla y la cadera, lleva una pierna hacia adelante hasta que la rodilla quede aproximadamente debajo de la cadera. Esta será tu posición inicial.",
+        "Invierte de forma explosiva la posición de las piernas, extendiendo la pierna doblada hasta que quede recta y apoyada en la punta del pie, y llevando el otro pie hacia adelante con la cadera y la rodilla flexionadas. Repite de forma alternada durante 20-30 segundos."
+      ]
+    }
+  }
+}

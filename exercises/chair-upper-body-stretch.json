@@ -1,0 +1,45 @@
+{
+  "id": "e63f2e7d-ff5f-4584-be69-d9fc66954bb7",
+  "slug": "chair-upper-body-stretch",
+  "source_id": "Chair_Upper_Body_Stretch",
+  "created_at": "2026-08-15T19:21:37.800377Z",
+  "updated_at": "2026-08-15T19:21:37.800377Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "chest"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "848f5941-bb22-4ae6-8d34-8b130d8bb563",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f2fce20b-be4e-41e6-af3b-ec69f174b742",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chair Upper Body Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit on the edge of a chair, gripping the back of it.",
+        "Straighten your arms, keeping your back straight, and pull your upper body forward so you feel a stretch. Hold for 20-30 seconds."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de la parte superior del cuerpo en silla",
+      "instructions": [
+        "Siéntate en el borde de una silla, sujetando el respaldo.",
+        "Estira los brazos, manteniendo la espalda recta, y lleva la parte superior del cuerpo hacia adelante hasta sentir un estiramiento. Mantén de 20 a 30 segundos."
+      ]
+    }
+  }
+}

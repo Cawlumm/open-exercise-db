@@ -1,0 +1,53 @@
+{
+  "id": "c163afae-d259-4103-ad99-6be530f7d260",
+  "slug": "car-deadlift",
+  "source_id": "Car_Deadlift",
+  "created_at": "2026-08-15T19:21:18.036489Z",
+  "updated_at": "2026-08-15T19:21:18.036489Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "traps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0d49e4e0-6338-42fc-b565-a91d38bc879b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8321e2d4-b81a-487c-8f3e-a6a99f472db9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Car Deadlift",
+      "aliases": [],
+      "instructions": [
+        "This event apparatus typically has neutral grip handles, however some have a straight bar that you can approach like a normal deadlift. The apparatus can be loaded with a vehicle or other heavy objects such as tractor tires or kegs.",
+        "Center yourself between the handles if you are a strong squatter, or back a couple inches if you are a strong deadlifter. You feet should be about hip width apart. Bend at the hip to grip the handles. With your feet and your grip set, take a big breath and then lower your hips and flex the knees.",
+        "Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. As the weight comes up, pull your shoulder blades together as you drive your hips forward.",
+        "Lower the weight by bending at the hips and guiding it to the floor."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto de auto",
+      "instructions": [
+        "Este aparato de competencia suele tener manijas de agarre neutro, aunque algunos tienen una barra recta a la que puedes acercarte como en un peso muerto normal. El aparato puede cargarse con un vehículo u otros objetos pesados, como neumáticos de tractor o barriles.",
+        "Colócate centrado entre las manijas si eres fuerte en la sentadilla, o unos centímetros hacia atrás si eres fuerte en el peso muerto. Los pies deben quedar separados aproximadamente al ancho de las caderas. Inclínate desde la cadera para tomar las manijas. Con los pies y el agarre en su lugar, toma una gran bocanada de aire y luego baja las caderas y flexiona las rodillas.",
+        "Mira al frente, mantén el pecho en alto y la espalda arqueada, y empieza a empujar con los talones para mover el peso hacia arriba. Mientras el peso sube, junta los omóplatos al llevar las caderas hacia adelante.",
+        "Baja el peso flexionando las caderas y guiándolo hasta el suelo."
+      ]
+    }
+  }
+}

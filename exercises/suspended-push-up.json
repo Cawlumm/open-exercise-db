@@ -1,0 +1,50 @@
+{
+  "id": "066be29d-db57-4ec7-86a1-8f1a570237d9",
+  "slug": "suspended-push-up",
+  "source_id": "Suspended_Push-Up",
+  "created_at": "2026-08-15T19:37:54.233381Z",
+  "updated_at": "2026-08-15T19:37:54.233381Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "233ef6cb-3cb2-4cfb-92d1-6dd3c3939ae5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "53d95475-5e1a-438f-af1b-898237ac36bb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Suspended Push-Up",
+      "aliases": [],
+      "instructions": [
+        "Anchor your suspension straps securely to the top of a rack or other object.",
+        "Leaning into the straps, take a handle in each hand and move into a push-up plank position. You should be as close to parallel to the ground as you can manage with your arms fully extended, maintaining good posture.",
+        "Maintaining a straight, rigid torso, descend slowly by allowing the elbows to flex.",
+        "Continue until your elbows break 90 degrees, pausing before you extend to return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Flexiones en suspensión",
+      "instructions": [
+        "Ancla las correas de suspensión de forma segura a la parte superior de un rack u otro objeto.",
+        "Inclinándote hacia las correas, toma un asa con cada mano y colócate en posición de plancha para flexiones. Debes quedar lo más paralelo al suelo que puedas, con los brazos totalmente extendidos y buena postura.",
+        "Manteniendo el torso recto y rígido, desciende lentamente flexionando los codos.",
+        "Continúa hasta que los codos pasen los 90 grados y haz una pausa antes de extender para volver a la posición inicial."
+      ]
+    }
+  }
+}

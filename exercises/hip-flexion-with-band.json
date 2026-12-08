@@ -1,0 +1,47 @@
+{
+  "id": "fd7494ef-f381-4785-bfd4-54d768f98d37",
+  "slug": "hip-flexion-with-band",
+  "source_id": "Hip_Flexion_with_Band",
+  "created_at": "2026-08-15T19:27:00.796679Z",
+  "updated_at": "2026-08-15T19:27:00.796679Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ffc611e2-62e6-41c9-a32c-8e2d930150ca",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e944023a-5d43-4e01-a758-9a12ae66685f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hip Flexion with Band",
+      "aliases": [],
+      "instructions": [
+        "Secure one end of the band to the lower portion of a post and attach the other to one ankle.",
+        "Face away from the attachment point of the band.",
+        "Keeping your head and your chest up, raise your knee up to 90 degrees and pause.",
+        "Return the leg to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Flexión de cadera con banda elástica",
+      "instructions": [
+        "Fija un extremo de la banda a la parte baja de un poste y sujeta el otro a un tobillo.",
+        "Colócate de espaldas al punto de anclaje de la banda.",
+        "Manteniendo la cabeza y el pecho arriba, sube la rodilla hasta 90 grados y haz una pausa.",
+        "Regresa la pierna a la posición inicial."
+      ]
+    }
+  }
+}

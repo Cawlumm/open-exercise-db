@@ -1,0 +1,44 @@
+{
+  "id": "9e830f72-ba02-4f4c-8699-90c71871ea21",
+  "slug": "jogging-treadmill",
+  "source_id": "Jogging_Treadmill",
+  "created_at": "2026-08-15T19:28:00.366523Z",
+  "updated_at": "2026-08-15T19:28:00.366523Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e29a1df4-e641-49ee-b412-cf2eb12da703",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9789d3e5-b369-4118-87f5-d336ea12835c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Jogging, Treadmill",
+      "aliases": [],
+      "instructions": [
+        "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+        "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than jogging outside. A 150 lb person will burn almost 250 calories jogging for 30 minutes, compared to more than 450 calories running. Maintain proper posture as you jog, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+      ]
+    },
+    "es": {
+      "name": "Trote en cinta",
+      "instructions": [
+        "Para empezar, súbete a la cinta y selecciona la opción deseada en el menú. La mayoría de las cintas tienen un modo manual, o puedes seleccionar un programa. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. La inclinación se puede ajustar para cambiar la intensidad del entrenamiento.",
+        "Las cintas ofrecen comodidad, beneficios cardiovasculares y, por lo general, tienen menos impacto que trotar al aire libre. Una persona de 150 lb quemará casi 250 calorías trotando durante 30 minutos, frente a más de 450 calorías corriendo. Mantén una postura correcta mientras trotas y solo sujétate de las barras cuando sea necesario, por ejemplo al bajarte o al revisar tu frecuencia cardíaca."
+      ]
+    }
+  }
+}

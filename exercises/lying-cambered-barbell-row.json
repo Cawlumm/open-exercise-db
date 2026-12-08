@@ -1,0 +1,51 @@
+{
+  "id": "31474483-369c-48dc-8fd4-b289ca352a47",
+  "slug": "lying-cambered-barbell-row",
+  "source_id": "Lying_Cambered_Barbell_Row",
+  "created_at": "2026-08-15T19:29:28.331281Z",
+  "updated_at": "2026-08-15T19:29:28.331281Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d27fd81b-06f5-4933-9b8c-30e80a4261e9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a6dfa9cf-ee20-48f9-80a8-f7e4354e356e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Cambered Barbell Row",
+      "aliases": [],
+      "instructions": [
+        "Place a cambered bar underneath an exercise bench.",
+        "Lie face down on the exercise bench and grab the bar using a palms down (pronated grip) that is wider than shoulder width. This will be your starting position.",
+        "As you exhale row the bar up as you keep the elbows close to your body to either your chest, in order to target the upper mid back, or to your stomach if targeting the lats is your goal.",
+        "After a second hold at the top, lower back down to the starting position slowly as you inhale."
+      ]
+    },
+    "es": {
+      "name": "Remo acostado con barra curva",
+      "instructions": [
+        "Coloca una barra curva (cambered) debajo de un banco de ejercicio.",
+        "Acuéstate boca abajo en el banco y sujeta la barra con un agarre prono (palmas hacia abajo) más ancho que los hombros. Esta será tu posición inicial.",
+        "Mientras exhalas, rema la barra hacia arriba manteniendo los codos cerca del cuerpo, hacia el pecho si quieres trabajar la parte alta de la espalda media, o hacia el abdomen si tu objetivo es trabajar los dorsales.",
+        "Después de mantener un segundo arriba, baja lentamente a la posición inicial mientras inhalas."
+      ]
+    }
+  }
+}

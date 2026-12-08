@@ -1,0 +1,47 @@
+{
+  "id": "5313da83-95b1-4dfb-beae-94d12d46fb90",
+  "slug": "wide-stance-stiff-legs",
+  "source_id": "Wide_Stance_Stiff_Legs",
+  "created_at": "2026-08-15T19:39:10.481978Z",
+  "updated_at": "2026-08-15T19:39:10.481978Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "adductors",
+    "glutes",
+    "lower-back"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0c2b4b71-c8b1-4bfb-80c2-5032128e81db",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b56bcef0-393f-439e-9c52-1d82e040bd14",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wide Stance Stiff Legs",
+      "aliases": [],
+      "instructions": [
+        "Begin with a barbell loaded on the floor. Adopt a wide stance, and then bend at the hips to grab the bar. Your hips should be as far back as possible, and your legs nearly straight. Keep your back straight, and your head and chest up. This will be your starting position.",
+        "Begin the movement be engaging the hips, driving them forward as you allow the arms to hang straight. Continue until you are standing straight up, and then slowly return the weight to the starting position. For successive reps, the weight need not touch the floor."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto rumano con postura amplia",
+      "instructions": [
+        "Empieza con una barra cargada en el suelo. Adopta una postura amplia y luego flexiona la cadera para tomar la barra. La cadera debe quedar lo más atrás posible y las piernas casi rectas. Mantén la espalda recta y la cabeza y el pecho arriba. Esta será tu posición inicial.",
+        "Inicia el movimiento activando la cadera, llevándola hacia adelante mientras dejas que los brazos cuelguen rectos. Continúa hasta quedar de pie, derecho, y luego devuelve lentamente el peso a la posición inicial. En las repeticiones siguientes, el peso no necesita tocar el suelo."
+      ]
+    }
+  }
+}

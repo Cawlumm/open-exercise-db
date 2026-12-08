@@ -1,0 +1,52 @@
+{
+  "id": "69429331-dd3e-42ca-a0ab-892e148ecc20",
+  "slug": "close-grip-barbell-bench-press",
+  "source_id": "Close-Grip_Barbell_Bench_Press",
+  "created_at": "2026-08-15T19:22:14.477292Z",
+  "updated_at": "2026-08-15T19:22:14.477292Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "085e4f6b-343b-4eca-80d8-3343e8811e70",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c8a80d36-a830-4242-98da-61f652ba2bec",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Close-Grip Barbell Bench Press",
+      "aliases": [],
+      "instructions": [
+        "Lie back on a flat bench. Using a close grip (around shoulder width), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+        "As you breathe in, come down slowly until you feel the bar on your middle chest. Tip: Make sure that - as opposed to a regular bench press - you keep the elbows close to the torso at all times in order to maximize triceps involvement.",
+        "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your triceps muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ]
+    },
+    "es": {
+      "name": "Press de banca con barra y agarre cerrado",
+      "instructions": [
+        "Acuéstate en un banco plano. Con un agarre cerrado (alrededor del ancho de los hombros), levanta la barra del soporte y sostenla recta sobre ti con los brazos bloqueados. Esta será tu posición inicial.",
+        "Mientras inhalas, baja lentamente hasta sentir la barra en la parte media del pecho. Consejo: asegúrate de que, a diferencia de un press de banca normal, mantengas los codos cerca del torso en todo momento para maximizar la participación de los tríceps.",
+        "Después de una pausa de un segundo, lleva la barra de vuelta a la posición inicial mientras exhalas y empujas la barra usando los tríceps. Bloquea los brazos en la posición de contracción, mantén un segundo y luego empieza a bajar lentamente otra vez. Consejo: bajar debe tomar al menos el doble de tiempo que subir.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cuando termines, coloca la barra de nuevo en el soporte."
+      ]
+    }
+  }
+}

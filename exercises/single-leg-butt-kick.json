@@ -1,0 +1,50 @@
+{
+  "id": "d4224e3a-0b50-4b2d-91b8-5d4ec00afe4e",
+  "slug": "single-leg-butt-kick",
+  "source_id": "Single_Leg_Butt_Kick",
+  "created_at": "2026-08-15T19:35:07.489375Z",
+  "updated_at": "2026-08-15T19:35:07.489375Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c2397bad-45d4-48af-b7cf-7c83a2ad90c3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5357066b-9e10-4774-b2aa-eb78d8a8dc6b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single Leg Butt Kick",
+      "aliases": [],
+      "instructions": [
+        "Begin by standing on one leg, with the bent knee raised. This will be your start position.",
+        "Using a countermovement jump, take off upward by extending the hip, knee, and ankle of the grounded leg.",
+        "Immediately flex the knee and attempt to touch your butt with the heel of your jumping leg.",
+        "Return the leg to a partially bent position underneath the hips and land. Your opposite leg should stay in relatively the same position throughout the drill."
+      ]
+    },
+    "es": {
+      "name": "Talón al glúteo a una pierna",
+      "instructions": [
+        "Comienza de pie sobre una pierna, con la rodilla de la otra flexionada y elevada. Esta será tu posición inicial.",
+        "Usando un salto con contramovimiento, despega hacia arriba extendiendo la cadera, la rodilla y el tobillo de la pierna de apoyo.",
+        "De inmediato, flexiona la rodilla e intenta tocarte el glúteo con el talón de la pierna que salta.",
+        "Regresa la pierna a una posición parcialmente flexionada debajo de la cadera y aterriza. La pierna opuesta debe mantenerse más o menos en la misma posición durante todo el ejercicio."
+      ]
+    }
+  }
+}

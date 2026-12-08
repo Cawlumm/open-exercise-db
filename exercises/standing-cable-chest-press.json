@@ -1,0 +1,50 @@
+{
+  "id": "28773909-7725-48be-b52a-acf7e05b0feb",
+  "slug": "standing-cable-chest-press",
+  "source_id": "Standing_Cable_Chest_Press",
+  "created_at": "2026-08-15T19:36:34.72551Z",
+  "updated_at": "2026-08-15T19:36:34.72551Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "14cfd8df-4865-4259-ad13-434c8815cda8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "54c67372-b222-4621-aafc-23a34a624218",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Cable Chest Press",
+      "aliases": [],
+      "instructions": [
+        "Position dual pulleys to chest height and select an appropriate weight. Stand a foot or two in front of the cables, holding one in each hand. You can stagger your stance for better stability.",
+        "Position the upper arm at a 90 degree angle with the shoulder blades together. This will be your starting position.",
+        "Keeping the rest of the body stationary, extend through the elbows to press the handles forward, drawing them together in front of you.",
+        "Pause at the top of the motion, and return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Press de pecho en polea de pie",
+      "instructions": [
+        "Coloca las dos poleas a la altura del pecho y selecciona un peso adecuado. Párate a uno o dos pies (30 a 60 cm) frente a los cables, sosteniendo uno en cada mano. Puedes escalonar los pies para mayor estabilidad.",
+        "Coloca la parte superior del brazo en un ángulo de 90 grados con los omóplatos juntos. Esta será tu posición inicial.",
+        "Manteniendo el resto del cuerpo quieto, extiende los codos para empujar las asas hacia adelante, juntándolas frente a ti.",
+        "Haz una pausa en la parte alta del movimiento y vuelve a la posición inicial."
+      ]
+    }
+  }
+}

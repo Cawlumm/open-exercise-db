@@ -1,0 +1,45 @@
+{
+  "id": "2dace56f-e0d4-4121-8133-5fceca51872b",
+  "slug": "two-arm-kettlebell-military-press",
+  "source_id": "Two-Arm_Kettlebell_Military_Press",
+  "created_at": "2026-08-15T19:38:30.082231Z",
+  "updated_at": "2026-08-15T19:38:30.082231Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9b4af920-2151-4e90-a347-3d374d767cfe",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cd2b8547-3242-431d-ab4d-e78e06a072f5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Two-Arm Kettlebell Military Press",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you swing the kettlebells towards your shoulders. Rotate your wrists as you do so, so that the palms face forward.",
+        "Press the kettlebells up and out. As the kettlebells pass your head, lean into the weights so that the kettlebells are racked behind your head. Make sure to contract your lats, butt, and stomach for added stability."
+      ]
+    },
+    "es": {
+      "name": "Press militar con dos kettlebells",
+      "instructions": [
+        "Lleva dos kettlebells a los hombros. Súbelas a los hombros extendiendo las piernas y la cadera mientras las balanceas hacia los hombros. Rota las muñecas al hacerlo, de modo que las palmas miren hacia adelante.",
+        "Presiona las kettlebells hacia arriba y hacia afuera. Cuando las kettlebells pasen la cabeza, inclínate hacia los pesos de modo que las kettlebells queden apoyadas detrás de la cabeza. Asegúrate de contraer los dorsales, los glúteos y el abdomen para mayor estabilidad."
+      ]
+    }
+  }
+}

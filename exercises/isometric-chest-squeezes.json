@@ -1,0 +1,52 @@
+{
+  "id": "824a047b-1f9d-45b5-a4dc-132a70afb378",
+  "slug": "isometric-chest-squeezes",
+  "source_id": "Isometric_Chest_Squeezes",
+  "created_at": "2026-08-15T19:27:47.35308Z",
+  "updated_at": "2026-08-15T19:27:47.35308Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "68fe48c9-e2bd-4fa6-aad9-89cc1257324b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5ae366ec-07de-4e68-a1af-a8ebbefbd513",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Isometric Chest Squeezes",
+      "aliases": [],
+      "instructions": [
+        "While either seating or standing, bend your arms at a 90-degree angle and place the palms of your hands together in front of your chest. Tip: Your hands should be open with the palms together and fingers facing forward (perpendicular to your torso).",
+        "Push both hands against each other as you contract your chest. Start with slow tension and increase slowly. Keep breathing normally as you execute this contraction.",
+        "Hold for the recommended number of seconds.",
+        "Now release the tension slowly.",
+        "Rest for the recommended amount of time and repeat."
+      ]
+    },
+    "es": {
+      "name": "Apretones isométricos de pecho",
+      "instructions": [
+        "Sentado o de pie, flexiona los brazos en un ángulo de 90 grados y junta las palmas de las manos frente al pecho. Consejo: las manos deben estar abiertas, con las palmas juntas y los dedos apuntando hacia adelante (perpendiculares al torso).",
+        "Empuja ambas manos una contra otra mientras contraes el pecho. Empieza con una tensión lenta y auméntala poco a poco. Sigue respirando con normalidad mientras realizas esta contracción.",
+        "Mantén durante el número de segundos recomendado.",
+        "Ahora suelta la tensión lentamente.",
+        "Descansa el tiempo recomendado y repite."
+      ]
+    }
+  }
+}

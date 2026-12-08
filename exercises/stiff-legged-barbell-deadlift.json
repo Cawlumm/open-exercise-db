@@ -1,0 +1,52 @@
+{
+  "id": "f9d32f82-c273-4888-b0bb-5dc5441e0f27",
+  "slug": "stiff-legged-barbell-deadlift",
+  "source_id": "Stiff-Legged_Barbell_Deadlift",
+  "created_at": "2026-08-15T19:37:30.692577Z",
+  "updated_at": "2026-08-15T19:37:30.692577Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d0d34a31-74bb-461c-949f-9da223059eae",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3d3f455d-f35a-4ee9-8076-4185cbc90c69",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Stiff-Legged Barbell Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Grasp a bar using an overhand grip (palms facing down). You may need some wrist wraps if using a significant amount of weight.",
+        "Stand with your torso straight and your legs spaced using a shoulder width or narrower stance. The knees should be slightly bent. This is your starting position.",
+        "Keeping the knees stationary, lower the barbell to over the top of your feet by bending at the hips while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Inhale as you perform this movement.",
+        "Start bringing your torso up straight again by extending your hips until you are back at the starting position. Exhale as you perform this movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con barra y piernas rígidas",
+      "instructions": [
+        "Toma una barra con agarre prono (palmas hacia abajo). Puede que necesites correas para las muñecas si usas bastante peso.",
+        "Párate con el torso recto y las piernas separadas al ancho de los hombros o más juntas. Las rodillas deben estar ligeramente flexionadas. Esta es tu posición inicial.",
+        "Manteniendo las rodillas quietas, baja la barra por encima de los pies flexionando la cadera mientras mantienes la espalda recta. Sigue avanzando como si fueras a recoger algo del suelo hasta que sientas un estiramiento en los isquiotibiales. Inhala mientras haces este movimiento.",
+        "Empieza a subir el torso de nuevo hasta quedar recto, extendiendo las caderas, hasta volver a la posición inicial. Exhala mientras haces este movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

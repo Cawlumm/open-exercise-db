@@ -1,0 +1,49 @@
+{
+  "id": "f408be97-b93f-4fef-812e-db5e03a3b50a",
+  "slug": "rope-crunch",
+  "source_id": "Rope_Crunch",
+  "created_at": "2026-08-15T19:33:25.857192Z",
+  "updated_at": "2026-08-15T19:33:25.857192Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "36399825-14dc-4b8d-9f2b-8f42d4b224af",
+      "license": "Unlicense"
+    },
+    {
+      "id": "18234894-b9a6-4e78-9bbf-e9aea2b050a9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rope Crunch",
+      "aliases": [],
+      "instructions": [
+        "Kneel 1-2 feet in front of a cable system with a rope attached.",
+        "After selecting an appropriate weight, grasp the rope with both hands reaching overhead. Your torso should be upright in the starting position.",
+        "To begin, flex at the spine, attempting to bring your rib cage to your legs as you pull the cable down.",
+        "Pause at the bottom of the motion, and then slowly return to the starting position.",
+        "These can be done with twists or to the side to hit the obliques."
+      ]
+    },
+    "es": {
+      "name": "Crunch con cuerda en polea",
+      "instructions": [
+        "Arrodíllate a 1-2 pies frente a una polea con una cuerda conectada.",
+        "Después de elegir un peso adecuado, sujeta la cuerda con ambas manos, llevándolas por encima de la cabeza. El torso debe estar erguido en la posición inicial.",
+        "Para comenzar, flexiona la columna intentando acercar la caja torácica a las piernas mientras tiras del cable hacia abajo.",
+        "Haz una pausa en la parte inferior del movimiento y luego regresa lentamente a la posición inicial.",
+        "Se pueden hacer con giros o hacia un lado para trabajar los oblicuos."
+      ]
+    }
+  }
+}

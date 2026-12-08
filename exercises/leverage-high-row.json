@@ -1,0 +1,49 @@
+{
+  "id": "b0ff8abf-4217-4d82-95fc-db6be2653eee",
+  "slug": "leverage-high-row",
+  "source_id": "Leverage_High_Row",
+  "created_at": "2026-08-15T19:29:01.891034Z",
+  "updated_at": "2026-08-15T19:29:01.891034Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5d07b151-75c3-4e25-853a-7ffe231c4dae",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2900c7be-e621-4b5e-95e2-f6876470f974",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leverage High Row",
+      "aliases": [],
+      "instructions": [
+        "Load an appropriate weight onto the pins and adjust the seat height so that you can just reach the handles above you. Adjust the knee pad to help keep you down. Grasp the handles with a pronated grip. This will be your starting position.",
+        "Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.",
+        "Pause at the bottom of the motion, and then slowly return the handles to the starting position.",
+        "For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked."
+      ]
+    },
+    "es": {
+      "name": "Remo alto en máquina de palanca",
+      "instructions": [
+        "Carga un peso adecuado en las clavijas y ajusta la altura del asiento de modo que apenas alcances las manijas por encima de ti. Ajusta la rodillera para ayudarte a mantenerte abajo. Sujeta las manijas con un agarre prono. Esta será tu posición inicial.",
+        "Jala las manijas hacia el torso, retrayendo las escápulas mientras flexionas los codos.",
+        "Haz una pausa en la parte baja del movimiento y luego devuelve lentamente las manijas a la posición inicial.",
+        "En repeticiones múltiples, evita devolver el peso por completo a los topes para mantener la tensión en los músculos que trabajan."
+      ]
+    }
+  }
+}

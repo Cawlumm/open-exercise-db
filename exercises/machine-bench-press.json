@@ -1,0 +1,56 @@
+{
+  "id": "abdd8240-47a9-43f8-b06b-51ed88519e3d",
+  "slug": "machine-bench-press",
+  "source_id": "Machine_Bench_Press",
+  "created_at": "2026-08-15T19:29:53.645126Z",
+  "updated_at": "2026-08-15T19:29:53.645126Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "51f81c2f-ea53-411e-803c-56cc50ba27a9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ac400fce-ed29-417a-ac13-e908fec47b63",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Machine Bench Press",
+      "aliases": [],
+      "instructions": [
+        "Sit down on the Chest Press Machine and select the weight.",
+        "Step on the lever provided by the machine since it will help you to bring the handles forward so that you can grab the handles and fully extend the arms.",
+        "Grab the handles with a palms-down grip and lift your elbows so that your upper arms are parallel to the floor to the sides of your torso. Tip: Your forearms will be pointing forward since you are grabbing the handles. Once you bring the handles forward and extend the arms you will be at the starting position.",
+        "Now bring the handles back towards you as you breathe in.",
+        "Push the handles away from you as you flex your pecs and you breathe out. Hold the contraction for a second before going back to the starting position.",
+        "Repeat for the recommended amount of reps.",
+        "When finished step on the lever again and slowly get the handles back to their original place."
+      ]
+    },
+    "es": {
+      "name": "Press de banca en máquina",
+      "instructions": [
+        "Siéntate en la máquina de press de pecho y selecciona el peso.",
+        "Pisa la palanca que trae la máquina, ya que te ayudará a llevar las asas hacia adelante para que puedas sujetarlas y extender por completo los brazos.",
+        "Sujeta las asas con un agarre con las palmas hacia abajo y levanta los codos de modo que la parte superior de los brazos quede paralela al suelo a los lados del torso. Consejo: Tus antebrazos apuntarán hacia adelante porque estás sujetando las asas. Una vez que lleves las asas hacia adelante y extiendas los brazos, estarás en la posición inicial.",
+        "Ahora lleva las asas de vuelta hacia ti mientras inhalas.",
+        "Empuja las asas lejos de ti mientras contraes los pectorales y exhalas. Mantén la contracción durante un segundo antes de volver a la posición inicial.",
+        "Repite el número de repeticiones recomendado.",
+        "Al terminar, pisa de nuevo la palanca y devuelve lentamente las asas a su lugar original."
+      ]
+    }
+  }
+}

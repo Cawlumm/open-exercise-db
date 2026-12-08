@@ -1,0 +1,52 @@
+{
+  "id": "7ee6806e-0db7-420a-9fc6-22f499fbf383",
+  "slug": "incline-push-up-close-grip",
+  "source_id": "Incline_Push-Up_Close-Grip",
+  "created_at": "2026-08-15T19:27:31.697378Z",
+  "updated_at": "2026-08-15T19:27:31.697378Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6bb74ca7-ba06-432b-bd97-0963bd0a7f85",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3286af2a-5aee-4abc-ae89-5c55a231fe4f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Push-Up Close-Grip",
+      "aliases": [],
+      "instructions": [
+        "Stand facing a Smith machine bar or sturdy elevated platform at an appropriate height.",
+        "Place your hands next to one another on the bar.",
+        "Position your feet back from the bar with arms and body straight. This will be your starting position.",
+        "Keeping your body straight, lower your chest to the bar by bending the arms.",
+        "Return to the starting position by extending the elbows, pressing yourself back up."
+      ]
+    },
+    "es": {
+      "name": "Flexiones inclinadas con agarre cerrado",
+      "instructions": [
+        "Párate frente a la barra de una máquina Smith o una plataforma elevada y firme, a una altura adecuada.",
+        "Coloca las manos juntas sobre la barra.",
+        "Coloca los pies hacia atrás, lejos de la barra, con los brazos y el cuerpo rectos. Esta será tu posición inicial.",
+        "Manteniendo el cuerpo recto, baja el pecho hasta la barra flexionando los brazos.",
+        "Regresa a la posición inicial extendiendo los codos y empujándote hacia arriba."
+      ]
+    }
+  }
+}

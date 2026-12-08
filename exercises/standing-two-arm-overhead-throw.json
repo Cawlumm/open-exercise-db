@@ -1,0 +1,48 @@
+{
+  "id": "62ad8269-8250-4369-be81-6bb555748245",
+  "slug": "standing-two-arm-overhead-throw",
+  "source_id": "Standing_Two-Arm_Overhead_Throw",
+  "created_at": "2026-08-15T19:37:25.547661Z",
+  "updated_at": "2026-08-15T19:37:25.547661Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "lats"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d8e429d1-66ed-4eba-9f86-2a8e862733e1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f067f87c-8ee3-42c3-8687-e877afb9bb12",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Two-Arm Overhead Throw",
+      "aliases": [],
+      "instructions": [
+        "Stand with your feet shoulder width apart holding a medicine ball in both hands. To begin, reach the medicine ball deep behind your head as you bend the knees slightly and lean back.",
+        "Violently throw the ball forward, flexing at the hip and using your whole body to complete the movement.",
+        "The medicine ball can be thrown to a partner or to a wall, receiving it as it bounces back."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento por encima de la cabeza con dos brazos de pie",
+      "instructions": [
+        "Párate con los pies separados al ancho de los hombros, sosteniendo un balón medicinal con ambas manos. Para empezar, lleva el balón muy atrás de la cabeza mientras flexionas ligeramente las rodillas e inclinas el cuerpo hacia atrás.",
+        "Lanza el balón hacia adelante con fuerza, flexionando la cadera y usando todo el cuerpo para completar el movimiento.",
+        "El balón medicinal puede lanzarse a un compañero o contra una pared, recibiéndolo cuando rebote."
+      ]
+    }
+  }
+}

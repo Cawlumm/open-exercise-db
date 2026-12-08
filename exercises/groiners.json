@@ -1,0 +1,45 @@
+{
+  "id": "b18eff7a-8147-4da8-94fb-9316f34bace8",
+  "slug": "groiners",
+  "source_id": "Groiners",
+  "created_at": "2026-08-15T19:26:35.682523Z",
+  "updated_at": "2026-08-15T19:26:35.682523Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "62c8549b-74fd-4837-a680-4003138a8103",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cd8b1393-be52-451e-a6de-00804f02450a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Groiners",
+      "aliases": [],
+      "instructions": [
+        "Begin in a pushup position on the floor. This will be your starting position.",
+        "Using both legs, jump forward landing with your feet next to your hands. Keep your head up as you do so.",
+        "Return to the starting position and immediately repeat the movement, continuing for 10-20 repetitions."
+      ]
+    },
+    "es": {
+      "name": "Groiners",
+      "instructions": [
+        "Comienza en posición de flexión de brazos en el suelo. Esta será tu posición inicial.",
+        "Con ambas piernas, salta hacia adelante y aterriza con los pies junto a las manos. Mantén la cabeza arriba mientras lo haces.",
+        "Regresa a la posición inicial y repite el movimiento de inmediato, continuando durante 10-20 repeticiones."
+      ]
+    }
+  }
+}

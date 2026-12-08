@@ -1,0 +1,52 @@
+{
+  "id": "0196a20f-2939-4011-995a-56698befa022",
+  "slug": "bent-press",
+  "source_id": "Bent_Press",
+  "created_at": "2026-08-15T19:19:22.829809Z",
+  "updated_at": "2026-08-15T19:19:22.829809Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "quadriceps",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6f682a35-abae-44a8-87fb-4413747f7b55",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e143d365-b973-4bcc-b539-6be083e43393",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bent Press",
+      "aliases": [],
+      "instructions": [
+        "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so. This will be your starting position.",
+        "Begin my leaning to the side opposite the kettlebell, continuing until you are able to touch the ground with your free hand, keeping your eyes on the kettlebell. As you do so, press the weight vertically be extending through the elbow, keeping your arm perpendicular to the ground.",
+        "Return to an upright position, with the kettlebell above your head. Return the kettlebell to the shoulder and repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press inclinado con kettlebell (bent press)",
+      "instructions": [
+        "Lleva una kettlebell al hombro con un clean. Súbela al hombro extendiendo las piernas y la cadera mientras la elevas hacia el hombro. La muñeca debe girar al hacerlo. Esta será tu posición inicial.",
+        "Comienza inclinándote hacia el lado opuesto a la kettlebell, hasta poder tocar el suelo con la mano libre, manteniendo la mirada en la kettlebell. Al hacerlo, presiona el peso en vertical extendiendo el codo, manteniendo el brazo perpendicular al suelo.",
+        "Regresa a una posición erguida, con la kettlebell sobre la cabeza. Regresa la kettlebell al hombro y repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

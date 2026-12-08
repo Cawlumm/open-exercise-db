@@ -1,0 +1,49 @@
+{
+  "id": "ad9a1f49-1f2d-457b-9822-514a8a003c60",
+  "slug": "good-morning",
+  "source_id": "Good_Morning",
+  "created_at": "2026-08-15T19:26:30.176699Z",
+  "updated_at": "2026-08-15T19:26:30.176699Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abdominals",
+    "glutes",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bca85b06-0478-47c9-9ba7-dcbd467ca5be",
+      "license": "Unlicense"
+    },
+    {
+      "id": "99efb7e2-8a3d-4f7f-a75c-d20ace4274dc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Good Morning",
+      "aliases": [],
+      "instructions": [
+        "Begin with a bar on a rack at shoulder height. Rack the bar across the rear of your shoulders as you would a power squat, not on top of your shoulders. Keep your back tight, shoulder blades pinched together, and your knees slightly bent. Step back from the rack.",
+        "Begin by bending at the hips, moving them back as you bend over to near parallel. Keep your back arched and your cervical spine in proper alignment.",
+        "Reverse the motion by extending through the hips with your glutes and hamstrings. Continue until you have returned to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Buenos días",
+      "instructions": [
+        "Comienza con una barra en un rack a la altura de los hombros. Coloca la barra sobre la parte posterior de los hombros como en una sentadilla de powerlifting, no sobre la parte superior de los hombros. Mantén la espalda firme, los omóplatos juntos y las rodillas ligeramente flexionadas. Da un paso atrás para separarte del rack.",
+        "Comienza flexionando la cadera, llevándola hacia atrás mientras te inclinas hasta casi quedar paralelo al suelo. Mantén la espalda arqueada y la columna cervical bien alineada.",
+        "Invierte el movimiento extendiendo la cadera con los glúteos y los isquiotibiales. Continúa hasta regresar a la posición inicial."
+      ]
+    }
+  }
+}

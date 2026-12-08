@@ -1,0 +1,53 @@
+{
+  "id": "6cb1d236-377a-44ed-a6d3-ec879b852440",
+  "slug": "snatch-balance",
+  "source_id": "Snatch_Balance",
+  "created_at": "2026-08-15T19:35:52.189751Z",
+  "updated_at": "2026-08-15T19:35:52.189751Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4898d646-e4fc-43df-b08e-b97bd77c08c6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "72bb4480-798a-4934-9a41-3516d70d1eea",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Snatch Balance",
+      "aliases": [],
+      "instructions": [
+        "Begin with the feet in the pulling position, the bar racked across the back of the shoulders, and the hands placed in a wide snatch grip.",
+        "Pop the bar with an abrupt dip and drive of the knees, and aggressively drive under the bar, transitioning the feet into the receiving position.",
+        "Receive the bar locked out overhead near the bottom of the squat. The torso should remain vertical, lowering the hips between the legs.",
+        "Continue to descend to full depth, and return to a standing position. Carefully lower the weight."
+      ]
+    },
+    "es": {
+      "name": "Arranque de equilibrio",
+      "instructions": [
+        "Comienza con los pies en la posición de jalón, la barra apoyada sobre la parte posterior de los hombros y las manos en un agarre amplio de arranque.",
+        "Impulsa la barra con una flexión y extensión rápidas de rodillas, y métete agresivamente debajo de la barra, llevando los pies a la posición de recepción.",
+        "Recibe la barra con los brazos bloqueados sobre la cabeza cerca del fondo de la sentadilla. El torso debe permanecer vertical, bajando la cadera entre las piernas.",
+        "Continúa descendiendo hasta la profundidad completa y vuelve a la posición de pie. Baja el peso con cuidado."
+      ]
+    }
+  }
+}

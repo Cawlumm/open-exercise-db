@@ -1,0 +1,50 @@
+{
+  "id": "b91fed8a-9aa6-4707-9b79-b6ac7ef8bba5",
+  "slug": "cable-chest-press",
+  "source_id": "Cable_Chest_Press",
+  "created_at": "2026-08-15T19:20:08.193151Z",
+  "updated_at": "2026-08-15T19:20:08.193151Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fbd1abb0-4257-42a6-a3a2-680371bfe06b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "732d42cc-d0a4-472a-ae88-1c488367ddfa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Chest Press",
+      "aliases": [],
+      "instructions": [
+        "Adjust the weight to an appropriate amount and be seated, grasping the handles. Your upper arms should be about 45 degrees to the body, with your head and chest up. The elbows should be bent to about 90 degrees. This will be your starting position.",
+        "Begin by extending through the elbow, pressing the handles together straight in front of you. Keep your shoulder blades retracted as you execute the movement.",
+        "After pausing at full extension, return to th starting position, keeping tension on the cables.",
+        "You can also execute this movement with your back off the pad, at an incline or decline, or alternate hands."
+      ]
+    },
+    "es": {
+      "name": "Press de pecho en polea",
+      "instructions": [
+        "Ajusta el peso a una cantidad adecuada y siéntate, tomando las manijas. La parte superior de los brazos debe formar unos 45 grados con el cuerpo, con la cabeza y el pecho en alto. Los codos deben estar flexionados a unos 90 grados. Esta será tu posición inicial.",
+        "Comienza extendiendo los codos, empujando las manijas juntas hacia el frente en línea recta. Mantén los omóplatos retraídos mientras haces el movimiento.",
+        "Tras hacer una pausa con los brazos completamente extendidos, vuelve a la posición inicial, manteniendo la tensión en los cables.",
+        "También puedes hacer este movimiento sin apoyar la espalda en el respaldo, en inclinación o declinación, o alternando los brazos."
+      ]
+    }
+  }
+}

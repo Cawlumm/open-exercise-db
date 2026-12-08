@@ -1,0 +1,47 @@
+{
+  "id": "bcf1fd3c-56d1-4414-9b91-814608b3152f",
+  "slug": "wind-sprints",
+  "source_id": "Wind_Sprints",
+  "created_at": "2026-08-15T19:39:11.715677Z",
+  "updated_at": "2026-08-15T19:39:11.715677Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1da6631f-24a5-4580-81d8-bb98803cb95c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1c0df087-599c-4ec5-b4ec-5173e5fbb2b7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wind Sprints",
+      "aliases": [],
+      "instructions": [
+        "Hang from a pull-up bar using a pronated grip. Your arms and legs should be extended. This will be your starting position.",
+        "Begin by quickly raising one knee as high as you can. Do not swing your body or your legs. 3",
+        "Immediately reverse the motion, returning that leg to the starting position. Simultaneously raise the opposite knee as high as possible.",
+        "Continue alternating between legs until the set is complete."
+      ]
+    },
+    "es": {
+      "name": "Elevaciones de rodillas colgado",
+      "instructions": [
+        "Cuélgate de una barra de dominadas con agarre prono. Los brazos y las piernas deben estar extendidos. Esta será tu posición inicial.",
+        "Comienza subiendo rápidamente una rodilla lo más alto que puedas. No balancees el cuerpo ni las piernas.",
+        "Invierte el movimiento de inmediato, devolviendo esa pierna a la posición inicial. Al mismo tiempo, sube la rodilla opuesta lo más alto posible.",
+        "Continúa alternando entre las piernas hasta completar la serie."
+      ]
+    }
+  }
+}

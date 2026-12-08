@@ -1,0 +1,49 @@
+{
+  "id": "b1073330-22fb-4f20-ae55-ecdb6a480d94",
+  "slug": "drag-curl",
+  "source_id": "Drag_Curl",
+  "created_at": "2026-08-15T19:23:48.344354Z",
+  "updated_at": "2026-08-15T19:23:48.344354Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6fbdec7a-7485-4ff0-ba37-662ad973a82b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "21c679b9-317f-44ba-8702-a34bda2810a7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Drag Curl",
+      "aliases": [],
+      "instructions": [
+        "Grab a barbell with a supinated grip (palms facing forward) and get your elbows close to your torso and back. This will be your starting position.",
+        "As you exhale, curl the bar up while keeping the elbows to the back as you \"Drag\" the bar up by keeping it in contact with your torso. Tip: As you can see, you will not be keeping the elbows pinned to your sides, but instead you will be bringing them back. Also, do not lift your shoulders.",
+        "Slowly go back to the starting position as you keep the bar in contact with the torso at all times.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de arrastre",
+      "instructions": [
+        "Toma una barra con agarre supino (palmas hacia adelante) y lleva los codos cerca del torso y hacia atrás. Esta será tu posición inicial.",
+        "Mientras exhalas, sube la barra en curl manteniendo los codos hacia atrás y \"arrastrando\" la barra hacia arriba, en contacto con el torso. Consejo: como puedes ver, no mantendrás los codos pegados a los costados, sino que los llevarás hacia atrás. Además, no levantes los hombros.",
+        "Regresa lentamente a la posición inicial manteniendo la barra en contacto con el torso en todo momento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3c005851-c7ed-4094-a31b-2bf24a6e5c7b",
+  "slug": "reverse-machine-flyes",
+  "source_id": "Reverse_Machine_Flyes",
+  "created_at": "2026-08-15T19:33:08.795021Z",
+  "updated_at": "2026-08-15T19:33:08.795021Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0602a184-de34-4aa1-a7e0-161b5e99f29b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d54f9b30-54b4-43cb-a7e5-a645f7a7e76b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Machine Flyes",
+      "aliases": [],
+      "instructions": [
+        "Adjust the handles so that they are fully to the rear. Make an appropriate weight selection and adjust the seat height so the handles are at shoulder level. Grasp the handles with your hands facing inwards. This will be your starting position.",
+        "In a semicircular motion, pull your hands out to your side and back, contracting your rear delts.",
+        "Keep your arms slightly bent throughout the movement, with all of the motion occurring at the shoulder joint.",
+        "Pause at the rear of the movement, and slowly return the weight to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Aperturas inversas en máquina",
+      "instructions": [
+        "Ajusta las asas de modo que queden completamente hacia atrás. Elige un peso adecuado y ajusta la altura del asiento para que las asas queden a la altura de los hombros. Sujeta las asas con las palmas mirando hacia adentro. Esta será tu posición inicial.",
+        "En un movimiento semicircular, lleva las manos hacia los lados y hacia atrás, contrayendo los deltoides posteriores.",
+        "Mantén los brazos ligeramente flexionados durante todo el movimiento, de modo que todo el movimiento ocurra en la articulación del hombro.",
+        "Haz una pausa en la parte final del movimiento y regresa lentamente el peso a la posición inicial."
+      ]
+    }
+  }
+}

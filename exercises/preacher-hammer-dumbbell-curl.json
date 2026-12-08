@@ -1,0 +1,49 @@
+{
+  "id": "9b58bb99-84f7-4d28-9844-965355281ce7",
+  "slug": "preacher-hammer-dumbbell-curl",
+  "source_id": "Preacher_Hammer_Dumbbell_Curl",
+  "created_at": "2026-08-15T19:32:11.70704Z",
+  "updated_at": "2026-08-15T19:32:11.70704Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "082733ec-9eeb-491a-a5fc-6cf923f024d3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "52f1f764-b940-48eb-99cf-c3e5b1378751",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Preacher Hammer Dumbbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Place the upper part of both arms on top of the preacher bench as you hold a dumbbell in each hand with the palms facing each other (neutral grip).",
+        "As you breathe in, slowly lower the dumbbells until your upper arm is extended and the biceps is fully stretched.",
+        "As you exhale, use the biceps to curl the weight up until your biceps is fully contracted and the dumbbells are at shoulder height.",
+        "Squeeze the biceps hard for a second at the contracted position and repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl martillo predicador con mancuernas",
+      "instructions": [
+        "Apoya la parte superior de ambos brazos sobre el banco predicador mientras sostienes una mancuerna en cada mano con las palmas enfrentadas (agarre neutro).",
+        "Mientras inhalas, baja lentamente las mancuernas hasta que la parte superior del brazo quede extendida y el bíceps completamente estirado.",
+        "Mientras exhalas, usa el bíceps para subir el peso en curl hasta que el bíceps esté totalmente contraído y las mancuernas queden a la altura de los hombros.",
+        "Aprieta fuerte el bíceps durante un segundo en la posición de contracción y repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

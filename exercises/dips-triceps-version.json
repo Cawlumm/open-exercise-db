@@ -1,0 +1,50 @@
+{
+  "id": "2d63bb1f-7e63-4acc-8c66-18034c89398a",
+  "slug": "dips-triceps-version",
+  "source_id": "Dips_-_Triceps_Version",
+  "created_at": "2026-08-15T19:23:31.046583Z",
+  "updated_at": "2026-08-15T19:23:31.046583Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0e43c091-5ae0-4e4b-b43c-783cbf806c08",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1469e974-2214-4872-b68b-aafc2d84c093",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dips - Triceps Version",
+      "aliases": [],
+      "instructions": [
+        "To get into the starting position, hold your body at arm's length with your arms nearly locked above the bars.",
+        "Now, inhale and slowly lower yourself downward. Your torso should remain upright and your elbows should stay close to your body. This helps to better focus on tricep involvement. Lower yourself until there is a 90 degree angle formed between the upper arm and forearm.",
+        "Then, exhale and push your torso back up using your triceps to bring your body back to the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Fondos - versión para tríceps",
+      "instructions": [
+        "Para llegar a la posición inicial, sostén el cuerpo con los brazos casi bloqueados sobre las barras.",
+        "Ahora inhala y baja lentamente. Tu torso debe permanecer erguido y tus codos deben mantenerse cerca del cuerpo. Esto ayuda a enfocar mejor el trabajo en los tríceps. Baja hasta que se forme un ángulo de 90 grados entre el brazo y el antebrazo.",
+        "Luego exhala y empuja el torso hacia arriba usando los tríceps para regresar a la posición inicial.",
+        "Repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

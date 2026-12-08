@@ -1,0 +1,47 @@
+{
+  "id": "2debc493-2ddf-41ae-bc4b-728a2258b018",
+  "slug": "chest-and-front-of-shoulder-stretch",
+  "source_id": "Chest_And_Front_Of_Shoulder_Stretch",
+  "created_at": "2026-08-15T19:21:39.528813Z",
+  "updated_at": "2026-08-15T19:21:39.528813Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e84cf37c-3f06-4ee1-bdbb-821085fd8067",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fc640633-6d2c-4ad6-896e-22b8740165f9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chest And Front Of Shoulder Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start off by standing with your legs together, holding a bodybar or a broomstick.",
+        "Take a slightly wider than shoulder width grip on the pole and hold it in front of you with your palms facing down.",
+        "Carefully lift the pole up and behind your head."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de pecho y parte frontal del hombro",
+      "instructions": [
+        "Comienza de pie con las piernas juntas, sosteniendo una barra ligera o un palo de escoba.",
+        "Toma el palo con un agarre un poco más amplio que el ancho de los hombros y sostenlo frente a ti con las palmas hacia abajo.",
+        "Levanta con cuidado el palo hacia arriba y por detrás de la cabeza."
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "14f2039b-e12b-4d00-9ff0-3c93cf14250b",
+  "slug": "pushups-close-and-wide-hand-positions",
+  "source_id": "Pushups_Close_and_Wide_Hand_Positions",
+  "created_at": "2026-08-15T19:32:30.908779Z",
+  "updated_at": "2026-08-15T19:32:30.908779Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fc00534a-5648-4241-84fb-cc28a0472de1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5239c80b-197f-488e-a8bd-41a172b5061c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pushups (Close and Wide Hand Positions)",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor face down and body straight with your toes on the floor and the hands wider than shoulder width for a wide hand position and closer than shoulder width for a close hand position. Make sure you are holding your torso up at arms length.",
+        "Lower yourself until your chest almost touches the floor as you inhale.",
+        "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+        "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Flexiones (agarre cerrado y amplio)",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo con el cuerpo recto y las puntas de los pies apoyadas, con las manos más separadas que el ancho de los hombros para un agarre amplio y más juntas que el ancho de los hombros para un agarre cerrado. Asegúrate de sostener el torso con los brazos extendidos.",
+        "Baja hasta que el pecho casi toque el suelo mientras inhalas.",
+        "Usando los músculos pectorales, empuja la parte superior del cuerpo de vuelta a la posición inicial y aprieta el pecho. Exhala mientras haces este paso.",
+        "Después de una pausa de un segundo en la posición de contracción, repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

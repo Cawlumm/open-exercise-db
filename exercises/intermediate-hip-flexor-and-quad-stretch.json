@@ -1,0 +1,43 @@
+{
+  "id": "ae49d63e-b05a-48a5-bc93-19f81a9bfd81",
+  "slug": "intermediate-hip-flexor-and-quad-stretch",
+  "source_id": "Intermediate_Hip_Flexor_and_Quad_Stretch",
+  "created_at": "2026-08-15T19:27:39.391309Z",
+  "updated_at": "2026-08-15T19:27:39.391309Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "88e596ab-52d1-452b-91b1-e4ee91be4ac3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ae92e64f-fcf6-46ab-b389-8a1222bb6148",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Intermediate Hip Flexor and Quad Stretch",
+      "aliases": [],
+      "instructions": [
+        "Lie face down on the floor, with a rope, belt, or band looped around one foot.",
+        "Flex the knee and extend the hip of the leg to be stretched, using both hands to pull on the belt. Your knee and your hip should come off of the floor, creating tension in the hip flexors and quadriceps. Hold the stretch for 10-20 seconds, and repeat on the other leg."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento intermedio de flexores de cadera y cuádriceps",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo, con una cuerda, cinturón o banda pasada alrededor de un pie.",
+        "Flexiona la rodilla y extiende la cadera de la pierna que vas a estirar, jalando del cinturón con ambas manos. La rodilla y la cadera deben despegarse del suelo, generando tensión en los flexores de cadera y los cuádriceps. Mantén el estiramiento de 10 a 20 segundos y repite con la otra pierna."
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "65fb1374-1faf-4799-825c-2e5df1ba084d",
+  "slug": "cable-deadlifts",
+  "source_id": "Cable_Deadlifts",
+  "created_at": "2026-08-15T19:20:14.429074Z",
+  "updated_at": "2026-08-15T19:20:14.429074Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "961e40dd-ef94-4484-b86d-37eee73349ed",
+      "license": "Unlicense"
+    },
+    {
+      "id": "58915bea-3e45-4505-8dcd-8e107b9f58b0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Deadlifts",
+      "aliases": [],
+      "instructions": [
+        "Move the cables to the bottom of the towers and select an appropriate weight. Stand directly in between the uprights.",
+        "To begin, squat down be flexing your hips and knees until you can reach the handles.",
+        "After grasping them, begin your ascent. Driving through your heels extend your hips and knees keeping your hands hanging at your side. Keep your head and chest up throughout the movement.",
+        "After reaching a full standing position, Return to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto en polea",
+      "instructions": [
+        "Lleva las poleas a la parte inferior de las torres y elige un peso adecuado. Colócate justo en el centro, entre los soportes.",
+        "Para comenzar, baja en sentadilla flexionando caderas y rodillas hasta alcanzar las manijas.",
+        "Después de tomarlas, comienza a subir. Empujando con los talones, extiende caderas y rodillas manteniendo las manos colgando a los costados. Mantén la cabeza y el pecho en alto durante todo el movimiento.",
+        "Después de llegar a la posición de pie completa, vuelve a la posición inicial y repite."
+      ]
+    }
+  }
+}

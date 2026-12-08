@@ -1,0 +1,47 @@
+{
+  "id": "52299e81-1b38-459e-90c9-3394aeb4766d",
+  "slug": "flat-bench-lying-leg-raise",
+  "source_id": "Flat_Bench_Lying_Leg_Raise",
+  "created_at": "2026-08-15T19:25:36.737761Z",
+  "updated_at": "2026-08-15T19:25:36.737761Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7e065722-9e38-463f-ab7b-c1fe60629233",
+      "license": "Unlicense"
+    },
+    {
+      "id": "dd6f9e5a-7e75-45b8-8c3a-45660abae5b4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Flat Bench Lying Leg Raise",
+      "aliases": [],
+      "instructions": [
+        "Lie with your back flat on a bench and your legs extended in front of you off the end.",
+        "Place your hands either under your glutes with your palms down or by the sides holding on to the bench. This will be your starting position.",
+        "As you keep your legs extended, straight as possible with your knees slightly bent but locked raise your legs until they make a 90-degree angle with the floor. Exhale as you perform this portion of the movement and hold the contraction at the top for a second.",
+        "Now, as you inhale, slowly lower your legs back down to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Elevación de piernas acostado en banco plano",
+      "instructions": [
+        "Acuéstate con la espalda plana sobre un banco y las piernas extendidas frente a ti, fuera del extremo.",
+        "Coloca las manos debajo de los glúteos con las palmas hacia abajo, o a los costados sujetándote del banco. Esta será tu posición inicial.",
+        "Manteniendo las piernas extendidas, lo más rectas posible, con las rodillas ligeramente flexionadas pero fijas, sube las piernas hasta que formen un ángulo de 90 grados con el suelo. Exhala durante esta parte del movimiento y mantén la contracción arriba un segundo.",
+        "Ahora, mientras inhalas, baja lentamente las piernas a la posición inicial."
+      ]
+    }
+  }
+}

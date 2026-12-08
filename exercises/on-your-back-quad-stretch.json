@@ -1,0 +1,47 @@
+{
+  "id": "71d3e4d4-9bec-4bcc-a45b-2f7f5a653855",
+  "slug": "on-your-back-quad-stretch",
+  "source_id": "On-Your-Back_Quad_Stretch",
+  "created_at": "2026-08-15T19:30:27.233586Z",
+  "updated_at": "2026-08-15T19:30:27.233586Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "91d9ec96-72cb-48ad-8415-82f60dba56b3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f8f52d2b-b344-4668-a8cb-2d84676ce80b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "On-Your-Back Quad Stretch",
+      "aliases": [],
+      "instructions": [
+        "Lie on a flat bench or step, and hang one leg and arm over the side.",
+        "Bend the knee and hold the top of the foot. As you do this, be careful not to arch your lower back.",
+        "Pull the belly button to the spine to stay in neutral. Press your foot down and into your hand. To add the hip stretch, lift the hip of the leg you're holding up toward the ceiling.",
+        "Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de cuádriceps boca arriba",
+      "instructions": [
+        "Acuéstate sobre un banco plano o un escalón y deja colgar una pierna y un brazo por el lado.",
+        "Dobla la rodilla y sujeta el empeine del pie. Mientras lo haces, ten cuidado de no arquear la zona lumbar.",
+        "Lleva el ombligo hacia la columna para mantenerte en posición neutra. Presiona el pie hacia abajo contra tu mano. Para añadir el estiramiento de cadera, levanta hacia el techo la cadera de la pierna que estás sujetando.",
+        "Cambia de lado."
+      ]
+    }
+  }
+}

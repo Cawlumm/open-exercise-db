@@ -1,0 +1,43 @@
+{
+  "id": "e490bba6-15be-44d2-a18e-0fb6f6b767bb",
+  "slug": "intermediate-groin-stretch",
+  "source_id": "Intermediate_Groin_Stretch",
+  "created_at": "2026-08-15T19:27:38.128256Z",
+  "updated_at": "2026-08-15T19:27:38.128256Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ab376f92-b01a-4ca5-9ef4-8cfb5b75d25d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "49fb04d6-a67d-4f0a-a0b0-b4982ceb339f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Intermediate Groin Stretch",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back with your legs extended. Loop a belt, rope, or band around one of your feet, and swing that leg as far to the side as you can. This will be your starting position.",
+        "Pull gently on the belt to create tension in your groin and hamstring muscles. Hold for 10-20 seconds, and repeat on the other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de ingle intermedio",
+      "instructions": [
+        "Acuéstate boca arriba con las piernas extendidas. Pasa un cinturón, cuerda o banda alrededor de un pie y lleva esa pierna hacia un lado lo más lejos que puedas. Esta será tu posición inicial.",
+        "Jala suavemente el cinturón para generar tensión en la ingle y los isquiotibiales. Mantén de 10 a 20 segundos y repite del otro lado."
+      ]
+    }
+  }
+}

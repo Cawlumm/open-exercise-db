@@ -1,0 +1,49 @@
+{
+  "id": "0b3892c1-f94b-41fe-a462-6a3a1ebb173b",
+  "slug": "straight-raises-on-incline-bench",
+  "source_id": "Straight_Raises_on_Incline_Bench",
+  "created_at": "2026-08-15T19:37:40.385975Z",
+  "updated_at": "2026-08-15T19:37:40.385975Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a8bb60d3-4dd6-4f0e-9007-3d7a694a9bb3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "50cdff77-9483-41e6-8cdb-26eddbf3f7c8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Straight Raises on Incline Bench",
+      "aliases": [],
+      "instructions": [
+        "Place a bar on the ground behind the head of an incline bench.",
+        "Lay on the bench face down. With a pronated grip, pick the barbell up from the floor, keeping your arms straight. Allow the bar to hang straight down. This will be your starting position.",
+        "To begin, raise the barbell out in front of your head while keeping your arms extended.",
+        "Return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Elevaciones rectas en banco inclinado",
+      "instructions": [
+        "Coloca una barra en el suelo, detrás de la cabecera de un banco inclinado.",
+        "Acuéstate boca abajo en el banco. Con agarre prono, levanta la barra del suelo manteniendo los brazos rectos. Deja que la barra cuelgue hacia abajo. Esta será tu posición inicial.",
+        "Para empezar, eleva la barra hacia el frente, por delante de la cabeza, manteniendo los brazos extendidos.",
+        "Vuelve a la posición inicial."
+      ]
+    }
+  }
+}

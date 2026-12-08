@@ -1,0 +1,48 @@
+{
+  "id": "496d9823-ed08-4b29-923f-e11171884d27",
+  "slug": "hug-a-ball",
+  "source_id": "Hug_A_Ball",
+  "created_at": "2026-08-15T19:27:03.736619Z",
+  "updated_at": "2026-08-15T19:27:03.736619Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "calves",
+    "glutes"
+  ],
+  "category": "stretching",
+  "equipment": "exercise-ball",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "417828f4-3fb7-47ef-8f62-4eddfc043b6c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c148dcad-5fa6-40db-b278-88fa554f329a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hug A Ball",
+      "aliases": [],
+      "instructions": [
+        "Seat yourself on the floor.",
+        "Straddle an exercise ball between both legs and lower your hips down toward the floor.",
+        "Hug your arms around the ball to support your body. Adjust your legs so that your feet are flat on the floor and your knees line up over your ankles. Keep a good grip on the ball so it doesn't roll away from you and send you back onto your buttocks."
+      ]
+    },
+    "es": {
+      "name": "Abrazar un balón",
+      "instructions": [
+        "Siéntate en el suelo.",
+        "Coloca un balón de ejercicio entre ambas piernas y baja la cadera hacia el suelo.",
+        "Abraza el balón con los brazos para sostener tu cuerpo. Ajusta las piernas de modo que los pies queden planos en el suelo y las rodillas se alineen sobre los tobillos. Sujeta bien el balón para que no se te escape rodando y te haga caer sentado."
+      ]
+    }
+  }
+}

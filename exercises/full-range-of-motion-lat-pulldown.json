@@ -1,0 +1,47 @@
+{
+  "id": "e46aa674-64a7-4275-ae08-086e7c0d4a0b",
+  "slug": "full-range-of-motion-lat-pulldown",
+  "source_id": "Full_Range-Of-Motion_Lat_Pulldown",
+  "created_at": "2026-08-15T19:26:23.571265Z",
+  "updated_at": "2026-08-15T19:26:23.571265Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1ea01a4c-7bc7-45ee-be70-12695c9803eb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d07a7291-6807-43cb-abf4-e191bdf1db65",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Full Range-Of-Motion Lat Pulldown",
+      "aliases": [],
+      "instructions": [
+        "Either standing or seated on a high bench, grasp two stirrup cables that are attached to the high pulleys. Grab with the opposing hand so your arms are crisscrossed about you and your palms are facing forward.",
+        "Keeping your chest up and maintaining a slight arch in your lower back, pull the handles down as if you were doing a regular pulldown. The range of motion will be more of an arc. During the movement, rotate your hands so that in the bottom position your palms face each other rather than forward. Return slowly to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Jalón de dorsales con rango completo de movimiento",
+      "instructions": [
+        "De pie o sentado en un banco alto, toma dos cables con estribo sujetos a las poleas altas. Agarra con la mano contraria para que tus brazos queden cruzados frente a ti y las palmas miren hacia adelante.",
+        "Manteniendo el pecho arriba y un ligero arco en la zona lumbar, jala las asas hacia abajo como si hicieras un jalón normal. El rango de movimiento será más bien un arco. Durante el movimiento, rota las manos de modo que en la posición inferior las palmas se miren entre sí en lugar de mirar hacia adelante. Regresa lentamente a la posición inicial y repite."
+      ]
+    }
+  }
+}

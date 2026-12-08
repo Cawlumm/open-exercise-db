@@ -1,0 +1,53 @@
+{
+  "id": "f336864a-8c66-4c15-a329-1e27babb0107",
+  "slug": "hang-clean",
+  "source_id": "Hang_Clean",
+  "created_at": "2026-08-15T19:26:45.207976Z",
+  "updated_at": "2026-08-15T19:26:45.207976Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "shoulders",
+    "traps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "156a9b10-61d0-4921-98a8-78316e38972c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "abbc1fd6-253e-489c-9a4c-93fb5de20b02",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hang Clean",
+      "aliases": [],
+      "instructions": [
+        "Begin with a shoulder width, double overhand or hook grip, with the bar hanging at the mid thigh position. Your back should be straight and inclined slightly forward.",
+        "Begin by aggressively extending through the hips, knees and ankles, driving the weight upward. As you do so, shrug your shoulders towards your ears.",
+        "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position."
+      ]
+    },
+    "es": {
+      "name": "Cargada colgante",
+      "instructions": [
+        "Comienza con un agarre al ancho de los hombros, doble prono o de gancho, con la barra colgando a la altura de la mitad del muslo. Tu espalda debe estar recta e inclinada ligeramente hacia adelante.",
+        "Comienza extendiendo agresivamente la cadera, las rodillas y los tobillos, impulsando el peso hacia arriba. Al hacerlo, encoge los hombros hacia las orejas.",
+        "Recupérate de inmediato empujando con los talones, manteniendo el torso erguido y los codos arriba. Continúa hasta quedar de pie."
+      ]
+    }
+  }
+}

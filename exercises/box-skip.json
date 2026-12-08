@@ -1,0 +1,55 @@
+{
+  "id": "2fa114f5-a244-4dab-acc9-50d59161d987",
+  "slug": "box-skip",
+  "source_id": "Box_Skip",
+  "created_at": "2026-08-15T19:19:50.785113Z",
+  "updated_at": "2026-08-15T19:19:50.785113Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f423137b-b919-44f6-b4d7-91f9b7395c7d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8eded0f1-54c1-4d53-9510-99ad68d1773d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Box Skip",
+      "aliases": [],
+      "instructions": [
+        "You will need several boxes lined up about 8 feet apart.",
+        "Begin facing the first box with one leg slightly behind the other.",
+        "Drive off the back leg, attempting to gain as much height with the hips as possible.",
+        "Immediately upon landing on the box, drive the other leg forward and upward to gain height and distance, leaping from the box. Land between the first two boxes with the same leg that landed on the first box.",
+        "Then, step to the next box and repeat."
+      ]
+    },
+    "es": {
+      "name": "Skipping sobre cajones",
+      "instructions": [
+        "Necesitarás varios cajones alineados con una separación de aproximadamente 2,5 metros (8 pies).",
+        "Comienza de frente al primer cajón, con una pierna ligeramente detrás de la otra.",
+        "Impúlsate con la pierna trasera e intenta ganar la mayor altura posible con las caderas.",
+        "Apenas aterrices sobre el cajón, lleva la otra pierna hacia adelante y hacia arriba para ganar altura y distancia, y salta del cajón. Aterriza entre los dos primeros cajones con la misma pierna con la que aterrizaste en el primero.",
+        "Luego, pasa al siguiente cajón y repite."
+      ]
+    }
+  }
+}

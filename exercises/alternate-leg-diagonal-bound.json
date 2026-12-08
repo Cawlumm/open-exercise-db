@@ -1,0 +1,53 @@
+{
+  "id": "2be68d34-2133-443e-98e0-5408016f3a12",
+  "slug": "alternate-leg-diagonal-bound",
+  "source_id": "Alternate_Leg_Diagonal_Bound",
+  "created_at": "2026-08-15T19:16:54.397418Z",
+  "updated_at": "2026-08-15T19:16:54.397418Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "45c8dc80-d22f-4064-a30e-eeb297b0eed4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a24ff6fa-d6a9-4e00-9ea3-f8f0970b98cd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternate Leg Diagonal Bound",
+      "aliases": [],
+      "instructions": [
+        "Assume a comfortable stance with one foot slightly in front of the other.",
+        "Begin by pushing off with the front leg, driving the opposite knee forward and as high as possible before landing. Attempt to cover as much distance to each side with each bound.",
+        "It may help to use a line on the ground to guage distance from side to side.",
+        "Repeat the sequence with the other leg."
+      ]
+    },
+    "es": {
+      "name": "Saltos diagonales alternando piernas",
+      "instructions": [
+        "Adopta una postura cómoda con un pie ligeramente adelante del otro.",
+        "Comienza impulsándote con la pierna delantera, llevando la rodilla opuesta hacia adelante y lo más alto posible antes de aterrizar. Intenta cubrir la mayor distancia posible hacia cada lado en cada salto.",
+        "Puede ayudarte usar una línea en el suelo para calcular la distancia de lado a lado.",
+        "Repite la secuencia con la otra pierna."
+      ]
+    }
+  }
+}

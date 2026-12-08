@@ -1,0 +1,51 @@
+{
+  "id": "e25b7462-26a1-4af4-b5df-d6551478c37b",
+  "slug": "london-bridges",
+  "source_id": "London_Bridges",
+  "created_at": "2026-08-15T19:29:14.400703Z",
+  "updated_at": "2026-08-15T19:29:14.400703Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "forearms",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "272dad8f-30a1-4159-9b74-87dc5f683a50",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1a30f1ff-9d4f-442a-8f98-c07fd14b56e3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "London Bridges",
+      "aliases": [],
+      "instructions": [
+        "Attach a climbing rope to a high beam or cross member. Below it, ensure that the smith machine bar is locked in place with the safeties and cannot move. Alternatively, a secure box could also be utilized.",
+        "Stand on the bar, using the rope to balance yourself. This will be your starting position.",
+        "Keeping your body straight, lean back and lower your body by slowly going hand over hand with the rope. Continue until you are perpendicular to the ground.",
+        "Keeping your body straight, reverse the motion, going hand over hand back to the starting position."
+      ]
+    },
+    "es": {
+      "name": "London Bridges",
+      "instructions": [
+        "Ata una cuerda de escalada a una viga alta o a un travesaño. Debajo de ella, asegúrate de que la barra de la máquina Smith esté fija con los seguros y no pueda moverse. Como alternativa, también se puede usar un cajón firme.",
+        "Párate sobre la barra, usando la cuerda para mantener el equilibrio. Esta será tu posición inicial.",
+        "Manteniendo el cuerpo recto, inclínate hacia atrás y baja el cuerpo avanzando lentamente mano sobre mano por la cuerda. Continúa hasta quedar perpendicular al suelo.",
+        "Manteniendo el cuerpo recto, invierte el movimiento, volviendo mano sobre mano a la posición inicial."
+      ]
+    }
+  }
+}

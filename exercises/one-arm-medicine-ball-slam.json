@@ -1,0 +1,50 @@
+{
+  "id": "95669a69-518b-4327-b7a2-3fe7a0dda735",
+  "slug": "one-arm-medicine-ball-slam",
+  "source_id": "One-Arm_Medicine_Ball_Slam",
+  "created_at": "2026-08-15T19:30:52.195612Z",
+  "updated_at": "2026-08-15T19:30:52.195612Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "lats",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e2371925-fb78-4628-9ec7-5480a721687a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "82372948-24b5-4000-b914-3405bc921d18",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Medicine Ball Slam",
+      "aliases": [],
+      "instructions": [
+        "Start in a standing position with a staggered, athletic stance. Hold a medicine ball in one hand, on the same side as your back leg. This will be your starting position.",
+        "Begin by winding the arm, raising the medicine ball above your head. As you do so, extend through the hips, knees, and ankles to load up for the slam.",
+        "At peak extension, flex the shoulders, spine, and hips to throw the ball hard into the ground directly in front of you.",
+        "Catch the ball on the bounce and continue for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento al suelo con balón medicinal a un brazo",
+      "instructions": [
+        "Comienza de pie con una postura atlética con un pie adelantado. Sostén un balón medicinal con una mano, del mismo lado que la pierna de atrás. Esta será tu posición inicial.",
+        "Empieza llevando el brazo hacia atrás y levantando el balón sobre la cabeza. Al hacerlo, extiende las caderas, las rodillas y los tobillos para cargar el lanzamiento.",
+        "En la extensión máxima, flexiona los hombros, la columna y las caderas para lanzar el balón con fuerza contra el suelo, justo frente a ti.",
+        "Atrapa el balón en el rebote y continúa hasta completar las repeticiones deseadas."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "a32d3495-e737-425d-8120-e2e41af43876",
+  "slug": "squat-jerk",
+  "source_id": "Squat_Jerk",
+  "created_at": "2026-08-15T19:36:16.134519Z",
+  "updated_at": "2026-08-15T19:36:16.134519Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2c22d854-6721-4300-b3cf-7f824d4170e8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a8dd4d11-f031-44e9-b15e-2a81fabaec99",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Squat Jerk",
+      "aliases": [],
+      "instructions": [
+        "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
+        "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should move forcefully to just outside the hips, turned out as necessary. Receive the bar with your body in a full squat and the arms fully extended overhead.",
+        "Keeping the bar aligned over the front of the heels, your head and chest up, drive throught heels of the feet to move to a standing position. Carefully return the weight to floor."
+      ]
+    },
+    "es": {
+      "name": "Envión con sentadilla",
+      "instructions": [
+        "De pie, con el peso apoyado en la parte delantera de los hombros, comienza con la flexión. Con los pies justo debajo de las caderas, flexiona las rodillas sin llevar la cadera hacia atrás. Baja solo un poco e invierte el movimiento con la mayor potencia posible. Empuja con los talones para generar la mayor velocidad y fuerza posibles, y asegúrate de apartar la cabeza cuando la barra se despegue de los hombros.",
+        "En ese momento, cuando los pies dejan el suelo, debes llevarlos a la posición de recepción lo más rápido posible. En el breve instante en que los pies no empujan activamente contra la plataforma, el esfuerzo del atleta por empujar la barra hacia arriba los llevará hacia abajo. Los pies deben moverse con fuerza justo por fuera de las caderas, con las puntas hacia afuera según sea necesario. Recibe la barra con el cuerpo en sentadilla completa y los brazos completamente extendidos sobre la cabeza.",
+        "Manteniendo la barra alineada sobre la parte delantera de los talones, con la cabeza y el pecho arriba, empuja con los talones para ponerte de pie. Devuelve el peso al suelo con cuidado."
+      ]
+    }
+  }
+}

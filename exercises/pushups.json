@@ -1,0 +1,50 @@
+{
+  "id": "6d999a5f-e55f-4089-8b06-acee19750117",
+  "slug": "pushups",
+  "source_id": "Pushups",
+  "created_at": "2026-08-15T19:32:29.383614Z",
+  "updated_at": "2026-08-15T19:32:29.383614Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8b33f593-ee50-40e9-ba5c-847559f342bc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b2583868-e4c2-45eb-ade8-e832492298fc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pushups",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length.",
+        "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+        "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+        "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+      ]
+    },
+    "es": {
+      "name": "Flexiones de pecho",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo y coloca las manos separadas unos 90 cm mientras sostienes el torso con los brazos extendidos.",
+        "Luego, baja hasta que el pecho casi toque el suelo mientras inhalas.",
+        "Ahora exhala y empuja la parte superior del cuerpo de vuelta a la posición inicial mientras aprietas el pecho.",
+        "Después de una breve pausa arriba, en la posición de contracción, puedes empezar a bajar de nuevo tantas repeticiones como necesites."
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "8966e6d2-e50e-42bb-b2c8-b85d36382053",
+  "slug": "gorilla-chin-crunch",
+  "source_id": "Gorilla_Chin_Crunch",
+  "created_at": "2026-08-15T19:26:33.049156Z",
+  "updated_at": "2026-08-15T19:26:33.049156Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e5720e56-0e35-4274-91b8-073a8e643370",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5f354410-39d6-4418-b713-129d476f803f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Gorilla Chin/Crunch",
+      "aliases": [],
+      "instructions": [
+        "Hang from a chin-up bar using an underhand grip (palms facing you) that is slightly wider than shoulder width.",
+        "Now bend your knees at a 90 degree angle so that the calves are parallel to the floor while the thighs remain perpendicular to it. This will be your starting position.",
+        "As you exhale, pull yourself up while crunching your knees up at the same time until your knees are at chest level. You will stop going up as soon as your nose is at the same level as the bar. Tip: When you get to this point you should also be finishing the crunch at the same time.",
+        "Slowly start to inhale as you return to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Dominada gorila con crunch",
+      "instructions": [
+        "Cuélgate de una barra de dominadas con agarre supino (palmas hacia ti), un poco más ancho que los hombros.",
+        "Ahora flexiona las rodillas en un ángulo de 90 grados de modo que las pantorrillas queden paralelas al suelo mientras los muslos permanecen perpendiculares a él. Esta será tu posición inicial.",
+        "Mientras exhalas, jálate hacia arriba al mismo tiempo que haces un crunch llevando las rodillas hacia arriba hasta que queden a la altura del pecho. Deja de subir en cuanto tu nariz esté al mismo nivel que la barra. Consejo: al llegar a este punto también debes estar terminando el crunch.",
+        "Comienza a inhalar lentamente mientras regresas a la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

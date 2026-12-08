@@ -1,0 +1,53 @@
+{
+  "id": "da1d7189-f1d7-4f20-bf66-5824dc45d349",
+  "slug": "weighted-squat",
+  "source_id": "Weighted_Squat",
+  "created_at": "2026-08-15T19:38:58.649042Z",
+  "updated_at": "2026-08-15T19:38:58.649042Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "763eb1c0-4e78-49f3-8d6c-2f96ec0cc416",
+      "license": "Unlicense"
+    },
+    {
+      "id": "84752501-4433-40b2-8673-c3448b7c42e0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Weighted Squat",
+      "aliases": [],
+      "instructions": [
+        "Start by positioning two flat benches shoulder width apart from each other. Stand on top of them and wrap the weighted belt around your waist with the amount of weight you feel comfortable with. Make sure your toes are facing out.",
+        "Once you are standing straight up with the weight hanging in between your legs, position your arms so that they are fully extended to the side of your body. This is the starting position.",
+        "Begin by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that are perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to move the body back up by pushing the floor of the flat bench with the ball of your foot mainly as you straighten the legs again and go back to the starting position. Exhale as you perform this portion of the exercise.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con peso",
+      "instructions": [
+        "Empieza colocando dos bancos planos separados al ancho de los hombros. Párate encima de ellos y ajusta el cinturón de peso alrededor de la cintura con la cantidad de peso con la que te sientas cómodo. Asegúrate de que las puntas de los pies apunten hacia afuera.",
+        "Una vez que estés de pie, derecho, con el peso colgando entre las piernas, coloca los brazos totalmente extendidos a los costados del cuerpo. Esta es la posición inicial.",
+        "Comienza flexionando las rodillas mientras mantienes una postura recta con la cabeza arriba. Continúa bajando hasta que el ángulo entre el muslo y la pantorrilla sea ligeramente menor a 90 grados (el punto en el que los muslos quedan por debajo del paralelo con el suelo). Inhala mientras haces esta parte del movimiento. Consejo: si hiciste bien el ejercicio, el frente de las rodillas debe formar una línea recta imaginaria con las puntas de los pies, perpendicular al frente. Si las rodillas pasan esa línea imaginaria (si sobrepasan las puntas de los pies), estás sometiendo la rodilla a un estrés indebido y el ejercicio se ha hecho de forma incorrecta.",
+        "Empieza a subir el cuerpo empujando el banco plano principalmente con la parte delantera del pie mientras vuelves a estirar las piernas y regresas a la posición inicial. Exhala mientras haces esta parte del ejercicio.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

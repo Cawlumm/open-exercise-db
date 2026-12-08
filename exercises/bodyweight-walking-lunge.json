@@ -1,0 +1,51 @@
+{
+  "id": "2a6c1fab-fb6c-4db0-b1a0-375556a9746b",
+  "slug": "bodyweight-walking-lunge",
+  "source_id": "Bodyweight_Walking_Lunge",
+  "created_at": "2026-08-15T19:19:40.654291Z",
+  "updated_at": "2026-08-15T19:19:40.654291Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ce22c0fe-64ec-426a-8bcf-cc60ceb904b3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "113be322-b58b-4ecc-8c1a-d868aaa0f9e2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bodyweight Walking Lunge",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with your feet shoulder width apart and your hands on your hips.",
+        "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
+        "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
+        "Step forward with your rear foot, repeating the lunge on the opposite leg."
+      ]
+    },
+    "es": {
+      "name": "Zancadas caminando con peso corporal",
+      "instructions": [
+        "Comienza de pie con los pies separados al ancho de los hombros y las manos en la cadera.",
+        "Da un paso al frente con una pierna, flexionando las rodillas para bajar la cadera. Desciende hasta que la rodilla trasera casi toque el suelo. Tu postura debe permanecer erguida y la rodilla delantera debe quedar sobre el pie delantero.",
+        "Empuja con el talón del pie delantero y extiende ambas rodillas para volver a subir.",
+        "Da un paso al frente con el pie trasero, repitiendo la zancada con la pierna opuesta."
+      ]
+    }
+  }
+}

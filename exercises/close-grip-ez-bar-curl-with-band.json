@@ -1,0 +1,51 @@
+{
+  "id": "5957671b-aaff-4b9e-b44b-a093acbdd9a7",
+  "slug": "close-grip-ez-bar-curl-with-band",
+  "source_id": "Close-Grip_EZ-Bar_Curl_with_Band",
+  "created_at": "2026-08-15T19:22:18.11257Z",
+  "updated_at": "2026-08-15T19:22:18.11257Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "e-z-curl-bar",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "204b8397-9228-4fda-ad1a-14b0aff7737e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "267e57e2-9a4c-41e5-beef-b1efffac1839",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Close-Grip EZ-Bar Curl with Band",
+      "aliases": [],
+      "instructions": [
+        "Attach a band to each end of the bar. Take the bar, placing a foot on the middle of the band. Stand upright with a narrow, supinated grip on the EZ bar. The elbows should be close to the torso. This will be your starting position.",
+        "While keeping the upper arms in place, flex the elbows to execute the curl. Exhale as the weight is lifted.",
+        "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
+        "Slowly begin to bring the bar back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl con barra Z, agarre cerrado y banda elástica",
+      "instructions": [
+        "Engancha una banda en cada extremo de la barra. Toma la barra y coloca un pie en el centro de la banda. Párate erguido con un agarre supino cerrado en la barra Z. Los codos deben estar cerca del torso. Esta será tu posición inicial.",
+        "Manteniendo los brazos en su lugar, flexiona los codos para hacer el curl. Exhala mientras subes el peso.",
+        "Continúa el movimiento hasta que los bíceps estén completamente contraídos y la barra quede a la altura de los hombros. Mantén la posición de contracción un segundo y aprieta fuerte los bíceps.",
+        "Empieza a devolver lentamente la barra a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

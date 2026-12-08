@@ -1,0 +1,52 @@
+{
+  "id": "17bbfd6e-7460-40d1-a8ac-71f97dd9e826",
+  "slug": "deficit-deadlift",
+  "source_id": "Deficit_Deadlift",
+  "created_at": "2026-08-15T19:23:23.309924Z",
+  "updated_at": "2026-08-15T19:23:23.309924Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7da34e21-a7f2-4b5b-bcf8-0634a37f30e0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6f54a2b9-39c7-4c87-9fb1-087e3f5a6821",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Deficit Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Begin by having a platform or weight plates that you can stand on, usually 1-3 inches in height. Approach the bar so that it is centered over your feet. You feet should be about hip width apart. Bend at the hip to grip the bar at shoulder width, allowing your shoulder blades to protract. Typically, you would use an overhand grip or an over/under grip on heavier sets.",
+        "With your feet, and your grip set, take a big breath and then lower your hips and bend the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
+        "Lower the bar by bending at the hips and guiding it to the floor."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con déficit",
+      "instructions": [
+        "Empieza con una plataforma o discos de pesas sobre los que puedas pararte, normalmente de 2,5 a 7,5 cm de altura. Acércate a la barra de modo que quede centrada sobre tus pies. Los pies deben estar separados al ancho de las caderas. Flexiona la cadera para agarrar la barra al ancho de los hombros, dejando que los omóplatos se separen. Normalmente se usa un agarre prono o un agarre mixto en las series más pesadas.",
+        "Con los pies y el agarre colocados, toma una gran bocanada de aire y luego baja las caderas y flexiona las rodillas hasta que las espinillas toquen la barra. Mira al frente, mantén el pecho arriba y la espalda arqueada, y empieza a empujar con los talones para subir el peso. Cuando la barra pase las rodillas, jala la barra hacia atrás con energía, juntando los omóplatos mientras empujas las caderas hacia adelante contra la barra.",
+        "Baja la barra flexionando las caderas y guiándola hasta el suelo."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "42940f41-ac4e-4921-9365-c43d1f163b7b",
+  "slug": "dumbbell-tricep-extension-pronated-grip",
+  "source_id": "Dumbbell_Tricep_Extension_-Pronated_Grip",
+  "created_at": "2026-08-15T19:24:49.225109Z",
+  "updated_at": "2026-08-15T19:24:49.225109Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4bbbaf66-b977-461e-aaa3-0b466f5dbb39",
+      "license": "Unlicense"
+    },
+    {
+      "id": "708fd200-4c7c-4810-a91c-6f0f1ca88bfe",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Tricep Extension -Pronated Grip",
+      "aliases": [],
+      "instructions": [
+        "Lie down on a flat bench holding two dumbbells directly above your shoulders. Your arms should be fully extended and form a 90 degree angle from your torso and the floor.",
+        "The palms of your hands should be facing forward, and your elbows should be tucked in. This will be your starting position.",
+        "Now, inhale and slowly lower the dumbbells until they are near your ears. Be sure to keep your upper arms stationary and your elbows tucked in.",
+        "Then, exhale and use your triceps to return the weight to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps con mancuernas y agarre prono",
+      "instructions": [
+        "Acuéstate en un banco plano sosteniendo dos mancuernas justo encima de los hombros. Tus brazos deben estar completamente extendidos y formar un ángulo de 90 grados con tu torso y el suelo.",
+        "Las palmas de las manos deben mirar hacia adelante y los codos deben estar pegados. Esta será tu posición inicial.",
+        "Ahora, inhala y baja lentamente las mancuernas hasta que estén cerca de tus orejas. Asegúrate de mantener los brazos quietos y los codos pegados.",
+        "Luego, exhala y usa los tríceps para regresar el peso a la posición inicial."
+      ]
+    }
+  }
+}

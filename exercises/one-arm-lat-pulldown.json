@@ -1,0 +1,50 @@
+{
+  "id": "4e6ec1af-9d89-4758-97b3-d431e872b81d",
+  "slug": "one-arm-lat-pulldown",
+  "source_id": "One_Arm_Lat_Pulldown",
+  "created_at": "2026-08-15T19:31:07.252707Z",
+  "updated_at": "2026-08-15T19:31:07.252707Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c9138427-743f-4189-9ecc-c9abc1808e59",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9eccc11e-a768-4eb4-ab70-a46d972bd736",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Arm Lat Pulldown",
+      "aliases": [],
+      "instructions": [
+        "Select an appropriate weight and adjust the knee pad to help keep you down. Grasp the handle with a pronated grip. This will be your starting position.",
+        "Pull the handle down, squeezing your elbow to your side as you flex the elbow.",
+        "Pause at the bottom of the motion, and then slowly return the handle to the starting position.",
+        "For multiple repetitions, avoid completely returning the weight to keep tension on the muscles being worked."
+      ]
+    },
+    "es": {
+      "name": "Jalón de dorsales a un brazo",
+      "instructions": [
+        "Selecciona un peso adecuado y ajusta el rodillo para las rodillas para mantenerte abajo. Toma la manija con agarre prono. Esta será tu posición inicial.",
+        "Jala la manija hacia abajo, llevando el codo hacia tu costado mientras flexionas el codo.",
+        "Haz una pausa en la parte baja del movimiento y luego regresa lentamente la manija a la posición inicial.",
+        "Si haces varias repeticiones, evita devolver el peso por completo para mantener la tensión en los músculos trabajados."
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "5df7d340-9ab3-4959-b5f3-3474b5af8418",
+  "slug": "world-s-greatest-stretch",
+  "source_id": "Worlds_Greatest_Stretch",
+  "created_at": "2026-08-15T19:39:14.271458Z",
+  "updated_at": "2026-08-15T19:39:14.271458Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "eb44d29f-2652-4a93-917d-a29c52c47edb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e8a5ce6d-7357-420f-9760-901bc4739526",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "World's Greatest Stretch",
+      "aliases": [],
+      "instructions": [
+        "This is a three-part stretch. Begin by lunging forward, with your front foot flat on the ground and on the toes of your back foot. With your knees bent, squat down until your knee is almost touching the ground. Keep your torso erect, and hold this position for 10-20 seconds.",
+        "Now, place the arm on the same side as your front leg on the ground, with the elbow next to the foot. Your other hand should be placed on the ground, parallel to your lead leg, to help support you during this portion of the stretch.",
+        "After 10-20 seconds, place your hands on either side of your front foot. Raise the toes of the front foot off of the ground, and straighten your leg. You may need to reposition your rear leg to do so. Hold for 10-20 seconds, and then repeat the entire sequence for the other side."
+      ]
+    },
+    "es": {
+      "name": "El mejor estiramiento del mundo",
+      "instructions": [
+        "Este es un estiramiento de tres partes. Comienza dando una zancada hacia adelante, con el pie delantero totalmente apoyado en el suelo y sobre la punta del pie trasero. Con las rodillas flexionadas, baja en sentadilla hasta que la rodilla casi toque el suelo. Mantén el torso erguido y sostén esta posición de 10 a 20 segundos.",
+        "Ahora, apoya en el suelo el brazo del mismo lado que la pierna delantera, con el codo junto al pie. La otra mano debe apoyarse en el suelo, paralela a la pierna delantera, para ayudarte a sostenerte durante esta parte del estiramiento.",
+        "Después de 10 a 20 segundos, coloca las manos a ambos lados del pie delantero. Levanta del suelo la punta del pie delantero y estira la pierna. Quizá necesites reposicionar la pierna trasera para lograrlo. Mantén de 10 a 20 segundos y luego repite toda la secuencia del otro lado."
+      ]
+    }
+  }
+}

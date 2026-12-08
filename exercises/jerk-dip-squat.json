@@ -1,0 +1,46 @@
+{
+  "id": "05aa2ba1-4d1d-4af1-a003-484f6dcab61d",
+  "slug": "jerk-dip-squat",
+  "source_id": "Jerk_Dip_Squat",
+  "created_at": "2026-08-15T19:27:58.941873Z",
+  "updated_at": "2026-08-15T19:27:58.941873Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "calves"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d39b3e51-7cd3-402a-a2bb-cd9880becde2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "00c4a234-741f-4c9b-aa99-3842270c0790",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Jerk Dip Squat",
+      "aliases": [],
+      "instructions": [
+        "This movement strengthens the dip portion of the jerk. Begin with the bar racked in the jerk position, with the shoulders forward to create a shelf and the bar lightly contacting the throat. The feet should be directly under the hips, with the feet turned out as is comfortable.",
+        "Keeping the torso vertical, dip by flexing the knees, allowing them to travel forward and without moving the hips to the rear. The dip should not be excessive. Return the weight to the starting position by driving forcefully though the feet."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla de flexión para envión",
+      "instructions": [
+        "Este movimiento fortalece la fase de flexión del envión. Comienza con la barra apoyada en la posición de envión, con los hombros hacia adelante para formar una repisa y la barra rozando ligeramente la garganta. Los pies deben quedar justo debajo de la cadera, con las puntas hacia afuera según te resulte cómodo.",
+        "Manteniendo el torso vertical, flexiona las rodillas dejando que avancen hacia adelante, sin mover la cadera hacia atrás. La flexión no debe ser excesiva. Regresa el peso a la posición inicial empujando con fuerza a través de los pies."
+      ]
+    }
+  }
+}

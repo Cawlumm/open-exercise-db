@@ -1,0 +1,46 @@
+{
+  "id": "6c822eb3-a0ae-4964-bc43-c187020e7066",
+  "slug": "split-squats",
+  "source_id": "Split_Squats",
+  "created_at": "2026-08-15T19:36:14.87435Z",
+  "updated_at": "2026-08-15T19:36:14.87435Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "069762e2-9fba-441d-8f85-180f3f96641b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "393971c0-ab0a-444e-808d-429dd190dce6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Split Squats",
+      "aliases": [],
+      "instructions": [
+        "Being in a standing position. Jump into a split leg position, with one leg forward and one leg back, flexing the knees and lowering your hips slightly as you do so.",
+        "As you descend, immediately reverse direction, standing back up and jumping, reversing the position of your legs. Repeat 5-10 times on each leg."
+      ]
+    },
+    "es": {
+      "name": "Sentadillas divididas con salto",
+      "instructions": [
+        "Comienza de pie. Salta a una posición con las piernas separadas, una pierna adelante y otra atrás, flexionando las rodillas y bajando ligeramente la cadera al hacerlo.",
+        "Mientras desciendes, invierte de inmediato el movimiento, poniéndote de pie y saltando, intercambiando la posición de las piernas. Repite de 5 a 10 veces con cada pierna."
+      ]
+    }
+  }
+}

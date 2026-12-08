@@ -1,0 +1,50 @@
+{
+  "id": "fb3e3812-2fbf-4112-bc83-cf9c1b2c3941",
+  "slug": "quick-leap",
+  "source_id": "Quick_Leap",
+  "created_at": "2026-08-15T19:32:37.348608Z",
+  "updated_at": "2026-08-15T19:32:37.348608Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7323d0a5-7c67-488e-9393-ebc906f39d2d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0d1d8754-4ee6-4fae-95a9-badcbc5cb101",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Quick Leap",
+      "aliases": [],
+      "instructions": [
+        "You will need a box for this exerise.",
+        "Begin facing the box standing 1-2 feet from its edge.",
+        "By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.",
+        "Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing."
+      ]
+    },
+    "es": {
+      "name": "Salto rápido al cajón",
+      "instructions": [
+        "Necesitarás un cajón para este ejercicio.",
+        "Comienza de frente al cajón, parado a 30-60 cm de su borde.",
+        "Usando las caderas, salta sobre el cajón y cae con ambas piernas. Asegúrate de caer con las piernas flexionadas y los pies planos.",
+        "Inmediatamente al caer, extiende todo el cuerpo por completo y lanza los brazos sobre la cabeza para salir disparado del cajón. Usa las piernas para absorber el impacto de la caída."
+      ]
+    }
+  }
+}

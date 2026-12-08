@@ -1,0 +1,51 @@
+{
+  "id": "a1fc08d1-b571-4cc3-a469-825336d10fb9",
+  "slug": "overhead-cable-curl",
+  "source_id": "Overhead_Cable_Curl",
+  "created_at": "2026-08-15T19:31:23.014324Z",
+  "updated_at": "2026-08-15T19:31:23.014324Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8ed08241-b9b4-4838-9926-dde66e309374",
+      "license": "Unlicense"
+    },
+    {
+      "id": "41b214a8-cac6-4ff4-92ad-3df6ed449593",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Overhead Cable Curl",
+      "aliases": [],
+      "instructions": [
+        "To begin, set a weight that is comfortable on each side of the pulley machine. Note: Make sure that the amount of weight selected is the same on each side.",
+        "Now adjust the height of the pulleys on each side and make sure that they are positioned at a height higher than that of your shoulders.",
+        "Stand in the middle of both sides and use an underhand grip (palms facing towards the ceiling) to grab each handle. Your arms should be fully extended and parallel to the floor with your feet positioned shoulder width apart from each other. Your body should be evenly aligned the handles. This is the starting position.",
+        "While exhaling, slowly squeeze the biceps on each side until your forearms and biceps touch.",
+        "While inhaling, move your forearms back to the starting position. Note: Your entire body is stationary during this exercise except for the forearms.",
+        "Repeat for the recommended amount of repetitions prescribed in your program."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps en polea alta",
+      "instructions": [
+        "Para comenzar, coloca un peso cómodo en cada lado de la máquina de poleas. Nota: asegúrate de que el peso seleccionado sea el mismo en ambos lados.",
+        "Ahora ajusta la altura de las poleas de cada lado y asegúrate de que queden más altas que tus hombros.",
+        "Párate en el centro, entre ambos lados, y toma cada manija con agarre supino (palmas hacia el techo). Los brazos deben estar completamente extendidos y paralelos al suelo, con los pies separados a la anchura de los hombros. Tu cuerpo debe quedar alineado con las manijas. Esta es la posición inicial.",
+        "Mientras exhalas, contrae lentamente los bíceps de cada lado hasta que los antebrazos y los bíceps se toquen.",
+        "Mientras inhalas, regresa los antebrazos a la posición inicial. Nota: todo tu cuerpo permanece quieto durante este ejercicio, excepto los antebrazos.",
+        "Repite el número recomendado de repeticiones indicado en tu programa."
+      ]
+    }
+  }
+}

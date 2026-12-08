@@ -1,0 +1,52 @@
+{
+  "id": "cdd78a5c-ff7a-4d5e-aa28-b32ed655d9d3",
+  "slug": "push-ups-with-feet-on-an-exercise-ball",
+  "source_id": "Push-Ups_With_Feet_On_An_Exercise_Ball",
+  "created_at": "2026-08-15T19:32:24.10042Z",
+  "updated_at": "2026-08-15T19:32:24.10042Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "exercise-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "16028099-06d8-4d89-9e4c-e79208523b0a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "499082e0-20e9-46fa-b7f2-63ebb675d688",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Push-Ups With Feet On An Exercise Ball",
+      "aliases": [],
+      "instructions": [
+        "Lie on the floor face down and place your hands about 36 inches apart from each other holding your torso up at arms length.",
+        "Place your toes on top of an exercise ball. This will allow your body to be elevated.",
+        "Lower yourself until your chest almost touches the floor as you inhale.",
+        "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+        "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Flexiones con pies sobre balón de estabilidad",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo y coloca las manos separadas unos 90 cm, sosteniendo el torso con los brazos extendidos.",
+        "Coloca las puntas de los pies sobre un balón de estabilidad. Esto permitirá que tu cuerpo quede elevado.",
+        "Baja hasta que el pecho casi toque el suelo mientras inhalas.",
+        "Usando los músculos pectorales, empuja la parte superior del cuerpo de vuelta a la posición inicial y aprieta el pecho. Exhala mientras haces este paso.",
+        "Después de una pausa de un segundo en la posición de contracción, repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

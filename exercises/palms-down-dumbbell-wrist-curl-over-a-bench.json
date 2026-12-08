@@ -1,0 +1,53 @@
+{
+  "id": "c43876f6-73c1-4e8d-b79e-4e35a4eead21",
+  "slug": "palms-down-dumbbell-wrist-curl-over-a-bench",
+  "source_id": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+  "created_at": "2026-08-15T19:31:33.770302Z",
+  "updated_at": "2026-08-15T19:31:33.770302Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7d16e59a-d98e-4757-b68c-69b2519d8cea",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fd3c5252-1422-4bc5-bd7e-887ffc77c72b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Palms-Down Dumbbell Wrist Curl Over A Bench",
+      "aliases": [],
+      "instructions": [
+        "Start out by placing two dumbbells on one side of a flat bench.",
+        "Kneel down on both of your knees so that your body is facing the flat bench.",
+        "Use your arms to grab both of the dumbbells with a pronated grip (palms facing down) and bring them up so that your forearms are resting against the flat bench. Your wrists should be hanging over the edge.",
+        "Start out by curling your wrist upwards and exhaling.",
+        "Slowly lower your wrists back down to the starting position while inhaling.",
+        "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de muñeca con mancuernas, palmas abajo, sobre un banco",
+      "instructions": [
+        "Comienza colocando dos mancuernas a un lado de un banco plano.",
+        "Arrodíllate sobre ambas rodillas de modo que tu cuerpo quede de frente al banco plano.",
+        "Usa los brazos para tomar ambas mancuernas con agarre prono (palmas hacia abajo) y súbelas de modo que los antebrazos descansen sobre el banco plano. Las muñecas deben colgar sobre el borde.",
+        "Comienza flexionando las muñecas hacia arriba mientras exhalas.",
+        "Baja lentamente las muñecas a la posición inicial mientras inhalas.",
+        "Los antebrazos deben permanecer quietos, ya que la muñeca es lo único que debe moverse para hacer este ejercicio.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

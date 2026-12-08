@@ -1,0 +1,53 @@
+{
+  "id": "75692254-4536-4eb5-94c7-4a4c6f6f607b",
+  "slug": "seated-dumbbell-palms-up-wrist-curl",
+  "source_id": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+  "created_at": "2026-08-15T19:34:01.837864Z",
+  "updated_at": "2026-08-15T19:34:01.837864Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "998a5be0-4da2-407b-a498-fa852a880856",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1931ebd7-762b-4044-b073-c466c359714b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Dumbbell Palms-Up Wrist Curl",
+      "aliases": [],
+      "instructions": [
+        "Start out by placing two dumbbells on the floor in front of a flat bench.",
+        "Sit down on the edge of the flat bench with your legs at about shoulder width apart. Make sure to keep your feet on the floor.",
+        "Use your arms to grab both of the dumbbells and bring them up so that your forearms are resting against your thighs with the palms of the hands facing up. Your wrists should be hanging over the edge of your thighs.",
+        "Start out by curling your wrist upwards and exhaling.",
+        "Slowly lower your wrists back down to the starting position while inhaling. Make sure to inhale during this part of the exercise. Tip: Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
+        "Repeat for the recommended amount of repetitions.",
+        "When finished, simply lower the dumbbells to the floor."
+      ]
+    },
+    "es": {
+      "name": "Curl de muñeca sentado con mancuernas, palmas hacia arriba",
+      "instructions": [
+        "Comienza colocando dos mancuernas en el suelo frente a un banco plano.",
+        "Siéntate en el borde del banco plano con las piernas separadas aproximadamente a la anchura de los hombros. Asegúrate de mantener los pies en el suelo.",
+        "Usa los brazos para tomar ambas mancuernas y súbelas de modo que los antebrazos descansen sobre los muslos con las palmas de las manos hacia arriba. Las muñecas deben quedar colgando por el borde de los muslos.",
+        "Comienza flexionando las muñecas hacia arriba y exhalando.",
+        "Baja lentamente las muñecas a la posición inicial mientras inhalas. Asegúrate de inhalar durante esta parte del ejercicio. Consejo: los antebrazos deben permanecer quietos, ya que la muñeca es el único movimiento necesario para realizar este ejercicio.",
+        "Repite el número recomendado de repeticiones.",
+        "Cuando termines, simplemente baja las mancuernas al suelo."
+      ]
+    }
+  }
+}

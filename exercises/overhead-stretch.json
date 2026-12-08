@@ -1,0 +1,48 @@
+{
+  "id": "087613b0-f4ec-4db1-81d4-e89c85af0a88",
+  "slug": "overhead-stretch",
+  "source_id": "Overhead_Stretch",
+  "created_at": "2026-08-15T19:31:28.238775Z",
+  "updated_at": "2026-08-15T19:31:28.238775Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "forearms",
+    "lats",
+    "triceps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f5a5038d-6bbf-453b-a9a8-7c78de159f9a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "93e6b82a-9d2c-4b24-a7e3-ae96050792cf",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Overhead Stretch",
+      "aliases": [],
+      "instructions": [
+        "Standing straight up, lace your fingers together and open your palms to the ceiling. Keep your shoulders down as you extend your arms up.",
+        "To create a full torso stretch, pull your tailbone down and stabilize your torso as you do this. Stretch the muscles on both the front and the back of the torso."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento sobre la cabeza",
+      "instructions": [
+        "De pie y erguido, entrelaza los dedos y gira las palmas hacia el techo. Mantén los hombros abajo mientras estiras los brazos hacia arriba.",
+        "Para lograr un estiramiento completo del torso, lleva el coxis hacia abajo y estabiliza el torso mientras lo haces. Estira los músculos tanto del frente como de la espalda del torso."
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ace6532a-f90b-403a-9c49-635a0a1bd364",
+  "slug": "decline-smith-press",
+  "source_id": "Decline_Smith_Press",
+  "created_at": "2026-08-15T19:23:21.168708Z",
+  "updated_at": "2026-08-15T19:23:21.168708Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "259e6def-49af-4629-9846-a326f7699f1c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4ec25fef-08c1-4599-b120-1d1d3787afac",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Smith Press",
+      "aliases": [],
+      "instructions": [
+        "Place a decline bench underneath the Smith machine. Now place the barbell at a height that you can reach when lying down and your arms are almost fully extended. Using a pronated grip that is wider than shoulder width, unlock the bar from the rack and hold it straight over you with your arms extended. This will be your starting position.",
+        "As you inhale, lower the bar under control by allowing the elbows to flex, lightly contacting the torso.",
+        "After a brief pause, bring the bar back to the starting position by extending the elbows, exhaling as you do so.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When the set is complete, lock the bar back in the rack."
+      ]
+    },
+    "es": {
+      "name": "Press declinado en máquina Smith",
+      "instructions": [
+        "Coloca un banco declinado debajo de la máquina Smith. Ahora coloca la barra a una altura que puedas alcanzar acostado con los brazos casi completamente extendidos. Con un agarre prono más ancho que los hombros, desbloquea la barra del soporte y sostenla recta sobre ti con los brazos extendidos. Esta será tu posición inicial.",
+        "Mientras inhalas, baja la barra de forma controlada flexionando los codos, hasta tocar ligeramente el torso.",
+        "Tras una breve pausa, regresa la barra a la posición inicial extendiendo los codos y exhalando.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cuando termines la serie, bloquea la barra de nuevo en el soporte."
+      ]
+    }
+  }
+}

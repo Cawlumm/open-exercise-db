@@ -1,0 +1,47 @@
+{
+  "id": "140fc6b4-f1bb-432a-8efd-ba210ae7fdf3",
+  "slug": "elbow-circles",
+  "source_id": "Elbow_Circles",
+  "created_at": "2026-08-15T19:24:58.88348Z",
+  "updated_at": "2026-08-15T19:24:58.88348Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "traps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "047ced55-040c-4f62-a7d5-c6a79b507c03",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ca1f86b7-0bbd-442c-bc0c-20e7c178a62b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Elbow Circles",
+      "aliases": [],
+      "instructions": [
+        "Sit or stand with your feet slightly apart.",
+        "Place your hands on your shoulders with your elbows at shoulder level and pointing out.",
+        "Slowly make a circle with your elbows. Breathe out as you start the circle and breathe in as you complete the circle."
+      ]
+    },
+    "es": {
+      "name": "Círculos de codos",
+      "instructions": [
+        "Siéntate o párate con los pies ligeramente separados.",
+        "Coloca las manos sobre los hombros con los codos a la altura de los hombros y apuntando hacia afuera.",
+        "Haz lentamente un círculo con los codos. Exhala al comenzar el círculo e inhala al completarlo."
+      ]
+    }
+  }
+}

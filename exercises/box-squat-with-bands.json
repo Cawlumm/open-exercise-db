@@ -1,0 +1,54 @@
+{
+  "id": "e462e192-000c-485a-8f23-d120da1a269f",
+  "slug": "box-squat-with-bands",
+  "source_id": "Box_Squat_with_Bands",
+  "created_at": "2026-08-15T19:19:54.578271Z",
+  "updated_at": "2026-08-15T19:19:54.578271Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4cd16ae8-6749-4bd9-b552-b28dba370ef2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f4e8393d-b03a-4fb2-8589-dd302e385aa7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Box Squat with Bands",
+      "aliases": [],
+      "instructions": [
+        "Begin in a power rack with a box at the appropriate height behind you. Set up the bands on the sleeves, secured to either band pegs, the rack, or dumbbells so that there is appropriate tension. If dumbbells are used, secure them so that they don't move. Also, ensure that the dumbbells you are using are heavy enough for the bands that you are using. Additional plates can be used to hold the dumbbells down. If more tension is needed, you can either widen the base on the floor or choke the bands. Typically, you would aim for a box height that brings you to a parallel squat, but you can train higher or lower if desired.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla al cajón con bandas elásticas",
+      "instructions": [
+        "Comienza en un rack de potencia con un cajón a la altura adecuada detrás de ti. Coloca las bandas en los extremos de la barra, aseguradas a los anclajes para bandas, al rack o a mancuernas, de modo que haya la tensión adecuada. Si usas mancuernas, asegúralas para que no se muevan. Además, comprueba que las mancuernas pesen lo suficiente para las bandas que usas. Puedes usar discos adicionales para sujetar las mancuernas. Si necesitas más tensión, puedes ampliar la base en el suelo o acortar las bandas. Normalmente se busca una altura de cajón que te lleve a una sentadilla paralela, pero puedes entrenar más alto o más bajo si lo deseas.",
+        "Comienza colocándote debajo de la barra y apoyándola sobre la parte posterior de los hombros. Junta los omóplatos y rota los codos hacia adelante, intentando curvar la barra sobre los hombros. Retira la barra del rack, mantén un arco firme en la zona lumbar y da un paso atrás hasta la posición. Separa más los pies para enfatizar la espalda, los glúteos, los aductores y los isquiotibiales, o júntalos más para trabajar más los cuádriceps. Mantén la cabeza mirando al frente.",
+        "Con la espalda, los hombros y el core firmes, empuja las rodillas y los glúteos hacia afuera y comienza el descenso. Siéntate hacia atrás con las caderas hasta quedar sentado en el cajón. Lo ideal es que las espinillas queden perpendiculares al suelo. Haz una pausa al llegar al cajón y relaja los flexores de la cadera. Nunca rebotes sobre el cajón.",
+        "Manteniendo el peso en los talones y empujando los pies y las rodillas hacia afuera, impúlsate hacia arriba desde el cajón, guiando el movimiento con la cabeza. Sigue subiendo manteniendo la tensión de la cabeza a los pies. Ten cuidado al devolver la barra al rack."
+      ]
+    }
+  }
+}

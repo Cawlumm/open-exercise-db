@@ -1,0 +1,49 @@
+{
+  "id": "9e4966fe-c968-4c18-b2c2-d68dbbb2ad1b",
+  "slug": "triceps-pushdown",
+  "source_id": "Triceps_Pushdown",
+  "created_at": "2026-08-15T19:38:19.560774Z",
+  "updated_at": "2026-08-15T19:38:19.560774Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e3828483-e4e0-4bfd-8223-510a05d9f320",
+      "license": "Unlicense"
+    },
+    {
+      "id": "12734479-ea58-4cbc-8ab9-e164af97c981",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Triceps Pushdown",
+      "aliases": [],
+      "instructions": [
+        "Attach a straight or angled bar to a high pulley and grab with an overhand grip (palms facing down) at shoulder width.",
+        "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the bar. This is your starting position.",
+        "Using the triceps, bring the bar down until it touches the front of your thighs and the arms are fully extended perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+        "After a second hold at the contracted position, bring the bar slowly up to the starting point. Breathe in as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón de tríceps en polea",
+      "instructions": [
+        "Sujeta una barra recta o angulada a una polea alta y tómala con agarre prono (palmas hacia abajo) al ancho de los hombros.",
+        "De pie, con el torso recto y una inclinación mínima hacia adelante, acerca los brazos superiores al cuerpo, perpendiculares al suelo. Los antebrazos deben apuntar hacia arriba, hacia la polea, mientras sostienen la barra. Esta es tu posición inicial.",
+        "Usando los tríceps, baja la barra hasta que toque la parte delantera de los muslos y los brazos queden totalmente extendidos, perpendiculares al suelo. Los brazos superiores deben permanecer siempre quietos junto al torso y solo deben moverse los antebrazos. Exhala mientras haces este movimiento.",
+        "Después de mantener un segundo en la posición de contracción, sube la barra lentamente hasta el punto de partida. Inhala mientras haces este paso.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

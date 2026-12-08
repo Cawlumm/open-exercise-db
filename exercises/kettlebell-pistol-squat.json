@@ -1,0 +1,52 @@
+{
+  "id": "7381e343-5b33-4a44-b9b2-7480176e2a55",
+  "slug": "kettlebell-pistol-squat",
+  "source_id": "Kettlebell_Pistol_Squat",
+  "created_at": "2026-08-15T19:28:12.137684Z",
+  "updated_at": "2026-08-15T19:28:12.137684Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4fa0c1b2-484b-4bc4-8206-377b8cd63e94",
+      "license": "Unlicense"
+    },
+    {
+      "id": "56bf64bb-4e2e-4ca7-a5e2-a7473cbe0671",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Pistol Squat",
+      "aliases": [],
+      "instructions": [
+        "Pick up a kettlebell with two hands and hold it by the horns. Hold one leg off of the floor and squat down on the other.",
+        "Squat down by flexing the knee and sitting back with the hips, holding the kettlebell up in front of you.",
+        "Hold the bottom position for a second and then reverse the motion, driving through the heel and keeping your head and chest up.",
+        "Lower yourself again and repeat."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla pistol con kettlebell",
+      "instructions": [
+        "Toma una kettlebell con las dos manos, sujetándola por los cuernos. Mantén una pierna despegada del suelo y baja en sentadilla sobre la otra.",
+        "Baja flexionando la rodilla y llevando la cadera hacia atrás, sosteniendo la kettlebell frente a ti.",
+        "Mantén la posición inferior un segundo y luego invierte el movimiento, empujando con el talón y manteniendo la cabeza y el pecho arriba.",
+        "Baja de nuevo y repite."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "509034f4-dd86-4249-89b6-cc9b364a3d81",
+  "slug": "isometric-neck-exercise-sides",
+  "source_id": "Isometric_Neck_Exercise_-_Sides",
+  "created_at": "2026-08-15T19:27:50.002825Z",
+  "updated_at": "2026-08-15T19:27:50.002825Z",
+  "muscle_group": "neck",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5fd19d5e-1a1a-487a-a74d-6cf16e456de9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "10a82c5a-4eb6-44b5-b10a-6c30ea44edd4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Isometric Neck Exercise - Sides",
+      "aliases": [],
+      "instructions": [
+        "With your head and neck in a neutral position (normal position with head erect facing forward), place your left hand on the left side of your head.",
+        "Now gently push towards the left as you contract the left neck muscles but resisting any movement of your head. Start with slow tension and increase slowly. Keep breathing normally as you execute this contraction.",
+        "Hold for the recommended number of seconds.",
+        "Now release the tension slowly.",
+        "Rest for the recommended amount of time and repeat with your right hand placed on the right side of your head."
+      ]
+    },
+    "es": {
+      "name": "Ejercicio isométrico de cuello - Laterales",
+      "instructions": [
+        "Con la cabeza y el cuello en posición neutra (posición normal con la cabeza erguida mirando al frente), coloca la mano izquierda en el lado izquierdo de la cabeza.",
+        "Ahora empuja suavemente hacia la izquierda mientras contraes los músculos izquierdos del cuello, resistiendo cualquier movimiento de la cabeza. Empieza con una tensión lenta y auméntala poco a poco. Sigue respirando con normalidad mientras realizas esta contracción.",
+        "Mantén durante el número de segundos recomendado.",
+        "Ahora suelta la tensión lentamente.",
+        "Descansa el tiempo recomendado y repite con la mano derecha colocada en el lado derecho de la cabeza."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "de08039b-41c7-4841-8f53-5388cb6ab11f",
+  "slug": "flat-bench-cable-flyes",
+  "source_id": "Flat_Bench_Cable_Flyes",
+  "created_at": "2026-08-15T19:25:32.708373Z",
+  "updated_at": "2026-08-15T19:25:32.708373Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "66bc4a1b-e390-47c2-a1ca-3ef95ffebd38",
+      "license": "Unlicense"
+    },
+    {
+      "id": "532d0a54-2765-4a7e-b409-d4bf79b90b51",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Flat Bench Cable Flyes",
+      "aliases": [],
+      "instructions": [
+        "Position a flat bench between two low pulleys so that when you are laying on it, your chest will be lined up with the cable pulleys.",
+        "Lay flat on the bench and keep your feet on the ground.",
+        "Have someone hand you the handles on each hand. You will grab each single handle attachment with a palms up grip.",
+        "Extend your arms by your side with a slight bend on your elbows. Tip: You will keep this bend constant through the whole movement. Your arms should be parallel to the floor. This is your starting position.",
+        "Now start lifting the arms in a semi-circle motion directly in front of you by pulling the cables together until both hands meet at the top of the movement. Squeeze your chest as you perform this motion and breathe out during this movement. Also, hold the contraction for a second at the top. Tip: When performed correctly, at the top position of this movement, your arms should be perpendicular to your torso and the floor touching above your chest.",
+        "Slowly come back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Aperturas en polea en banco plano",
+      "instructions": [
+        "Coloca un banco plano entre dos poleas bajas de modo que, al acostarte en él, tu pecho quede alineado con las poleas.",
+        "Acuéstate boca arriba en el banco y mantén los pies en el suelo.",
+        "Pide a alguien que te pase las asas, una en cada mano. Tomarás cada asa individual con las palmas hacia arriba.",
+        "Extiende los brazos a los costados con una ligera flexión de codos. Consejo: mantendrás esta flexión constante durante todo el movimiento. Tus brazos deben estar paralelos al suelo. Esta es tu posición inicial.",
+        "Ahora empieza a subir los brazos en un movimiento semicircular directamente frente a ti, juntando los cables hasta que ambas manos se encuentren en la parte alta del movimiento. Aprieta el pecho mientras realizas este movimiento y exhala durante el mismo. Además, mantén la contracción un segundo arriba. Consejo: cuando se hace correctamente, en la posición alta de este movimiento tus brazos deben quedar perpendiculares a tu torso y al suelo, tocándose sobre el pecho.",
+        "Regresa lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

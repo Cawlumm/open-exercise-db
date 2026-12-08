@@ -1,0 +1,61 @@
+{
+  "id": "f9f3f843-c297-4d61-9722-293667e94560",
+  "slug": "pallof-press-with-rotation",
+  "source_id": "Pallof_Press_With_Rotation",
+  "created_at": "2026-08-15T19:31:32.334072Z",
+  "updated_at": "2026-08-15T19:31:32.334072Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3f086414-7d74-4731-9494-563fbcb3c60c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "737ebb86-cfe5-41c8-b13e-3c2363f6c46e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pallof Press With Rotation",
+      "aliases": [],
+      "instructions": [
+        "Connect a standard handle to a tower, and position the cable to shoulder height.",
+        "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Align outstretched arm with cable.",
+        "With your feet positioned hip-width apart, pull the cable into your chest and grab the handle with your other hand. Both hands should be on the handle at this time.",
+        "Facing forward, press the cable away from your chest. You core should be tight and engaged.",
+        "Keeping your hips straight, twist your torso away from the pulley until you get a full quarter rotation.",
+        "Maintain your rigid stance and straight arms. Return to the neutral position in a slow and controlled manner. Your arms should be extended in front of you.",
+        "With the side tension still engaging your core, bring your hands to your chest and immediately press outward to a fully extended position. This constitutes one rep.",
+        "Repeat to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Press Pallof con rotación",
+      "instructions": [
+        "Conecta una manija estándar a la torre y coloca el cable a la altura de los hombros.",
+        "Con el costado hacia el cable, toma la manija con una mano y aléjate de la torre. Debes quedar aproximadamente a un brazo de distancia de la polea, con la tensión del peso en el cable. Alinea el brazo extendido con el cable.",
+        "Con los pies separados a la anchura de las caderas, jala el cable hacia el pecho y toma la manija con la otra mano. En este momento ambas manos deben estar en la manija.",
+        "Mirando al frente, empuja el cable alejándolo del pecho. El core debe estar firme y activado.",
+        "Manteniendo las caderas rectas, gira el torso alejándote de la polea hasta completar un cuarto de giro.",
+        "Mantén la postura firme y los brazos rectos. Regresa a la posición neutra de forma lenta y controlada. Los brazos deben quedar extendidos frente a ti.",
+        "Con la tensión lateral aún activando el core, lleva las manos al pecho e inmediatamente empuja hacia afuera hasta la extensión completa. Esto es una repetición.",
+        "Repite hasta el fallo.",
+        "Luego, cámbiate de posición y repite la misma serie de movimientos del lado contrario."
+      ]
+    }
+  }
+}

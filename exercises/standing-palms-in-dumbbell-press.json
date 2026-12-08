@@ -1,0 +1,49 @@
+{
+  "id": "87c78503-bc4d-4021-a949-13987e993c1e",
+  "slug": "standing-palms-in-dumbbell-press",
+  "source_id": "Standing_Palms-In_Dumbbell_Press",
+  "created_at": "2026-08-15T19:37:16.005621Z",
+  "updated_at": "2026-08-15T19:37:16.005621Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7af184eb-cc46-460b-94db-80bf2680ea29",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a965fa4c-e7ad-447b-bf52-50b6173b4ea8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Palms-In Dumbbell Press",
+      "aliases": [],
+      "instructions": [
+        "Start by having a dumbbell in each hand with your arm fully extended to the side using a neutral grip. Your feet should be shoulder width apart from each other. Now slowly lift the dumbbells up until you create a 90 degree angle with your arms. Note: Your forearms should be perpendicular to the floor. This the starting position.",
+        "Continue to maintain a neutral grip throughout the entire exercise. Slowly lift the dumbbells up until your arms are fully extended.",
+        "While inhaling lower the weights down until your arm is at a 90 degree angle again.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press con mancuernas de pie con palmas hacia adentro",
+      "instructions": [
+        "Empieza con una mancuerna en cada mano, con los brazos totalmente extendidos a los costados y agarre neutro. Los pies deben estar separados al ancho de los hombros. Ahora levanta lentamente las mancuernas hasta formar un ángulo de 90 grados con los brazos. Nota: los antebrazos deben quedar perpendiculares al suelo. Esta es la posición inicial.",
+        "Mantén el agarre neutro durante todo el ejercicio. Levanta lentamente las mancuernas hasta que los brazos queden totalmente extendidos.",
+        "Mientras inhalas, baja los pesos hasta que los brazos vuelvan a formar un ángulo de 90 grados.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

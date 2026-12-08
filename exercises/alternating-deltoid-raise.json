@@ -1,0 +1,49 @@
+{
+  "id": "8c1c7aae-73b6-46b9-803d-73dfbffcc3f1",
+  "slug": "alternating-deltoid-raise",
+  "source_id": "Alternating_Deltoid_Raise",
+  "created_at": "2026-08-15T19:16:58.185162Z",
+  "updated_at": "2026-08-15T19:16:58.185162Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "192ea4f6-d3db-45ea-8908-3883b6b6bfaa",
+      "license": "Unlicense"
+    },
+    {
+      "id": "805166f3-066b-4ffd-b01d-cfbef1934c8c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternating Deltoid Raise",
+      "aliases": [],
+      "instructions": [
+        "In a standing position, hold a pair of dumbbells at your side.",
+        "Keeping your elbows slightly bent, raise the weights directly in front of you to shoulder height, avoiding any swinging or cheating.",
+        "Return the weights to your side.",
+        "On the next repetition, raise the weights laterally, raising them out to your side to about shoulder height.",
+        "Return the weights to the starting position and continue alternating to the front and side."
+      ]
+    },
+    "es": {
+      "name": "Elevaciones de deltoides alternas",
+      "instructions": [
+        "De pie, sostén un par de mancuernas a los lados del cuerpo.",
+        "Manteniendo los codos ligeramente flexionados, sube las pesas directamente al frente hasta la altura de los hombros, evitando balancearte o hacer trampa.",
+        "Regresa las pesas a los costados.",
+        "En la siguiente repetición, sube las pesas lateralmente, hacia los lados, hasta aproximadamente la altura de los hombros.",
+        "Regresa las pesas a la posición inicial y sigue alternando entre elevación frontal y lateral."
+      ]
+    }
+  }
+}

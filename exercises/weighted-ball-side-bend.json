@@ -1,0 +1,53 @@
+{
+  "id": "246c798a-aca0-462d-a645-d9518db373cd",
+  "slug": "weighted-ball-side-bend",
+  "source_id": "Weighted_Ball_Side_Bend",
+  "created_at": "2026-08-15T19:38:48.866049Z",
+  "updated_at": "2026-08-15T19:38:48.866049Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "exercise-ball",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "271510e9-b4f2-4086-a11f-9689443d11b2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "aee6a7f2-0136-4b0d-b8f7-b94d94dd5e5a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Weighted Ball Side Bend",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down on an exercise ball with your left side of the torso (waist, hips and shoulder) pressed against the ball.",
+        "Your feet should be on the floor while your legs are crossed and hanging from the ball. Hold a weighted plate with your right hand directly to the right side of your head. Tip: Make sure the smooth side of the plate is resting against your head.",
+        "Place your left arm across your torso so that your palm is on your obliques. There should be a right angle between your left forearm and upper arm. This is the starting position.",
+        "Raise the side of your torso up by laterally flexing at the waist while exhaling.",
+        "Hold the contraction for a second and slowly lower yourself back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch sides and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Flexión lateral con balón y peso",
+      "instructions": [
+        "Para empezar, acuéstate sobre un balón de ejercicio con el lado izquierdo del torso (cintura, cadera y hombro) apoyado en el balón.",
+        "Los pies deben estar en el suelo mientras las piernas, cruzadas, cuelgan del balón. Sostén un disco con la mano derecha directamente al lado derecho de la cabeza. Consejo: asegúrate de que el lado liso del disco quede apoyado contra la cabeza.",
+        "Coloca el brazo izquierdo cruzando el torso de modo que la palma quede sobre los oblicuos. Debe haber un ángulo recto entre el antebrazo y el brazo superior izquierdos. Esta es la posición inicial.",
+        "Sube el costado del torso flexionándote lateralmente por la cintura mientras exhalas.",
+        "Mantén la contracción durante un segundo y baja lentamente de vuelta a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de lado y repite el ejercicio."
+      ]
+    }
+  }
+}

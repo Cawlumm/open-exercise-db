@@ -1,0 +1,47 @@
+{
+  "id": "49010c86-c28a-411e-b748-5fc6cd374f4a",
+  "slug": "standing-rope-crunch",
+  "source_id": "Standing_Rope_Crunch",
+  "created_at": "2026-08-15T19:37:20.147593Z",
+  "updated_at": "2026-08-15T19:37:20.147593Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e299b585-8297-4784-b579-1b099004bfc5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4afc47aa-926e-4715-b849-c699faeb24ee",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Rope Crunch",
+      "aliases": [],
+      "instructions": [
+        "Attach a rope to a high pulley and select an appropriate weight.",
+        "Stand with your back to the cable tower. Take the rope with both hands over your shoulders, holding it to your upper chest. This will be your starting position.",
+        "Perform the movement by flexing the spine, crunching the weight down as far as you can.",
+        "Hold the peak contraction for a moment before returning to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Crunch con cuerda de pie",
+      "instructions": [
+        "Sujeta una cuerda a una polea alta y selecciona un peso adecuado.",
+        "Colócate de espaldas a la torre de poleas. Toma la cuerda con ambas manos por encima de los hombros, sosteniéndola contra la parte alta del pecho. Esta será tu posición inicial.",
+        "Realiza el movimiento flexionando la columna y llevando el peso hacia abajo con un crunch tan lejos como puedas.",
+        "Mantén la contracción máxima un momento antes de volver a la posición inicial."
+      ]
+    }
+  }
+}

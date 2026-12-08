@@ -1,0 +1,53 @@
+{
+  "id": "bd4e2b1f-3f33-4dc6-9dc7-33ec080ca4ca",
+  "slug": "bradford-rocky-presses",
+  "source_id": "Bradford_Rocky_Presses",
+  "created_at": "2026-08-15T19:20:00.408464Z",
+  "updated_at": "2026-08-15T19:20:00.408464Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ace013b3-7548-41d2-8315-026c3f9a5ff9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "28202d4f-7cdb-4996-ad88-6cdbd17901c1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bradford/Rocky Presses",
+      "aliases": [],
+      "instructions": [
+        "Sit on a Military Press Bench with a bar at shoulder level with a pronated grip (palms facing forward). Tip: Your grip should be wider than shoulder width and it should create a 90-degree angle between the forearm and the upper arm as the barbell goes down. This is your starting position.",
+        "Once you pick up the barbell with the correct grip, lift the bar up over your head by locking your arms.",
+        "Now lower the bar down to the back of the head slowly as you inhale.",
+        "Lift the bar back up to the starting position as you exhale.",
+        "Lower the bar down to the starting position slowly as you inhale. This is one repetition.",
+        "Alternate in this manner until you complete the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press Bradford/Rocky",
+      "instructions": [
+        "Siéntate en un banco de press militar con una barra a la altura de los hombros, con agarre prono (palmas hacia adelante). Consejo: tu agarre debe ser más amplio que el ancho de los hombros y debe formar un ángulo de 90 grados entre el antebrazo y la parte superior del brazo cuando la barra baja. Esta es tu posición inicial.",
+        "Una vez que tomes la barra con el agarre correcto, levántala por encima de la cabeza hasta bloquear los brazos.",
+        "Ahora baja la barra lentamente hasta la parte posterior de la cabeza mientras inhalas.",
+        "Vuelve a subir la barra a la posición inicial mientras exhalas.",
+        "Baja la barra lentamente hasta la posición inicial mientras inhalas. Esto es una repetición.",
+        "Alterna de esta manera hasta completar el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

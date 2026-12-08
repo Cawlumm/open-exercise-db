@@ -1,0 +1,49 @@
+{
+  "id": "7c1e7c81-50a1-4074-a9e1-9fad076774a8",
+  "slug": "standing-olympic-plate-hand-squeeze",
+  "source_id": "Standing_Olympic_Plate_Hand_Squeeze",
+  "created_at": "2026-08-15T19:37:06.580715Z",
+  "updated_at": "2026-08-15T19:37:06.580715Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f6ef98f7-0fb8-41b8-a875-a3293a59139e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7ec27594-1bb9-40bb-9ca3-171357acde68",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Olympic Plate Hand Squeeze",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand straight while holding a weight plate by the ridge at arm's length in each hand using a neutral grip (palms facing in). You feet should be shoulder width apart from each other. This will be your starting position.",
+        "Lower the plates until the fingers are nearly extended but can still hold weights. Inhale as you lower the plates.",
+        "Now raise the plates back to the starting position as you exhale by closing your hands.",
+        "Repeat for the recommended amount of repetitions prescribed in your program."
+      ]
+    },
+    "es": {
+      "name": "Apretón de disco olímpico de pie",
+      "instructions": [
+        "Para comenzar, párate recto sosteniendo en cada mano, con los brazos extendidos, un disco por el borde, con un agarre neutro (palmas hacia adentro). Tus pies deben estar separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Baja los discos hasta que los dedos estén casi extendidos pero aún puedan sostener los pesos. Inhala mientras bajas los discos.",
+        "Ahora sube los discos de vuelta a la posición inicial mientras exhalas, cerrando las manos.",
+        "Repite el número de repeticiones recomendado en tu programa."
+      ]
+    }
+  }
+}

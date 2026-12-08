@@ -1,0 +1,50 @@
+{
+  "id": "10498d8d-792f-4164-ad2a-a8f8affd6d07",
+  "slug": "sled-row",
+  "source_id": "Sled_Row",
+  "created_at": "2026-08-15T19:35:22.220374Z",
+  "updated_at": "2026-08-15T19:35:22.220374Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f3589278-d3d7-4340-b226-f596c4eef289",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3b58dae4-8086-466e-ba5c-437198278ee1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sled Row",
+      "aliases": [],
+      "instructions": [
+        "Attach dual handles to a sled connected by a rope or chain. Load the sled to an appropriate weight. Face the sled, backing up until there is some tension in the line.",
+        "With a handle in each hand, bend the knees slightly, keep your head and chest up, and begin with your arms extended.",
+        "To initiate the movement, flex the elbow as you retract your shoulder blades, pulling the sled towards you.",
+        "Take a step or two back to get tension in the line and repeat."
+      ]
+    },
+    "es": {
+      "name": "Remo con trineo",
+      "instructions": [
+        "Engancha dos asas a un trineo conectado por una cuerda o cadena. Carga el trineo con un peso adecuado. Mira hacia el trineo y retrocede hasta que haya algo de tensión en la línea.",
+        "Con un asa en cada mano, flexiona ligeramente las rodillas, mantén la cabeza y el pecho arriba y comienza con los brazos extendidos.",
+        "Para iniciar el movimiento, flexiona el codo mientras retraes los omóplatos, jalando el trineo hacia ti.",
+        "Da uno o dos pasos hacia atrás para recuperar la tensión en la línea y repite."
+      ]
+    }
+  }
+}

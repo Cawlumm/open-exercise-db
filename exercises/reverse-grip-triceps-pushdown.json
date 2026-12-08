@@ -1,0 +1,49 @@
+{
+  "id": "f997553b-173b-4a95-807e-f477d914a400",
+  "slug": "reverse-grip-triceps-pushdown",
+  "source_id": "Reverse_Grip_Triceps_Pushdown",
+  "created_at": "2026-08-15T19:33:06.089462Z",
+  "updated_at": "2026-08-15T19:33:06.089462Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2239d58c-a08e-4ccf-b35e-2de5465a2192",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b09731d1-4cee-4f9e-aa63-0a2690c43955",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Grip Triceps Pushdown",
+      "aliases": [],
+      "instructions": [
+        "Start by setting a bar attachment (straight or e-z) on a high pulley machine.",
+        "Facing the bar attachment, grab it with the palms facing up (supinated grip) at shoulder width. Lower the bar by using your lats until your arms are fully extended by your sides. Tip: Elbows should be in by your sides and your feet should be shoulder width apart from each other. This is the starting position.",
+        "Slowly elevate the bar attachment up as you inhale so it is aligned with your chest. Only the forearms should move and the elbows/upper arms should be stationary by your side at all times.",
+        "Then begin to lower the cable bar back down to the original staring position while exhaling and contracting the triceps hard.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps en polea con agarre supino",
+      "instructions": [
+        "Comienza colocando un accesorio de barra (recta o Z) en una polea alta.",
+        "De frente al accesorio, agárralo con las palmas hacia arriba (agarre supino) a la anchura de los hombros. Baja la barra usando los dorsales hasta que los brazos queden completamente extendidos a los lados. Consejo: los codos deben ir pegados a los costados y los pies separados a la anchura de los hombros. Esta es la posición inicial.",
+        "Sube lentamente el accesorio mientras inhalas hasta alinearlo con el pecho. Solo deben moverse los antebrazos; los codos y la parte superior de los brazos deben permanecer quietos junto a tus costados en todo momento.",
+        "Luego comienza a bajar la barra de la polea a la posición inicial mientras exhalas y contraes los tríceps con fuerza.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

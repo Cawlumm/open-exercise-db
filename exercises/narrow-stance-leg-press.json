@@ -1,0 +1,53 @@
+{
+  "id": "ea0cece3-2cb1-422b-8a29-1faa090120f6",
+  "slug": "narrow-stance-leg-press",
+  "source_id": "Narrow_Stance_Leg_Press",
+  "created_at": "2026-08-15T19:30:16.348418Z",
+  "updated_at": "2026-08-15T19:30:16.348418Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1a1c1ee0-29b8-42c9-913c-d7a434532382",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d3377a91-6747-4619-aac0-d41dc7872961",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Narrow Stance Leg Press",
+      "aliases": [],
+      "instructions": [
+        "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a less-than-shoulder-width narrow stance with the toes slightly pointed out. Your feet should be around 3 inches or less apart. Tip: Keep your head up at all times and also maintain the back on the pad at all times.",
+        "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.",
+        "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
+        "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+      ]
+    },
+    "es": {
+      "name": "Prensa de piernas con postura estrecha",
+      "instructions": [
+        "En una máquina de prensa de piernas, siéntate y coloca los pies sobre la plataforma justo frente a ti con una postura estrecha, menor que el ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Los pies deben estar separados unos 7 cm o menos. Consejo: Mantén la cabeza en alto en todo momento y también mantén la espalda sobre el respaldo en todo momento.",
+        "Baja las barras de seguridad que sujetan la plataforma con peso y empuja la plataforma hasta arriba, hasta que las piernas queden completamente extendidas frente a ti. Consejo: Asegúrate de no bloquear las rodillas. El torso y las piernas deben formar un ángulo perfecto de 90 grados. Esta será tu posición inicial.",
+        "Mientras inhalas, baja lentamente la plataforma hasta que la parte superior e inferior de las piernas formen un ángulo de 90 grados.",
+        "Empujando principalmente con los talones y usando los cuádriceps, vuelve a la posición inicial mientras exhalas.",
+        "Repite el número de repeticiones recomendado y asegúrate de bloquear bien los seguros de la máquina al terminar. No querrás que esa plataforma completamente cargada te caiga encima."
+      ]
+    }
+  }
+}

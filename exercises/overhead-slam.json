@@ -1,0 +1,47 @@
+{
+  "id": "b1e41159-62e0-4fd8-995a-f15b38f1ad03",
+  "slug": "overhead-slam",
+  "source_id": "Overhead_Slam",
+  "created_at": "2026-08-15T19:31:25.783805Z",
+  "updated_at": "2026-08-15T19:31:25.783805Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4b14eb2b-51a0-4d12-bdac-cac07844a907",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cab6cbe5-609d-46a6-a6af-81bf3029d8ff",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Overhead Slam",
+      "aliases": [],
+      "instructions": [
+        "Hold a medine ball with both hands and stand with your feet at shoulder width. This will be your starting position.",
+        "Initiate the countermovement by raising the ball above your head and fully extending your body.",
+        "Reverse the motion, slamming the ball into the ground directly in front of you as hard as you can.",
+        "Receive the ball with both hands on the bounce and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento al suelo desde arriba",
+      "instructions": [
+        "Sostén un balón medicinal con ambas manos y párate con los pies a la anchura de los hombros. Esta será tu posición inicial.",
+        "Inicia el contramovimiento levantando el balón sobre la cabeza y extendiendo por completo el cuerpo.",
+        "Invierte el movimiento, lanzando el balón contra el suelo justo frente a ti con la mayor fuerza posible.",
+        "Recibe el balón con ambas manos en el rebote y repite el movimiento."
+      ]
+    }
+  }
+}

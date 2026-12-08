@@ -1,0 +1,49 @@
+{
+  "id": "c3735e82-f6f3-4555-add8-70a68feee207",
+  "slug": "plate-twist",
+  "source_id": "Plate_Twist",
+  "created_at": "2026-08-15T19:31:52.548453Z",
+  "updated_at": "2026-08-15T19:31:52.548453Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "efa32e1a-e952-4078-b9a3-43ee8d34c8b5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ad6d6cd3-ca0e-4369-8987-aafede5bb59a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Plate Twist",
+      "aliases": [],
+      "instructions": [
+        "Lie down on the floor or an exercise mat with your legs fully extended and your upper body upright. Grab the plate by its sides with both hands out in front of your abdominals with your arms slightly bent.",
+        "Slowly cross your legs near your ankles and lift them up off the ground. Your knees should also be bent slightly. Note: Move your upper body back slightly to help keep you balanced turning this exercise. This is the starting position.",
+        "Move the plate to the left side and touch the floor with it. Breathe out as you perform that movement.",
+        "Come back to the starting position as you breathe in and then repeat the movement but this time to the right side of the body. Tip: Use a slow controlled movement at all times. Jerking motions can injure the back.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Giro con disco",
+      "instructions": [
+        "Siéntate en el suelo o en una colchoneta con las piernas completamente extendidas y la parte superior del cuerpo erguida. Toma el disco por los lados con ambas manos frente a tus abdominales, con los brazos ligeramente flexionados.",
+        "Cruza lentamente las piernas a la altura de los tobillos y levántalas del suelo. Las rodillas también deben estar ligeramente flexionadas. Nota: inclina un poco hacia atrás la parte superior del cuerpo para ayudarte a mantener el equilibrio durante este ejercicio. Esta es la posición inicial.",
+        "Lleva el disco hacia el lado izquierdo y toca el suelo con él. Exhala mientras haces ese movimiento.",
+        "Regresa a la posición inicial mientras inhalas y luego repite el movimiento, esta vez hacia el lado derecho del cuerpo. Consejo: usa un movimiento lento y controlado en todo momento. Los movimientos bruscos pueden lesionar la espalda.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

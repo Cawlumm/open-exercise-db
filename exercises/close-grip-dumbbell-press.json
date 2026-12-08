@@ -1,0 +1,52 @@
+{
+  "id": "5d2adcc7-b87e-4014-b889-59224ccfe505",
+  "slug": "close-grip-dumbbell-press",
+  "source_id": "Close-Grip_Dumbbell_Press",
+  "created_at": "2026-08-15T19:22:16.278914Z",
+  "updated_at": "2026-08-15T19:22:16.278914Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7bb26401-b93b-4642-9d6e-0da81f92ee1a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "055f17ac-046f-4781-887f-34bec84f8f4b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Close-Grip Dumbbell Press",
+      "aliases": [],
+      "instructions": [
+        "Place a dumbbell standing up on a flat bench.",
+        "Ensuring that the dumbbell stays securely placed at the top of the bench, lie perpendicular to the bench with only your shoulders lying on the surface. Hips should be below the bench and your legs bent with your feet firmly on the floor.",
+        "Grasp the dumbbell with both hands and hold it straight over your chest at arm's length. Both palms should be pressing against the underside of the sides of the dumbbell. This will be your starting position.",
+        "Initiate the movement by lowering the dumbbell to your chest.",
+        "Return to the starting position by extending the elbows."
+      ]
+    },
+    "es": {
+      "name": "Press con mancuerna y agarre cerrado",
+      "instructions": [
+        "Coloca una mancuerna parada verticalmente sobre un banco plano.",
+        "Asegurándote de que la mancuerna se mantenga firme en la parte superior del banco, acuéstate perpendicular al banco con solo los hombros apoyados en la superficie. Las caderas deben quedar por debajo del banco y las piernas flexionadas con los pies firmes en el suelo.",
+        "Toma la mancuerna con ambas manos y sostenla recta sobre el pecho, a la distancia de los brazos extendidos. Ambas palmas deben presionar contra la parte inferior de los lados de la mancuerna. Esta será tu posición inicial.",
+        "Inicia el movimiento bajando la mancuerna hacia el pecho.",
+        "Vuelve a la posición inicial extendiendo los codos."
+      ]
+    }
+  }
+}

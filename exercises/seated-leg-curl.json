@@ -1,0 +1,49 @@
+{
+  "id": "75bd2ec0-0122-4676-af96-a7a0d6ea89cb",
+  "slug": "seated-leg-curl",
+  "source_id": "Seated_Leg_Curl",
+  "created_at": "2026-08-15T19:34:15.103949Z",
+  "updated_at": "2026-08-15T19:34:15.103949Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "70d3559c-81ef-40f3-95e4-2e386cabe26c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "be47337f-dcba-474c-b1d6-702126503fa2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Leg Curl",
+      "aliases": [],
+      "instructions": [
+        "Adjust the machine lever to fit your height and sit on the machine with your back against the back support pad.",
+        "Place the back of lower leg on top of padded lever (just a few inches under the calves) and secure the lap pad against your thighs, just above the knees. Then grasp the side handles on the machine as you point your toes straight (or you can also use any of the other two stances) and ensure that the legs are fully straight right in front of you. This will be your starting position.",
+        "As you exhale, pull the machine lever as far as possible to the back of your thighs by flexing at the knees. Keep your torso stationary at all times. Hold the contracted position for a second.",
+        "Slowly return to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de piernas sentado",
+      "instructions": [
+        "Ajusta la palanca de la máquina a tu estatura y siéntate en ella con la espalda contra el respaldo.",
+        "Coloca la parte posterior de la parte baja de la pierna sobre la palanca acolchada (unas pocas pulgadas por debajo de las pantorrillas) y asegura la almohadilla sobre los muslos, justo encima de las rodillas. Luego sujeta las asas laterales de la máquina mientras apuntas los pies rectos (o puedes usar cualquiera de las otras dos posiciones) y asegúrate de que las piernas estén completamente rectas frente a ti. Esta será tu posición inicial.",
+        "Al exhalar, lleva la palanca de la máquina lo más atrás posible hacia la parte posterior de los muslos flexionando las rodillas. Mantén el torso quieto en todo momento. Mantén la posición de contracción durante un segundo.",
+        "Regresa lentamente a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2148f8b5-ce84-4e82-8f8c-9aa66c6f9269",
+  "slug": "one-arm-kettlebell-clean-and-jerk",
+  "source_id": "One-Arm_Kettlebell_Clean_and_Jerk",
+  "created_at": "2026-08-15T19:30:36.501079Z",
+  "updated_at": "2026-08-15T19:30:36.501079Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b0a97aaf-30bb-4c7e-ad83-c0ed64af0c16",
+      "license": "Unlicense"
+    },
+    {
+      "id": "db66b8b8-b611-4519-86f6-d079cba61a04",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Clean and Jerk",
+      "aliases": [],
+      "instructions": [
+        "Hold a kettlebell by the handle.",
+        "Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces forward.",
+        "Dip your body by bending the knees, keeping your torso upright.",
+        "Immediately reverse direction, driving through the heels, in essence jumping to create momentum. As you do so, press the kettlebell overhead to lockout by extending the arms, using your body's momentum to move the weight.",
+        "Receive the weight overhead by returning to a squat position underneath the weight.",
+        "Keeping the weight overhead, return to a standing position. Lower the weight to the floor to perform the next repetition."
+      ]
+    },
+    "es": {
+      "name": "Clean y jerk con kettlebell a un brazo",
+      "instructions": [
+        "Sostén una kettlebell por el asa.",
+        "Lleva la kettlebell hasta el hombro (clean) extendiendo las piernas y las caderas mientras la jalas hacia el hombro. Rota la muñeca al hacerlo, de modo que la palma quede hacia adelante.",
+        "Baja el cuerpo flexionando las rodillas, manteniendo el torso erguido.",
+        "Invierte la dirección de inmediato, empujando con los talones, prácticamente saltando para crear impulso. Al hacerlo, presiona la kettlebell por encima de la cabeza hasta bloquear los brazos, usando el impulso de tu cuerpo para mover el peso.",
+        "Recibe el peso sobre la cabeza volviendo a una posición de sentadilla debajo del peso.",
+        "Manteniendo el peso sobre la cabeza, vuelve a la posición de pie. Baja el peso al suelo para hacer la siguiente repetición."
+      ]
+    }
+  }
+}

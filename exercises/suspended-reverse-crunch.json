@@ -1,0 +1,47 @@
+{
+  "id": "96185b8c-b658-4c52-b11b-1bef01edf3b6",
+  "slug": "suspended-reverse-crunch",
+  "source_id": "Suspended_Reverse_Crunch",
+  "created_at": "2026-08-15T19:37:55.700438Z",
+  "updated_at": "2026-08-15T19:37:55.700438Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5caa77fe-2180-4368-a2a2-6e5bf8591dda",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a9a2b1d3-ef32-45f3-a005-2e551b900ca9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Suspended Reverse Crunch",
+      "aliases": [],
+      "instructions": [
+        "Secure a set of suspension straps with the handles hanging about a foot off of the ground. Move yourself into a pushup plank position facing away from the rack.",
+        "Place your feet into the handles. You should maintain a straight posture, not allowing the hips to sag. This will be your starting position.",
+        "Begin the movement by flexing the knees and hips, drawing the knees to your torso. As you do so, anteriorly tilt your pelvis, allowing your spine to flex.",
+        "At the top of the controlled motion, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Crunch inverso en suspensión",
+      "instructions": [
+        "Fija un juego de correas de suspensión con las asas colgando a unos 30 cm del suelo. Colócate en posición de plancha para flexiones, de espaldas al rack.",
+        "Mete los pies en las asas. Debes mantener una postura recta, sin dejar que la cadera se hunda. Esta será tu posición inicial.",
+        "Inicia el movimiento flexionando las rodillas y la cadera, llevando las rodillas hacia el torso. Al hacerlo, inclina la pelvis hacia adelante, permitiendo que la columna se flexione.",
+        "En la parte alta del movimiento controlado, vuelve a la posición inicial."
+      ]
+    }
+  }
+}

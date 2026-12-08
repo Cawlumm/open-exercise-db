@@ -1,0 +1,53 @@
+{
+  "id": "02980830-ef25-4e86-88b0-02b1f6a91623",
+  "slug": "standing-inner-biceps-curl",
+  "source_id": "Standing_Inner-Biceps_Curl",
+  "created_at": "2026-08-15T19:36:57.251927Z",
+  "updated_at": "2026-08-15T19:36:57.251927Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fb236f6d-19c8-41c0-8c0c-c6b1539d48ca",
+      "license": "Unlicense"
+    },
+    {
+      "id": "05325bfa-fa4b-41ef-8737-f51aa7b8378b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Inner-Biceps Curl",
+      "aliases": [],
+      "instructions": [
+        "Stand up with a dumbbell in each hand being held at arms length. The elbows should be close to the torso. Your legs should be at about shoulder's width apart from each other.",
+        "Rotate the palms of the hands so that they are facing inward in a neutral position. This will be your starting position.",
+        "While holding the upper arms stationary, curl the weights out while contracting the biceps as you breathe out. Your wrist should turn so that when the weights are fully elevated you have supinated grip (palms facing up).",
+        "Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Tip: Keep the forearms aligned with your outer deltoids.",
+        "Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the dumbbells back to the starting position as your breathe in. Remember to rotate the wrists as you lower the weight in order to switch back to a neutral grip.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps interno de pie",
+      "instructions": [
+        "Párate con una mancuerna en cada mano, sostenidas con los brazos extendidos. Los codos deben estar cerca del torso. Tus piernas deben estar separadas aproximadamente al ancho de los hombros.",
+        "Gira las palmas de las manos para que miren hacia adentro en posición neutral. Esta será tu posición inicial.",
+        "Manteniendo quietos los brazos, haz el curl con los pesos hacia afuera mientras contraes los bíceps y exhalas. Tu muñeca debe girar de modo que, cuando los pesos estén completamente arriba, tengas un agarre supino (palmas hacia arriba).",
+        "Solo deben moverse los antebrazos. Continúa el movimiento hasta que los bíceps estén completamente contraídos y las mancuernas queden a la altura de los hombros. Consejo: Mantén los antebrazos alineados con los deltoides externos.",
+        "Mantén la posición de contracción un segundo mientras aprietas los bíceps.",
+        "Comienza a bajar lentamente las mancuernas a la posición inicial mientras inhalas. Recuerda girar las muñecas al bajar el peso para volver al agarre neutro.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

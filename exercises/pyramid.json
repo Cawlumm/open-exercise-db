@@ -1,0 +1,44 @@
+{
+  "id": "41e10b84-8d65-477d-832c-ffe53dbe5912",
+  "slug": "pyramid",
+  "source_id": "Pyramid",
+  "created_at": "2026-08-15T19:32:32.456584Z",
+  "updated_at": "2026-08-15T19:32:32.456584Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "stretching",
+  "equipment": "exercise-ball",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f0fa7a66-51b2-4d17-9d94-4479b24efa3a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cec3b7b0-63b1-4074-914c-f165bf7b3b1a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pyramid",
+      "aliases": [],
+      "instructions": [
+        "Start off by rolling your torso forward onto the ball so your hips rest on top of the ball and become the highest point of your body.",
+        "Rest your hands and feet on the floor. Your arms and legs can be slightly bent or straight, depending on the size of the ball, your flexibility, and the length of your limbs. This also helps develop stabilizing strength in your torso and shoulders."
+      ]
+    },
+    "es": {
+      "name": "Pirámide",
+      "instructions": [
+        "Comienza rodando el torso hacia adelante sobre el balón, de modo que las caderas queden apoyadas encima del balón y sean el punto más alto de tu cuerpo.",
+        "Apoya las manos y los pies en el suelo. Los brazos y las piernas pueden estar ligeramente flexionados o rectos, según el tamaño del balón, tu flexibilidad y la longitud de tus extremidades. Esto también ayuda a desarrollar la fuerza estabilizadora del torso y los hombros."
+      ]
+    }
+  }
+}

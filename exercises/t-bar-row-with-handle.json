@@ -1,0 +1,52 @@
+{
+  "id": "0283c496-75f2-40d0-8a4d-6d18efefab93",
+  "slug": "t-bar-row-with-handle",
+  "source_id": "T-Bar_Row_with_Handle",
+  "created_at": "2026-08-15T19:38:01.183633Z",
+  "updated_at": "2026-08-15T19:38:01.183633Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "948497d0-1323-40ba-b4de-c1415e12dfb0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "deabfeec-c4c0-427f-9f14-4e03244f5148",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "T-Bar Row with Handle",
+      "aliases": [],
+      "instructions": [
+        "Position a bar into a landmine or in a corner to keep it from moving. Load an appropriate weight onto your end.",
+        "Stand over the bar, and position a Double D row handle around the bar next to the collar. Using your hips and legs, rise to a standing position.",
+        "Assume a wide stance with your hips back and your chest up. Your arms should be extended. This will be your starting position.",
+        "Pull the weight to your upper abdomen by retracting the shoulder blades and flexing the elbows. Do not jerk the weight or cheat during the movement.",
+        "After a brief pause, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Remo en T con asa",
+      "instructions": [
+        "Coloca una barra en un landmine o en una esquina para que no se mueva. Carga un peso adecuado en tu extremo.",
+        "Párate sobre la barra y coloca un asa de remo Double D alrededor de la barra, junto al tope. Usando la cadera y las piernas, ponte de pie.",
+        "Adopta una postura amplia con la cadera hacia atrás y el pecho arriba. Los brazos deben estar extendidos. Esta será tu posición inicial.",
+        "Jala el peso hacia la parte alta del abdomen retrayendo las escápulas y flexionando los codos. No des tirones al peso ni hagas trampa durante el movimiento.",
+        "Después de una breve pausa, vuelve a la posición inicial."
+      ]
+    }
+  }
+}

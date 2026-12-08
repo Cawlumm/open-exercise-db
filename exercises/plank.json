@@ -1,0 +1,43 @@
+{
+  "id": "29e5cfbc-8bdd-429a-bda9-3c6fabb3d904",
+  "slug": "plank",
+  "source_id": "Plank",
+  "created_at": "2026-08-15T19:31:49.322086Z",
+  "updated_at": "2026-08-15T19:31:49.322086Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4516e6eb-5028-4b73-b689-b676d37896e8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "737c41c0-59ab-43f8-8519-a0ff5cc0657b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Plank",
+      "aliases": [],
+      "instructions": [
+        "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
+        "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+      ]
+    },
+    "es": {
+      "name": "Plancha",
+      "instructions": [
+        "Colócate boca abajo en el suelo, apoyando tu peso en las puntas de los pies y los antebrazos. Los brazos están flexionados y directamente debajo de los hombros.",
+        "Mantén el cuerpo recto en todo momento y sostén esta posición el mayor tiempo posible. Para aumentar la dificultad, puedes levantar un brazo o una pierna."
+      ]
+    }
+  }
+}

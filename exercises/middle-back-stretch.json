@@ -1,0 +1,47 @@
+{
+  "id": "1c1bb21a-1234-4255-9942-0db7135f2c49",
+  "slug": "middle-back-stretch",
+  "source_id": "Middle_Back_Stretch",
+  "created_at": "2026-08-15T19:30:05.981763Z",
+  "updated_at": "2026-08-15T19:30:05.981763Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "abdominals",
+    "lats",
+    "lower-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bf9b3ed1-faec-4e7f-9e36-c3c61fff9134",
+      "license": "Unlicense"
+    },
+    {
+      "id": "59972625-de3f-4617-9061-7dc849d06937",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Middle Back Stretch",
+      "aliases": [],
+      "instructions": [
+        "Stand so your feet are shoulder width apart and your hands are on your hips.",
+        "Twist at your waist until you feel a stretch. Hold for 10 to 15 seconds, then twist to the other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de espalda media",
+      "instructions": [
+        "Párate con los pies separados al ancho de los hombros y las manos en las caderas.",
+        "Gira la cintura hasta que sientas un estiramiento. Mantén durante 10 a 15 segundos y luego gira hacia el otro lado."
+      ]
+    }
+  }
+}

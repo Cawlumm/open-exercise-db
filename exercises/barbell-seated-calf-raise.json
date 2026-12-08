@@ -1,0 +1,51 @@
+{
+  "id": "c511f91d-370a-43a7-a933-c8cbea331a36",
+  "slug": "barbell-seated-calf-raise",
+  "source_id": "Barbell_Seated_Calf_Raise",
+  "created_at": "2026-08-15T19:18:25.458913Z",
+  "updated_at": "2026-08-15T19:18:25.458913Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a4ffa971-5f84-4687-b97e-c1222d811c16",
+      "license": "Unlicense"
+    },
+    {
+      "id": "26f339d5-912b-4bf0-811c-c19f54cb4e28",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Seated Calf Raise",
+      "aliases": [],
+      "instructions": [
+        "Place a block about 12 inches in front of a flat bench.",
+        "Sit on the bench and place the ball of your feet on the block.",
+        "Have someone place a barbell over your upper thighs about 3 inches above your knees and hold it there. This will be your starting position.",
+        "Raise up on your toes as high as possible as you squeeze the calves and as you breathe out.",
+        "After a second contraction, slowly go back to the starting position. Tip: To get maximum benefit stretch your calves as far as you can.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas sentado con barra",
+      "instructions": [
+        "Coloca un bloque a unas 12 pulgadas frente a un banco plano.",
+        "Siéntate en el banco y apoya la parte delantera de los pies sobre el bloque.",
+        "Pide a alguien que coloque una barra sobre la parte alta de tus muslos, unas 3 pulgadas por encima de las rodillas, y que la sostenga ahí. Esta será tu posición inicial.",
+        "Sube sobre las puntas de los pies tanto como puedas mientras aprietas las pantorrillas y exhalas.",
+        "Después de una contracción de un segundo, regresa lentamente a la posición inicial. Consejo: para obtener el máximo beneficio, estira las pantorrillas tanto como puedas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

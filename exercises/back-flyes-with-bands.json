@@ -1,0 +1,54 @@
+{
+  "id": "d8287c84-9cf9-41c3-bcbd-5dfdd467568a",
+  "slug": "back-flyes-with-bands",
+  "source_id": "Back_Flyes_-_With_Bands",
+  "created_at": "2026-08-15T19:17:31.288181Z",
+  "updated_at": "2026-08-15T19:17:31.288181Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "middle-back",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "234f8686-319d-4fb5-9903-8305be03f19b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6a117691-10d1-44c0-a2ae-dc529fb11ecb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Back Flyes - With Bands",
+      "aliases": [],
+      "instructions": [
+        "Run a band around a stationary post like that of a squat rack.",
+        "Grab the band by the handles and stand back so that the tension in the band rises.",
+        "Extend and lift the arms straight in front of you. Tip: Your arms should be straight and parallel to the floor while perpendicular to your torso. Your feet should be firmly planted on the floor spread at shoulder width. This will be your starting position.",
+        "As you exhale, move your arms to the sides and back. Keep your arms extended and parallel to the floor. Continue the movement until the arms are extended to your sides.",
+        "After a pause, go back to the original position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Aperturas posteriores con banda elástica",
+      "instructions": [
+        "Pasa una banda elástica alrededor de un poste fijo, como el de un rack de sentadillas.",
+        "Toma la banda por las asas y aléjate hasta que la banda se tense.",
+        "Extiende y levanta los brazos rectos frente a ti. Consejo: los brazos deben estar rectos y paralelos al suelo, y perpendiculares al torso. Los pies deben estar firmes en el suelo, separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Mientras exhalas, lleva los brazos hacia los lados y hacia atrás. Mantén los brazos extendidos y paralelos al suelo. Continúa el movimiento hasta que los brazos queden extendidos a los lados.",
+        "Después de una pausa, regresa a la posición original mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

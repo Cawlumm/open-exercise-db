@@ -1,0 +1,45 @@
+{
+  "id": "c928a368-869a-44d1-afa5-081ccd323bcc",
+  "slug": "running-treadmill",
+  "source_id": "Running_Treadmill",
+  "created_at": "2026-08-15T19:33:33.541257Z",
+  "updated_at": "2026-08-15T19:33:33.541257Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "792979e7-5065-4a92-b389-0f4abe7301f7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9e22ea70-5b2c-4497-a9c0-9360c89507ab",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Running, Treadmill",
+      "aliases": [],
+      "instructions": [
+        "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+        "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than running outside. A 150 lb person will burn over 450 calories running 8 miles per hour for 30 minutes. Maintain proper posture as you run, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+      ]
+    },
+    "es": {
+      "name": "Correr en cinta",
+      "instructions": [
+        "Para comenzar, sube a la cinta y selecciona la opción deseada en el menú. La mayoría de las cintas tienen un modo manual, o puedes elegir un programa para correr. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. La inclinación se puede ajustar para cambiar la intensidad del entrenamiento.",
+        "Las cintas ofrecen comodidad y beneficios cardiovasculares, y por lo general tienen menos impacto que correr al aire libre. Una persona de 150 lb quemará más de 450 calorías corriendo a 8 millas por hora durante 30 minutos. Mantén una postura adecuada al correr y sujétate de las barras solo cuando sea necesario, como al bajarte o al revisar tu frecuencia cardíaca."
+      ]
+    }
+  }
+}

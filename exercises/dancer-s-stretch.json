@@ -1,0 +1,49 @@
+{
+  "id": "6ade0eff-8502-4b24-a388-d2ad49b94786",
+  "slug": "dancer-s-stretch",
+  "source_id": "Dancers_Stretch",
+  "created_at": "2026-08-15T19:22:53.029129Z",
+  "updated_at": "2026-08-15T19:22:53.029129Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "53f72607-43cd-4155-accc-51742a5bfd4e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "07a382f0-5ac4-4c7c-b35a-03570e9233e8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dancer's Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit up on the floor.",
+        "Cross your right leg over your left, keeping the knee bent. Your left leg is straight and down on the floor.",
+        "Place your left arm on your right leg and your right hand on the floor.",
+        "Rotate your upper body to the right, and hold for 10-20 seconds. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento del bailarín",
+      "instructions": [
+        "Siéntate en el suelo.",
+        "Cruza la pierna derecha sobre la izquierda, manteniendo la rodilla flexionada. La pierna izquierda queda recta y apoyada en el suelo.",
+        "Coloca el brazo izquierdo sobre la pierna derecha y la mano derecha en el suelo.",
+        "Rota la parte superior del cuerpo hacia la derecha y mantén de 10 a 20 segundos. Cambia de lado."
+      ]
+    }
+  }
+}

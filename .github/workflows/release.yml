@@ -2,16 +2,10 @@ name: Release
 
 # Cutting a release is: merge a PR that moves CHANGELOG.md's [Unreleased] entries
 # into a `## [X.Y.Z]` section, then push the tag vX.Y.Z on main. This workflow
-# then:
-#   1. checks the tag is on main and the changelog has that section,
-#   2. dumps the OpenAPI document with X.Y.Z injected (`api-server -openapi`,
-#      which needs no database and uses the same route registration as the
-#      server, so it cannot drift from what the release serves),
-#   3. creates the GitHub Release, with that changelog section as its notes and
-#      openapi.json attached, so anyone can read the spec for any version.
-#
-# It does not deploy: deploy.yml ships every merge to main on its own, deriving
-# its version from `git describe`. See docs/VERSIONING.md.
+# then checks the tag is on main and the changelog has that section, and creates
+# the GitHub Release with that section as its notes. Publishing the catalog is
+# snapshot.yml's job, on every merge; a release only names a version of the data
+# and the builder. See docs/VERSIONING.md.
 on:
   push:
     tags: ['v*.*.*']
@@ -24,18 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
-      contents: write # create the release and upload its asset
+      contents: write # create the release
 
     steps:
       # Full history so the main-ancestry check below can answer.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
-
-      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
-        with:
-          go-version-file: backend/go.mod
-          cache-dependency-path: backend/go.sum
 
       # The tag name arrives through env, never interpolated into the script.
       - name: Check the tag
@@ -61,16 +50,6 @@ jobs:
             exit 1
           fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
-
-      - name: Build openapi.json
-        env:
-          VERSION: ${{ steps.tag.outputs.version }}
-        run: |
-          set -euo pipefail
-          cd backend
-          go run -ldflags "-X main.version=${VERSION}" ./cmd/api-server -openapi > ../openapi.json
-          cd ..
-          jq -e --arg v "$VERSION" '.info.version == $v and (.paths | has("/api/v1/exercises"))' openapi.json > /dev/null
 
       - name: Extract release notes
         env:
@@ -98,5 +77,4 @@ jobs:
           gh release create "$TAG" \
             --title "$TAG" \
             --notes-file release-notes.md \
-            --verify-tag \
-            openapi.json
+            --verify-tag

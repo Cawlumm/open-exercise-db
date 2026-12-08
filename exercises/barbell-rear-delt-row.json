@@ -1,0 +1,53 @@
+{
+  "id": "c797c346-648d-44a0-8c12-042db47f3d59",
+  "slug": "barbell-rear-delt-row",
+  "source_id": "Barbell_Rear_Delt_Row",
+  "created_at": "2026-08-15T19:18:21.580716Z",
+  "updated_at": "2026-08-15T19:18:21.580716Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "lats",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "982cf1cd-86b6-4bee-b17b-d491425b166e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "15993fbc-ba1e-4b24-af51-c0b09d97ad98",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Rear Delt Row",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight while holding a barbell using a wide (higher than shoulder width) and overhand (palms facing your body) grip.",
+        "Bend knees slightly and bend over as you keep the natural arch of your back. Let the arms hang in front of you as they hold the bar. Once your torso is parallel to the floor, flare the elbows out and away from your body. Tip: Your torso and your arms should resemble the letter \"T\". Now you are ready to begin the exercise.",
+        "While keeping the upper arms perpendicular to the torso, pull the barbell up towards your upper chest as you squeeze the rear delts and you breathe out. Tip: When performed correctly, this exercise should resemble a bench press in reverse. Also, refrain from using your biceps to do the work. Focus on targeting the rear delts; the arms should only act as hooks.",
+        "Slowly go back to the initial position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo para deltoides posteriores con barra",
+      "instructions": [
+        "Ponte de pie, derecho, sosteniendo una barra con un agarre amplio (más ancho que los hombros) y prono (palmas hacia tu cuerpo).",
+        "Flexiona ligeramente las rodillas e inclínate hacia adelante manteniendo el arco natural de la espalda. Deja que los brazos cuelguen al frente sosteniendo la barra. Cuando el torso esté paralelo al suelo, abre los codos hacia afuera, lejos del cuerpo. Consejo: tu torso y tus brazos deben parecer la letra \"T\". Ahora estás listo para comenzar el ejercicio.",
+        "Manteniendo la parte superior de los brazos perpendicular al torso, jala la barra hacia la parte alta del pecho mientras aprietas los deltoides posteriores y exhalas. Consejo: si se hace correctamente, este ejercicio debe parecerse a un press de banca invertido. Además, evita usar los bíceps para hacer el trabajo. Concéntrate en trabajar los deltoides posteriores; los brazos solo deben actuar como ganchos.",
+        "Regresa lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

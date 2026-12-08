@@ -1,0 +1,42 @@
+{
+  "id": "eaa0b66a-5f95-4ba1-a7fe-067a550ff8ff",
+  "slug": "shoulder-raise",
+  "source_id": "Shoulder_Raise",
+  "created_at": "2026-08-15T19:34:34.855783Z",
+  "updated_at": "2026-08-15T19:34:34.855783Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "lats"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4000ed83-5968-4abe-b4b0-28a3f5d36d61",
+      "license": "Unlicense"
+    },
+    {
+      "id": "934b7aa7-65e5-4295-86cb-dadf9c520ad3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Shoulder Raise",
+      "aliases": [],
+      "instructions": [
+        "Relax your arms to your sides and raise your shoulders up toward your ears, then back down."
+      ]
+    },
+    "es": {
+      "name": "Elevación de hombros",
+      "instructions": [
+        "Relaja los brazos a los lados y sube los hombros hacia las orejas, luego bájalos de nuevo."
+      ]
+    }
+  }
+}

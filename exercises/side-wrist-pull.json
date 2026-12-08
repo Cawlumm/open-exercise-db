@@ -1,0 +1,46 @@
+{
+  "id": "95a001b1-47c4-4de8-94f8-f01e9670f56c",
+  "slug": "side-wrist-pull",
+  "source_id": "Side_Wrist_Pull",
+  "created_at": "2026-08-15T19:34:51.7968Z",
+  "updated_at": "2026-08-15T19:34:51.7968Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "forearms",
+    "lats"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c6c01414-08b3-401f-9655-e9bd6f0b8b8b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c0ef12c6-4d9f-459f-a3e3-88638835a3fd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Wrist Pull",
+      "aliases": [],
+      "instructions": [
+        "This stretch works best standing. Cross your left arm over the midline of your body and hold the left wrist in your right hand down at the level of your hips. Start the stretch with a bent left arm.",
+        "Slowly straighten, pull, and lift it up to shoulder height, as pictured. Feel this stretch originate in your back, not your shoulders, and don't pull too hard on the shoulders joint. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento lateral de muñeca",
+      "instructions": [
+        "Este estiramiento funciona mejor de pie. Cruza el brazo izquierdo sobre la línea media del cuerpo y sujeta la muñeca izquierda con la mano derecha, abajo, a la altura de la cadera. Comienza el estiramiento con el brazo izquierdo flexionado.",
+        "Lentamente estira, tira y sube el brazo hasta la altura del hombro, como se muestra en la imagen. Siente cómo este estiramiento se origina en la espalda, no en los hombros, y no tires con demasiada fuerza de la articulación del hombro. Cambia de lado."
+      ]
+    }
+  }
+}

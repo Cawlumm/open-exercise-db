@@ -1,0 +1,51 @@
+{
+  "id": "fe01c6e9-e236-400c-bacd-feba6a5ff813",
+  "slug": "vertical-swing",
+  "source_id": "Vertical_Swing",
+  "created_at": "2026-08-15T19:38:44.908918Z",
+  "updated_at": "2026-08-15T19:38:44.908918Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "quadriceps",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "96140a7b-a3d1-4445-8f33-4f9d43a1ac97",
+      "license": "Unlicense"
+    },
+    {
+      "id": "951d12a7-420b-4dcf-a798-d8f906040a7a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Vertical Swing",
+      "aliases": [],
+      "instructions": [
+        "Allow the dumbbell to hang at arms length between your legs, holding it with both hands. Keep your back straight and your head up.",
+        "Swing the dumbbell between your legs, flexing at the hips and bending the knees slightly.",
+        "Powerfully reverse the motion by extending at the hips, knees, and ankles to propel yourself upward, swinging the dumbell over your head.",
+        "As you land, absorb the impact through your legs and draw the dumbbell to your torso before the next repetition."
+      ]
+    },
+    "es": {
+      "name": "Swing vertical",
+      "instructions": [
+        "Deja que la mancuerna cuelgue con los brazos extendidos entre las piernas, sujetándola con ambas manos. Mantén la espalda recta y la cabeza arriba.",
+        "Balancea la mancuerna entre las piernas, flexionando la cadera y doblando ligeramente las rodillas.",
+        "Invierte el movimiento con fuerza extendiendo la cadera, las rodillas y los tobillos para impulsarte hacia arriba, balanceando la mancuerna por encima de la cabeza.",
+        "Al aterrizar, absorbe el impacto con las piernas y lleva la mancuerna hacia el torso antes de la siguiente repetición."
+      ]
+    }
+  }
+}

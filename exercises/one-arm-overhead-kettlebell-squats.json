@@ -1,0 +1,50 @@
+{
+  "id": "d52aebcc-c9b8-4b9f-bff9-d6df0748c283",
+  "slug": "one-arm-overhead-kettlebell-squats",
+  "source_id": "One-Arm_Overhead_Kettlebell_Squats",
+  "created_at": "2026-08-15T19:30:54.962321Z",
+  "updated_at": "2026-08-15T19:30:54.962321Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a9bbbd16-3902-4c10-a9d6-b3adbea158ce",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6049cf6b-3666-434e-be40-72891abff0fa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Overhead Kettlebell Squats",
+      "aliases": [],
+      "instructions": [
+        "Clean and press a kettlebell with one arm. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so. Press the weight overhead by extending through the elbow.This will be your starting position.",
+        "Looking straight ahead and keeping a kettlebell locked out above you, flex the knees and hips and lower your torso between your legs, keeping your head and chest up.",
+        "Pause at the bottom position for a second before rising back to the top, driving through the heels of your feet."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con kettlebell sobre la cabeza a un brazo",
+      "instructions": [
+        "Haz un clean y press con una kettlebell a un brazo. Lleva la kettlebell hasta el hombro extendiendo las piernas y las caderas mientras la jalas hacia el hombro. Rota la muñeca al hacerlo. Presiona el peso sobre la cabeza extendiendo el codo. Esta será tu posición inicial.",
+        "Mirando al frente y manteniendo la kettlebell bloqueada sobre ti, flexiona las rodillas y las caderas y baja el torso entre las piernas, manteniendo la cabeza y el pecho arriba.",
+        "Haz una pausa de un segundo en la posición baja antes de subir de nuevo, empujando con los talones."
+      ]
+    }
+  }
+}

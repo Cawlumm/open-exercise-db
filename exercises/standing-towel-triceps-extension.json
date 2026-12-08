@@ -1,0 +1,47 @@
+{
+  "id": "00cbf16e-ae93-46c2-9a39-78334dbd7e06",
+  "slug": "standing-towel-triceps-extension",
+  "source_id": "Standing_Towel_Triceps_Extension",
+  "created_at": "2026-08-15T19:37:24.28977Z",
+  "updated_at": "2026-08-15T19:37:24.28977Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "09ce8938-48cc-4d82-97af-bc5526aa2df7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4631b4ce-2ec3-451f-9d8a-06777b2dc4f7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Towel Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand up with both arms fully extended above the head holding one end of a towel with both hands. Your elbows should be in and the arms perpendicular to the floor with the palms facing each other while your feet should be shoulder width apart from each other. This is the starting position.",
+        "Now communicate with your partner so that he/she can grip the other side of the towel to apply resistance. Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the towel. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps con toalla de pie",
+      "instructions": [
+        "Para empezar, ponte de pie con ambos brazos totalmente extendidos por encima de la cabeza, sosteniendo un extremo de una toalla con las dos manos. Los codos deben estar cerrados y los brazos perpendiculares al suelo, con las palmas enfrentadas, y los pies separados al ancho de los hombros. Esta es la posición inicial.",
+        "Ahora avisa a tu compañero para que sujete el otro extremo de la toalla y aplique resistencia. Manteniendo los brazos superiores cerca de la cabeza (codos cerrados) y perpendiculares al suelo, baja la resistencia en un movimiento semicircular por detrás de la cabeza hasta que los antebrazos toquen los bíceps. Consejo: los brazos superiores deben permanecer quietos y solo deben moverse los antebrazos. Inhala mientras haces este paso.",
+        "Vuelve a la posición inicial usando los tríceps para subir la toalla. Exhala mientras haces este paso.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

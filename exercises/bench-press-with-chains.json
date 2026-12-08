@@ -1,0 +1,51 @@
+{
+  "id": "fc27396e-89c2-49fe-8868-70176fcaed0b",
+  "slug": "bench-press-with-chains",
+  "source_id": "Bench_Press_with_Chains",
+  "created_at": "2026-08-15T19:18:59.181403Z",
+  "updated_at": "2026-08-15T19:18:59.181403Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "lats",
+    "shoulders"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bb739eba-1fb4-4fef-8b03-9b2c0727a7c1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e3df324a-fe82-4682-8009-ff6f5b92da43",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bench Press with Chains",
+      "aliases": [],
+      "instructions": [
+        "Adjust the leader chain, shortening it to the desired length.Place the chains on the sleeves of the bar.",
+        "Lying on the bench, get your head beyond the bar if possible. Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.",
+        "Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
+        "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+      ]
+    },
+    "es": {
+      "name": "Press de banca con cadenas",
+      "instructions": [
+        "Ajusta la cadena guía, acortándola a la longitud deseada. Coloca las cadenas en los extremos de la barra.",
+        "Acostado en el banco, lleva la cabeza más allá de la barra si es posible. Mete los pies debajo de ti y arquea la espalda. Usando la barra para ayudar a sostener tu peso, despega los hombros del banco y retráelos, juntando los omóplatos. Usa los pies para empujar los trapecios contra el banco. Mantén esta posición firme del cuerpo durante todo el movimiento. Sea cual sea el ancho de tu agarre, debe cubrir el anillo de la barra.",
+        "Saca la barra del rack sin protraer los hombros. Concéntrate en apretar la barra e intentar partirla en dos. Baja la barra hasta la parte baja del pecho o la parte alta del abdomen. La barra, la muñeca y el codo deben mantenerse alineados en todo momento.",
+        "Haz una pausa cuando la barra toque el torso y luego empuja la barra hacia arriba con la mayor fuerza posible. Los codos deben mantenerse pegados al cuerpo hasta el bloqueo."
+      ]
+    }
+  }
+}

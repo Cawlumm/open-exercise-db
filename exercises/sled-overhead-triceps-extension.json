@@ -1,0 +1,47 @@
+{
+  "id": "b0df5732-1088-46ab-89ca-63f8481f901d",
+  "slug": "sled-overhead-triceps-extension",
+  "source_id": "Sled_Overhead_Triceps_Extension",
+  "created_at": "2026-08-15T19:35:18.126327Z",
+  "updated_at": "2026-08-15T19:35:18.126327Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a4f594b4-927e-4ea9-abe1-4aef9e1f32ac",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7ad02d96-b6c0-4e03-b5f2-7a25707f19e8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sled Overhead Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Attach dual handles to a sled using a chain or rope. Load the sled to an appropriate load.",
+        "Facing away from the sled, step away until there is tension in the line. Raise your hands above your head, keeping them together, palms facing each other. Your elbows should be pointed upward with the elbows flexed. This will be your starting position.",
+        "Extend through the elbow to straighten the arm. Ensure that your upper arm stays in position to isolate the triceps.",
+        "Upon full extension, step forward to take the slack out of the line. You may keep your feet staggered for more stability."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps sobre la cabeza con trineo",
+      "instructions": [
+        "Engancha dos asas a un trineo con una cadena o cuerda. Carga el trineo con un peso adecuado.",
+        "De espaldas al trineo, aléjate hasta que haya tensión en la línea. Levanta las manos sobre la cabeza, juntas y con las palmas mirándose. Los codos deben apuntar hacia arriba y estar flexionados. Esta será tu posición inicial.",
+        "Extiende el codo para estirar el brazo. Asegúrate de que la parte superior del brazo se mantenga en su sitio para aislar el tríceps.",
+        "Al llegar a la extensión completa, da un paso hacia adelante para quitar la holgura de la línea. Puedes mantener los pies escalonados para mayor estabilidad."
+      ]
+    }
+  }
+}

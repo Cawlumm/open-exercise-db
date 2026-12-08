@@ -1,0 +1,53 @@
+{
+  "id": "bd2ec9c2-0758-44e4-90e9-0fd2aa3e8944",
+  "slug": "incline-barbell-triceps-extension",
+  "source_id": "Incline_Barbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:27:15.946785Z",
+  "updated_at": "2026-08-15T19:27:15.946785Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a159eb7d-d8b4-4399-948d-61985c1cb825",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a1d99a73-fd2b-47c7-bdf9-eece5a07fe2c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Barbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Hold a barbell with an overhand grip (palms down) that is a little closer together than shoulder width.",
+        "Lie back on an incline bench set at any angle between 45-75-degrees.",
+        "Bring the bar overhead with your arms extended and elbows in. The arms should be in line with the torso above the head. This will be your starting position.",
+        "Now lower the bar in a semicircular motion behind your head until your forearms touch your biceps. Inhale as you perform this movement. Tip: Keep your upper arms stationary and close to your head at all times. Only the forearms should move.",
+        "Return to the starting position as you breathe out and you contract the triceps. Hold the contraction for a second.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps con barra en banco inclinado",
+      "instructions": [
+        "Sostén una barra con agarre prono (palmas hacia abajo) un poco más cerrado que el ancho de los hombros.",
+        "Recuéstate en un banco inclinado ajustado en cualquier ángulo entre 45 y 75 grados.",
+        "Lleva la barra sobre la cabeza con los brazos extendidos y los codos hacia adentro. Los brazos deben quedar alineados con el torso, por encima de la cabeza. Esta será tu posición inicial.",
+        "Ahora baja la barra con un movimiento semicircular por detrás de la cabeza hasta que los antebrazos toquen los bíceps. Inhala mientras realizas este movimiento. Consejo: mantén la parte superior de los brazos inmóvil y cerca de la cabeza en todo momento. Solo deben moverse los antebrazos.",
+        "Regresa a la posición inicial mientras exhalas y contraes los tríceps. Mantén la contracción durante un segundo.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

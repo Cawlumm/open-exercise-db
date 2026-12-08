@@ -1,0 +1,51 @@
+{
+  "id": "02c52512-8a70-4c29-9a25-3ffd6101f9f0",
+  "slug": "dumbbell-lunges",
+  "source_id": "Dumbbell_Lunges",
+  "created_at": "2026-08-15T19:24:09.541669Z",
+  "updated_at": "2026-08-15T19:24:09.541669Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8705c739-15f3-4214-bcec-495dce759d50",
+      "license": "Unlicense"
+    },
+    {
+      "id": "db9dc426-5707-486a-aa82-d4db32920840",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Lunges",
+      "aliases": [],
+      "instructions": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+        "Step forward with your right leg around 2 feet or so from the foot being left stationary behind and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground.",
+        "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+        "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+      ]
+    },
+    "es": {
+      "name": "Zancadas con mancuernas",
+      "instructions": [
+        "Párate con el torso erguido sosteniendo dos mancuernas a los costados. Esta será tu posición inicial.",
+        "Da un paso al frente con la pierna derecha, a unos 60 cm del pie que se queda atrás, y baja el cuerpo manteniendo el torso erguido y el equilibrio. Inhala mientras bajas. Nota: como en otros ejercicios, no dejes que la rodilla se adelante más allá de los dedos de los pies al bajar, ya que esto pone un estrés excesivo en la articulación de la rodilla. Asegúrate de mantener la espinilla delantera perpendicular al suelo.",
+        "Usando principalmente el talón, empuja hacia arriba y regresa a la posición inicial mientras exhalas.",
+        "Repite el movimiento el número de repeticiones recomendado y luego hazlo con la pierna izquierda."
+      ]
+    }
+  }
+}

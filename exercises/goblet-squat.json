@@ -1,0 +1,50 @@
+{
+  "id": "9d0a1f6b-b334-4067-8d9c-a0d20aceebb7",
+  "slug": "goblet-squat",
+  "source_id": "Goblet_Squat",
+  "created_at": "2026-08-15T19:26:28.756006Z",
+  "updated_at": "2026-08-15T19:26:28.756006Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "810238a1-8d72-4f13-886a-314c301aae32",
+      "license": "Unlicense"
+    },
+    {
+      "id": "608a64dd-c6ad-4e4a-8cc1-762a6f80b037",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Goblet Squat",
+      "aliases": [],
+      "instructions": [
+        "Stand holding a light kettlebell by the horns close to your chest. This will be your starting position.",
+        "Squat down between your legs until your hamstrings are on your calves. Keep your chest and head up and your back straight.",
+        "At the bottom position, pause and use your elbows to push your knees out. Return to the starting position, and repeat for 10-20 repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla goblet",
+      "instructions": [
+        "De pie, sostén una kettlebell ligera por los cuernos, cerca del pecho. Esta será tu posición inicial.",
+        "Baja en sentadilla entre las piernas hasta que los isquiotibiales toquen las pantorrillas. Mantén el pecho y la cabeza arriba y la espalda recta.",
+        "En la posición inferior, haz una pausa y usa los codos para empujar las rodillas hacia afuera. Regresa a la posición inicial y repite de 10 a 20 repeticiones."
+      ]
+    }
+  }
+}

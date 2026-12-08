@@ -1,0 +1,47 @@
+{
+  "id": "304a6d04-a4ca-4544-9b4f-7222fb0a4293",
+  "slug": "front-two-dumbbell-raise",
+  "source_id": "Front_Two-Dumbbell_Raise",
+  "created_at": "2026-08-15T19:26:22.263652Z",
+  "updated_at": "2026-08-15T19:26:22.263652Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d98f1726-574b-45f6-b7d5-ca1b8389849d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6c9c2277-ee7d-4868-a9db-60be1822a12a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Two-Dumbbell Raise",
+      "aliases": [],
+      "instructions": [
+        "Pick a couple of dumbbells and stand with a straight torso and the dumbbells on front of your thighs at arms length with the palms of the hand facing your thighs. This will be your starting position.",
+        "While maintaining the torso stationary (no swinging), lift the dumbbells to the front with a slight bend on the elbow and the palms of the hands always facing down. Continue to go up until you arms are slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top.",
+        "As you inhale, lower the dumbbells back down slowly to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación frontal con dos mancuernas",
+      "instructions": [
+        "Toma un par de mancuernas y párate con el torso recto y las mancuernas frente a los muslos, con los brazos extendidos y las palmas de las manos mirando hacia los muslos. Esta será tu posición inicial.",
+        "Manteniendo el torso inmóvil (sin balancearte), levanta las mancuernas hacia el frente con una ligera flexión en los codos y las palmas siempre mirando hacia abajo. Continúa subiendo hasta que los brazos queden un poco por encima del paralelo al suelo. Exhala mientras realizas esta parte del movimiento y haz una pausa de un segundo arriba.",
+        "Mientras inhalas, baja lentamente las mancuernas hasta la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

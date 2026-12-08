@@ -1,0 +1,56 @@
+{
+  "id": "115bf69f-059d-4402-bd9c-2ff63e791beb",
+  "slug": "cable-seated-lateral-raise",
+  "source_id": "Cable_Seated_Lateral_Raise",
+  "created_at": "2026-08-15T19:20:54.063315Z",
+  "updated_at": "2026-08-15T19:20:54.063315Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "middle-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "21cbde2e-8c43-445a-9c6c-c742bcc64532",
+      "license": "Unlicense"
+    },
+    {
+      "id": "718ae2f2-8638-4b25-ae95-111f903bd6b9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Seated Lateral Raise",
+      "aliases": [],
+      "instructions": [
+        "Stand in the middle of two low pulleys that are opposite to each other and place a flat bench right behind you (in perpendicular fashion to you; the narrow edge of the bench should be the one behind you). Select the weight to be used on each pulley.",
+        "Now sit at the edge of the flat bench behind you with your feet placed in front of your knees.",
+        "Bend forward while keeping your back flat and rest your torso on the thighs.",
+        "Have someone give you the single handles attached to the pulleys. Grasp the left pulley with the right hand and the right pulley with the left after you select your weight. The pulleys should run under your knees and your arms will be extended with palms facing each other and a slight bend at the elbows. This will be the starting position.",
+        "While keeping the arms stationary, raise the upper arms to the sides until they are parallel to the floor and at shoulder height. Exhale during the execution of this movement and hold the contraction for a second.",
+        "Slowly lower your arms to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions. Tip: Maintain upper arms perpendicular to torso and a fixed elbow position (10 degree to 30 degree angle) throughout exercise."
+      ]
+    },
+    "es": {
+      "name": "Elevación lateral sentado en polea",
+      "instructions": [
+        "Párate en el centro, entre dos poleas bajas opuestas entre sí, y coloca un banco plano justo detrás de ti (de forma perpendicular a ti; el borde estrecho del banco debe ser el que quede detrás). Elige el peso que usarás en cada polea.",
+        "Ahora siéntate en el borde del banco plano que está detrás de ti, con los pies colocados delante de las rodillas.",
+        "Inclínate hacia adelante manteniendo la espalda plana y apoya el torso sobre los muslos.",
+        "Pide a alguien que te pase las manijas sencillas conectadas a las poleas. Toma la polea izquierda con la mano derecha y la polea derecha con la mano izquierda, después de elegir el peso. Los cables deben pasar por debajo de las rodillas y los brazos quedarán extendidos con las palmas enfrentadas y una ligera flexión en los codos. Esta será la posición inicial.",
+        "Manteniendo quietos los antebrazos, eleva la parte superior de los brazos hacia los lados hasta que queden paralelos al suelo y a la altura de los hombros. Exhala durante este movimiento y mantén la contracción un segundo.",
+        "Baja lentamente los brazos a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado. Consejo: mantén la parte superior de los brazos perpendicular al torso y los codos en una posición fija (ángulo de 10 a 30 grados) durante todo el ejercicio."
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "189ae440-1f7c-48ec-aa6e-a8597d37e66a",
+  "slug": "v-bar-pulldown",
+  "source_id": "V-Bar_Pulldown",
+  "created_at": "2026-08-15T19:38:42.359151Z",
+  "updated_at": "2026-08-15T19:38:42.359151Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "24017c10-dd30-4380-b717-3817ac9adcd0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e36e67dc-68a2-4160-b4c1-f304e3f64ccf",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "V-Bar Pulldown",
+      "aliases": [],
+      "instructions": [
+        "Sit down on a pull-down machine with a V-Bar attached to the top pulley.",
+        "Adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the V-bar with the palms facing each other (a neutral grip). Stick your chest out and lean yourself back slightly (around 30-degrees) in order to better engage the lats. This will be your starting position.",
+        "Using your lats, pull the bar down as you squeeze your shoulder blades. Continue until your chest nearly touches the V-bar. Exhale as you execute this motion. Tip: Keep the torso stationary throughout the movement.",
+        "After a second hold on the contracted position, slowly bring the bar back to the starting position as you breathe in.",
+        "Repeat for the prescribed number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón con barra V",
+      "instructions": [
+        "Siéntate en una máquina de jalones con una barra V sujeta a la polea alta.",
+        "Ajusta la almohadilla para las rodillas de la máquina a tu estatura. Estas almohadillas evitan que la resistencia unida a la barra te levante el cuerpo.",
+        "Toma la barra V con las palmas enfrentadas (agarre neutro). Saca el pecho e inclínate ligeramente hacia atrás (unos 30 grados) para activar mejor los dorsales. Esta será tu posición inicial.",
+        "Usando los dorsales, jala la barra hacia abajo mientras juntas las escápulas. Continúa hasta que el pecho casi toque la barra V. Exhala mientras ejecutas este movimiento. Consejo: mantén el torso quieto durante todo el movimiento.",
+        "Después de mantener un segundo en la posición de contracción, devuelve lentamente la barra a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones indicado."
+      ]
+    }
+  }
+}

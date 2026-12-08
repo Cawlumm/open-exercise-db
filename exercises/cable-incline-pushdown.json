@@ -1,0 +1,49 @@
+{
+  "id": "b0508d3d-62d2-44ab-8d69-bbf6bce37da3",
+  "slug": "cable-incline-pushdown",
+  "source_id": "Cable_Incline_Pushdown",
+  "created_at": "2026-08-15T19:20:20.37955Z",
+  "updated_at": "2026-08-15T19:20:20.37955Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f709f220-f2d0-47aa-aebe-2820deb95c33",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9762c80e-0c85-4b63-b02a-a43eadce552d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Incline Pushdown",
+      "aliases": [],
+      "instructions": [
+        "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
+        "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) shoulder width grip and extend your arms in front of you. The bar should be around 2 inches away from your upper thighs. This will be your starting position.",
+        "Keeping the upper arms stationary, lift your arms back in a semi circle until the bar is straight over your head. Breathe in during this portion of the movement.",
+        "Slowly go back to the starting position using your lats and hold the contraction once you reach the starting position. Breathe out during the execution of this movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Pullover en polea en banco inclinado",
+      "instructions": [
+        "Acuéstate en un banco inclinado, de espaldas a una polea alta que tenga una barra recta.",
+        "Toma la barra recta por encima de la cabeza con agarre prono (palmas hacia abajo) al ancho de los hombros y extiende los brazos frente a ti. La barra debe quedar a unos 5 cm de la parte superior de los muslos. Esta será tu posición inicial.",
+        "Manteniendo quietos los brazos, lleva los brazos hacia atrás en un semicírculo hasta que la barra quede recta sobre tu cabeza. Inhala durante esta parte del movimiento.",
+        "Vuelve lentamente a la posición inicial usando los dorsales y mantén la contracción al llegar a la posición inicial. Exhala durante este movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

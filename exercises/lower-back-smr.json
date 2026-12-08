@@ -1,0 +1,42 @@
+{
+  "id": "ce9f829b-b6d1-452d-9991-3b3720ec0f80",
+  "slug": "lower-back-smr",
+  "source_id": "Lower_Back-SMR",
+  "created_at": "2026-08-15T19:29:20.686314Z",
+  "updated_at": "2026-08-15T19:29:20.686314Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6c998d5e-13c7-4ea4-b421-ffe4e74a5e19",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e473192d-989b-4365-badc-a42d030d059e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lower Back-SMR",
+      "aliases": [],
+      "instructions": [
+        "In a seated position, place a foam roll under your lower back. Cross your arms in front of you and protract your shoulders. This will be your starting position.",
+        "Raise your hips off of the floor and lean back, keeping your weight on your lower back. Now shift your weight slightly to one side, keeping your weight off of the spine and on the muscles to the side of it. Roll over your lower back, holding points of tension for 10-30 seconds. Repeat on the other side."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de zona lumbar",
+      "instructions": [
+        "Sentado, coloca un rodillo de espuma debajo de la zona lumbar. Cruza los brazos frente a ti y protrae los hombros. Esta será tu posición inicial.",
+        "Levanta las caderas del suelo e inclínate hacia atrás, manteniendo tu peso sobre la zona lumbar. Ahora desplaza tu peso ligeramente hacia un lado, manteniendo el peso fuera de la columna y sobre los músculos que la rodean. Rueda sobre la zona lumbar, manteniendo los puntos de tensión durante 10-30 segundos. Repite del otro lado."
+      ]
+    }
+  }
+}

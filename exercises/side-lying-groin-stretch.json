@@ -1,0 +1,47 @@
+{
+  "id": "cc97487f-3855-4145-a0e9-3b8f9d22c2c3",
+  "slug": "side-lying-groin-stretch",
+  "source_id": "Side_Lying_Groin_Stretch",
+  "created_at": "2026-08-15T19:34:46.523135Z",
+  "updated_at": "2026-08-15T19:34:46.523135Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c5bb4454-b536-4e5c-a474-e15476777215",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fadad243-938e-4d8f-a9f0-3e1756e19d89",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Lying Groin Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start off by lying on your right side and bend your right knee in front of you to stabilize the torso.",
+        "Rest your head on your right hand or shoulder. Lift your left leg upward and hold it by the back of the knee (easier) or the foot (harder).",
+        "Pull your left knee in toward your left shoulder and simultaneously press your foot or knee down to the floor. To intensify this stretch, straighten your left leg. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de ingle acostado de lado",
+      "instructions": [
+        "Comienza acostándote sobre el lado derecho y flexiona la rodilla derecha frente a ti para estabilizar el torso.",
+        "Apoya la cabeza en la mano o el hombro derecho. Levanta la pierna izquierda y sujétala por detrás de la rodilla (más fácil) o por el pie (más difícil).",
+        "Lleva la rodilla izquierda hacia el hombro izquierdo y, al mismo tiempo, presiona el pie o la rodilla hacia el suelo. Para intensificar este estiramiento, estira la pierna izquierda. Cambia de lado."
+      ]
+    }
+  }
+}

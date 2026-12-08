@@ -1,0 +1,47 @@
+{
+  "id": "ef2ca956-4b78-418e-9d4d-5fd7464d07d8",
+  "slug": "one-arm-kettlebell-military-press-to-the-side",
+  "source_id": "One-Arm_Kettlebell_Military_Press_To_The_Side",
+  "created_at": "2026-08-15T19:30:40.329721Z",
+  "updated_at": "2026-08-15T19:30:40.329721Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d9933261-6415-4450-a50a-e832e61e4741",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4aac4470-b0e9-4c40-8f48-885abf2164e1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Military Press To The Side",
+      "aliases": [],
+      "instructions": [
+        "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces inward. This will be your starting position.",
+        "Look at the kettlebell and press it up and out until it is locked out overhead.",
+        "Lower the kettlebell back to your shoulder under control and repeat. Make sure to contract your lat, butt, and stomach forcefully for added stability and strength."
+      ]
+    },
+    "es": {
+      "name": "Press militar con kettlebell a un brazo hacia el costado",
+      "instructions": [
+        "Lleva una kettlebell hasta el hombro (clean). Hazlo extendiendo las piernas y las caderas mientras jalas la kettlebell hacia el hombro. Rota la muñeca al hacerlo, de modo que la palma quede hacia adentro. Esta será tu posición inicial.",
+        "Mira la kettlebell y empújala hacia arriba y hacia afuera hasta bloquearla sobre la cabeza.",
+        "Baja la kettlebell de vuelta al hombro de forma controlada y repite. Asegúrate de contraer con fuerza el dorsal, los glúteos y el abdomen para mayor estabilidad y fuerza."
+      ]
+    }
+  }
+}

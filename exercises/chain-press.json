@@ -1,0 +1,48 @@
+{
+  "id": "ab55c0a2-7fb9-44c3-90dd-ec0e0f616737",
+  "slug": "chain-press",
+  "source_id": "Chain_Press",
+  "created_at": "2026-08-15T19:21:30.003938Z",
+  "updated_at": "2026-08-15T19:21:30.003938Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "powerlifting",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "799ae6f5-93de-4350-b0b0-652c8ed6c543",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a999f0e7-9dac-42f5-b9e5-15e458ba8618",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chain Press",
+      "aliases": [],
+      "instructions": [
+        "Begin by connecting the chains to the cable handle attachments. Position yourself on the flat bench in the same position as for a dumbbell press. Your wrists should be pronated and arms perpendicular to the floor. This will be your starting position.",
+        "Lower the chains by flexing the elbows, unloading some of the chain onto the floor.",
+        "Continue until your elbow forms a 90 degree angle, and then reverse the motion by extending through the elbow to lockout."
+      ]
+    },
+    "es": {
+      "name": "Press con cadenas",
+      "instructions": [
+        "Comienza conectando las cadenas a las manijas de polea. Colócate en el banco plano en la misma posición que para un press con mancuernas. Las muñecas deben estar en pronación y los brazos perpendiculares al suelo. Esta será tu posición inicial.",
+        "Baja las cadenas flexionando los codos, descargando parte de la cadena en el suelo.",
+        "Continúa hasta que el codo forme un ángulo de 90 grados y luego invierte el movimiento extendiendo los codos hasta el bloqueo."
+      ]
+    }
+  }
+}

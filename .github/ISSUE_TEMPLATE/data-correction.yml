@@ -6,7 +6,7 @@ body:
     id: exercise
     attributes:
       label: Exercise
-      description: The exercise id or slug (from the API or export).
+      description: The exercise id or slug (its file is exercises/<slug>.json).
     validations:
       required: true
   - type: textarea

@@ -1,0 +1,48 @@
+{
+  "id": "a643a7a5-1fd8-4457-8e7d-74720e4a6a19",
+  "slug": "drop-push",
+  "source_id": "Drop_Push",
+  "created_at": "2026-08-15T19:23:50.206846Z",
+  "updated_at": "2026-08-15T19:23:50.206846Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "27ade66d-cdcb-4cf8-94e8-b3dd83e4777e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d793bdc3-90f5-46d3-9b44-9d536eafbd66",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Drop Push",
+      "aliases": [],
+      "instructions": [
+        "Position low boxes or other platforms 2-3 feet apart.",
+        "Move to a pushup position between them, supporting yourself by placing your hands on the boxes.",
+        "With good posture, drop from the platforms by pressing up and moving your hands to shoulder width, cushioning your landing by absorbing the impact through the arm."
+      ]
+    },
+    "es": {
+      "name": "Flexión con caída",
+      "instructions": [
+        "Coloca cajones bajos u otras plataformas separados unos 60-90 cm.",
+        "Ponte en posición de flexión entre ellos, apoyándote con las manos sobre los cajones.",
+        "Con buena postura, déjate caer de las plataformas empujando hacia arriba y llevando las manos al ancho de los hombros, amortiguando el aterrizaje al absorber el impacto con los brazos."
+      ]
+    }
+  }
+}

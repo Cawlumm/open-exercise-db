@@ -1,0 +1,53 @@
+{
+  "id": "8a926e04-da22-4ed9-b44a-64286af8a86d",
+  "slug": "landmine-180-s",
+  "source_id": "Landmine_180s",
+  "created_at": "2026-08-15T19:28:40.512077Z",
+  "updated_at": "2026-08-15T19:28:40.512077Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3429e432-b145-46f5-8413-82cf17e2526c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "65d33be2-e715-428e-8533-b1ec055d9ea5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Landmine 180's",
+      "aliases": [],
+      "instructions": [
+        "Position a bar into a landmine or securely anchor it in a corner. Load the bar to an appropriate weight.",
+        "Raise the bar from the floor, taking it to shoulder height with both hands with your arms extended in front of you. Adopt a wide stance. This will be your starting position.",
+        "Perform the movement by rotating the trunk and hips as you swing the weight all the way down to one side. Keep your arms extended throughout the exercise.",
+        "Reverse the motion to swing the weight all the way to the opposite side.",
+        "Continue alternating the movement until the set is complete."
+      ]
+    },
+    "es": {
+      "name": "Giros de 180 con landmine",
+      "instructions": [
+        "Coloca una barra en un landmine o ánclala firmemente en una esquina. Carga la barra con un peso adecuado.",
+        "Levanta la barra del suelo y llévala a la altura de los hombros con ambas manos, con los brazos extendidos frente a ti. Adopta una postura amplia. Esta será tu posición inicial.",
+        "Realiza el movimiento girando el tronco y las caderas mientras balanceas el peso hacia abajo hasta un lado. Mantén los brazos extendidos durante todo el ejercicio.",
+        "Invierte el movimiento para balancear el peso hasta el lado opuesto.",
+        "Continúa alternando el movimiento hasta completar la serie."
+      ]
+    }
+  }
+}

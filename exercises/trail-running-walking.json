@@ -1,0 +1,45 @@
+{
+  "id": "d5950d5c-fcaf-43e6-8949-8b1d578b5e9e",
+  "slug": "trail-running-walking",
+  "source_id": "Trail_Running_Walking",
+  "created_at": "2026-08-15T19:38:12.611916Z",
+  "updated_at": "2026-08-15T19:38:12.611916Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3d2e35eb-851c-4e4e-a671-25c6faef72f2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d5e95c0f-92e3-4f5b-95f2-165d23462e16",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Trail Running/Walking",
+      "aliases": [],
+      "instructions": [
+        "Running or hiking on trails will get the blood pumping and heart beating almost immediately. Make sure you have good shoes. While you use the muscles in your calves and buttocks to pull yourself up a hill, the knees, joints and ankles absorb the bulk of the pounding coming back down. Take smaller steps as you walk downhill, keep your knees bent to reduce the impact and slow down to avoid falling.",
+        "A 150 lb person can burn over 200 calories for 30 minutes walking uphill, compared to 175 on a flat surface. If running the trail, a 150 lb person can burn well over 500 calories in 30 minutes."
+      ]
+    },
+    "es": {
+      "name": "Correr/caminar por senderos",
+      "instructions": [
+        "Correr o hacer senderismo por senderos hará que la sangre y el corazón se aceleren casi de inmediato. Asegúrate de usar buen calzado. Mientras usas los músculos de las pantorrillas y los glúteos para subir una cuesta, las rodillas, las articulaciones y los tobillos absorben la mayor parte del impacto al bajar. Da pasos más cortos al bajar, mantén las rodillas flexionadas para reducir el impacto y baja la velocidad para evitar caídas.",
+        "Una persona de 150 lb puede quemar más de 200 calorías en 30 minutos caminando cuesta arriba, frente a 175 en una superficie plana. Si corre por el sendero, una persona de 150 lb puede quemar bastante más de 500 calorías en 30 minutos."
+      ]
+    }
+  }
+}

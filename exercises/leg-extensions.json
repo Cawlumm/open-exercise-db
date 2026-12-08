@@ -1,0 +1,47 @@
+{
+  "id": "bb82df70-750d-42a4-b408-9b3721af1258",
+  "slug": "leg-extensions",
+  "source_id": "Leg_Extensions",
+  "created_at": "2026-08-15T19:28:52.7546Z",
+  "updated_at": "2026-08-15T19:28:52.7546Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c4c86ce7-df2e-4509-a9d4-bf43cd70ef48",
+      "license": "Unlicense"
+    },
+    {
+      "id": "20bbfba7-778c-48cc-acca-e8043371ab27",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leg Extensions",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need to use a leg extension machine. First choose your weight and sit on the machine with your legs under the pad (feet pointed forward) and the hands holding the side bars. This will be your starting position. Tip: You will need to adjust the pad so that it falls on top of your lower leg (just above your feet). Also, make sure that your legs form a 90-degree angle between the lower and upper leg. If the angle is less than 90-degrees then that means the knee is over the toes which in turn creates undue stress at the knee joint. If the machine is designed that way, either look for another machine or just make sure that when you start executing the exercise you stop going down once you hit the 90-degree angle.",
+        "Using your quadriceps, extend your legs to the maximum as you exhale. Ensure that the rest of the body remains stationary on the seat. Pause a second on the contracted position.",
+        "Slowly lower the weight back to the original position as you inhale, ensuring that you do not go past the 90-degree angle limit.",
+        "Repeat for the recommended amount of times."
+      ]
+    },
+    "es": {
+      "name": "Extensiones de pierna",
+      "instructions": [
+        "Para este ejercicio necesitarás una máquina de extensión de piernas. Primero elige el peso y siéntate en la máquina con las piernas bajo la almohadilla (con los pies apuntando al frente) y las manos sujetando las barras laterales. Esta será tu posición inicial. Consejo: Deberás ajustar la almohadilla para que quede sobre la parte inferior de la pierna (justo por encima de los pies). Además, asegúrate de que las piernas formen un ángulo de 90 grados entre la parte inferior y la superior de la pierna. Si el ángulo es menor de 90 grados, significa que la rodilla queda por delante de los dedos de los pies, lo que genera un estrés excesivo en la articulación de la rodilla. Si la máquina está diseñada así, busca otra máquina o asegúrate de dejar de bajar cuando llegues al ángulo de 90 grados al comenzar el ejercicio.",
+        "Usando los cuádriceps, extiende las piernas al máximo mientras exhalas. Asegúrate de que el resto del cuerpo permanezca quieto en el asiento. Haz una pausa de un segundo en la posición contraída.",
+        "Baja lentamente el peso hasta la posición original mientras inhalas, asegurándote de no pasar el límite del ángulo de 90 grados.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

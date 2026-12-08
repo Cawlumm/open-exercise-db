@@ -1,0 +1,45 @@
+{
+  "id": "19ebf572-5266-4039-b1e8-9e7ee407dde0",
+  "slug": "band-skull-crusher",
+  "source_id": "Band_Skull_Crusher",
+  "created_at": "2026-08-15T19:17:51.181733Z",
+  "updated_at": "2026-08-15T19:17:51.181733Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5bdb01c5-0d27-4658-84ff-9d9ef99d849d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "db0e4fa6-4282-4953-8673-297aad60f7ea",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Band Skull Crusher",
+      "aliases": [],
+      "instructions": [
+        "Secure a band to the base of a rack or the bench. Lay on the bench so that the band is lined up with your head.",
+        "Take hold of the band, raising your elbows so that the upper arm is perpendicular to the floor. With the elbow flexed, the band should be above your head. This will be your starting position.",
+        "Extend through the elbow to straighten your arm, keeping your upper arm in place. Pause at the top of the motion, and return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Rompecráneos con banda elástica",
+      "instructions": [
+        "Asegura una banda elástica a la base de un rack o del banco. Acuéstate en el banco de modo que la banda quede alineada con tu cabeza.",
+        "Sujeta la banda y levanta los codos de modo que la parte superior del brazo quede perpendicular al suelo. Con el codo flexionado, la banda debe quedar por encima de tu cabeza. Esta será tu posición inicial.",
+        "Extiende el codo para estirar el brazo, manteniendo quieta la parte superior del brazo. Haz una pausa en la parte alta del movimiento y regresa a la posición inicial."
+      ]
+    }
+  }
+}

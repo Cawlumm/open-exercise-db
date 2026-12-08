@@ -1,0 +1,53 @@
+{
+  "id": "7fd338db-4f47-4fc7-9397-1b50b1cff1e2",
+  "slug": "standing-bent-over-one-arm-dumbbell-triceps-extension",
+  "source_id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:36:28.070282Z",
+  "updated_at": "2026-08-15T19:36:28.070282Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "edcc36be-fb63-4e8b-b3d5-156794cdcb6d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "54486329-87a4-4eb3-9c22-c20d1430e86e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "With a dumbbell in one hand and the palm facing your torso, bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up.",
+        "The upper arm should be close to the torso and parallel to the floor while the forearm is pointing towards the floor as the hand holds the weight. Tip: There should be a 90-degree angle between the forearm and the upper arm. This is your starting position.",
+        "Keeping the upper arms stationary, use the triceps to lift the weights as you exhale until the forearms are parallel to the floor and the whole arm is extended. Like many other arm exercises, only the forearm moves.",
+        "After a second contraction at the top, slowly lower the dumbbell back to the starting position as you inhale.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps a un brazo con mancuerna inclinado hacia adelante, de pie",
+      "instructions": [
+        "Con una mancuerna en una mano y la palma mirando hacia el torso, flexiona ligeramente las rodillas e inclina el torso hacia adelante, doblándote por la cintura y manteniendo la espalda recta, hasta que quede casi paralela al suelo. Asegúrate de mantener la cabeza arriba.",
+        "La parte superior del brazo debe estar cerca del torso y paralela al suelo, mientras el antebrazo apunta hacia el suelo y la mano sostiene el peso. Consejo: Debe haber un ángulo de 90 grados entre el antebrazo y la parte superior del brazo. Esta es tu posición inicial.",
+        "Manteniendo quieta la parte superior del brazo, usa el tríceps para levantar el peso mientras exhalas, hasta que el antebrazo quede paralelo al suelo y todo el brazo esté extendido. Como en muchos otros ejercicios de brazos, solo se mueve el antebrazo.",
+        "Tras una contracción de un segundo en la parte alta, baja lentamente la mancuerna de vuelta a la posición inicial mientras inhalas.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

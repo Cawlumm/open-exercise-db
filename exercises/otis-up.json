@@ -1,0 +1,51 @@
+{
+  "id": "43e3dd02-7356-4d82-bc7f-75614810ed8f",
+  "slug": "otis-up",
+  "source_id": "Otis-Up",
+  "created_at": "2026-08-15T19:31:21.731044Z",
+  "updated_at": "2026-08-15T19:31:21.731044Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d9b1ee7c-0859-4e76-86fd-e3148d066a9f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "14efde1d-ca05-474b-8711-561570f73893",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Otis-Up",
+      "aliases": [],
+      "instructions": [
+        "Secure your feet and lay back on the floor. Your knees should be bent. Hold a weight with both hands to your chest. This will be your starting position.",
+        "Initiate the movement by flexing the hips and spine to raise your torso up from the ground.",
+        "As you move up, press the weight up so that it is above your head at the top of the movement.",
+        "Return the weight to your chest as you reverse the sit-up motion, ensuring not to go all the way down to the floor."
+      ]
+    },
+    "es": {
+      "name": "Otis-Up",
+      "instructions": [
+        "Fija tus pies y recuéstate en el suelo. Las rodillas deben estar flexionadas. Sostén un peso con ambas manos contra el pecho. Esta será tu posición inicial.",
+        "Inicia el movimiento flexionando las caderas y la columna para levantar el torso del suelo.",
+        "Al subir, empuja el peso hacia arriba para que quede sobre tu cabeza en la parte alta del movimiento.",
+        "Regresa el peso al pecho mientras inviertes el movimiento del abdominal, cuidando de no bajar hasta el suelo por completo."
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "10dc1234-1f89-4e31-b623-e620f42d069f",
+  "slug": "tire-flip",
+  "source_id": "Tire_Flip",
+  "created_at": "2026-08-15T19:38:08.486299Z",
+  "updated_at": "2026-08-15T19:38:08.486299Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "chest",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3d06f88f-fd1c-4ebb-8193-9d3a7543c3e2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "55fd2624-ff37-4dd7-8a42-293533b5a2a4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Tire Flip",
+      "aliases": [],
+      "instructions": [
+        "Begin by gripping the bottom of the tire on the tread, and position your feet back a bit. Your chest should be driving into the tire.",
+        "To lift the tire, extend through the hips, knees, and ankles, driving into the tire and up.",
+        "As the tire reaches a 45 degree angle, step forward and drive a knee into the tire. As you do so adjust your grip to the upper portion of the tire and push it forward as hard as possible to complete the turn. Repeat as necessary."
+      ]
+    },
+    "es": {
+      "name": "Volteo de neumático",
+      "instructions": [
+        "Comienza agarrando la parte inferior del neumático por la banda de rodamiento y coloca los pies un poco atrás. El pecho debe empujar contra el neumático.",
+        "Para levantar el neumático, extiende las caderas, las rodillas y los tobillos, empujando contra el neumático y hacia arriba.",
+        "Cuando el neumático llegue a un ángulo de 45 grados, da un paso adelante e impulsa una rodilla contra el neumático. Al hacerlo, cambia el agarre a la parte superior del neumático y empújalo hacia adelante con toda tu fuerza para completar el giro. Repite según sea necesario."
+      ]
+    }
+  }
+}

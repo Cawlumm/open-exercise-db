@@ -1,0 +1,48 @@
+{
+  "id": "7c884872-2d7c-4b88-80c7-27c57bbcc2d6",
+  "slug": "lying-glute",
+  "source_id": "Lying_Glute",
+  "created_at": "2026-08-15T19:29:38.973429Z",
+  "updated_at": "2026-08-15T19:29:38.973429Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "abductors"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "static",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ac5241b7-1d9b-4892-a7b4-f62730044522",
+      "license": "Unlicense"
+    },
+    {
+      "id": "66c3d249-3f38-4df4-bcb1-b2a7575a7662",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Glute",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back with your partner kneeling beside you.",
+        "Flex the hip of one leg, raising it off of the floor. Rotate the leg so the foot is over the opposite hip, the lower leg perpendicular to your body. Your partner should hold the knee and ankle in place. This will be your starting position.",
+        "Attempt to push your leg towards your partner, who should be preventing any actual movement of the leg.",
+        "After 10-20 seconds, completely relax as your partner gently pushes the ankle and knee towards your chest. Be sure to inform your helper when the stretch is adequate to prevent injury or overstretching."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de glúteos acostado",
+      "instructions": [
+        "Acuéstate boca arriba con tu compañero arrodillado a tu lado.",
+        "Flexiona la cadera de una pierna, levantándola del suelo. Gira la pierna de modo que el pie quede sobre la cadera opuesta, con la parte inferior de la pierna perpendicular a tu cuerpo. Tu compañero debe sujetar la rodilla y el tobillo en su lugar. Esta será tu posición inicial.",
+        "Intenta empujar la pierna hacia tu compañero, quien debe evitar cualquier movimiento real de la pierna.",
+        "Después de 10-20 segundos, relájate por completo mientras tu compañero empuja suavemente el tobillo y la rodilla hacia tu pecho. Asegúrate de avisar a tu ayudante cuando el estiramiento sea suficiente para evitar lesiones o un estiramiento excesivo."
+      ]
+    }
+  }
+}

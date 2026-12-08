@@ -1,0 +1,49 @@
+{
+  "id": "122c8dc8-254e-4fcc-acdc-426f1ab4d17b",
+  "slug": "standing-alternating-dumbbell-press",
+  "source_id": "Standing_Alternating_Dumbbell_Press",
+  "created_at": "2026-08-15T19:36:24.295174Z",
+  "updated_at": "2026-08-15T19:36:24.295174Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4197fa1b-3c6c-4745-b605-81210005bd4e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5ba9afed-3d63-4f9c-bdc9-f5fa54ba17b1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Alternating Dumbbell Press",
+      "aliases": [],
+      "instructions": [
+        "Stand with a dumbbell in each hand. Raise the dumbbells to your shoulders with your palms facing forward and your elbows pointed out. This will be your starting position.",
+        "Extend one arm to press the dumbbell straight up, keeping your off hand in place. Do not lean or jerk the weight during the movement.",
+        "After a brief pause, return the weight to the starting position.",
+        "Repeat for the opposite side, continuing to alternate between arms."
+      ]
+    },
+    "es": {
+      "name": "Press alterno con mancuernas de pie",
+      "instructions": [
+        "Párate con una mancuerna en cada mano. Lleva las mancuernas a los hombros con las palmas hacia adelante y los codos hacia afuera. Esta será tu posición inicial.",
+        "Extiende un brazo para empujar la mancuerna directo hacia arriba, manteniendo la otra mano en su sitio. No te inclines ni uses impulso durante el movimiento.",
+        "Tras una breve pausa, regresa el peso a la posición inicial.",
+        "Repite con el lado opuesto, continuando con la alternancia entre los brazos."
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "a38f5237-b1dd-4167-b1d6-5c3e760cec82",
+  "slug": "bent-arm-barbell-pullover",
+  "source_id": "Bent-Arm_Barbell_Pullover",
+  "created_at": "2026-08-15T19:19:03.037484Z",
+  "updated_at": "2026-08-15T19:19:03.037484Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "chest",
+    "lats",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e5b4f8b0-df90-499f-bc55-375080be188a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "559c9cbb-9419-439b-80ca-139953e339fb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bent-Arm Barbell Pullover",
+      "aliases": [],
+      "instructions": [
+        "Lie on a flat bench with a barbell using a shoulder grip width.",
+        "Hold the bar straight over your chest with a bend in your arms. This will be your starting position.",
+        "While keeping your arms in the bent arm position, lower the weight slowly in an arc behind your head while breathing in until you feel a stretch on the chest.",
+        "At that point, bring the barbell back to the starting position using the arc through which the weight was lowered and exhale as you perform this movement.",
+        "Hold the weight on the initial position for a second and repeat the motion for the prescribed number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Pullover con barra y brazos flexionados",
+      "instructions": [
+        "Acuéstate en un banco plano con una barra, con un agarre al ancho de los hombros.",
+        "Sostén la barra recta sobre el pecho con los brazos flexionados. Esta será tu posición inicial.",
+        "Manteniendo los brazos en posición flexionada, baja el peso lentamente describiendo un arco detrás de la cabeza mientras inhalas, hasta sentir un estiramiento en el pecho.",
+        "En ese punto, regresa la barra a la posición inicial siguiendo el mismo arco por el que bajó el peso y exhala mientras realizas este movimiento.",
+        "Mantén el peso en la posición inicial durante un segundo y repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

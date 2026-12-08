@@ -1,0 +1,45 @@
+{
+  "id": "bde550a2-4d58-4538-9511-2074b1eb3192",
+  "slug": "iliotibial-tract-smr",
+  "source_id": "Iliotibial_Tract-SMR",
+  "created_at": "2026-08-15T19:27:12.929906Z",
+  "updated_at": "2026-08-15T19:27:12.929906Z",
+  "muscle_group": "abductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7465d8b8-6483-4270-938a-1602840db5ca",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5f3c33f3-f24a-4b96-9c08-9be0087f1f4e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Iliotibial Tract-SMR",
+      "aliases": [],
+      "instructions": [
+        "Lay on your side, with the bottom leg placed onto a foam roller between the hip and the knee. The other leg can be crossed in front of you.",
+        "Place as much of your weight as is tolerable onto your bottom leg; there is no need to keep your bottom leg in contact with the ground. Be sure to relax the muscles of the leg you are stretching.",
+        "Roll your leg over the foam from you hip to your knee, pausing for 10-30 seconds at points of tension. Repeat with the opposite leg."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de la banda iliotibial (rodillo)",
+      "instructions": [
+        "Acuéstate de lado, con la pierna de abajo apoyada sobre un rodillo de espuma entre la cadera y la rodilla. La otra pierna puede quedar cruzada frente a ti.",
+        "Apoya sobre la pierna de abajo todo el peso que toleres; no es necesario que esa pierna se mantenga en contacto con el suelo. Asegúrate de relajar los músculos de la pierna que estás estirando.",
+        "Rueda la pierna sobre el rodillo desde la cadera hasta la rodilla, haciendo pausas de 10 a 30 segundos en los puntos de tensión. Repite con la pierna contraria."
+      ]
+    }
+  }
+}

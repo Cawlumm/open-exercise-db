@@ -1,0 +1,51 @@
+{
+  "id": "03e81cb4-befc-4e3f-b4b4-da6cfa72e3ec",
+  "slug": "farmer-s-walk",
+  "source_id": "Farmers_Walk",
+  "created_at": "2026-08-15T19:25:26.671969Z",
+  "updated_at": "2026-08-15T19:25:26.671969Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [
+    "abdominals",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "92e5d0f1-613a-42ec-bc89-071d2ba450c2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "30248acc-85ba-406b-b6ae-d0d9a18461b6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Farmer's Walk",
+      "aliases": [],
+      "instructions": [
+        "There are various implements that can be used for the farmers walk. These can also be performed with heavy dumbbells or short bars if these implements aren't available. Begin by standing between the implements.",
+        "After gripping the handles, lift them up by driving through your heels, keeping your back straight and your head up.",
+        "Walk taking short, quick steps, and don't forget to breathe. Move for a given distance, typically 50-100 feet, as fast as possible."
+      ]
+    },
+    "es": {
+      "name": "Paseo del granjero",
+      "instructions": [
+        "Hay varios implementos que se pueden usar para el paseo del granjero. También se puede hacer con mancuernas pesadas o barras cortas si no tienes esos implementos. Empieza parándote entre los implementos.",
+        "Después de agarrar las asas, levántalas empujando con los talones, manteniendo la espalda recta y la cabeza en alto.",
+        "Camina dando pasos cortos y rápidos, y no olvides respirar. Avanza una distancia determinada, normalmente de 15 a 30 metros, lo más rápido posible."
+      ]
+    }
+  }
+}

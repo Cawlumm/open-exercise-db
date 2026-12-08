@@ -1,0 +1,49 @@
+{
+  "id": "f6d80484-5e58-42c8-b4b7-7d8817637a32",
+  "slug": "straight-arm-pulldown",
+  "source_id": "Straight-Arm_Pulldown",
+  "created_at": "2026-08-15T19:37:37.816127Z",
+  "updated_at": "2026-08-15T19:37:37.816127Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f82caf15-407e-49df-b0b3-770d3e866452",
+      "license": "Unlicense"
+    },
+    {
+      "id": "028ef731-e046-4243-9907-3e71c4230a53",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Straight-Arm Pulldown",
+      "aliases": [],
+      "instructions": [
+        "You will start by grabbing the wide bar from the top pulley of a pulldown machine and using a wider than shoulder-width pronated (palms down) grip. Step backwards two feet or so.",
+        "Bend your torso forward at the waist by around 30-degrees with your arms fully extended in front of you and a slight bend at the elbows. If your arms are not fully extended then you need to step a bit more backwards until they are. Once your arms are fully extended and your torso is slightly bent at the waist, tighten the lats and then you are ready to begin.",
+        "While keeping the arms straight, pull the bar down by contracting the lats until your hands are next to the side of the thighs. Breathe out as you perform this step.",
+        "While keeping the arms straight, go back to the starting position while breathing in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón con brazos rectos",
+      "instructions": [
+        "Empieza tomando la barra ancha de la polea alta de una máquina de jalones, con agarre prono (palmas hacia abajo) más ancho que los hombros. Da dos pies hacia atrás, aproximadamente.",
+        "Inclina el torso hacia adelante por la cintura unos 30 grados, con los brazos totalmente extendidos frente a ti y una ligera flexión en los codos. Si los brazos no quedan totalmente extendidos, debes dar un paso más hacia atrás hasta que lo estén. Una vez que los brazos estén extendidos y el torso ligeramente inclinado por la cintura, tensa los dorsales y estarás listo para empezar.",
+        "Manteniendo los brazos rectos, jala la barra hacia abajo contrayendo los dorsales hasta que las manos queden junto a los muslos. Exhala mientras haces este paso.",
+        "Manteniendo los brazos rectos, vuelve a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

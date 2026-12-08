@@ -1,0 +1,45 @@
+{
+  "id": "8d009be1-88a6-4709-9fa6-47460642226c",
+  "slug": "calf-stretch-hands-against-wall",
+  "source_id": "Calf_Stretch_Hands_Against_Wall",
+  "created_at": "2026-08-15T19:21:14.140191Z",
+  "updated_at": "2026-08-15T19:21:14.140191Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8aff20c0-b5e6-4fc7-af5b-53b3a86d0db2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8f4411d0-0613-4217-a48a-7b364dd30641",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Calf Stretch Hands Against Wall",
+      "aliases": [],
+      "instructions": [
+        "Stand facing a wall from several feet away. Stagger your stance, placing one foot forward.",
+        "Lean forward and rest your hands on the wall, keeping your heel, hip and head in a straight line.",
+        "Attempt to keep your heel on the ground. Hold for 10-20 seconds and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de pantorrillas con manos contra la pared",
+      "instructions": [
+        "Párate de frente a una pared, a varios pies de distancia. Escalona la postura, adelantando un pie.",
+        "Inclínate hacia adelante y apoya las manos en la pared, manteniendo el talón, la cadera y la cabeza en línea recta.",
+        "Intenta mantener el talón en el suelo. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

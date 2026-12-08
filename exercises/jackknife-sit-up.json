@@ -1,0 +1,47 @@
+{
+  "id": "5c23d929-4a9b-4ceb-8df6-df311e84188d",
+  "slug": "jackknife-sit-up",
+  "source_id": "Jackknife_Sit-Up",
+  "created_at": "2026-08-15T19:27:53.696756Z",
+  "updated_at": "2026-08-15T19:27:53.696756Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a14621c5-993a-4587-ab31-3d59b370adb5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c5ef96b8-c5b7-4754-9dde-b77c1f306aa5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Jackknife Sit-Up",
+      "aliases": [],
+      "instructions": [
+        "Lie flat on the floor (or exercise mat) on your back with your arms extended straight back behind your head and your legs extended also. This will be your starting position.",
+        "As you exhale, bend at the waist while simultaneously raising your legs and arms to meet in a jackknife position. Tip: The legs should be extended and lifted at approximately a 35-45 degree angle from the floor and the arms should be extended and parallel to your legs. The upper torso should be off the floor.",
+        "While inhaling, lower your arms and legs back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominal en V",
+      "instructions": [
+        "Acuéstate boca arriba en el suelo (o en una colchoneta) con los brazos extendidos hacia atrás, por detrás de la cabeza, y las piernas también extendidas. Esta será tu posición inicial.",
+        "Mientras exhalas, flexiona la cintura y levanta al mismo tiempo las piernas y los brazos hasta encontrarse en una posición de navaja. Consejo: las piernas deben estar extendidas y elevadas a un ángulo de aproximadamente 35-45 grados respecto al suelo, y los brazos extendidos y paralelos a las piernas. La parte superior del torso debe quedar despegada del suelo.",
+        "Mientras inhalas, baja los brazos y las piernas de vuelta a la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

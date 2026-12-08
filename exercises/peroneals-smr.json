@@ -1,0 +1,42 @@
+{
+  "id": "3bb73c97-5a93-4fd6-88be-3e24120cfbfa",
+  "slug": "peroneals-smr",
+  "source_id": "Peroneals-SMR",
+  "created_at": "2026-08-15T19:31:42.14641Z",
+  "updated_at": "2026-08-15T19:31:42.14641Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9b4b6c8f-0c04-4cf6-997b-db20cb528dd1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "71486f1b-57cb-4251-9f75-a11eac0d255d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Peroneals-SMR",
+      "aliases": [],
+      "instructions": [
+        "Lay on your side, supporting your weight on your forearm and on a foam roller placed on the outside of your lower leg. Your upper leg can either be on top of your lower leg, or you can cross it in front of you. This will be your starting position.",
+        "Raise your hips off of the ground and begin to roll from below the knee to above the ankle on the side of your leg, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de peroneos con rodillo",
+      "instructions": [
+        "Acuéstate de lado, apoyando tu peso en el antebrazo y en un rodillo de espuma colocado en la parte exterior de la pierna inferior. La pierna de arriba puede quedar sobre la pierna de abajo o puedes cruzarla frente a ti. Esta será tu posición inicial.",
+        "Levanta las caderas del suelo y comienza a rodar desde debajo de la rodilla hasta por encima del tobillo por el costado de la pierna, haciendo pausas de 10 a 30 segundos en los puntos de tensión. Repite con la otra pierna."
+      ]
+    }
+  }
+}

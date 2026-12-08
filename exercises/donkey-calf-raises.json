@@ -1,0 +1,49 @@
+{
+  "id": "22d99d08-064c-44c1-a30f-b084083289b7",
+  "slug": "donkey-calf-raises",
+  "source_id": "Donkey_Calf_Raises",
+  "created_at": "2026-08-15T19:23:33.177748Z",
+  "updated_at": "2026-08-15T19:23:33.177748Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9f87e38f-6da6-480f-8512-d81ff24e541d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d60f19f2-5e4f-49e6-aba5-f0c2a5079c7d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Donkey Calf Raises",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need access to a donkey calf raise machine. Start by positioning your lower back and hips under the padded lever provided. The tailbone area should be the one making contact with the pad.",
+        "Place both of your arms on the side handles and place the balls of your feet on the calf block with the heels extending off. Align the toes forward, inward or outward, depending on the area you wish to target, and straighten the knees without locking them. This will be your starting position.",
+        "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas tipo burro",
+      "instructions": [
+        "Para este ejercicio necesitarás una máquina de elevación de pantorrillas tipo burro. Empieza colocando la zona lumbar y las caderas debajo de la palanca acolchada. La zona del cóccix debe ser la que haga contacto con la almohadilla.",
+        "Apoya ambos brazos en las asas laterales y coloca la parte delantera de los pies en el bloque con los talones fuera. Alinea los dedos de los pies hacia adelante, hacia adentro o hacia afuera, según la zona que quieras trabajar, y estira las rodillas sin bloquearlas. Esta será tu posición inicial.",
+        "Eleva los talones mientras exhalas, extendiendo los tobillos lo más alto posible y contrayendo las pantorrillas. Asegúrate de mantener las rodillas quietas en todo momento. No debe haber flexión en ningún momento. Mantén la posición contraída un segundo antes de empezar a bajar.",
+        "Regresa lentamente a la posición inicial mientras inhalas, bajando los talones y flexionando los tobillos hasta estirar las pantorrillas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

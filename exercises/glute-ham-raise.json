@@ -1,0 +1,48 @@
+{
+  "id": "01786ea8-6cf7-43fa-9748-b612ecc122c8",
+  "slug": "glute-ham-raise",
+  "source_id": "Glute_Ham_Raise",
+  "created_at": "2026-08-15T19:26:26.063744Z",
+  "updated_at": "2026-08-15T19:26:26.063744Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes"
+  ],
+  "category": "powerlifting",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8764aa37-6fe3-4656-bfcf-4ef03a74e83b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "838fe98e-db4a-45c8-bb45-aa40168f52aa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Glute Ham Raise",
+      "aliases": [],
+      "instructions": [
+        "Begin by adjusting the equipment to fit your body. Place your feet against the footplate in between the rollers as you lie facedown. Your knees should be just behind the pad.",
+        "Start from the bottom of the movement. Keep your back arched as you begin the movement by flexing the knees. Drive your toes into the foot plate as you do so. Keep your upper body straight, and continue until your body is upright.",
+        "Return to the starting position, keeping your descent under control."
+      ]
+    },
+    "es": {
+      "name": "Elevación de glúteo e isquiotibiales",
+      "instructions": [
+        "Comienza ajustando el equipo a tu cuerpo. Coloca los pies contra la plataforma, entre los rodillos, mientras te acuestas boca abajo. Tus rodillas deben quedar justo detrás de la almohadilla.",
+        "Empieza desde la parte baja del movimiento. Mantén la espalda arqueada al iniciar el movimiento flexionando las rodillas. Empuja las puntas de los pies contra la plataforma mientras lo haces. Mantén el torso recto y continúa hasta que tu cuerpo quede erguido.",
+        "Regresa a la posición inicial, controlando el descenso."
+      ]
+    }
+  }
+}

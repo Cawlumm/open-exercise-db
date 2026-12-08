@@ -1,0 +1,49 @@
+{
+  "id": "cedcbc69-6605-4591-8db3-ed26314e1c9f",
+  "slug": "standing-dumbbell-straight-arm-front-delt-raise-above-head",
+  "source_id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
+  "created_at": "2026-08-15T19:36:45.584163Z",
+  "updated_at": "2026-08-15T19:36:45.584163Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b9f2acd1-db2b-44be-9c02-b09fbc5e7e99",
+      "license": "Unlicense"
+    },
+    {
+      "id": "80b7c4df-29c3-4620-b1b0-f8dbe935c5a1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
+      "aliases": [],
+      "instructions": [
+        "Hold the dumbbells in front of your thighs, palms facing your thighs.",
+        "Keep your arms straight with a slight bend at the elbows but keep them locked. This will be your starting position.",
+        "Raise the dumbbells in a semicircular motion to arm's length overhead as you exhale.",
+        "Slowly return to the starting position using the same path as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación frontal de hombros con mancuernas y brazos rectos sobre la cabeza, de pie",
+      "instructions": [
+        "Sostén las mancuernas frente a los muslos, con las palmas mirando hacia ellos.",
+        "Mantén los brazos rectos con una ligera flexión en los codos, pero sin que se muevan. Esta será tu posición inicial.",
+        "Sube las mancuernas en un movimiento semicircular hasta tener los brazos extendidos sobre la cabeza mientras exhalas.",
+        "Regresa lentamente a la posición inicial por la misma trayectoria mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

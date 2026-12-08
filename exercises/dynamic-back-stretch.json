@@ -1,0 +1,42 @@
+{
+  "id": "df46f1de-573e-4e8d-a601-2369533fa4d3",
+  "slug": "dynamic-back-stretch",
+  "source_id": "Dynamic_Back_Stretch",
+  "created_at": "2026-08-15T19:24:51.073784Z",
+  "updated_at": "2026-08-15T19:24:51.073784Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d0ccf550-ce61-4f08-9041-2781be27ae87",
+      "license": "Unlicense"
+    },
+    {
+      "id": "09a32149-11cb-492e-84f6-735d6ef95fef",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dynamic Back Stretch",
+      "aliases": [],
+      "instructions": [
+        "Stand with your feet shoulder width apart. This will be your starting position.",
+        "Keeping your arms straight, swing them straight up in front of you 5-10 times, increasing the range of motion each time until your arms are above your head."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento dinámico de espalda",
+      "instructions": [
+        "Párate con los pies separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos, balancéalos hacia arriba frente a ti de 5 a 10 veces, aumentando el rango de movimiento cada vez hasta que los brazos queden sobre la cabeza."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "4dd3c87e-0300-492e-8f46-1cc8f3ec547a",
+  "slug": "dumbbell-side-bend",
+  "source_id": "Dumbbell_Side_Bend",
+  "created_at": "2026-08-15T19:24:41.271521Z",
+  "updated_at": "2026-08-15T19:24:41.271521Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "dbd52e60-4c26-4737-a464-1a9d1f09aec2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d95467be-ef58-44f2-bdb6-24847ec02185",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Side Bend",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight while holding a dumbbell on the left hand (palms facing the torso) as you have the right hand holding your waist. Your feet should be placed at shoulder width. This will be your starting position.",
+        "While keeping your back straight and your head up, bend only at the waist to the right as far as possible. Breathe in as you bend to the side. Then hold for a second and come back up to the starting position as you exhale. Tip: Keep the rest of the body stationary.",
+        "Now repeat the movement but bending to the left instead. Hold for a second and come back to the starting position.",
+        "Repeat for the recommended amount of repetitions and then change hands."
+      ]
+    },
+    "es": {
+      "name": "Flexión lateral con mancuerna",
+      "instructions": [
+        "Párate derecho sosteniendo una mancuerna en la mano izquierda (palma mirando hacia el torso) mientras la mano derecha sujeta tu cintura. Los pies deben estar separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Manteniendo la espalda recta y la cabeza en alto, flexiónate solo desde la cintura hacia la derecha tanto como puedas. Inhala mientras te inclinas hacia el lado. Luego sostén un segundo y regresa a la posición inicial mientras exhalas. Consejo: mantén el resto del cuerpo quieto.",
+        "Ahora repite el movimiento, pero inclinándote hacia la izquierda. Sostén un segundo y regresa a la posición inicial.",
+        "Repite el número de repeticiones recomendado y luego cambia de mano."
+      ]
+    }
+  }
+}

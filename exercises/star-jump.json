@@ -1,0 +1,50 @@
+{
+  "id": "1ea27d60-92ef-470f-b7d0-507e9cb03677",
+  "slug": "star-jump",
+  "source_id": "Star_Jump",
+  "created_at": "2026-08-15T19:37:26.748234Z",
+  "updated_at": "2026-08-15T19:37:26.748234Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d5df086a-aff6-4c1f-a870-86c62c1c21e0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b4cd98c1-87c3-493b-9431-db46dde0de81",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Star Jump",
+      "aliases": [],
+      "instructions": [
+        "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
+        "To initiate the move, squat down halfway and explode back up as high as possible. Fully extend your entire body, spreading your legs and arms away from the body.",
+        "As you land, bring your limbs back in and absorb your impact through the legs."
+      ]
+    },
+    "es": {
+      "name": "Salto estrella",
+      "instructions": [
+        "Empieza en una postura relajada con los pies separados al ancho de los hombros y los brazos pegados al cuerpo.",
+        "Para iniciar el movimiento, baja en sentadilla hasta la mitad y salta con fuerza lo más alto posible. Extiende todo el cuerpo por completo, abriendo las piernas y los brazos lejos del cuerpo.",
+        "Al aterrizar, junta de nuevo las extremidades y absorbe el impacto con las piernas."
+      ]
+    }
+  }
+}

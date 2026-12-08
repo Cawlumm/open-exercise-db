@@ -1,0 +1,58 @@
+{
+  "id": "94735ffc-2328-4c5e-8f14-80bd547ab2d1",
+  "slug": "one-arm-side-deadlift",
+  "source_id": "One-Arm_Side_Deadlift",
+  "created_at": "2026-08-15T19:30:56.245452Z",
+  "updated_at": "2026-08-15T19:30:56.245452Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "43e49e25-8041-4dcb-bb85-3974312a2116",
+      "license": "Unlicense"
+    },
+    {
+      "id": "afa1f406-a516-4d07-b5d4-7e57ab71c872",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Side Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Stand to the side of a barbell next to its center. Bend your knees and lower your body until you are able to reach the barbell.",
+        "Grasp the bar as if you were grabbing a briefcase (palms facing you since the bar is sideways). You may need a wrist wrap if you are using a significant amount of weight. This is your starting position.",
+        "Use your legs to help lift the barbell up while exhaling. Your arms should extend fully as bring the barbell up until you are in a standing position.",
+        "Slowly bring the barbell back down while inhaling. Tip: Make sure to bend your knees while lowering the weight to avoid any injury from occurring.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto lateral a un brazo",
+      "instructions": [
+        "Párate a un lado de una barra, junto a su centro. Flexiona las rodillas y baja el cuerpo hasta poder alcanzar la barra.",
+        "Sujeta la barra como si tomaras un maletín (con las palmas hacia ti, ya que la barra queda de lado). Si usas bastante peso, puede que necesites una muñequera. Esta es tu posición inicial.",
+        "Usa las piernas para ayudarte a levantar la barra mientras exhalas. Los brazos deben extenderse por completo al subir la barra hasta quedar de pie.",
+        "Baja lentamente la barra mientras inhalas. Consejo: asegúrate de flexionar las rodillas al bajar el peso para evitar lesiones.",
+        "Repite el número recomendado de repeticiones.",
+        "Cambia de brazo y repite el movimiento."
+      ]
+    }
+  }
+}

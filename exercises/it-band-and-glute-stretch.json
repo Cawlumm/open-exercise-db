@@ -1,0 +1,42 @@
+{
+  "id": "4bf9bd31-08c0-463d-bbac-fe01f68ec685",
+  "slug": "it-band-and-glute-stretch",
+  "source_id": "IT_Band_and_Glute_Stretch",
+  "created_at": "2026-08-15T19:27:11.600494Z",
+  "updated_at": "2026-08-15T19:27:11.600494Z",
+  "muscle_group": "abductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6ae6934b-01ac-48fc-8027-e0d1497c45fb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ba543cb5-26d2-4e6e-9902-1bf85dfc3752",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "IT Band and Glute Stretch",
+      "aliases": [],
+      "instructions": [
+        "Loop a belt, rope, or band around one of your feet, and swing that leg across your body to the opposite side, keeping the leg extended as you lay on the ground. This will be your starting position.",
+        "Keeping your foot off of the floor, pull on the belt, using the tension to pull the toes up. Hold for 10-20 seconds, and repeat on the other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de banda iliotibial y glúteo",
+      "instructions": [
+        "Pasa un cinturón, cuerda o banda alrededor de un pie y lleva esa pierna cruzando el cuerpo hacia el lado opuesto, manteniendo la pierna extendida mientras estás acostado en el suelo. Esta será tu posición inicial.",
+        "Manteniendo el pie despegado del suelo, jala el cinturón y usa la tensión para llevar los dedos de los pies hacia arriba. Mantén de 10 a 20 segundos y repite del otro lado."
+      ]
+    }
+  }
+}

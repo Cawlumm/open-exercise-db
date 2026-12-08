@@ -1,0 +1,47 @@
+{
+  "id": "3d4961b6-9fff-47f9-a241-0dec67bb20d9",
+  "slug": "moving-claw-series",
+  "source_id": "Moving_Claw_Series",
+  "created_at": "2026-08-15T19:30:11.093022Z",
+  "updated_at": "2026-08-15T19:30:11.093022Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "mechanic": "compound",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c3b956ae-c129-431f-b122-dd0f39bdae16",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9b962edb-28b3-4784-8239-70cebfe78307",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Moving Claw Series",
+      "aliases": [],
+      "instructions": [
+        "This move helps prepare your running form to help you excel at sprinting. As you run, be sure to flex the knee, aiming to kick your glutes as the hip extends.",
+        "Reload the quad as the leg moves back forward, attacking the ground on the next step.",
+        "Ensure that as you run, you block with the arms, punching through in a rapid 1-2 motion."
+      ]
+    },
+    "es": {
+      "name": "Serie de garra en movimiento",
+      "instructions": [
+        "Este movimiento ayuda a preparar tu técnica de carrera para que destaques en el sprint. Mientras corres, asegúrate de flexionar la rodilla, intentando patear los glúteos al extender la cadera.",
+        "Recarga el cuádriceps mientras la pierna vuelve hacia adelante, atacando el suelo en el siguiente paso.",
+        "Asegúrate de que mientras corres, bloquees con los brazos, golpeando hacia adelante en un movimiento rápido de 1-2."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "5c08a00f-3f81-4305-9ce4-285000963e16",
+  "slug": "seated-barbell-twist",
+  "source_id": "Seated_Barbell_Twist",
+  "created_at": "2026-08-15T19:33:44.343913Z",
+  "updated_at": "2026-08-15T19:33:44.343913Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3b3de0d6-15d2-42bf-a580-bb59ff3e08a6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "30362e1e-4c05-46bf-ae8a-398bff24f8f7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Barbell Twist",
+      "aliases": [],
+      "instructions": [
+        "Start out by sitting at the end of a flat bench with a barbell placed on top of your thighs. Your feet should be shoulder width apart from each other.",
+        "Grip the bar with your palms facing down and make sure your hands are wider than shoulder width apart from each other. Begin to lift the barbell up over your head until your arms are fully extended.",
+        "Now lower the barbell behind your head until it is resting along the base of your neck. This is the starting position.",
+        "While keeping your feet and head stationary, move your waist from side to side so that your oblique muscles feel the contraction. Only move from side to side as far as your waist will allow you to go. Stretching or moving too far can cause an injury to occur. Tip: Use a slow and controlled motion.",
+        "Remember to breathe out while twisting your body to the side and in when moving back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Giro sentado con barra",
+      "instructions": [
+        "Comienza sentándote en el extremo de un banco plano con una barra apoyada sobre los muslos. Los pies deben estar separados a la anchura de los hombros.",
+        "Agarra la barra con las palmas hacia abajo y asegúrate de que las manos estén más separadas que la anchura de los hombros. Comienza a levantar la barra sobre la cabeza hasta que los brazos estén completamente extendidos.",
+        "Ahora baja la barra por detrás de la cabeza hasta apoyarla en la base del cuello. Esta es la posición inicial.",
+        "Mientras mantienes los pies y la cabeza quietos, mueve la cintura de lado a lado para que sientas la contracción en los oblicuos. Mueve la cintura de lado a lado solo hasta donde te lo permita. Estirarte o moverte demasiado puede causar una lesión. Consejo: usa un movimiento lento y controlado.",
+        "Recuerda exhalar mientras giras el cuerpo hacia un lado e inhalar al volver a la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

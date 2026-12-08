@@ -1,0 +1,45 @@
+{
+  "id": "e20509d0-a2e8-4837-a68a-55ffb990bcb0",
+  "slug": "kneeling-hip-flexor",
+  "source_id": "Kneeling_Hip_Flexor",
+  "created_at": "2026-08-15T19:28:35.589019Z",
+  "updated_at": "2026-08-15T19:28:35.589019Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "quadriceps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "31ef789c-8e4f-495c-82ec-0529de8bee45",
+      "license": "Unlicense"
+    },
+    {
+      "id": "86c23712-ad0e-4f3b-9d28-ba2b499039f2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Hip Flexor",
+      "aliases": [],
+      "instructions": [
+        "Kneel on a mat and bring your right knee up so the bottom of your foot is on the floor and extend your left leg out behind you so the top of your foot is on the floor.",
+        "Shift your weight forward until you feel a stretch in your hip. Hold for 15 seconds, then repeat for your other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de flexores de cadera de rodillas",
+      "instructions": [
+        "Arrodíllate sobre una colchoneta y lleva la rodilla derecha hacia adelante de modo que la planta del pie quede en el suelo, y extiende la pierna izquierda hacia atrás de modo que el empeine quede en el suelo.",
+        "Desplaza tu peso hacia adelante hasta que sientas un estiramiento en la cadera. Mantén durante 15 segundos y luego repite con el otro lado."
+      ]
+    }
+  }
+}
