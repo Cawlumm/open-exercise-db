@@ -1,0 +1,42 @@
+{
+  "id": "c311f1d8-f0e7-45e3-9ebe-eef7ee592d21",
+  "slug": "anterior-tibialis-smr",
+  "source_id": "Anterior_Tibialis-SMR",
+  "created_at": "2026-08-15T19:17:15.616183Z",
+  "updated_at": "2026-08-15T19:17:15.616183Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b45e823d-780a-4bf5-9ffd-8ec4b2e0f8a6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8605fd8e-7a9f-4594-a3f3-22c4963c5f35",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Anterior Tibialis-SMR",
+      "aliases": [],
+      "instructions": [
+        "Begin seated on the ground with your legs bent and your feet on the floor.",
+        "Using a Muscle Roller or a rolling pin, apply pressure to the muscles on the outside of your shins. Work from just below the knee to above the ankle, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
+      ]
+    },
+    "es": {
+      "name": "Tibial anterior - liberación miofascial",
+      "instructions": [
+        "Comienza sentado en el suelo con las piernas flexionadas y los pies apoyados.",
+        "Con un rodillo muscular o un rodillo de cocina, aplica presión sobre los músculos de la parte externa de las espinillas. Trabaja desde justo debajo de la rodilla hasta por encima del tobillo, haciendo pausas en los puntos de tensión de 10 a 30 segundos. Repite con la otra pierna."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "15be1fc4-2f0d-44e8-8059-1e238c92c5ca",
+  "slug": "seated-palm-up-barbell-wrist-curl",
+  "source_id": "Seated_Palm-Up_Barbell_Wrist_Curl",
+  "created_at": "2026-08-15T19:34:23.038062Z",
+  "updated_at": "2026-08-15T19:34:23.038062Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "10df1d6a-964d-4a45-92ed-0a796e0885b5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7126d5f6-958e-48a7-8a1e-26393fb0995d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Palm-Up Barbell Wrist Curl",
+      "aliases": [],
+      "instructions": [
+        "Hold a barbell with both hands and your palms facing up; hands spaced about shoulder width.",
+        "Place your feet flat on the floor, at a distance that is slightly wider than shoulder width apart.",
+        "Lean forward and place your forearms on top of your upper thighs with your palms up. Tip: Make sure that the front of the wrists lay on top of your knees. This will be your starting position.",
+        "Lower the bar as far as possible while inhaling and keeping a tight grip.",
+        "Now curl bar up as high as possible while flexing the forearms and exhaling. Hold the contraction at the top for a second and Tip: Only the wrist should move."
+      ]
+    },
+    "es": {
+      "name": "Curl de muñeca sentado con barra, palmas hacia arriba",
+      "instructions": [
+        "Sostén una barra con ambas manos y las palmas hacia arriba; las manos separadas aproximadamente a la anchura de los hombros.",
+        "Coloca los pies planos en el suelo, a una distancia ligeramente mayor que la anchura de los hombros.",
+        "Inclínate hacia adelante y apoya los antebrazos sobre la parte superior de los muslos con las palmas hacia arriba. Consejo: asegúrate de que la parte delantera de las muñecas quede sobre las rodillas. Esta será tu posición inicial.",
+        "Baja la barra lo más que puedas mientras inhalas y mantienes un agarre firme.",
+        "Ahora sube la barra lo más alto posible flexionando los antebrazos y exhalando. Mantén la contracción en la parte alta durante un segundo. Consejo: solo debe moverse la muñeca."
+      ]
+    }
+  }
+}

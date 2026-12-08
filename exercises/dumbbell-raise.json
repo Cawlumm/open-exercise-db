@@ -1,0 +1,49 @@
+{
+  "id": "9798d438-bddb-4c97-814f-fab7e7d8f68c",
+  "slug": "dumbbell-raise",
+  "source_id": "Dumbbell_Raise",
+  "created_at": "2026-08-15T19:24:27.548839Z",
+  "updated_at": "2026-08-15T19:24:27.548839Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "94ff404c-4672-4612-8948-7a5d8cbed96e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "85c70777-0b73-4c65-a22c-26acf9d3a089",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Raise",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell in each arm and stand up straight with your arms extended by your sides with a slight bend at the elbows and your back straight. This will be your starting position. Tip: The dumbbell should be next to your thighs with the palm of your hands facing back.",
+        "Use your side shoulders to lift the dumbbells as you exhale. The dumbbells should be to the side of the body as you move them up. Continue to lift it until the dumbbells are nearly in line with your chin. Tip: Your elbows should drive the motion. As you lift the dumbbell, your elbow should always be higher than your forearm. Also, keep your torso stationary and pause for a second at the top of the movement.",
+        "Lower the dumbbells back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación con mancuernas",
+      "instructions": [
+        "Toma una mancuerna en cada mano y párate derecho con los brazos extendidos a los costados, con una ligera flexión de codos y la espalda recta. Esta será tu posición inicial. Consejo: las mancuernas deben quedar junto a los muslos con las palmas de las manos mirando hacia atrás.",
+        "Usa la parte lateral de los hombros para subir las mancuernas mientras exhalas. Las mancuernas deben quedar a los lados del cuerpo mientras las subes. Sigue subiéndolas hasta que las mancuernas queden casi a la altura del mentón. Consejo: tus codos deben dirigir el movimiento. Al subir la mancuerna, el codo siempre debe quedar más alto que el antebrazo. Además, mantén el torso quieto y haz una pausa de un segundo en la parte alta del movimiento.",
+        "Baja las mancuernas lentamente a la posición inicial. Inhala durante esta parte del movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

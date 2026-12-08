@@ -1,0 +1,51 @@
+{
+  "id": "e38ae59a-7be2-4569-8c51-bdd119630e9a",
+  "slug": "kneeling-jump-squat",
+  "source_id": "Kneeling_Jump_Squat",
+  "created_at": "2026-08-15T19:28:36.816455Z",
+  "updated_at": "2026-08-15T19:28:36.816455Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a09fb9d5-0173-4542-a1d9-f4b8d3ba3830",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1af2a002-771c-44b2-9582-8dfa8d9ad5fb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Jump Squat",
+      "aliases": [],
+      "instructions": [
+        "Begin kneeling on the floor with a barbell racked across the back of your shoulders, or you can use your body weight for this exercise. This can be done inside of a power rack to make unracking easier.",
+        "Sit back with your hips until your glutes touch your feet, keeping your head and chest up.",
+        "Explode up with your hips, generating enough power to land with your feet flat on the floor.",
+        "Continue with the squat by driving through your heels and extending the knees to come to a standing position."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con salto desde rodillas",
+      "instructions": [
+        "Comienza arrodillado en el suelo con una barra apoyada sobre la parte posterior de los hombros, o puedes usar solo el peso de tu cuerpo para este ejercicio. Se puede hacer dentro de un rack de potencia para facilitar sacar la barra.",
+        "Siéntate hacia atrás con las caderas hasta que los glúteos toquen los pies, manteniendo la cabeza y el pecho en alto.",
+        "Sube de forma explosiva con las caderas, generando suficiente potencia para caer con los pies planos en el suelo.",
+        "Continúa con la sentadilla empujando a través de los talones y extendiendo las rodillas hasta quedar de pie."
+      ]
+    }
+  }
+}

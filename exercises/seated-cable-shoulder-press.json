@@ -1,0 +1,49 @@
+{
+  "id": "58aae7d9-a412-410f-839f-8731586b7df3",
+  "slug": "seated-cable-shoulder-press",
+  "source_id": "Seated_Cable_Shoulder_Press",
+  "created_at": "2026-08-15T19:33:52.61717Z",
+  "updated_at": "2026-08-15T19:33:52.61717Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "add493c0-be40-4f23-bbbe-fa53fa27226d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bd0e6bfa-4eb1-4093-a6db-2138378337f2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Cable Shoulder Press",
+      "aliases": [],
+      "instructions": [
+        "Adjust the weight to an appropriate amount and be seated, grasping the handles. Your upper arms should be about 90 degrees to the body, with your head and chest up. The elbows should also be bent to about 90 degrees. This will be your starting position.",
+        "Begin by extending through the elbow, pressing the handles together above your head.",
+        "After pausing at the top, return the handles to the starting position. Ensure that you maintain tension on the cables.",
+        "You can also execute this movement with your back off the pad and alternate hands."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros sentado en polea",
+      "instructions": [
+        "Ajusta el peso a una cantidad adecuada y siéntate, tomando las asas. La parte superior de los brazos debe formar unos 90 grados con el cuerpo, con la cabeza y el pecho en alto. Los codos también deben estar flexionados a unos 90 grados. Esta será tu posición inicial.",
+        "Comienza extendiendo los codos, empujando las asas juntas por encima de la cabeza.",
+        "Después de una pausa arriba, regresa las asas a la posición inicial. Asegúrate de mantener la tensión en los cables.",
+        "También puedes ejecutar este movimiento sin apoyar la espalda en el respaldo y alternando las manos."
+      ]
+    }
+  }
+}

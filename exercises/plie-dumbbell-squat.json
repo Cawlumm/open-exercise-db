@@ -1,0 +1,54 @@
+{
+  "id": "a43ea19e-933e-4412-8418-efadd0816909",
+  "slug": "plie-dumbbell-squat",
+  "source_id": "Plie_Dumbbell_Squat",
+  "created_at": "2026-08-15T19:31:55.301446Z",
+  "updated_at": "2026-08-15T19:31:55.301446Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "882000bb-6005-4801-bbf0-1ff4f6fd5b93",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f546534c-2a6c-43c5-b900-bb61c53e5099",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Plie Dumbbell Squat",
+      "aliases": [],
+      "instructions": [
+        "Hold a dumbbell at the base with both hands and stand straight up. Move your legs so that they are wider than shoulder width apart from each other with your knees slightly bent.",
+        "Your toes should be facing out. Note: Your arms should be stationary while performing the exercise. This is the starting position.",
+        "Slowly bend the knees and lower your legs until your thighs are parallel to the floor. Make sure to inhale as this is the eccentric part of the exercise.",
+        "Press mainly with the heel of the foot to bring the body back to the starting position while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla plié con mancuerna",
+      "instructions": [
+        "Sostén una mancuerna por la base con ambas manos y ponte de pie bien erguido. Separa las piernas más que el ancho de los hombros, con las rodillas ligeramente flexionadas.",
+        "Las puntas de los pies deben apuntar hacia afuera. Nota: los brazos deben permanecer quietos mientras haces el ejercicio. Esta es la posición inicial.",
+        "Flexiona lentamente las rodillas y baja hasta que los muslos queden paralelos al suelo. Asegúrate de inhalar, ya que esta es la parte excéntrica del ejercicio.",
+        "Empuja principalmente con el talón del pie para regresar el cuerpo a la posición inicial mientras exhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "e757ea85-b88a-47e2-b2fb-b6b8777461aa",
+  "slug": "alternating-cable-shoulder-press",
+  "source_id": "Alternating_Cable_Shoulder_Press",
+  "created_at": "2026-08-15T19:16:56.288553Z",
+  "updated_at": "2026-08-15T19:16:56.288553Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0a0877db-ddd6-4fc3-bae8-449c5d9486a6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6c5bd749-2073-4b16-b4d5-b558f719466b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternating Cable Shoulder Press",
+      "aliases": [],
+      "instructions": [
+        "Move the cables to the bottom of the tower and select an appropriate weight.",
+        "Grasp the cables and hold them at shoulder height, palms facing forward. This will be your starting position.",
+        "Keeping your head and chest up, extend through the elbow to press one side directly over head.",
+        "After pausing at the top, return to the starting position and repeat on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros alterno con polea",
+      "instructions": [
+        "Lleva las poleas a la parte inferior de la torre y selecciona un peso adecuado.",
+        "Sujeta los cables y sostenlos a la altura de los hombros, con las palmas hacia el frente. Esta será tu posición inicial.",
+        "Manteniendo la cabeza y el pecho en alto, extiende el codo para presionar un lado directamente por encima de la cabeza.",
+        "Después de una pausa arriba, regresa a la posición inicial y repite con el lado opuesto."
+      ]
+    }
+  }
+}

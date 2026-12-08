@@ -1,0 +1,55 @@
+{
+  "id": "0bcc66f2-0eaf-4097-b509-005c4d4ba504",
+  "slug": "wide-grip-pulldown-behind-the-neck",
+  "source_id": "Wide-Grip_Pulldown_Behind_The_Neck",
+  "created_at": "2026-08-15T19:39:05.222582Z",
+  "updated_at": "2026-08-15T19:39:05.222582Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f4f3ef82-bc20-43c6-8a30-96d6c0e71df3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "56f09889-9bfa-4dd1-b111-fc5c7d42d704",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wide-Grip Pulldown Behind The Neck",
+      "aliases": [],
+      "instructions": [
+        "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso and head forward. Think of an imaginary line from the center of the bar down to the back of your neck. This is your starting position.",
+        "As you breathe out, bring the bar down until it touches the back of your neck by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
+        "After a second on the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón tras nuca con agarre amplio",
+      "instructions": [
+        "Siéntate en una máquina de jalones con una barra ancha sujeta a la polea alta. Asegúrate de ajustar la almohadilla para las rodillas de la máquina a tu estatura. Estas almohadillas evitan que la resistencia unida a la barra te levante el cuerpo.",
+        "Toma la barra con las palmas hacia adelante usando el agarre indicado. Nota sobre los agarres: para un agarre amplio, las manos deben estar separadas a una distancia mayor que el ancho de los hombros. Para un agarre medio, las manos deben estar separadas a una distancia igual al ancho de los hombros, y para un agarre cerrado, a una distancia menor que el ancho de los hombros.",
+        "Con ambos brazos extendidos frente a ti sosteniendo la barra con el ancho de agarre elegido, lleva el torso y la cabeza hacia adelante. Imagina una línea desde el centro de la barra hasta la parte posterior del cuello. Esta es tu posición inicial.",
+        "Mientras exhalas, baja la barra hasta que toque la parte posterior del cuello, llevando los hombros y los brazos superiores hacia abajo y atrás. Consejo: concéntrate en apretar los músculos de la espalda al llegar a la contracción total. La parte superior del torso debe permanecer quieta y solo deben moverse los brazos. Los antebrazos no deben hacer más trabajo que sostener la barra; por lo tanto, no intentes jalar la barra con los antebrazos.",
+        "Después de un segundo en la posición de contracción, apretando las escápulas, sube lentamente la barra de vuelta a la posición inicial, con los brazos totalmente extendidos y los dorsales totalmente estirados. Inhala durante esta parte del movimiento.",
+        "Repite este movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

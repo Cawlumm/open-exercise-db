@@ -1,0 +1,42 @@
+{
+  "id": "2e0a5533-b37d-4507-847a-47d99b2e8ea1",
+  "slug": "neck-smr",
+  "source_id": "Neck-SMR",
+  "created_at": "2026-08-15T19:30:20.552739Z",
+  "updated_at": "2026-08-15T19:30:20.552739Z",
+  "muscle_group": "neck",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5051406c-95af-454c-a5cb-69e20b6c2348",
+      "license": "Unlicense"
+    },
+    {
+      "id": "37f91709-ce89-4f96-8de8-35ffec979876",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Neck-SMR",
+      "aliases": [],
+      "instructions": [
+        "Using a muscle roller or a rolling pin, place the roller behind your head and against your neck. Make sure that you do not place the roller directly against the spine, but turned slightly so that the roller is pressed against the muscles to either side of the spine. This will be your starting position.",
+        "Starting at the top of your neck, slowly roll down the muscles of your neck, pausing at points of tension for 10-30 seconds."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de cuello",
+      "instructions": [
+        "Usando un rodillo muscular o un rodillo de cocina, coloca el rodillo detrás de la cabeza y contra el cuello. Asegúrate de no colocar el rodillo directamente contra la columna, sino ligeramente girado para que presione los músculos a ambos lados de la columna. Esta será tu posición inicial.",
+        "Comenzando en la parte superior del cuello, rueda lentamente por los músculos del cuello, haciendo una pausa en los puntos de tensión durante 10-30 segundos."
+      ]
+    }
+  }
+}

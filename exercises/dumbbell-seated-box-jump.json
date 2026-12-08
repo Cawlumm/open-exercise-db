@@ -1,0 +1,51 @@
+{
+  "id": "af88540a-89b5-4258-ad7f-9290b69e0e4d",
+  "slug": "dumbbell-seated-box-jump",
+  "source_id": "Dumbbell_Seated_Box_Jump",
+  "created_at": "2026-08-15T19:24:33.453394Z",
+  "updated_at": "2026-08-15T19:24:33.453394Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "591a00b1-c189-4df9-baad-585344111786",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7c05adda-d7a4-4c5f-a150-8b54f75527d8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Seated Box Jump",
+      "aliases": [],
+      "instructions": [
+        "Position a box a couple feet to the side of a bench. Hold a dumbbell to your chest with both hands and seat yourself on the bench facing the box. This will be your starting position.",
+        "Plant your feet firmly on the ground as you lean forward, extending through the hips and knees to jump up and forward.",
+        "Land on the box with both feet, absorbing the impact by allowing the hips and knees to bend.",
+        "Step down and return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Salto al cajón desde sentado con mancuerna",
+      "instructions": [
+        "Coloca un cajón a unos 60 cm al lado de un banco. Sostén una mancuerna contra el pecho con ambas manos y siéntate en el banco mirando al cajón. Esta será tu posición inicial.",
+        "Planta los pies firmemente en el suelo mientras te inclinas hacia adelante, extendiendo caderas y rodillas para saltar hacia arriba y adelante.",
+        "Aterriza sobre el cajón con ambos pies, absorbiendo el impacto al permitir que caderas y rodillas se flexionen.",
+        "Baja del cajón y regresa a la posición inicial."
+      ]
+    }
+  }
+}

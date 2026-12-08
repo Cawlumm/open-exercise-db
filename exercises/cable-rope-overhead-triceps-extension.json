@@ -1,0 +1,49 @@
+{
+  "id": "f3a0bd98-5746-4b71-85ea-c19c02d3a046",
+  "slug": "cable-rope-overhead-triceps-extension",
+  "source_id": "Cable_Rope_Overhead_Triceps_Extension",
+  "created_at": "2026-08-15T19:20:45.732525Z",
+  "updated_at": "2026-08-15T19:20:45.732525Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ffad96e8-02ee-4683-acaf-f2aed3187f08",
+      "license": "Unlicense"
+    },
+    {
+      "id": "16561fd4-1946-493e-a7ff-78c4fb211e40",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Rope Overhead Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Attach a rope to the bottom pulley of the pulley machine.",
+        "Grasping the rope with both hands, extend your arms with your hands directly above your head using a neutral grip (palms facing each other). Your elbows should be in close to your head and the arms should be perpendicular to the floor with the knuckles aimed at the ceiling. This will be your starting position.",
+        "Slowly lower the rope behind your head as you hold the upper arms stationary. Inhale as you perform this movement and pause when your triceps are fully stretched.",
+        "Return to the starting position by flexing your triceps as you breathe out.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps sobre la cabeza con cuerda en polea",
+      "instructions": [
+        "Engancha una cuerda a la polea inferior de la máquina de poleas.",
+        "Toma la cuerda con ambas manos y extiende los brazos con las manos justo por encima de la cabeza, con agarre neutro (palmas enfrentadas). Los codos deben quedar cerca de la cabeza y los brazos perpendiculares al suelo, con los nudillos apuntando al techo. Esta será tu posición inicial.",
+        "Baja lentamente la cuerda por detrás de la cabeza mientras mantienes quietos los brazos. Inhala durante este movimiento y haz una pausa cuando los tríceps estén completamente estirados.",
+        "Vuelve a la posición inicial contrayendo los tríceps mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "7f00a365-2eb7-4db8-aa26-b3ea3471618e",
+  "slug": "handstand-push-ups",
+  "source_id": "Handstand_Push-Ups",
+  "created_at": "2026-08-15T19:26:43.868502Z",
+  "updated_at": "2026-08-15T19:26:43.868502Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c6510638-32a3-405a-9eb3-397939768649",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4065ba5a-29d3-42ec-8703-1ac1e9c18567",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Handstand Push-Ups",
+      "aliases": [],
+      "instructions": [
+        "With your back to the wall bend at the waist and place both hands on the floor at shoulder width.",
+        "Kick yourself up against the wall with your arms straight. Your body should be upside down with the arms and legs fully extended. Keep your whole body as straight as possible. Tip: If doing this for the first time, have a spotter help you. Also, make sure that you keep facing the wall with your head, rather than looking down.",
+        "Slowly lower yourself to the ground as you inhale until your head almost touches the floor. Tip: It is of utmost importance that you come down slow in order to avoid head injury.",
+        "Push yourself back up slowly as you exhale until your elbows are nearly locked.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Flexiones en parada de manos",
+      "instructions": [
+        "De espaldas a la pared, inclínate por la cintura y coloca ambas manos en el suelo al ancho de los hombros.",
+        "Impúlsate hacia arriba contra la pared con los brazos rectos. Tu cuerpo debe quedar boca abajo con los brazos y las piernas totalmente extendidos. Mantén todo el cuerpo lo más recto posible. Consejo: si lo haces por primera vez, pide ayuda a un compañero que te asista. Además, asegúrate de mantener la cabeza mirando hacia la pared, en lugar de mirar hacia abajo.",
+        "Baja lentamente hacia el suelo mientras inhalas hasta que tu cabeza casi toque el piso. Consejo: es de suma importancia bajar despacio para evitar una lesión en la cabeza.",
+        "Empújate hacia arriba lentamente mientras exhalas hasta que los codos queden casi bloqueados.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

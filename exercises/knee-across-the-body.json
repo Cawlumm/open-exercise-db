@@ -1,0 +1,45 @@
+{
+  "id": "e237fae7-98aa-4fa9-a72b-60d87805e894",
+  "slug": "knee-across-the-body",
+  "source_id": "Knee_Across_The_Body",
+  "created_at": "2026-08-15T19:28:23.833217Z",
+  "updated_at": "2026-08-15T19:28:23.833217Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "abductors",
+    "lower-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1a80ae50-6adc-4f3e-9969-09f1d1fde5a3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8c94512d-53d3-430a-9a91-0489363a4ba0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Knee Across The Body",
+      "aliases": [],
+      "instructions": [
+        "Lie down on the floor with your right leg straight. Bend your left leg and lower it across your body, holding the knee down toward the floor with your right hand. (The knee doesn't need to touch the floor if you're tight.)",
+        "Place your left arm comfortably beside you and turn your head to the left. Imagine you have a weight tied to your tailbone. let your tailbone fall back toward the floor as your chest reaches in the opposite direction to stretch your lower back. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Rodilla cruzada sobre el cuerpo",
+      "instructions": [
+        "Acuéstate en el suelo con la pierna derecha recta. Flexiona la pierna izquierda y bájala cruzando el cuerpo, sujetando la rodilla hacia el suelo con la mano derecha. (La rodilla no necesita tocar el suelo si estás tenso).",
+        "Coloca el brazo izquierdo cómodamente a tu lado y gira la cabeza hacia la izquierda. Imagina que tienes un peso atado al coxis. Deja que el coxis caiga hacia el suelo mientras el pecho se extiende en la dirección opuesta para estirar la zona lumbar. Cambia de lado."
+      ]
+    }
+  }
+}

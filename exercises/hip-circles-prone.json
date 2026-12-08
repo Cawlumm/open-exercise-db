@@ -1,0 +1,47 @@
+{
+  "id": "397e65df-e777-4859-a885-6df1d72afcc6",
+  "slug": "hip-circles-prone",
+  "source_id": "Hip_Circles_prone",
+  "created_at": "2026-08-15T19:26:58.009764Z",
+  "updated_at": "2026-08-15T19:26:58.009764Z",
+  "muscle_group": "abductors",
+  "secondary_muscles": [
+    "adductors"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "492f2039-7f4c-4b74-9def-ef635a5e1833",
+      "license": "Unlicense"
+    },
+    {
+      "id": "18ec6060-dbf0-4e18-bf7d-22ac89ab690b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hip Circles (prone)",
+      "aliases": [],
+      "instructions": [
+        "Position yourself on your hands and knees on the ground. Maintaining good posture, raise one bent knee off of the ground. This will be your starting position.",
+        "Keeping the knee in a bent position, rotate the femur in an arc, attempting to make a big circle with your knee.",
+        "Perform this slowly for a number of repetitions, and repeat on the other side."
+      ]
+    },
+    "es": {
+      "name": "Círculos de cadera (en cuatro apoyos)",
+      "instructions": [
+        "Colócate sobre manos y rodillas en el suelo. Manteniendo una buena postura, levanta una rodilla flexionada del suelo. Esta será tu posición inicial.",
+        "Manteniendo la rodilla flexionada, rota el fémur describiendo un arco e intenta hacer un círculo grande con la rodilla.",
+        "Hazlo lentamente durante varias repeticiones y repite del otro lado."
+      ]
+    }
+  }
+}

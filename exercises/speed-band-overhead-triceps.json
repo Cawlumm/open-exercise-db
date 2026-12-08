@@ -1,0 +1,47 @@
+{
+  "id": "85d228d7-2b85-4452-95bf-be2bdae97178",
+  "slug": "speed-band-overhead-triceps",
+  "source_id": "Speed_Band_Overhead_Triceps",
+  "created_at": "2026-08-15T19:35:58.896494Z",
+  "updated_at": "2026-08-15T19:35:58.896494Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "529899b2-ba5b-4c16-b065-147aab0b4117",
+      "license": "Unlicense"
+    },
+    {
+      "id": "dab5a7a2-5f63-4a29-9b5b-b80c0cb7d7d2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Speed Band Overhead Triceps",
+      "aliases": [],
+      "instructions": [
+        "For this exercise anchor a band to the ground. We used an incline bench and anchored the band to the base, standing over the bench. Alternatively, this could be performed standing on the band.",
+        "To begin, pull the band behind your head, holding it with a pronated grip and your elbows up. This will be your starting position.",
+        "To perform the movement, extend through the elbow to to straighten your arms, ensuring that you keep your upper arm in place.",
+        "Pause, and then return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Tríceps sobre la cabeza con banda elástica de velocidad",
+      "instructions": [
+        "Para este ejercicio, ancla una banda elástica al suelo. Nosotros usamos un banco inclinado y anclamos la banda a la base, parados sobre el banco. Alternativamente, puedes hacerlo parado sobre la banda.",
+        "Para comenzar, lleva la banda detrás de la cabeza, sosteniéndola con agarre prono y los codos arriba. Esta será tu posición inicial.",
+        "Para realizar el movimiento, extiende los codos para enderezar los brazos, asegurándote de mantener la parte superior del brazo en su sitio.",
+        "Haz una pausa y luego vuelve a la posición inicial."
+      ]
+    }
+  }
+}

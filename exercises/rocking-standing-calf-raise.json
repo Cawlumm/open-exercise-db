@@ -1,0 +1,55 @@
+{
+  "id": "2863c95f-69ec-4fc3-aed9-242f6b5cc6e0",
+  "slug": "rocking-standing-calf-raise",
+  "source_id": "Rocking_Standing_Calf_Raise",
+  "created_at": "2026-08-15T19:33:19.554147Z",
+  "updated_at": "2026-08-15T19:33:19.554147Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "92ab8029-1f2c-47ad-b216-bd08a623d9d7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "89fd7fc6-bb96-4269-988c-a44cea66d08c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rocking Standing Calf Raise",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place it on the back of your shoulders (slightly below the neck).",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance. Also maintain a straight back and keep the knees with a slight bend; never locked. This will be your starting position.",
+        "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending (other than the slight initial bend we created during positioning) at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Now lift your toes by contracting the tibia muscles in the front of the calves as you breathe out.",
+        "Hold for a second and bring them back down as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas de pie con balanceo",
+      "instructions": [
+        "Este ejercicio se realiza mejor dentro de un rack para sentadillas por seguridad. Para comenzar, coloca la barra en un soporte que se ajuste a tu estatura. Una vez elegida la altura correcta y cargada la barra, métete debajo de ella y colócala sobre la parte posterior de los hombros (ligeramente por debajo del cuello).",
+        "Sujeta la barra con ambos brazos a cada lado y sácala del soporte empujando primero con las piernas y enderezando al mismo tiempo el torso.",
+        "Aléjate del rack y coloca las piernas en una postura media, a la anchura de los hombros, con las puntas de los pies ligeramente hacia afuera. Mantén la cabeza en alto en todo momento, ya que mirar hacia abajo te hará perder el equilibrio. Mantén también la espalda recta y las rodillas con una ligera flexión, nunca bloqueadas. Esta será tu posición inicial.",
+        "Levanta los talones mientras exhalas, extendiendo los tobillos lo más alto posible y contrayendo las pantorrillas. Asegúrate de que las rodillas permanezcan quietas en todo momento. No debe haber flexión (aparte de la ligera flexión inicial que creamos al colocarte) en ningún momento. Mantén la posición de contracción durante un segundo antes de empezar a bajar.",
+        "Regresa lentamente a la posición inicial mientras inhalas, bajando los talones y flexionando los tobillos hasta que las pantorrillas queden estiradas.",
+        "Ahora levanta las puntas de los pies contrayendo el músculo tibial en la parte delantera de la pierna mientras exhalas.",
+        "Mantén durante un segundo y bájalas de nuevo mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "d903a153-f1dc-4bdc-918b-a587c7b7405c",
+  "slug": "elliptical-trainer",
+  "source_id": "Elliptical_Trainer",
+  "created_at": "2026-08-15T19:25:08.997016Z",
+  "updated_at": "2026-08-15T19:25:08.997016Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6b20d632-3f7c-4a82-87e8-3733bb493a2d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "62257a30-de91-43c9-a596-c6da732cd017",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Elliptical Trainer",
+      "aliases": [],
+      "instructions": [
+        "To begin, step onto the elliptical and select the desired option from the menu. Most ellipticals have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+        "The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+      ]
+    },
+    "es": {
+      "name": "Elíptica",
+      "instructions": [
+        "Para empezar, sube a la elíptica y selecciona la opción deseada en el menú. La mayoría de las elípticas tienen un modo manual, o puedes seleccionar un programa. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. La inclinación se puede ajustar para cambiar la intensidad del entrenamiento.",
+        "Las asas pueden usarse para monitorear tu frecuencia cardíaca y ayudarte a mantener una intensidad adecuada."
+      ]
+    }
+  }
+}

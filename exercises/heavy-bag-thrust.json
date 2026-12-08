@@ -1,0 +1,49 @@
+{
+  "id": "263d2d3b-accb-47c7-b32b-f6b08603e6f0",
+  "slug": "heavy-bag-thrust",
+  "source_id": "Heavy_Bag_Thrust",
+  "created_at": "2026-08-15T19:26:55.382289Z",
+  "updated_at": "2026-08-15T19:26:55.382289Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d50f649e-dda0-424e-a2d5-4fc390cd7bc3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f40a8237-574e-4b0f-9dde-83c11d60fa8e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Heavy Bag Thrust",
+      "aliases": [],
+      "instructions": [
+        "Utilize a heavy bag for this exercise. Assume an upright stance next to the bag, with your feet staggered, fairly wide apart. Place your hand on the bag at about chest height. This will be your starting position.",
+        "Begin by twisting at the waist, pushing the bag forward as hard as possible. Perform this move quickly, pushing the bag away from your body.",
+        "Receive the bag as it swings back by reversing these steps."
+      ]
+    },
+    "es": {
+      "name": "Empuje al saco pesado",
+      "instructions": [
+        "Usa un saco pesado para este ejercicio. Adopta una postura erguida junto al saco, con los pies escalonados y bastante separados. Coloca la mano sobre el saco a la altura del pecho aproximadamente. Esta será tu posición inicial.",
+        "Comienza girando la cintura y empujando el saco hacia adelante con la mayor fuerza posible. Realiza este movimiento rápidamente, alejando el saco de tu cuerpo.",
+        "Recibe el saco cuando regrese balanceándose, invirtiendo estos pasos."
+      ]
+    }
+  }
+}

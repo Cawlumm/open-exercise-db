@@ -1,0 +1,58 @@
+{
+  "id": "3f058ea7-a945-4cc2-a181-d0f210534183",
+  "slug": "sumo-deadlift-with-chains",
+  "source_id": "Sumo_Deadlift_with_Chains",
+  "created_at": "2026-08-15T19:37:45.735571Z",
+  "updated_at": "2026-08-15T19:37:45.735571Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8b641e41-a3ec-4afd-b82c-07ce18323849",
+      "license": "Unlicense"
+    },
+    {
+      "id": "698d033d-4cd6-49ad-b40d-29ae5d52e0c7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sumo Deadlift with Chains",
+      "aliases": [],
+      "instructions": [
+        "You can attach the chains to the sleeves of the bar, or just drape the middle over the bar so there is a greater weight increase as you lift. Attempt to keep the ends of the chains away from the plates so you don't hit them when you lower the weight.",
+        "Begin with a bar loaded on the ground. Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip. Relax the shoulders, which in effect lengthens your arms.",
+        "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
+        "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
+        "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto sumo con cadenas",
+      "instructions": [
+        "Puedes sujetar las cadenas a los extremos de la barra, o simplemente colgar la parte central sobre la barra para que el peso aumente más a medida que subes. Procura mantener los extremos de las cadenas lejos de los discos para no golpearlos al bajar el peso.",
+        "Empieza con una barra cargada en el suelo. Acércate a la barra de modo que quede sobre el medio de los pies. Los pies deben estar muy separados, cerca de los topes. Flexiona la cadera para tomar la barra. Los brazos deben quedar justo debajo de los hombros, por dentro de las piernas, y puedes usar agarre prono, agarre mixto o agarre de gancho. Relaja los hombros, lo que en la práctica alarga los brazos.",
+        "Toma aire y luego baja la cadera, mirando al frente con la cabeza y el pecho arriba. Empuja contra el suelo abriendo los pies hacia afuera, con el peso en la mitad trasera de los pies. Extiende la cadera y las rodillas.",
+        "Cuando la barra pase las rodillas, inclínate hacia atrás y lleva la cadera hacia la barra, juntando las escápulas.",
+        "Devuelve el peso al suelo flexionando la cadera y controlando el peso durante el descenso."
+      ]
+    }
+  }
+}

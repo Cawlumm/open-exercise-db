@@ -1,0 +1,49 @@
+{
+  "id": "49e6e1e5-be55-4744-b894-d90ab5d6766a",
+  "slug": "plate-pinch",
+  "source_id": "Plate_Pinch",
+  "created_at": "2026-08-15T19:31:50.933539Z",
+  "updated_at": "2026-08-15T19:31:50.933539Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b27ab8ae-5ea9-4092-90f9-be7dff0f56fd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d901eda9-38c2-4810-9ed0-ae0e9f871991",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Plate Pinch",
+      "aliases": [],
+      "instructions": [
+        "Grab two wide-rimmed plates and put them together with the smooth sides facing outward",
+        "Use your fingers to grip the outside part of the plate and your thumb for the other side thus holding both plates together. This is the starting position.",
+        "Squeeze the plate with your fingers and thumb. Hold this position for as long as you can.",
+        "Repeat for the recommended amount of sets prescribed in your program.",
+        "Switch arms and repeat the movements."
+      ]
+    },
+    "es": {
+      "name": "Pellizco de discos",
+      "instructions": [
+        "Toma dos discos de borde ancho y júntalos con los lados lisos hacia afuera.",
+        "Usa los dedos para sujetar la parte exterior del disco y el pulgar para el otro lado, manteniendo así ambos discos juntos. Esta es la posición inicial.",
+        "Aprieta el disco con los dedos y el pulgar. Mantén esta posición el mayor tiempo posible.",
+        "Repite el número de series recomendado en tu programa.",
+        "Cambia de mano y repite los movimientos."
+      ]
+    }
+  }
+}

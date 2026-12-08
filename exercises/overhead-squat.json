@@ -1,0 +1,59 @@
+{
+  "id": "71c31934-6e23-4161-805c-297769114e08",
+  "slug": "overhead-squat",
+  "source_id": "Overhead_Squat",
+  "created_at": "2026-08-15T19:31:26.959572Z",
+  "updated_at": "2026-08-15T19:31:26.959572Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f357971d-5fbc-481a-bcbd-146f6af33e0f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5837bc96-bea6-47e0-868c-3c874c1bb1d2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Overhead Squat",
+      "aliases": [],
+      "instructions": [
+        "Start out by having a barbell in front of you on the floor. Your feet should be wider than shoulder width apart from each other.",
+        "Bend the knees and use a pronated grip (palms facing you) to grab the barbell. Your hands should be at a wider than shoulder width apart from each other before lifting. Once you are positioned, lift the barbell up until you can rest it on your chest.",
+        "Move the barbell over and slightly behind your head and make sure your arms are fully extended. Keep your head up at all times and also maintain a straight back. Retract your shoulder blades. This is your starting position.",
+        "Slowly lower the weight by bending your knees until your thighs are parallel to the ground while inhaling. Tip: Keep your back straight while performing this exercise to avoid any injuries and your arms should remain extended and over your head at all times.",
+        "Now use your feet and legs to help bring the weight back up to the starting position while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla overhead",
+      "instructions": [
+        "Comienza con una barra frente a ti en el suelo. Tus pies deben estar más separados que el ancho de los hombros.",
+        "Flexiona las rodillas y usa un agarre prono (palmas hacia ti) para tomar la barra. Tus manos deben estar más separadas que el ancho de los hombros antes de levantar. Una vez en posición, levanta la barra hasta apoyarla sobre el pecho.",
+        "Lleva la barra por encima y ligeramente detrás de la cabeza y asegúrate de tener los brazos completamente extendidos. Mantén la cabeza arriba en todo momento y mantén también la espalda recta. Retrae los omóplatos. Esta es tu posición inicial.",
+        "Baja lentamente el peso flexionando las rodillas hasta que los muslos queden paralelos al suelo, mientras inhalas. Consejo: mantén la espalda recta mientras haces este ejercicio para evitar lesiones, y los brazos deben permanecer extendidos y sobre la cabeza en todo momento.",
+        "Ahora usa los pies y las piernas para subir el peso de vuelta a la posición inicial mientras exhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

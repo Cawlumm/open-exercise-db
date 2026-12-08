@@ -1,0 +1,48 @@
+{
+  "id": "a7636cb8-8df8-43d7-b3a3-78d7bc61674e",
+  "slug": "front-squats-with-two-kettlebells",
+  "source_id": "Front_Squats_With_Two_Kettlebells",
+  "created_at": "2026-08-15T19:26:20.793485Z",
+  "updated_at": "2026-08-15T19:26:20.793485Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b09e4448-0572-467b-90ba-0dc4c46bb9db",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d46fda4f-85b0-457e-9fe6-5faa3ecd1a66",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Squats With Two Kettlebells",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so.",
+        "Looking straight ahead at all times, squat as low as you can and pause at the bottom. As you squat down, push your knees out. You should squat between your legs, keeping an upright torso, with your head and chest up.",
+        "Rise back up by driving through your heels and repeat."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla frontal con dos kettlebells",
+      "instructions": [
+        "Haz una cargada de dos kettlebells hasta los hombros. Lleva las kettlebells a los hombros extendiendo las piernas y la cadera mientras jalas las kettlebells hacia los hombros. Rota las muñecas al hacerlo.",
+        "Mirando al frente en todo momento, baja en sentadilla lo más que puedas y haz una pausa abajo. Mientras bajas, empuja las rodillas hacia afuera. Debes sentarte entre las piernas, manteniendo el torso erguido, con la cabeza y el pecho arriba.",
+        "Sube de nuevo empujando con los talones y repite."
+      ]
+    }
+  }
+}

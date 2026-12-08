@@ -1,0 +1,55 @@
+{
+  "id": "05435f0f-02de-4f61-a5d6-d45f65724b48",
+  "slug": "reverse-band-box-squat",
+  "source_id": "Reverse_Band_Box_Squat",
+  "created_at": "2026-08-15T19:32:49.800282Z",
+  "updated_at": "2026-08-15T19:32:49.800282Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bda252ec-79b7-4c7b-b0c4-2817b30a4fa6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cd2eaeb1-e00c-4294-82a3-3175d45877ec",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Band Box Squat",
+      "aliases": [],
+      "instructions": [
+        "Begin in a power rack with a box at the appropriate height behind you. Set up the bands either on band pegs or attached to the top of the rack, ensuring they will be directly above the bar during the squat. Attach the other end to the bar.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla al cajón con bandas invertidas",
+      "instructions": [
+        "Comienza en un rack de potencia con un cajón de la altura adecuada detrás de ti. Fija las bandas en los soportes para bandas o en la parte superior del rack, asegurándote de que queden directamente sobre la barra durante la sentadilla. Conecta el otro extremo a la barra.",
+        "Comienza metiéndote debajo de la barra y colocándola sobre la parte trasera de los hombros. Junta los omóplatos y rota los codos hacia adelante, intentando doblar la barra sobre tus hombros. Saca la barra del rack, creando un arco firme en la zona lumbar, y da un paso atrás hasta tu posición. Separa más los pies para dar más énfasis a la espalda, los glúteos, los aductores y los isquiotibiales, o júntalos más para mayor desarrollo de los cuádriceps. Mantén la cabeza mirando al frente.",
+        "Con la espalda, los hombros y el core firmes, empuja las rodillas y los glúteos hacia afuera al iniciar el descenso. Siéntate hacia atrás con las caderas hasta quedar sentado en el cajón. Idealmente, tus espinillas deben quedar perpendiculares al suelo. Haz una pausa al llegar al cajón y relaja los flexores de la cadera. Nunca rebotes en el cajón.",
+        "Manteniendo el peso en los talones y empujando los pies y las rodillas hacia afuera, impulsa hacia arriba desde el cajón guiando el movimiento con la cabeza. Continúa subiendo, manteniendo la firmeza de la cabeza a los pies. Ten cuidado al devolver la barra al rack."
+      ]
+    }
+  }
+}

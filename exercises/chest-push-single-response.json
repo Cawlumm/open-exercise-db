@@ -1,0 +1,49 @@
+{
+  "id": "185e1303-d1ce-4226-9a30-674bc0932035",
+  "slug": "chest-push-single-response",
+  "source_id": "Chest_Push_single_response",
+  "created_at": "2026-08-15T19:21:45.500464Z",
+  "updated_at": "2026-08-15T19:21:45.500464Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0c20c256-eec6-4800-b9b4-8d4eaaf8afd9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d5355e05-37bc-4c43-928e-d978171b2795",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chest Push (single response)",
+      "aliases": [],
+      "instructions": [
+        "Begin in a kneeling position holding the medicine ball with both hands tightly into the chest.",
+        "Execute the pass by exploding forward and outward with the hips while pushing the ball as far as possible.",
+        "Follow through by falling forward, catching yourself with your hands."
+      ]
+    },
+    "es": {
+      "name": "Empuje de pecho con balón (respuesta única)",
+      "instructions": [
+        "Comienza de rodillas sosteniendo el balón medicinal con ambas manos, bien pegado al pecho.",
+        "Realiza el pase explotando hacia adelante y hacia afuera con las caderas mientras empujas el balón lo más lejos posible.",
+        "Acompaña el movimiento cayendo hacia adelante y amortiguando con las manos."
+      ]
+    }
+  }
+}

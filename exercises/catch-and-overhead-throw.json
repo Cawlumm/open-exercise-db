@@ -1,0 +1,49 @@
+{
+  "id": "eb1a5d4c-14b4-43b1-a1cc-2ef50db1ee02",
+  "slug": "catch-and-overhead-throw",
+  "source_id": "Catch_and_Overhead_Throw",
+  "created_at": "2026-08-15T19:21:26.12304Z",
+  "updated_at": "2026-08-15T19:21:26.12304Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "abdominals",
+    "chest",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0d358dc2-e41d-4606-84c1-c225c4938f34",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5d58950b-833a-4b31-a570-30072538d840",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Catch and Overhead Throw",
+      "aliases": [],
+      "instructions": [
+        "Begin standing while facing a wall or a partner.",
+        "Using both hands, position the ball behind your head, stretching as much as possible, and forcefully throw the ball forward.",
+        "Ensure that you follow your throw through, being prepared to receive your rebound from your throw. If you are throwing against the wall, make sure that you stand close enough to the wall to receive the rebound, and aim a little higher than you would with a partner."
+      ]
+    },
+    "es": {
+      "name": "Atrapar y lanzar por encima de la cabeza",
+      "instructions": [
+        "Comienza de pie, de frente a una pared o a un compañero.",
+        "Con ambas manos, lleva el balón detrás de la cabeza, estirándote lo más posible, y lánzalo con fuerza hacia adelante.",
+        "Asegúrate de acompañar el lanzamiento y de estar preparado para recibir el rebote. Si lanzas contra la pared, párate lo bastante cerca para recibir el rebote y apunta un poco más alto que con un compañero."
+      ]
+    }
+  }
+}

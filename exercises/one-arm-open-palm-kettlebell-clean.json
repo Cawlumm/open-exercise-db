@@ -1,0 +1,53 @@
+{
+  "id": "3321bd85-7ac8-442a-a770-07f8b0dbd115",
+  "slug": "one-arm-open-palm-kettlebell-clean",
+  "source_id": "One-Arm_Open_Palm_Kettlebell_Clean",
+  "created_at": "2026-08-15T19:30:53.604613Z",
+  "updated_at": "2026-08-15T19:30:53.604613Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "57ee5727-092d-4623-9fa9-f30eb91ff9ad",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a1184f0d-c2fe-4760-8d3d-069a8bbc6b25",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Open Palm Kettlebell Clean",
+      "aliases": [],
+      "instructions": [
+        "Place one kettlebell between your feet.",
+        "Grab the handle with one hand and raise the kettlebell rapidly, let it flip so that the ball of the kettlebell lands in the palm of your hand.",
+        "Throw the kettlebell out in front of you and catch the handle with one hand.",
+        "Take the kettlebell to the floor and repeat. Make sure to work both arms."
+      ]
+    },
+    "es": {
+      "name": "Clean con kettlebell a palma abierta a un brazo",
+      "instructions": [
+        "Coloca una kettlebell entre tus pies.",
+        "Toma el asa con una mano y sube la kettlebell rápidamente, dejando que gire para que la bola de la kettlebell caiga sobre la palma de tu mano.",
+        "Lanza la kettlebell hacia el frente y atrapa el asa con una mano.",
+        "Lleva la kettlebell al suelo y repite. Asegúrate de trabajar ambos brazos."
+      ]
+    }
+  }
+}

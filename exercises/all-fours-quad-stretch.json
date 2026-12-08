@@ -1,0 +1,46 @@
+{
+  "id": "184d9083-1a8c-488d-96aa-2d84c2b5f9e1",
+  "slug": "all-fours-quad-stretch",
+  "source_id": "All_Fours_Quad_Stretch",
+  "created_at": "2026-08-15T19:16:46.778356Z",
+  "updated_at": "2026-08-15T19:16:46.778356Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "quadriceps"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "17553cec-1bf9-4286-8711-49c040ab3551",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6576ba67-d874-4d9d-b7d0-f6147177d1a9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "All Fours Quad Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start off on your hands and knees, then lift your leg off the floor and hold the foot with your hand.",
+        "Use your hand to hold the foot or ankle, keeping the knee fully flexed, stretching the quadriceps and hip flexors.",
+        "Focus on extending your hips, thrusting them towards the floor. Hold for 10-20 seconds and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de cuádriceps en cuatro apoyos",
+      "instructions": [
+        "Comienza apoyado sobre manos y rodillas, luego levanta una pierna del suelo y sujeta el pie con la mano.",
+        "Usa la mano para sostener el pie o el tobillo, manteniendo la rodilla totalmente flexionada, para estirar el cuádriceps y los flexores de la cadera.",
+        "Concéntrate en extender las caderas, empujándolas hacia el suelo. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

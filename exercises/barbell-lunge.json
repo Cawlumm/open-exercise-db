@@ -1,0 +1,53 @@
+{
+  "id": "6b339065-e8aa-4080-a768-b3d9de7b50eb",
+  "slug": "barbell-lunge",
+  "source_id": "Barbell_Lunge",
+  "created_at": "2026-08-15T19:18:19.445894Z",
+  "updated_at": "2026-08-15T19:18:19.445894Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1ed8942e-fc45-4208-8a73-c0d92b5d526f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0a8ab87a-d20a-45a2-8196-f99fab54a96b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Lunge",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just below shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and step forward with your right leg and squat down through your hips, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: Do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. li>",
+        "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+        "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+      ]
+    },
+    "es": {
+      "name": "Zancadas con barra",
+      "instructions": [
+        "Este ejercicio se hace mejor dentro de un rack de sentadillas por seguridad. Para comenzar, coloca la barra en un rack justo por debajo de la altura de los hombros. Una vez elegida la altura correcta y cargada la barra, métete debajo de ella y apóyala sobre la parte posterior de los hombros (ligeramente por debajo del cuello).",
+        "Sujeta la barra con ambos brazos a cada lado y sácala del rack empujando primero con las piernas y enderezando al mismo tiempo el torso.",
+        "Aléjate del rack, da un paso al frente con la pierna derecha y baja con la cadera, manteniendo el torso erguido y el equilibrio. Inhala mientras bajas. Nota: no permitas que la rodilla se adelante más allá de los dedos de los pies al bajar, ya que esto genera una tensión excesiva en la articulación de la rodilla.",
+        "Empujando principalmente con el talón, sube y regresa a la posición inicial mientras exhalas.",
+        "Repite el movimiento el número de repeticiones recomendado y luego hazlo con la pierna izquierda."
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "59658e5f-fa6d-4dc4-bab4-d0ab0aae6426",
+  "slug": "log-lift",
+  "source_id": "Log_Lift",
+  "created_at": "2026-08-15T19:29:13.168603Z",
+  "updated_at": "2026-08-15T19:29:13.168603Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals",
+    "chest",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "middle-back",
+    "quadriceps",
+    "traps",
+    "triceps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "920d58bb-fb36-4314-9994-8c5712872596",
+      "license": "Unlicense"
+    },
+    {
+      "id": "090d4e13-208b-4459-b5b2-a765ec530b6c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Log Lift",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with the log in front of you. Grasp the handles, and begin to clean the log. As you are bent over to start the clean, attempt to get the log as high as possible, pulling it into your chest. Extend through the hips and knees to bring it up to complete the clean.",
+        "Push your head back and look up, creating a shelf on your chest to rest the log. Begin the press by dipping, flexing slightly through the knees and reversing the motion. This push press will generate momentum to start the log moving vertically. Continue by extending through the elbows to press the log above your head. There are no strict rules on form, so use whatever techniques you are most efficient with. As the log is pressed, ensure that you push your head through on each repetition, looking forward.",
+        "Repeat as many times as possible. Attempt to control the descent of the log as it is returned to the ground."
+      ]
+    },
+    "es": {
+      "name": "Levantamiento de tronco",
+      "instructions": [
+        "Comienza de pie con el tronco frente a ti. Sujeta las asas y empieza a hacer la cargada del tronco. Mientras estás inclinado al inicio de la cargada, intenta subir el tronco lo más alto posible, jalándolo hacia el pecho. Extiende las caderas y las rodillas para subirlo y completar la cargada.",
+        "Echa la cabeza hacia atrás y mira hacia arriba, creando una repisa en tu pecho donde apoyar el tronco. Inicia el press bajando ligeramente, flexionando un poco las rodillas e invirtiendo el movimiento. Este push press generará el impulso para que el tronco empiece a moverse en vertical. Continúa extendiendo los codos para empujar el tronco por encima de la cabeza. No hay reglas estrictas de técnica, así que usa las que te resulten más eficientes. Mientras empujas el tronco, asegúrate de pasar la cabeza al frente en cada repetición, mirando hacia adelante.",
+        "Repite tantas veces como puedas. Intenta controlar el descenso del tronco al devolverlo al suelo."
+      ]
+    }
+  }
+}

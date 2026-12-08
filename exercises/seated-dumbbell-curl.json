@@ -1,0 +1,49 @@
+{
+  "id": "38f9bf7c-db3d-4687-8143-f0dc736cd090",
+  "slug": "seated-dumbbell-curl",
+  "source_id": "Seated_Dumbbell_Curl",
+  "created_at": "2026-08-15T19:33:57.804279Z",
+  "updated_at": "2026-08-15T19:33:57.804279Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "694aac03-8e2c-468d-85e3-83288f945d63",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1e7c7782-ed58-4a85-8fe4-588c9212422a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Dumbbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Sit on a flat bench with a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
+        "Rotate the palms of the hands so that they are facing your torso. This will be your starting position.",
+        "While holding the upper arm stationary, curl the weights and start twisting the wrists once the dumbbells pass your thighs so that the palms of your hands face forward at the end of the movement. Make sure that you contract the biceps as you breathe out and make sure that only the forearms move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the dumbbells back to the starting position as your breathe in and as you rotate the wrists back to a neutral grip.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps sentado con mancuernas",
+      "instructions": [
+        "Siéntate en un banco plano con una mancuerna en cada mano, sostenidas con los brazos extendidos. Los codos deben estar pegados al torso.",
+        "Gira las palmas de las manos para que miren hacia el torso. Esta será tu posición inicial.",
+        "Mientras mantienes quieta la parte superior del brazo, sube las pesas y empieza a girar las muñecas cuando las mancuernas pasen los muslos, de modo que las palmas de las manos miren hacia adelante al final del movimiento. Asegúrate de contraer los bíceps mientras exhalas y de que solo se muevan los antebrazos. Continúa el movimiento hasta que los bíceps estén completamente contraídos y las mancuernas estén a la altura de los hombros. Mantén la contracción durante un segundo mientras aprietas los bíceps.",
+        "Lentamente, comienza a bajar las mancuernas a la posición inicial mientras inhalas y giras las muñecas de vuelta a un agarre neutro.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

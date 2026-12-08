@@ -1,0 +1,42 @@
+{
+  "id": "b1282c0e-1834-47b1-9434-b59ca8128c99",
+  "slug": "foot-smr",
+  "source_id": "Foot-SMR",
+  "created_at": "2026-08-15T19:25:48.638481Z",
+  "updated_at": "2026-08-15T19:25:48.638481Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "630410d9-552f-45f0-a9a1-a449d3563b16",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0286a4fe-b561-42aa-a6eb-4342f93b72e6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Foot-SMR",
+      "aliases": [],
+      "instructions": [
+        "This exercise stretches the fascia of the muscles in the feet. Start off seated with your shoes removed. Using a foot roller or a similar object, such as a small section of pvc pipe, place your foot against the roller across the arch of your foot. This will be your starting position.",
+        "Press down firmly, rolling across the arch of your foot. Hold for 10-30 seconds, and then switch feet."
+      ]
+    },
+    "es": {
+      "name": "Automasaje de pies con rodillo",
+      "instructions": [
+        "Este ejercicio estira la fascia de los músculos de los pies. Empieza sentado sin zapatos. Usando un rodillo para pies o un objeto similar, como un trozo pequeño de tubo de PVC, coloca el pie contra el rodillo a lo largo del arco del pie. Esta será tu posición inicial.",
+        "Presiona con firmeza, rodando a lo largo del arco del pie. Mantén de 10 a 30 segundos y luego cambia de pie."
+      ]
+    }
+  }
+}

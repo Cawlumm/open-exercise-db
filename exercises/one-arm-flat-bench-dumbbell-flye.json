@@ -1,0 +1,51 @@
+{
+  "id": "b447cc5f-2a95-42b9-bb62-a1cfc474e1d7",
+  "slug": "one-arm-flat-bench-dumbbell-flye",
+  "source_id": "One-Arm_Flat_Bench_Dumbbell_Flye",
+  "created_at": "2026-08-15T19:30:31.211662Z",
+  "updated_at": "2026-08-15T19:30:31.211662Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e4cc2822-ebb3-4164-9b53-bb808ffe08ec",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9d841074-e33d-4297-aaf4-e18ea03dd0c7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Flat Bench Dumbbell Flye",
+      "aliases": [],
+      "instructions": [
+        "Lie down on a flat bench with a dumbbell in one hand resting on top of your thigh. The palm of your hand with the dumbbell in it should be at a neutral grip.",
+        "By using your thighs to help you get the dumbbell up, clean the dumbbell so that you can hold it in front of you with your lifting arm being fully extended. Remember to maintain a neutral grip with this exercise. Your non lifting hand should be to the side holding the flat bench for better support. This will be your starting position.",
+        "Your arm with the weight should have a slight bend on your elbow in order to prevent stress at the biceps tendon. Begin by lowering your arm with the weight in it out in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, your lifting arm should remain stationary; the movement should only occur at the shoulder joint.",
+        "Return your lifting arm back to the starting position as you squeeze your chest muscles and breathe out. Tip: Make sure to use the same arc of motion used to lower the weights.",
+        "Hold for a second at the contracted position and repeat the movement for the prescribed amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Aperturas con mancuerna a un brazo en banco plano",
+      "instructions": [
+        "Acuéstate en un banco plano con una mancuerna en una mano apoyada sobre el muslo. La palma de la mano que sostiene la mancuerna debe quedar en agarre neutro.",
+        "Ayudándote con los muslos para subir la mancuerna, llévala frente a ti de modo que el brazo que levanta quede completamente extendido. Recuerda mantener un agarre neutro en este ejercicio. La mano que no levanta debe quedar a un lado, sujetando el banco plano para tener mejor soporte. Esta será tu posición inicial.",
+        "El brazo con el peso debe tener una ligera flexión en el codo para evitar tensión en el tendón del bíceps. Comienza bajando el brazo con el peso en un arco amplio hacia afuera hasta sentir un estiramiento en el pecho. Inhala durante esta parte del movimiento. Consejo: ten en cuenta que, durante todo el movimiento, el brazo que levanta debe permanecer fijo; el movimiento solo debe ocurrir en la articulación del hombro.",
+        "Regresa el brazo a la posición inicial apretando los músculos del pecho y exhalando. Consejo: asegúrate de usar el mismo arco de movimiento que usaste para bajar el peso.",
+        "Mantén un segundo en la posición de contracción y repite el movimiento el número de repeticiones indicado.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

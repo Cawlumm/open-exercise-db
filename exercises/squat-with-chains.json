@@ -1,0 +1,53 @@
+{
+  "id": "24b05dd1-f7f3-4a53-8f97-2c4b87409f3f",
+  "slug": "squat-with-chains",
+  "source_id": "Squat_with_Chains",
+  "created_at": "2026-08-15T19:36:18.839771Z",
+  "updated_at": "2026-08-15T19:36:18.839771Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f0c02785-853f-44b2-a8b7-7901c1644c84",
+      "license": "Unlicense"
+    },
+    {
+      "id": "01cdd11c-7650-40fb-8192-c969c73989ca",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Squat with Chains",
+      "aliases": [],
+      "instructions": [
+        "To set up the chains, begin by looping the leader chain over the sleeves of the bar. The heavy chain should be attached using a snap hook. Adjust the length of the lead chain so that a few links are still on the floor at the top of the movement.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wide for more emphasis on the back, glutes, adductors, and hamstrings. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips as much as possible. Ideally, your shins should be perpendicular to the ground. Lower bar position necessitates a greater torso lean to keep the bar over the heels. Continue until you break parallel, which is defined as the crease of the hip being in line with the top of the knee.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward as you lead the movement with your head. Continue upward, maintaining tightness head to toe, until you have returned to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con cadenas",
+      "instructions": [
+        "Para colocar las cadenas, comienza pasando la cadena guía sobre los extremos de la barra. La cadena pesada debe engancharse con un mosquetón. Ajusta la longitud de la cadena guía de modo que algunos eslabones sigan en el suelo en la parte alta del movimiento.",
+        "Comienza metiéndote debajo de la barra y apoyándola sobre la parte posterior de los hombros. Junta los omóplatos y rota los codos hacia adelante, intentando doblar la barra sobre tus hombros. Saca la barra del soporte, creando un arco firme en la zona lumbar, y da un paso atrás para colocarte. Separa más los pies para dar más énfasis a la espalda, glúteos, aductores e isquiotibiales. Mantén la cabeza mirando al frente.",
+        "Con la espalda, los hombros y el core firmes, empuja las rodillas y los glúteos hacia afuera y comienza el descenso. Lleva la cadera hacia atrás tanto como puedas. Lo ideal es que las espinillas queden perpendiculares al suelo. Una posición más baja de la barra exige inclinar más el torso para mantener la barra sobre los talones. Continúa hasta pasar el paralelo, que se define como cuando el pliegue de la cadera queda alineado con la parte superior de la rodilla.",
+        "Manteniendo el peso en los talones y empujando pies y rodillas hacia afuera, sube mientras guías el movimiento con la cabeza. Continúa subiendo, manteniendo la tensión de la cabeza a los pies, hasta volver a la posición inicial."
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "4e504ac8-a193-4aec-8b59-0160ff4b7d6a",
+  "slug": "hug-knees-to-chest",
+  "source_id": "Hug_Knees_To_Chest",
+  "created_at": "2026-08-15T19:27:05.122779Z",
+  "updated_at": "2026-08-15T19:27:05.122779Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1f21173c-6809-4764-92a7-c0f54bedfc58",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2b8f12c6-3b9f-4143-b38b-69c637ed7094",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hug Knees To Chest",
+      "aliases": [],
+      "instructions": [
+        "Lie down on your back and pull both knees up to your chest.",
+        "Hold your arms under the knees, not over (that would put to much pressure on your knee joints).",
+        "Slowly pull the knees toward your shoulders. This also stretches your buttocks muscles."
+      ]
+    },
+    "es": {
+      "name": "Abrazar rodillas al pecho",
+      "instructions": [
+        "Acuéstate boca arriba y lleva ambas rodillas hacia el pecho.",
+        "Sujeta las piernas por debajo de las rodillas, no por encima (eso pondría demasiada presión en las articulaciones de las rodillas).",
+        "Jala lentamente las rodillas hacia los hombros. Esto también estira los músculos de los glúteos."
+      ]
+    }
+  }
+}

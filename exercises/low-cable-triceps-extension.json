@@ -1,0 +1,51 @@
+{
+  "id": "13a2f7f1-44c9-412f-89d0-fde1536589e1",
+  "slug": "low-cable-triceps-extension",
+  "source_id": "Low_Cable_Triceps_Extension",
+  "created_at": "2026-08-15T19:29:18.290137Z",
+  "updated_at": "2026-08-15T19:29:18.290137Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4d5b5c8b-2283-4c00-8410-8c67d41f6e8a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "06ca9350-75c7-4b63-9375-c5764ad86baf",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Low Cable Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Select the desired weight and lay down face up on the bench of a seated row machine that has a rope attached to it. Your head should be pointing towards the attachment.",
+        "Grab the outside of the rope ends with your palms facing each other (neutral grip).",
+        "Position your elbows so that they are bent at a 90 degree angle and your upper arms are perpendicular (90 degree angle) to your torso. Tip: Keep the elbows in and make sure that the upper arms point to the ceiling while your forearms point towards the pulley above your head. This will be your starting position.",
+        "As you breathe out, extend your lower arms until they are straight and vertical. The upper arms and elbows remain stationary throughout the movement. Only the forearms should move. Contract the triceps hard for a second.",
+        "As you breathe in slowly return to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps en polea baja",
+      "instructions": [
+        "Selecciona el peso deseado y acuéstate boca arriba en el banco de una máquina de remo sentado que tenga una cuerda conectada. La cabeza debe apuntar hacia el accesorio.",
+        "Sujeta los extremos de la cuerda por fuera con las palmas una frente a la otra (agarre neutro).",
+        "Coloca los codos de modo que estén doblados en un ángulo de 90 grados y la parte superior de los brazos esté perpendicular (ángulo de 90 grados) al torso. Consejo: Mantén los codos hacia adentro y asegúrate de que la parte superior de los brazos apunte al techo mientras los antebrazos apuntan hacia la polea sobre tu cabeza. Esta será tu posición inicial.",
+        "Mientras exhalas, extiende los antebrazos hasta que queden rectos y verticales. La parte superior de los brazos y los codos permanecen quietos durante todo el movimiento. Solo deben moverse los antebrazos. Contrae con fuerza los tríceps durante un segundo.",
+        "Mientras inhalas, vuelve lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

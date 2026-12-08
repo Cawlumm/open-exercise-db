@@ -1,0 +1,51 @@
+{
+  "id": "d1edace9-0690-4a7d-8091-30bd8f5ea4cc",
+  "slug": "standing-palms-up-barbell-behind-the-back-wrist-curl",
+  "source_id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
+  "created_at": "2026-08-15T19:37:17.581019Z",
+  "updated_at": "2026-08-15T19:37:17.581019Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fa350744-6594-4857-9aff-0b877d4d1a5b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5249b03b-6829-4d84-b0dc-7bafbae62233",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+      "aliases": [],
+      "instructions": [
+        "Start by standing straight and holding a barbell behind your glutes at arm's length while using a pronated grip (palms will be facing back away from the glutes) and having your hands shoulder width apart from each other.",
+        "You should be looking straight forward while your feet are shoulder width apart from each other. This is the starting position.",
+        "While exhaling, slowly elevate the barbell up by curling your wrist in a semi-circular motion towards the ceiling. Note: Your wrist should be the only body part moving for this exercise.",
+        "Hold the contraction for a second and lower the barbell back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions.",
+        "When finished, lower the barbell down to the squat rack or the floor by bending the knees. Tip: It is easiest to either pick it up from a squat rack or have a partner hand it to you."
+      ]
+    },
+    "es": {
+      "name": "Curl de muñeca con barra detrás de la espalda de pie con palmas hacia arriba",
+      "instructions": [
+        "Empieza de pie, con la espalda recta, sosteniendo una barra detrás de los glúteos con los brazos extendidos, con agarre prono (las palmas miran hacia atrás, lejos de los glúteos) y las manos separadas al ancho de los hombros.",
+        "Debes mirar al frente y tener los pies separados al ancho de los hombros. Esta es la posición inicial.",
+        "Mientras exhalas, eleva lentamente la barra flexionando las muñecas en un movimiento semicircular hacia el techo. Nota: las muñecas deben ser la única parte del cuerpo que se mueva en este ejercicio.",
+        "Mantén la contracción durante un segundo y baja la barra de nuevo a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado.",
+        "Al terminar, baja la barra al rack de sentadillas o al suelo flexionando las rodillas. Consejo: lo más fácil es tomarla de un rack de sentadillas o pedirle a un compañero que te la pase."
+      ]
+    }
+  }
+}

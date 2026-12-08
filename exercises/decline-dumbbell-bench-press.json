@@ -1,0 +1,54 @@
+{
+  "id": "34f43070-ca5f-43d8-a1cb-f113d990ece5",
+  "slug": "decline-dumbbell-bench-press",
+  "source_id": "Decline_Dumbbell_Bench_Press",
+  "created_at": "2026-08-15T19:23:06.614597Z",
+  "updated_at": "2026-08-15T19:23:06.614597Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "94436952-662a-4e44-b0a8-e5691d8bf37c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1c6c8c9d-9e4b-4eef-9527-ea021f0cc759",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Dumbbell Bench Press",
+      "aliases": [],
+      "instructions": [
+        "Secure your legs at the end of the decline bench and lie down with a dumbbell on each hand on top of your thighs. The palms of your hand will be facing each other.",
+        "Once you are laying down, move the dumbbells in front of you at shoulder width.",
+        "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
+        "Bring down the weights slowly to your side as you breathe out. Keep full control of the dumbbells at all times. Tip: Throughout the motion, the forearms should always be perpendicular to the floor.",
+        "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up..",
+        "Repeat the movement for the prescribed amount of repetitions of your training program."
+      ]
+    },
+    "es": {
+      "name": "Press de banca declinado con mancuernas",
+      "instructions": [
+        "Asegura tus piernas en el extremo del banco declinado y acuéstate con una mancuerna en cada mano sobre los muslos. Las palmas de las manos estarán una frente a la otra.",
+        "Una vez acostado, lleva las mancuernas frente a ti a la altura de los hombros.",
+        "Una vez a la altura de los hombros, gira las muñecas hacia adelante para que las palmas queden mirando hacia afuera. Esta será tu posición inicial.",
+        "Baja las pesas lentamente hacia los costados mientras exhalas. Mantén el control total de las mancuernas en todo momento. Consejo: durante todo el movimiento, los antebrazos deben permanecer perpendiculares al suelo.",
+        "Mientras exhalas, empuja las mancuernas hacia arriba usando los músculos pectorales. Bloquea los brazos en la posición contraída, aprieta el pecho, sostén un segundo y luego empieza a bajar lentamente. Consejo: la bajada debería tardar al menos el doble que la subida.",
+        "Repite el movimiento el número de repeticiones indicado en tu programa de entrenamiento."
+      ]
+    }
+  }
+}

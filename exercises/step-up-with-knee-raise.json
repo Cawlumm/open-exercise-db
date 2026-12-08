@@ -1,0 +1,48 @@
+{
+  "id": "92d6ae30-e67a-4f26-81bc-306b1c13c56f",
+  "slug": "step-up-with-knee-raise",
+  "source_id": "Step-up_with_Knee_Raise",
+  "created_at": "2026-08-15T19:37:28.023808Z",
+  "updated_at": "2026-08-15T19:37:28.023808Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ec82d855-fd0f-4cbf-93ad-aea3b10b9fcc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4a0584dc-e663-4325-b19c-f4e60c1bc51e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Step-up with Knee Raise",
+      "aliases": [],
+      "instructions": [
+        "Stand facing a box or bench of an appropriate height with your feet together. This will be your starting position.",
+        "Begin the movement by stepping up, putting your left foot on the top of the bench. Extend through the hip and knee of your front leg to stand up on the box. As you stand on the box with your left leg, flex your right knee and hip, bringing your knee as high as you can.",
+        "Reverse this motion to step down off the box, and then repeat the sequence on the opposite leg."
+      ]
+    },
+    "es": {
+      "name": "Subida al cajón con elevación de rodilla",
+      "instructions": [
+        "Párate frente a un cajón o banco de una altura adecuada con los pies juntos. Esta será tu posición inicial.",
+        "Inicia el movimiento subiendo y colocando el pie izquierdo sobre el banco. Extiende la cadera y la rodilla de la pierna delantera para ponerte de pie sobre el cajón. Mientras estás de pie sobre el cajón con la pierna izquierda, flexiona la rodilla y la cadera derechas, llevando la rodilla lo más alto que puedas.",
+        "Invierte el movimiento para bajar del cajón y luego repite la secuencia con la pierna opuesta."
+      ]
+    }
+  }
+}

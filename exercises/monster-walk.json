@@ -1,0 +1,45 @@
+{
+  "id": "bdc929b1-de6c-4965-a894-cc99bbd4b91d",
+  "slug": "monster-walk",
+  "source_id": "Monster_Walk",
+  "created_at": "2026-08-15T19:30:08.583904Z",
+  "updated_at": "2026-08-15T19:30:08.583904Z",
+  "muscle_group": "abductors",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "af5a8fe8-6add-4dd5-85bf-54fce5069575",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bf0af09f-85d4-4bdb-b53c-b4005b448636",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Monster Walk",
+      "aliases": [],
+      "instructions": [
+        "Place a band around both ankles and another around both knees. There should be enough tension that they are tight when your feet are shoulder width apart.",
+        "To begin, take short steps forward alternating your left and right foot.",
+        "After several steps, do just the opposite and walk backward to where you started."
+      ]
+    },
+    "es": {
+      "name": "Caminata del monstruo",
+      "instructions": [
+        "Coloca una banda elástica alrededor de ambos tobillos y otra alrededor de ambas rodillas. Debe haber suficiente tensión para que estén tensas cuando los pies estén separados al ancho de los hombros.",
+        "Para comenzar, da pasos cortos hacia adelante alternando el pie izquierdo y el derecho.",
+        "Después de varios pasos, haz justo lo contrario y camina hacia atrás hasta donde empezaste."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "59a5b9ca-9af9-4d9c-8b35-f00551a5f143",
+  "slug": "two-arm-kettlebell-clean",
+  "source_id": "Two-Arm_Kettlebell_Clean",
+  "created_at": "2026-08-15T19:38:27.606409Z",
+  "updated_at": "2026-08-15T19:38:27.606409Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "33d3d68f-2232-4378-9671-a39df8dd60a7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d3d579b8-2e23-4fe8-9965-b3e7a390c6c2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Two-Arm Kettlebell Clean",
+      "aliases": [],
+      "instructions": [
+        "Place two kettlebells between your feet. To get in the starting position, push your butt back and look straight ahead.",
+        "Clean the kettlebells to your shoulders by extending through the legs and hips as you raise the kettlebells towards your shoulders. Rotate your wrists as you do so.",
+        "Lower the kettlebells back to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Cargada con dos kettlebells",
+      "instructions": [
+        "Coloca dos kettlebells entre los pies. Para tomar la posición inicial, lleva los glúteos hacia atrás y mira al frente.",
+        "Lleva las kettlebells hasta los hombros extendiendo las piernas y la cadera mientras las subes hacia los hombros. Rota las muñecas al hacerlo.",
+        "Baja las kettlebells de vuelta a la posición inicial y repite."
+      ]
+    }
+  }
+}

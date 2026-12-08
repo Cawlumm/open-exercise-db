@@ -1,0 +1,50 @@
+{
+  "id": "691ca877-521a-4b8d-a8b2-68aaab050a8e",
+  "slug": "one-half-locust",
+  "source_id": "One_Half_Locust",
+  "created_at": "2026-08-15T19:31:11.266556Z",
+  "updated_at": "2026-08-15T19:31:11.266556Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "biceps",
+    "chest"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b70f01aa-2cd1-464e-9ca5-06e02683c0b6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1d956e32-978d-41c8-ab0e-0abf54e4d00f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Half Locust",
+      "aliases": [],
+      "instructions": [
+        "Lie facedown on the floor.",
+        "Put your left hand under your left hipbone to pad your hip and pubic bone.",
+        "Bend your right knee so you can hold the foot in your right hand.",
+        "Lift the foot in the air and simultaneously lift your shoulders off the floor. This also stretches the right hip flexor and the chest and shoulders. Switch sides. If it doesn't bother your back, you can try it with both arms and legs at the same time."
+      ]
+    },
+    "es": {
+      "name": "Media langosta",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo.",
+        "Coloca la mano izquierda debajo del hueso de la cadera izquierda para acolchar la cadera y el pubis.",
+        "Flexiona la rodilla derecha para poder sujetar el pie con la mano derecha.",
+        "Levanta el pie en el aire y, al mismo tiempo, despega los hombros del suelo. Esto también estira el flexor de la cadera derecha, el pecho y los hombros. Cambia de lado. Si no te molesta la espalda, puedes probarlo con ambos brazos y piernas a la vez."
+      ]
+    }
+  }
+}

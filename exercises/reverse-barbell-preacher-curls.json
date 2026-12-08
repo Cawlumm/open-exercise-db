@@ -1,0 +1,51 @@
+{
+  "id": "4b2f1716-5a28-4e30-8d5b-a2ed9602434f",
+  "slug": "reverse-barbell-preacher-curls",
+  "source_id": "Reverse_Barbell_Preacher_Curls",
+  "created_at": "2026-08-15T19:32:57.840601Z",
+  "updated_at": "2026-08-15T19:32:57.840601Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "e-z-curl-bar",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6c8eee43-fd8d-49af-bfcc-453878f3a51c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7de4fe29-4cf3-4116-a1bf-a1a96eb0c07b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Barbell Preacher Curls",
+      "aliases": [],
+      "instructions": [
+        "Grab an EZ-bar using a shoulder width and palms down (pronated) grip.",
+        "Now place the upper part of both arms on top of the preacher bench and have your arms extended. This will be your starting position.",
+        "As you exhale, use the biceps to curl the weight up until your biceps are fully contracted and the barbell is at shoulder height. Squeeze the biceps hard for a second at the contracted position.",
+        "As you breathe in, slowly lower the barbell until your upper arms are extended and the biceps is fully stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl inverso en banco Scott con barra",
+      "instructions": [
+        "Toma una barra Z con un agarre prono (palmas hacia abajo) a la anchura de los hombros.",
+        "Ahora apoya la parte superior de ambos brazos sobre el banco Scott con los brazos extendidos. Esta será tu posición inicial.",
+        "Al exhalar, usa los bíceps para subir el peso hasta que los bíceps estén completamente contraídos y la barra quede a la altura de los hombros. Aprieta los bíceps con fuerza durante un segundo en la posición de contracción.",
+        "Al inhalar, baja lentamente la barra hasta que los brazos queden extendidos y los bíceps completamente estirados.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

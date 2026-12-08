@@ -1,0 +1,46 @@
+{
+  "id": "4063940d-944c-41d2-b9e5-9f69224c9d2a",
+  "slug": "clean-shrug",
+  "source_id": "Clean_Shrug",
+  "created_at": "2026-08-15T19:22:04.622293Z",
+  "updated_at": "2026-08-15T19:22:04.622293Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [
+    "forearms",
+    "shoulders"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8665e869-78c7-4b82-b542-a52f578691aa",
+      "license": "Unlicense"
+    },
+    {
+      "id": "470a7f17-040a-42fa-9937-fcee41bd5e80",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Clean Shrug",
+      "aliases": [],
+      "instructions": [
+        "Begin with a shoulder width, double overhand or hook grip, with the bar hanging at the mid thigh position. Your back should be straight and inclined slightly forward.",
+        "Shrug your shoulders towards your ears. While this exercise can usually by loaded with heavier weight than a clean, avoid overloading to the point that the execution slows down."
+      ]
+    },
+    "es": {
+      "name": "Encogimiento de hombros de cargada",
+      "instructions": [
+        "Comienza con un agarre prono doble o de gancho al ancho de los hombros, con la barra colgando a la altura de la mitad del muslo. La espalda debe estar recta e inclinada ligeramente hacia adelante.",
+        "Encoge los hombros hacia las orejas. Aunque este ejercicio suele poder cargarse con más peso que una cargada, evita sobrecargar hasta el punto de que la ejecución se vuelva lenta."
+      ]
+    }
+  }
+}

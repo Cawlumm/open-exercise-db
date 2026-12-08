@@ -1,0 +1,46 @@
+{
+  "id": "60d3e0a0-f1be-4345-9601-c1e9ba2261bf",
+  "slug": "leverage-deadlift",
+  "source_id": "Leverage_Deadlift",
+  "created_at": "2026-08-15T19:28:59.14527Z",
+  "updated_at": "2026-08-15T19:28:59.14527Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "dcd2de3c-662e-4595-99f7-b5ec91177633",
+      "license": "Unlicense"
+    },
+    {
+      "id": "53bbf1de-58c4-403a-b255-6ca57d046f3a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leverage Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the bottom handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. This will be your starting position.",
+        "Return the weight to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto en máquina de palanca",
+      "instructions": [
+        "Carga las clavijas con un peso adecuado. Colócate justo entre las manijas. Sujeta las manijas inferiores con un agarre cómodo y luego baja las caderas mientras tomas aire. Mira al frente con la cabeza y mantén el pecho en alto. Esta será tu posición inicial.",
+        "Devuelve el peso a la posición inicial."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "0e4ba625-2de9-4df1-856c-394ea4f73457",
+  "slug": "seated-calf-raise",
+  "source_id": "Seated_Calf_Raise",
+  "created_at": "2026-08-15T19:33:53.866345Z",
+  "updated_at": "2026-08-15T19:33:53.866345Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5f22c5e3-c261-40ec-b101-da37ef0585bb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e1270f8c-8ecf-429f-9ca2-6ef88a6595df",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Calf Raise",
+      "aliases": [],
+      "instructions": [
+        "Sit on the machine and place your toes on the lower portion of the platform provided with the heels extending off. Choose the toe positioning of your choice (forward, in, or out) as per the beginning of this chapter.",
+        "Place your lower thighs under the lever pad, which will need to be adjusted according to the height of your thighs. Now place your hands on top of the lever pad in order to prevent it from slipping forward.",
+        "Lift the lever slightly by pushing your heels up and release the safety bar. This will be your starting position.",
+        "Slowly lower your heels by bending at the ankles until the calves are fully stretched. Inhale as you perform this movement.",
+        "Raise the heels by extending the ankles as high as possible as you contract the calves and breathe out. Hold the top contraction for a second.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas sentado",
+      "instructions": [
+        "Siéntate en la máquina y coloca las puntas de los pies en la parte inferior de la plataforma, con los talones fuera del borde. Elige la posición de los pies que prefieras (hacia adelante, hacia adentro o hacia afuera) según lo visto al inicio de este capítulo.",
+        "Coloca la parte baja de los muslos debajo de la almohadilla de la palanca, que deberás ajustar según la altura de tus muslos. Ahora coloca las manos sobre la almohadilla de la palanca para evitar que se deslice hacia adelante.",
+        "Levanta ligeramente la palanca empujando con los talones hacia arriba y suelta la barra de seguridad. Esta será tu posición inicial.",
+        "Baja lentamente los talones flexionando los tobillos hasta que las pantorrillas estén completamente estiradas. Inhala mientras realizas este movimiento.",
+        "Sube los talones extendiendo los tobillos lo más alto posible mientras contraes las pantorrillas y exhalas. Mantén la contracción en la parte alta durante un segundo.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

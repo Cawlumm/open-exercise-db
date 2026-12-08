@@ -1,0 +1,47 @@
+{
+  "id": "873346a4-2249-4b50-a36d-bedb81b12971",
+  "slug": "lying-high-bench-barbell-curl",
+  "source_id": "Lying_High_Bench_Barbell_Curl",
+  "created_at": "2026-08-15T19:29:41.528742Z",
+  "updated_at": "2026-08-15T19:29:41.528742Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "adf55f36-c266-475b-9f1f-ddf0f983f6bb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "38a579b9-c94a-48c1-98da-a4267412f8f1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying High Bench Barbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Lie face forward on a tall flat bench while holding a barbell with a supinated grip (palms facing up). Tip: If you are holding a barbell grab it using a shoulder-width grip and if you are using an E-Z Bar grab it on the inner handles. Your upper body should be positioned in a way that the upper chest is over the end of the bench and the barbell is hanging in front of you with the arms extended and perpendicular to the floor. This will be your starting position.",
+        "While keeping the elbows in and the upper arms stationary, curl the weight up in a semi-circular motion as you contract the biceps and exhale. Hold at the top of the movement for a second.",
+        "As you inhale, slowly go back to the starting position. Tip: Maintain full control of the weight at all times and avoid any swinging. Remember, only the forearms should move throughout the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl con barra boca abajo en banco alto",
+      "instructions": [
+        "Acuéstate boca abajo en un banco plano alto mientras sostienes una barra con un agarre supino (palmas hacia arriba). Consejo: Si usas una barra recta, tómala con un agarre al ancho de los hombros; si usas una barra Z, tómala por las asas interiores. La parte superior del cuerpo debe estar colocada de modo que la parte alta del pecho sobresalga del extremo del banco y la barra cuelgue frente a ti con los brazos extendidos y perpendiculares al suelo. Esta será tu posición inicial.",
+        "Mientras mantienes los codos hacia adentro y la parte superior de los brazos quieta, sube el peso en un movimiento semicircular contrayendo los bíceps y exhalando. Mantén la parte alta del movimiento durante un segundo.",
+        "Mientras inhalas, vuelve lentamente a la posición inicial. Consejo: Mantén el control total del peso en todo momento y evita cualquier balanceo. Recuerda, solo deben moverse los antebrazos durante todo el movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

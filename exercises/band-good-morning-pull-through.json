@@ -1,0 +1,48 @@
+{
+  "id": "a6a653d6-1470-4cb6-aed6-2c51ed5c9dfd",
+  "slug": "band-good-morning-pull-through",
+  "source_id": "Band_Good_Morning_Pull_Through",
+  "created_at": "2026-08-15T19:17:45.331079Z",
+  "updated_at": "2026-08-15T19:17:45.331079Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "157a8c40-3410-4d7c-90b9-55dac5fb5a11",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8d513c7b-501d-4a80-a204-6e0d1528f531",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Band Good Morning (Pull Through)",
+      "aliases": [],
+      "instructions": [
+        "Loop the band around a post. Standing a little ways away, loop the opposite end around the neck. Your hands can help hold the band in position.",
+        "Begin by bending at the hips, getting your butt back as far as possible. Keep your back flat and bend forward to about 90 degrees. Your knees should be only slightly bent.",
+        "Return to the starting position be driving through with the hips to come back to a standing position."
+      ]
+    },
+    "es": {
+      "name": "Buenos días con banda elástica (pull through)",
+      "instructions": [
+        "Pasa la banda alrededor de un poste. De pie, a cierta distancia, pasa el extremo opuesto alrededor del cuello. Tus manos pueden ayudar a mantener la banda en posición.",
+        "Comienza inclinándote por la cadera, llevándola hacia atrás tanto como puedas. Mantén la espalda recta e inclínate hacia adelante hasta unos 90 grados. Las rodillas deben estar solo ligeramente flexionadas.",
+        "Regresa a la posición inicial empujando con la cadera para volver a estar de pie."
+      ]
+    }
+  }
+}

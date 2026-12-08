@@ -1,0 +1,45 @@
+{
+  "id": "a807bf6c-f758-48da-9205-04facff22799",
+  "slug": "the-straddle",
+  "source_id": "The_Straddle",
+  "created_at": "2026-08-15T19:38:03.90797Z",
+  "updated_at": "2026-08-15T19:38:03.90797Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "adductors",
+    "calves"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "eda201fd-977a-4690-9ca2-1797655b79d8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "be6ea75d-4bbb-4a6a-b85b-7fc4482ee7e7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "The Straddle",
+      "aliases": [],
+      "instructions": [
+        "Begin in a seated, upright position. Start by extending your legs in front of you in a V.",
+        "With your hands on the floor, lean forward as far as possible. Hold for 10 to 20 seconds."
+      ]
+    },
+    "es": {
+      "name": "El estiramiento en V",
+      "instructions": [
+        "Empieza sentado, con la espalda erguida. Comienza extendiendo las piernas frente a ti en forma de V.",
+        "Con las manos en el suelo, inclínate hacia adelante lo más que puedas. Mantén de 10 a 20 segundos."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bd3d11d7-ddfb-40e6-81c3-64ab155b5a2e",
+  "slug": "backward-drag",
+  "source_id": "Backward_Drag",
+  "created_at": "2026-08-15T19:17:33.37115Z",
+  "updated_at": "2026-08-15T19:17:33.37115Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "22b750b4-d70a-4bab-950d-f2d89d0f7112",
+      "license": "Unlicense"
+    },
+    {
+      "id": "70ecf31a-761d-4935-8cb6-d33c78e6fc84",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Backward Drag",
+      "aliases": [],
+      "instructions": [
+        "Load a sled with the desired weight, attaching a rope or straps to the sled that you can hold onto.",
+        "Begin the exercise by moving backwards for a given distance. Leaning back, extend through the legs for short steps to move as quickly as possible."
+      ]
+    },
+    "es": {
+      "name": "Arrastre hacia atrás",
+      "instructions": [
+        "Carga un trineo con el peso deseado y sujeta al trineo una cuerda o correas de las que puedas agarrarte.",
+        "Comienza el ejercicio desplazándote hacia atrás una distancia determinada. Inclinándote hacia atrás, extiende las piernas con pasos cortos para moverte lo más rápido posible."
+      ]
+    }
+  }
+}

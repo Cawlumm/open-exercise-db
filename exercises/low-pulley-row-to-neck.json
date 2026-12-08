@@ -1,0 +1,53 @@
+{
+  "id": "e608c4f4-a35f-47aa-9f8a-f8cfb866db3e",
+  "slug": "low-pulley-row-to-neck",
+  "source_id": "Low_Pulley_Row_To_Neck",
+  "created_at": "2026-08-15T19:29:19.503546Z",
+  "updated_at": "2026-08-15T19:29:19.503546Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f98c927b-a78a-446e-ac20-7a6c3e0cd756",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6c3ec5bd-d897-465d-9160-6d1cbe6b20d6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Low Pulley Row To Neck",
+      "aliases": [],
+      "instructions": [
+        "Sit on a low pulley row machine with a rope attachment.",
+        "Grab the ends of the rope using a palms-down grip and sit with your back straight and your knees slightly bent. Tip: Keep your back almost completely vertical and your arms fully extended in front of you. This will be your starting position.",
+        "While keeping your torso stationary, lift your elbows and start bending them as you pull the rope towards your neck while exhaling. Throughout the movement your upper arms should remain parallel to the floor. Tip: Continue this motion until your hands are almost next to your ears (the forearms will not be parallel to the floor at the end of the movement as they will be angled a bit upwards) and your elbows are out away from your sides.",
+        "After holding for a second or so at the contracted position, come back slowly to the starting position as you inhale. Tip: Again, during no part of the movement should the torso move.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo en polea baja hacia el cuello",
+      "instructions": [
+        "Siéntate en una máquina de remo en polea baja con un accesorio de cuerda.",
+        "Sujeta los extremos de la cuerda con las palmas hacia abajo y siéntate con la espalda recta y las rodillas ligeramente flexionadas. Consejo: Mantén la espalda casi totalmente vertical y los brazos completamente extendidos frente a ti. Esta será tu posición inicial.",
+        "Mientras mantienes el torso quieto, levanta los codos y empieza a doblarlos mientras jalas la cuerda hacia el cuello y exhalas. Durante todo el movimiento, la parte superior de los brazos debe permanecer paralela al suelo. Consejo: Continúa este movimiento hasta que tus manos estén casi junto a las orejas (los antebrazos no estarán paralelos al suelo al final del movimiento, ya que quedarán un poco inclinados hacia arriba) y los codos estén separados de los costados.",
+        "Después de mantener un segundo aproximadamente en la posición contraída, vuelve lentamente a la posición inicial mientras inhalas. Consejo: Una vez más, el torso no debe moverse en ningún momento del movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

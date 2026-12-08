@@ -1,0 +1,50 @@
+{
+  "id": "e400f359-71c1-4091-a726-283d00456f85",
+  "slug": "scissors-jump",
+  "source_id": "Scissors_Jump",
+  "created_at": "2026-08-15T19:33:40.0431Z",
+  "updated_at": "2026-08-15T19:33:40.0431Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fcea49e3-527e-409c-bed5-51a3790219bf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "376d9aa5-7fc6-41a6-872e-10ad93208a50",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Scissors Jump",
+      "aliases": [],
+      "instructions": [
+        "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
+        "Ensure that the front knee is over the midline of the foot. Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
+        "As you jump as high as you can, switch the position of your legs, moving your front leg to the back and the rear leg to the front.",
+        "As you land, absorb the impact through the legs by adopting the lunge position, and repeat."
+      ]
+    },
+    "es": {
+      "name": "Salto de tijera",
+      "instructions": [
+        "Adopta una posición de zancada con un pie adelante y la rodilla flexionada, y la rodilla trasera casi tocando el suelo.",
+        "Asegúrate de que la rodilla delantera quede sobre la línea media del pie. Extendiendo ambas piernas, salta lo más alto posible, balanceando los brazos para ganar impulso.",
+        "Mientras saltas lo más alto que puedas, cambia la posición de las piernas, llevando la pierna delantera atrás y la trasera adelante.",
+        "Al aterrizar, amortigua el impacto con las piernas adoptando la posición de zancada, y repite."
+      ]
+    }
+  }
+}

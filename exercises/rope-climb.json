@@ -1,0 +1,54 @@
+{
+  "id": "5babd58a-343b-4b50-9661-0abe42a5eef8",
+  "slug": "rope-climb",
+  "source_id": "Rope_Climb",
+  "created_at": "2026-08-15T19:33:24.660188Z",
+  "updated_at": "2026-08-15T19:33:24.660188Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "forearms",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4d9a3077-2292-460b-81d9-a0051bc5f078",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9f1ec0a6-e80d-4a6c-9b91-d02758ac8bbe",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rope Climb",
+      "aliases": [],
+      "instructions": [
+        "Grab the rope with both hands above your head. Pull down on the rope as you take a small jump.",
+        "Wrap the rope around one leg, using your feet to pinch the rope. Reach up as high as possible with your arms, gripping the rope tightly.",
+        "Release the rope from your feet as you pull yourself up with your arms, bringing your knees towards your chest.",
+        "Resecure your feet on the rope, and then stand up to take another high hold on the rope. Continue until you reach the top of the rope.",
+        "To lower yourself, loosen the grip of your feet on the rope as you slide down using a hand over hand motion."
+      ]
+    },
+    "es": {
+      "name": "Trepa de cuerda",
+      "instructions": [
+        "Agarra la cuerda con ambas manos por encima de la cabeza. Tira de la cuerda hacia abajo mientras das un pequeño salto.",
+        "Enrolla la cuerda alrededor de una pierna, usando los pies para apretarla. Estira los brazos hacia arriba lo más alto posible, agarrando la cuerda con firmeza.",
+        "Suelta la cuerda con los pies mientras te impulsas hacia arriba con los brazos, llevando las rodillas hacia el pecho.",
+        "Vuelve a asegurar los pies en la cuerda y luego ponte de pie para tomar otro agarre alto en la cuerda. Continúa hasta llegar a la parte superior de la cuerda.",
+        "Para bajar, afloja el agarre de los pies sobre la cuerda mientras te deslizas hacia abajo moviendo las manos una tras otra."
+      ]
+    }
+  }
+}

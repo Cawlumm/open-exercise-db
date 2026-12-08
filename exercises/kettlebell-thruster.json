@@ -1,0 +1,50 @@
+{
+  "id": "22ede38b-db8b-48a5-85e4-e270406f60a3",
+  "slug": "kettlebell-thruster",
+  "source_id": "Kettlebell_Thruster",
+  "created_at": "2026-08-15T19:28:17.3646Z",
+  "updated_at": "2026-08-15T19:28:17.3646Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "631512c9-40e4-40db-ac4a-739dad6e31f0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8aa6541c-907b-4e91-929e-ca64e2fd4360",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Thruster",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so. This will be your starting position.",
+        "Begin to squat by flexing your hips and knees, lowering your hips between your legs. Maintain an upright, straight back as you descend as low as you can.",
+        "At the bottom, reverse direction and squat by extending your knees and hips, driving through your heels. As you do so, press both kettlebells overhead by extending your arms straight up, using the momentum from the squat to help drive the weights upward.",
+        "As you begin the next repetition, return the weights to the shoulders."
+      ]
+    },
+    "es": {
+      "name": "Thruster con kettlebell",
+      "instructions": [
+        "Haz una cargada de dos kettlebells hasta los hombros. Lleva las kettlebells a los hombros extendiendo las piernas y la cadera mientras las jalas hacia los hombros. Rota las muñecas al hacerlo. Esta será tu posición inicial.",
+        "Comienza la sentadilla flexionando la cadera y las rodillas, bajando la cadera entre las piernas. Mantén la espalda recta y erguida mientras desciendes lo más que puedas.",
+        "Abajo, invierte la dirección y sube extendiendo las rodillas y la cadera, empujando con los talones. Al hacerlo, empuja ambas kettlebells sobre la cabeza extendiendo los brazos hacia arriba, usando el impulso de la sentadilla para ayudar a subir los pesos.",
+        "Al comenzar la siguiente repetición, regresa los pesos a los hombros."
+      ]
+    }
+  }
+}

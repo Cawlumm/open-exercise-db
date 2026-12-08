@@ -1,0 +1,53 @@
+{
+  "id": "d3aa3e17-c479-4dfc-9dad-c3388192d6f5",
+  "slug": "box-squat",
+  "source_id": "Box_Squat",
+  "created_at": "2026-08-15T19:19:52.601552Z",
+  "updated_at": "2026-08-15T19:19:52.601552Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5997cd82-da28-42af-83ec-03ce2d4ac4ed",
+      "license": "Unlicense"
+    },
+    {
+      "id": "649ddd55-8b00-41e0-8f49-d12b8dc28244",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Box Squat",
+      "aliases": [],
+      "instructions": [
+        "The box squat allows you to squat to desired depth and develop explosive strength in the squat movement. Begin in a power rack with a box at the appropriate height behind you. Typically, you would aim for a box height that brings you to a parallel squat, but you can train higher or lower if desired.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla al cajón",
+      "instructions": [
+        "La sentadilla al cajón te permite bajar hasta la profundidad deseada y desarrollar fuerza explosiva en el movimiento de la sentadilla. Comienza en un rack de potencia con un cajón a la altura adecuada detrás de ti. Normalmente se busca una altura que te lleve a una sentadilla paralela, pero puedes entrenar más alto o más bajo si lo deseas.",
+        "Comienza colocándote debajo de la barra y apoyándola sobre la parte posterior de los hombros. Junta los omóplatos y rota los codos hacia adelante, intentando curvar la barra sobre los hombros. Retira la barra del rack, mantén un arco firme en la zona lumbar y da un paso atrás hasta la posición. Separa más los pies para enfatizar la espalda, los glúteos, los aductores y los isquiotibiales, o júntalos más para trabajar más los cuádriceps. Mantén la cabeza mirando al frente.",
+        "Con la espalda, los hombros y el core firmes, empuja las rodillas y los glúteos hacia afuera y comienza el descenso. Siéntate hacia atrás con las caderas hasta quedar sentado en el cajón. Lo ideal es que las espinillas queden perpendiculares al suelo. Haz una pausa al llegar al cajón y relaja los flexores de la cadera. Nunca rebotes sobre el cajón.",
+        "Manteniendo el peso en los talones y empujando los pies y las rodillas hacia afuera, impúlsate hacia arriba desde el cajón, guiando el movimiento con la cabeza. Sigue subiendo manteniendo la tensión de la cabeza a los pies."
+      ]
+    }
+  }
+}

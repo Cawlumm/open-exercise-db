@@ -1,0 +1,46 @@
+{
+  "id": "1b593fa7-94c5-4a97-8585-755778bf578d",
+  "slug": "downward-facing-balance",
+  "source_id": "Downward_Facing_Balance",
+  "created_at": "2026-08-15T19:23:46.262112Z",
+  "updated_at": "2026-08-15T19:23:46.262112Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "abdominals",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "exercise-ball",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9e519790-b5d8-467f-a2f0-3927695ed459",
+      "license": "Unlicense"
+    },
+    {
+      "id": "472dd483-e6c4-4388-b8f1-0954f47419c9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Downward Facing Balance",
+      "aliases": [],
+      "instructions": [
+        "Lie facedown on top of an exercise ball.",
+        "While resting on your stomach on the ball, walk your hands forward along the floor and lift your legs, extending your elbows and knees."
+      ]
+    },
+    "es": {
+      "name": "Equilibrio boca abajo",
+      "instructions": [
+        "Acuéstate boca abajo sobre un balón de ejercicio.",
+        "Mientras descansas el abdomen sobre el balón, camina con las manos hacia adelante por el suelo y levanta las piernas, extendiendo los codos y las rodillas."
+      ]
+    }
+  }
+}

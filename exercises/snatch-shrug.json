@@ -1,0 +1,46 @@
+{
+  "id": "8386ee23-1a12-4492-b81c-ca37bc683bff",
+  "slug": "snatch-shrug",
+  "source_id": "Snatch_Shrug",
+  "created_at": "2026-08-15T19:35:56.334475Z",
+  "updated_at": "2026-08-15T19:35:56.334475Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [
+    "forearms",
+    "shoulders"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "582aa82c-749d-4d4a-9da2-7f442431bdf3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "65ba61b8-8abc-4b7a-97c7-87f2aef2867f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Snatch Shrug",
+      "aliases": [],
+      "instructions": [
+        "Begin with a wide grip, with the bar hanging at the mid thigh position. You can use a hook or overhand grip. Your back should be straight and inclined slightly forward.",
+        "Shrug your shoulders towards your ears. While this exercise can usually by loaded with heavier weight than a snatch, avoid overloading to the point that the execution slows down."
+      ]
+    },
+    "es": {
+      "name": "Encogimiento de hombros de arranque",
+      "instructions": [
+        "Comienza con un agarre amplio, con la barra colgando a la altura de la mitad del muslo. Puedes usar un agarre de gancho o prono. Tu espalda debe estar recta e inclinada ligeramente hacia adelante.",
+        "Encoge los hombros hacia las orejas. Aunque este ejercicio normalmente puede cargarse con más peso que un arranque, evita sobrecargarlo hasta el punto de que la ejecución se vuelva lenta."
+      ]
+    }
+  }
+}

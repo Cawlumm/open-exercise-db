@@ -1,0 +1,55 @@
+{
+  "id": "4112946d-fec0-487c-bd0a-5d6b962270ce",
+  "slug": "close-grip-front-lat-pulldown",
+  "source_id": "Close-Grip_Front_Lat_Pulldown",
+  "created_at": "2026-08-15T19:22:23.679702Z",
+  "updated_at": "2026-08-15T19:22:23.679702Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4e3b103b-dd66-48e8-9312-b0885829dc86",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4a8833bf-cf92-452a-bbf4-4d2264cf8b12",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Close-Grip Front Lat Pulldown",
+      "aliases": [],
+      "instructions": [
+        "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+        "As you have both arms extended in front of you - while holding the bar at the chosen grip width - bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary (only the arms should move). The forearms should do no other work except for holding the bar; therefore do not try to pull the bar down using the forearms.",
+        "After a second in the contracted position, while squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+        "6. Repeat this motion for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón al pecho con agarre cerrado",
+      "instructions": [
+        "Siéntate en una máquina de jalones con una barra ancha conectada a la polea superior. Asegúrate de ajustar el soporte de rodillas de la máquina a tu estatura. Estas almohadillas evitarán que tu cuerpo se levante por la resistencia conectada a la barra.",
+        "Toma la barra con las palmas hacia adelante usando el agarre indicado. Nota sobre los agarres: para un agarre amplio, las manos deben separarse a una distancia mayor que el ancho de los hombros. Para un agarre medio, las manos deben separarse a una distancia igual al ancho de los hombros y para un agarre cerrado, a una distancia menor que el ancho de los hombros.",
+        "Con ambos brazos extendidos frente a ti, sosteniendo la barra con el ancho de agarre elegido, inclina el torso hacia atrás unos 30 grados, creando una curvatura en la zona lumbar y sacando el pecho. Esta es tu posición inicial.",
+        "Mientras exhalas, baja la barra hasta que toque la parte alta del pecho, llevando los hombros y la parte superior de los brazos hacia abajo y hacia atrás. Consejo: concéntrate en apretar los músculos de la espalda al llegar a la posición de contracción completa. La parte superior del torso debe permanecer quieta (solo los brazos deben moverse). Los antebrazos no deben hacer más trabajo que sostener la barra; por lo tanto, no intentes jalar la barra hacia abajo con los antebrazos.",
+        "Después de un segundo en la posición de contracción, apretando los omóplatos, sube lentamente la barra a la posición inicial, hasta que los brazos queden completamente extendidos y los dorsales completamente estirados. Inhala durante esta parte del movimiento.",
+        "Repite este movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

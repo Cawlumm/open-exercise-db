@@ -1,0 +1,44 @@
+{
+  "id": "a8806b85-6d6b-49b0-9e11-f925baa092d1",
+  "slug": "standing-elevated-quad-stretch",
+  "source_id": "Standing_Elevated_Quad_Stretch",
+  "created_at": "2026-08-15T19:36:49.405904Z",
+  "updated_at": "2026-08-15T19:36:49.405904Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2108eee8-97ad-4159-8994-047ec21447eb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7935cb2a-7a0c-4d64-be79-6416665d5669",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Elevated Quad Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start by standing with your back about two to three feet away from a bench or step.",
+        "Lift one leg behind you and rest your foot on the step,either on your instep or the ball of your foot, whichever you find most comfortable.",
+        "Keep your supporting knee slightly bent and avoid letting that knee extend out beyond your toes. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de cuádriceps de pie con pie elevado",
+      "instructions": [
+        "Comienza parado de espaldas, a unos 60 a 90 cm de un banco o escalón.",
+        "Levanta una pierna hacia atrás y apoya el pie en el escalón, ya sea sobre el empeine o sobre la parte delantera del pie, lo que te resulte más cómodo.",
+        "Mantén la rodilla de apoyo ligeramente flexionada y evita que esa rodilla se adelante más allá de los dedos de los pies. Cambia de lado."
+      ]
+    }
+  }
+}

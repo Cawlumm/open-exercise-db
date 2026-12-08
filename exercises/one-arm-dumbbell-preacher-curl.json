@@ -1,0 +1,49 @@
+{
+  "id": "809777fd-92b4-4ea2-8e17-b28cd726da25",
+  "slug": "one-arm-dumbbell-preacher-curl",
+  "source_id": "One_Arm_Dumbbell_Preacher_Curl",
+  "created_at": "2026-08-15T19:31:04.587897Z",
+  "updated_at": "2026-08-15T19:31:04.587897Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "397b6fca-6d4a-480f-8587-3a0cb4fc5e8e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a7d2ce55-75d3-401a-af87-c510aceb5201",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Arm Dumbbell Preacher Curl",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell with the right arm and place the upper arm on top of the preacher bench or the incline bench. The dumbbell should be held at shoulder length. This will be your starting position.",
+        "As you breathe in, slowly lower the dumbbell until your upper arm is extended and the biceps is fully stretched.",
+        "As you exhale, use the biceps to curl the weight up until your biceps is fully contracted and the dumbbell is at shoulder height. Again, remember that to ensure full contraction you need to bring that small finger higher than the thumb.",
+        "Squeeze the biceps hard for a second at the contracted position and repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Curl predicador con mancuerna a un brazo",
+      "instructions": [
+        "Toma una mancuerna con el brazo derecho y apoya la parte superior del brazo sobre el banco predicador o el banco inclinado. La mancuerna debe quedar a la altura del hombro. Esta será tu posición inicial.",
+        "Mientras inhalas, baja lentamente la mancuerna hasta que el brazo quede extendido y el bíceps completamente estirado.",
+        "Mientras exhalas, usa el bíceps para subir el peso en curl hasta que el bíceps esté totalmente contraído y la mancuerna quede a la altura del hombro. Recuerda que, para asegurar una contracción completa, debes llevar el dedo meñique más arriba que el pulgar.",
+        "Aprieta fuerte el bíceps durante un segundo en la posición de contracción y repite el número recomendado de repeticiones.",
+        "Cambia de brazo y repite el movimiento."
+      ]
+    }
+  }
+}

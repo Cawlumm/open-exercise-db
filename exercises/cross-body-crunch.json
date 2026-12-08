@@ -1,0 +1,49 @@
+{
+  "id": "c832211d-cdaf-4138-a0ad-8760a1d35b42",
+  "slug": "cross-body-crunch",
+  "source_id": "Cross-Body_Crunch",
+  "created_at": "2026-08-15T19:22:35.586096Z",
+  "updated_at": "2026-08-15T19:22:35.586096Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "99a01581-bfb6-474c-be36-e98578f03af5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0fb6c936-7fcd-4730-853f-b44f9f074e7b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cross-Body Crunch",
+      "aliases": [],
+      "instructions": [
+        "Lie flat on your back and bend your knees about 60 degrees.",
+        "Keep your feet flat on the floor and place your hands loosely behind your head. This will be your starting position.",
+        "Now curl up and bring your right elbow and shoulder across your body while bring your left knee in toward your left shoulder at the same time. Reach with your elbow and try to touch your knee. Exhale as you perform this movement. Tip: Try to bring your shoulder up towards your knee rather than just your elbow and remember that the key is to contract the abs as you perform the movement; not just to move the elbow.",
+        "Now go back down to the starting position as you inhale and repeat with the left elbow and the right knee.",
+        "Continue alternating in this manner until all prescribed repetitions are done."
+      ]
+    },
+    "es": {
+      "name": "Crunch cruzado",
+      "instructions": [
+        "Acuéstate boca arriba y flexiona las rodillas unos 60 grados.",
+        "Mantén los pies apoyados en el suelo y coloca las manos sin apretar detrás de la cabeza. Esta será tu posición inicial.",
+        "Ahora sube el torso y lleva el codo y el hombro derechos cruzando el cuerpo mientras llevas la rodilla izquierda hacia el hombro izquierdo al mismo tiempo. Estira el codo e intenta tocar la rodilla. Exhala durante este movimiento. Consejo: intenta llevar el hombro hacia la rodilla y no solo el codo, y recuerda que lo importante es contraer los abdominales al hacer el movimiento; no solo mover el codo.",
+        "Ahora vuelve a la posición inicial mientras inhalas y repite con el codo izquierdo y la rodilla derecha.",
+        "Continúa alternando de esta manera hasta completar todas las repeticiones indicadas."
+      ]
+    }
+  }
+}

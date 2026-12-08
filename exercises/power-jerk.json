@@ -1,0 +1,56 @@
+{
+  "id": "d6034f9f-f3b8-417e-9cd8-2c03cdcd2c4e",
+  "slug": "power-jerk",
+  "source_id": "Power_Jerk",
+  "created_at": "2026-08-15T19:32:03.367648Z",
+  "updated_at": "2026-08-15T19:32:03.367648Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ef0b611e-3962-46d9-9338-861ec6154687",
+      "license": "Unlicense"
+    },
+    {
+      "id": "65eb5dbb-929c-42cb-b757-ac741f8d7f21",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Power Jerk",
+      "aliases": [],
+      "instructions": [
+        "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible.",
+        "Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
+        "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athletes effort to push the bar up will drive them down. The feet should be moved to a slightly wider stance, with the knees partially bent.",
+        "Receive the bar with the arms locked out overhead.",
+        "Return to a standing position."
+      ]
+    },
+    "es": {
+      "name": "Power jerk",
+      "instructions": [
+        "De pie, con el peso apoyado en la parte delantera de los hombros, comienza con el dip. Con los pies directamente debajo de las caderas, flexiona las rodillas sin mover las caderas hacia atrás. Baja solo un poco e invierte la dirección con la mayor potencia posible.",
+        "Empuja con los talones para generar la mayor velocidad y fuerza posibles y asegúrate de mover la cabeza fuera del camino cuando la barra se despegue de los hombros.",
+        "En este momento, cuando los pies se despegan del suelo, deben colocarse en la posición de recepción lo más rápido posible. En el breve instante en que los pies no empujan activamente contra la plataforma, el esfuerzo del atleta por subir la barra los empujará hacia abajo. Los pies deben moverse a una postura ligeramente más amplia, con las rodillas parcialmente flexionadas.",
+        "Recibe la barra con los brazos bloqueados sobre la cabeza.",
+        "Vuelve a la posición de pie."
+      ]
+    }
+  }
+}

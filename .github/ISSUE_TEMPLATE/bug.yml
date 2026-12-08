@@ -1,12 +1,12 @@
 name: Bug report
-description: The API, docs or tooling behaves incorrectly.
+description: The published catalog, the builder, CI or the docs behave incorrectly.
 labels: [bug]
 body:
   - type: textarea
     id: what
     attributes:
       label: What happened
-      description: Include the request (method, path, query) and the response status and body.
+      description: Include the URL or file, and what it returned or printed.
     validations:
       required: true
   - type: textarea
@@ -19,7 +19,7 @@ body:
     id: version
     attributes:
       label: Version or commit
-      description: Where you saw it (hosted API, or a self-hosted commit hash).
+      description: The manifest's generated_at, or the commit hash.
   - type: textarea
     id: repro
     attributes:

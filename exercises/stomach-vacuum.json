@@ -1,0 +1,49 @@
+{
+  "id": "02a47971-cd62-4609-969d-c53221fb237a",
+  "slug": "stomach-vacuum",
+  "source_id": "Stomach_Vacuum",
+  "created_at": "2026-08-15T19:37:35.040331Z",
+  "updated_at": "2026-08-15T19:37:35.040331Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3e0c9418-4d20-4250-be37-7f6c378b2a66",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7c2ddee8-d21c-46b5-98cd-23b7f3d87019",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Stomach Vacuum",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand straight with your feet shoulder width apart from each other. Place your hands on your hips. This is the starting position.",
+        "Now slowly inhale as much air as possible and then start to exhale as much as possible while bringing your stomach in as much as possible and hold this position. Try to visualize your navel touching your backbone.",
+        "One isometric contraction is around 20 seconds. During the 20 second hold, try to breathe normally. Then inhale and bring your stomach back to the starting position.",
+        "Once you have practiced this exercise, try to perform this exercise for longer than 20 seconds. Tip: You can work your way up to 40-60 seconds.",
+        "Repeat for the recommended amount of sets."
+      ]
+    },
+    "es": {
+      "name": "Vacío abdominal",
+      "instructions": [
+        "Para empezar, párate derecho con los pies separados al ancho de los hombros. Coloca las manos en las caderas. Esta es la posición inicial.",
+        "Ahora inhala lentamente todo el aire que puedas y luego empieza a exhalar todo lo posible mientras metes el abdomen lo más que puedas y mantén esta posición. Intenta visualizar tu ombligo tocando la columna.",
+        "Una contracción isométrica dura alrededor de 20 segundos. Durante los 20 segundos, intenta respirar con normalidad. Luego inhala y devuelve el abdomen a la posición inicial.",
+        "Cuando ya hayas practicado este ejercicio, intenta mantenerlo más de 20 segundos. Consejo: puedes ir aumentando hasta 40-60 segundos.",
+        "Repite el número de series recomendado."
+      ]
+    }
+  }
+}

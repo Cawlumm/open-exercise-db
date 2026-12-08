@@ -1,0 +1,49 @@
+{
+  "id": "a82ec4fe-866b-40ed-9acb-755e02d34513",
+  "slug": "cable-iron-cross",
+  "source_id": "Cable_Iron_Cross",
+  "created_at": "2026-08-15T19:20:26.525395Z",
+  "updated_at": "2026-08-15T19:20:26.525395Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2ce175da-0910-40fc-b112-b4e261cfa66a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1ba60b02-407c-4be0-a18c-e24f373e72a7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Iron Cross",
+      "aliases": [],
+      "instructions": [
+        "Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.",
+        "Stand directly between both pulleys with your arms extended out to your sides. Your head and chest should be up while your arms form a \"T\". This will be your starting position.",
+        "Keeping the elbows extended, pull your arms straight to your sides.",
+        "Return your arms back to the starting position after a pause at the peak contraction.",
+        "Continue the movement for the prescribed number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Cruz de hierro en polea",
+      "instructions": [
+        "Comienza llevando las poleas a la posición alta, elige la resistencia que usarás y toma una manija en cada mano.",
+        "Párate justo en el centro entre ambas poleas, con los brazos extendidos hacia los lados. La cabeza y el pecho deben estar en alto y los brazos formar una \"T\". Esta será tu posición inicial.",
+        "Manteniendo los codos extendidos, jala los brazos rectos hacia los costados.",
+        "Vuelve a llevar los brazos a la posición inicial después de una pausa en el punto máximo de contracción.",
+        "Continúa el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

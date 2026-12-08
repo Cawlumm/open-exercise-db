@@ -1,0 +1,58 @@
+{
+  "id": "bbbb32a8-96de-4749-85bb-3762f07c1198",
+  "slug": "snatch-from-blocks",
+  "source_id": "Snatch_from_Blocks",
+  "created_at": "2026-08-15T19:35:57.613798Z",
+  "updated_at": "2026-08-15T19:35:57.613798Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ec8e05ac-c287-4b5a-8d2c-a7a991819014",
+      "license": "Unlicense"
+    },
+    {
+      "id": "11e54eb4-c8b7-4917-bae3-5f20c817d833",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Snatch from Blocks",
+      "aliases": [],
+      "instructions": [
+        "Begin with a loaded barbell on boxes or stands of the desired height. A wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar, with the elbows pointed out. This will be the starting position.",
+        "Begin the first pull by driving through the front of the heels, raising the bar from the boxes.",
+        "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+        "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. The feet should move to just outside the hips, turned out as necessary. Receive the bar with your body as low as possible and the arms fully extended overhead.",
+        "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position. Carefully return the weight to the boxes."
+      ]
+    },
+    "es": {
+      "name": "Arranque desde bloques",
+      "instructions": [
+        "Comienza con una barra cargada sobre cajones o soportes de la altura deseada. Toma la barra con un agarre amplio. Los pies deben estar justo debajo de las caderas, con las puntas hacia afuera según necesites. Baja la cadera, con el pecho arriba y la mirada al frente. Los hombros deben quedar justo por delante de la barra, con los codos hacia afuera. Esta será la posición inicial.",
+        "Comienza el primer jalón empujando con la parte delantera de los talones, levantando la barra de los cajones.",
+        "Pasa al segundo jalón extendiendo caderas, rodillas y tobillos, impulsando la barra hacia arriba lo más rápido posible. La barra debe ir cerca del cuerpo. En el punto máximo de extensión, encoge los hombros y deja que los codos se flexionen hacia los lados.",
+        "Mientras llevas los pies a la posición de recepción, jálate con fuerza por debajo de la barra mientras la elevas sobre la cabeza. Los pies deben moverse justo por fuera de las caderas, con las puntas hacia afuera según sea necesario. Recibe la barra con el cuerpo lo más bajo posible y los brazos completamente extendidos sobre la cabeza.",
+        "Manteniendo la barra alineada sobre la parte delantera de los talones, con la cabeza y el pecho arriba, empuja con los talones para ponerte de pie. Devuelve el peso a los cajones con cuidado."
+      ]
+    }
+  }
+}

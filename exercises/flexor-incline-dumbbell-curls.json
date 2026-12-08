@@ -1,0 +1,51 @@
+{
+  "id": "e55a15a0-e479-46e4-b204-56de855f74d7",
+  "slug": "flexor-incline-dumbbell-curls",
+  "source_id": "Flexor_Incline_Dumbbell_Curls",
+  "created_at": "2026-08-15T19:25:38.843733Z",
+  "updated_at": "2026-08-15T19:25:38.843733Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3661ae3b-d462-4acb-a236-285726f6eb8f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "647de09b-25a2-4647-acd0-2a01df711378",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Flexor Incline Dumbbell Curls",
+      "aliases": [],
+      "instructions": [
+        "Hold the dumbbell towards the side farther from you so that you have more weight on the side closest to you. (This can be done for a good effect on all bicep dumbbell exercises). Now do a normal incline dumbbell curl, but keep your wrists as far back as possible so as to neutralize any stress that is placed on them.",
+        "Sit on an incline bench that is angled at 45-degrees while holding a dumbbell on each hand.",
+        "Let your arms hang down on your sides, with the elbows in, and turn the palms of your hands forward with the thumbs pointing away from the body. Tip: You will keep this hand position throughout the movement as there should not be any twisting of the hands as they come up. This will be your starting position.",
+        "Curl up the two dumbbells at the same time until your biceps are fully contracted and exhale. Tip: Do not swing the arms or use momentum. Keep a controlled motion at all times. Hold the contracted position for a second at the top.",
+        "As you inhale, slowly go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de flexores con mancuernas en banco inclinado",
+      "instructions": [
+        "Sostén la mancuerna hacia el lado más alejado de ti, de modo que haya más peso en el lado más cercano a ti. (Esto se puede hacer con buen efecto en todos los ejercicios de bíceps con mancuernas). Ahora haz un curl normal con mancuernas en banco inclinado, pero mantén las muñecas lo más atrás posible para neutralizar cualquier estrés que se les aplique.",
+        "Siéntate en un banco inclinado a 45 grados sosteniendo una mancuerna en cada mano.",
+        "Deja que los brazos cuelguen a los costados, con los codos hacia adentro, y gira las palmas de las manos hacia adelante con los pulgares apuntando lejos del cuerpo. Consejo: mantendrás esta posición de las manos durante todo el movimiento, ya que no debe haber giro de las manos al subir. Esta será tu posición inicial.",
+        "Sube las dos mancuernas al mismo tiempo hasta que los bíceps estén completamente contraídos y exhala. Consejo: no balancees los brazos ni uses impulso. Mantén un movimiento controlado en todo momento. Mantén la posición contraída un segundo arriba.",
+        "Mientras inhalas, regresa lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

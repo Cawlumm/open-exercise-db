@@ -1,0 +1,53 @@
+{
+  "id": "914509c0-ffb6-4f0e-948a-d028bdb68f60",
+  "slug": "palms-up-barbell-wrist-curl-over-a-bench",
+  "source_id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+  "created_at": "2026-08-15T19:31:36.444332Z",
+  "updated_at": "2026-08-15T19:31:36.444332Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1902c230-ed1f-4ddc-83e2-aa13ac77bfa7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8f567922-0441-4ddf-be40-14edcccfab9b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Palms-Up Barbell Wrist Curl Over A Bench",
+      "aliases": [],
+      "instructions": [
+        "Start out by placing a barbell on one side of a flat bench.",
+        "Kneel down on both of your knees so that your body is facing the flat bench.",
+        "Use your arms to grab the barbell with a supinated grip (palms up) and bring them up so that your forearms are resting against the flat bench. Your wrists should be hanging over the edge.",
+        "Start out by curling your wrist upwards and exhaling.",
+        "Slowly lower your wrists back down to the starting position while inhaling.",
+        "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de muñeca con barra, palmas arriba, sobre un banco",
+      "instructions": [
+        "Comienza colocando una barra a un lado de un banco plano.",
+        "Arrodíllate sobre ambas rodillas de modo que tu cuerpo quede de frente al banco plano.",
+        "Usa los brazos para tomar la barra con agarre supino (palmas hacia arriba) y súbela de modo que los antebrazos descansen sobre el banco plano. Las muñecas deben colgar sobre el borde.",
+        "Comienza flexionando las muñecas hacia arriba mientras exhalas.",
+        "Baja lentamente las muñecas a la posición inicial mientras inhalas.",
+        "Los antebrazos deben permanecer quietos, ya que la muñeca es lo único que debe moverse para hacer este ejercicio.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

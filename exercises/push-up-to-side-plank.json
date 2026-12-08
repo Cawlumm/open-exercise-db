@@ -1,0 +1,53 @@
+{
+  "id": "7daac738-6e91-49f5-aed4-69227e906920",
+  "slug": "push-up-to-side-plank",
+  "source_id": "Push_Up_to_Side_Plank",
+  "created_at": "2026-08-15T19:32:28.045085Z",
+  "updated_at": "2026-08-15T19:32:28.045085Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2facb791-7cfd-40c9-8831-57a35d9fb31a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "77a3d863-a643-4cc5-9ff6-5034009e81d3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Push Up to Side Plank",
+      "aliases": [],
+      "instructions": [
+        "Get into pushup position on the toes with your hands just outside of shoulder width.",
+        "Perform a pushup by allowing the elbows to flex. As you descend, keep your body straight.",
+        "Do one pushup and as you come up, shift your weight on the left side of the body, twist to the side while bringing the right arm up towards the ceiling in a side plank.",
+        "Lower the arm back to the floor for another pushup and then twist to the other side.",
+        "Repeat the series, alternating each side, for 10 or more reps."
+      ]
+    },
+    "es": {
+      "name": "Flexión a plancha lateral",
+      "instructions": [
+        "Colócate en posición de flexión sobre las puntas de los pies, con las manos justo por fuera del ancho de los hombros.",
+        "Haz una flexión dejando que los codos se flexionen. Mientras desciendes, mantén el cuerpo recto.",
+        "Haz una flexión y, al subir, traslada tu peso al lado izquierdo del cuerpo y gira hacia el costado mientras levantas el brazo derecho hacia el techo en una plancha lateral.",
+        "Baja el brazo de vuelta al suelo para hacer otra flexión y luego gira hacia el otro lado.",
+        "Repite la serie, alternando cada lado, durante 10 o más repeticiones."
+      ]
+    }
+  }
+}

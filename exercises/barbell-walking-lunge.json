@@ -1,0 +1,51 @@
+{
+  "id": "c52665d7-6901-4b33-8ccc-4e289380bbd4",
+  "slug": "barbell-walking-lunge",
+  "source_id": "Barbell_Walking_Lunge",
+  "created_at": "2026-08-15T19:18:43.738016Z",
+  "updated_at": "2026-08-15T19:18:43.738016Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "48bf0f21-b94d-4efb-a696-8fb0d7bad6b3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "23030f73-72e3-41e9-86ca-45cef4fcc97d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Walking Lunge",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with your feet shoulder width apart and a barbell across your upper back.",
+        "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
+        "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
+        "Step forward with your rear foot, repeating the lunge on the opposite leg."
+      ]
+    },
+    "es": {
+      "name": "Zancadas caminando con barra",
+      "instructions": [
+        "Comienza de pie con los pies separados al ancho de los hombros y una barra sobre la parte alta de la espalda.",
+        "Da un paso al frente con una pierna, flexionando las rodillas para bajar la cadera. Desciende hasta que la rodilla trasera casi toque el suelo. Tu postura debe permanecer erguida y la rodilla delantera debe quedar sobre el pie delantero.",
+        "Empuja con el talón del pie delantero y extiende ambas rodillas para volver a subir.",
+        "Da un paso al frente con el pie trasero, repitiendo la zancada con la pierna opuesta."
+      ]
+    }
+  }
+}

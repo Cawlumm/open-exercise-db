@@ -1,0 +1,50 @@
+{
+  "id": "2d5f5b26-3877-49e1-afa0-8c6099b876e4",
+  "slug": "kettlebell-windmill",
+  "source_id": "Kettlebell_Windmill",
+  "created_at": "2026-08-15T19:28:21.2899Z",
+  "updated_at": "2026-08-15T19:28:21.2899Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bb8ea227-7a34-4057-97f8-2a501c20959b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bc4b8cda-03eb-49ed-bb3b-f27f784a54ff",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Windmill",
+      "aliases": [],
+      "instructions": [
+        "Place a kettlebell in front of your lead foot and clean and press it overhead with your opposite arm. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist as you do so, so that the palm faces forward. Press it overhead by extending the elbow.",
+        "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Turn your feet out at a forty-five degree angle from the arm with the locked out kettlebell. Bending at the hip to one side, sticking your butt out, slowly lean until you can touch the floor with your free hand. Keep your eyes on the kettlebell that you hold over your head at all times.",
+        "Pause for a second after reaching the ground and reverse the motion back to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Molino de viento con kettlebell",
+      "instructions": [
+        "Coloca una kettlebell frente a tu pie adelantado y haz una cargada y un press sobre la cabeza con el brazo contrario. Lleva la kettlebell al hombro extendiendo las piernas y la cadera mientras la jalas hacia los hombros. Rota la muñeca al hacerlo, de modo que la palma mire hacia adelante. Empújala sobre la cabeza extendiendo el codo.",
+        "Manteniendo la kettlebell bloqueada en todo momento, lleva los glúteos hacia afuera en dirección a la kettlebell bloqueada. Gira los pies hacia afuera en un ángulo de cuarenta y cinco grados respecto al brazo con la kettlebell bloqueada. Flexionando la cadera hacia un lado y sacando los glúteos, inclínate lentamente hasta poder tocar el suelo con la mano libre. Mantén la vista en la kettlebell que sostienes sobre la cabeza en todo momento.",
+        "Haz una pausa de un segundo al llegar al suelo e invierte el movimiento hasta la posición inicial."
+      ]
+    }
+  }
+}

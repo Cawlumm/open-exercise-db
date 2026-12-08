@@ -1,0 +1,54 @@
+{
+  "id": "163d426e-5f0f-4bbd-8134-028e231dc371",
+  "slug": "standing-one-arm-dumbbell-triceps-extension",
+  "source_id": "Standing_One-Arm_Dumbbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:37:10.788219Z",
+  "updated_at": "2026-08-15T19:37:10.788219Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0d6bdc40-b826-4eca-9af2-d588bf3cd802",
+      "license": "Unlicense"
+    },
+    {
+      "id": "74505d8e-3c1b-4d3a-98ca-91ac546dc83a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing One-Arm Dumbbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand up with a dumbbell held in one hand. Your feet should be about shoulder width apart from each other. Now fully extend the arm with the dumbbell over your head. Tip: The small finger of your hand should be facing the ceiling and the palm of your hand should be facing forward. The dumbbell should be above your head.",
+        "This will be your starting position.",
+        "Keeping your upper arm close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearm touch your bicep. Tip: The upper arm should remain stationary and only the forearm should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps a un brazo con mancuerna de pie",
+      "instructions": [
+        "Para comenzar, párate con una mancuerna sostenida en una mano. Tus pies deben estar separados aproximadamente al ancho de los hombros. Ahora extiende por completo el brazo con la mancuerna sobre la cabeza. Consejo: El dedo meñique de tu mano debe mirar hacia el techo y la palma de la mano hacia adelante. La mancuerna debe estar sobre tu cabeza.",
+        "Esta será tu posición inicial.",
+        "Manteniendo la parte superior del brazo cerca de la cabeza (codo hacia adentro) y perpendicular al suelo, baja la resistencia en un movimiento semicircular detrás de la cabeza hasta que el antebrazo toque el bíceps. Consejo: La parte superior del brazo debe permanecer quieta y solo debe moverse el antebrazo. Inhala durante este paso.",
+        "Vuelve a la posición inicial usando el tríceps para subir la mancuerna. Exhala durante este paso.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

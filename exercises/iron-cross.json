@@ -1,0 +1,43 @@
+{
+  "id": "25fca7fc-9d63-4679-8c9c-71ecfe6b4c94",
+  "slug": "iron-cross",
+  "source_id": "Iron_Cross",
+  "created_at": "2026-08-15T19:27:44.8161Z",
+  "updated_at": "2026-08-15T19:27:44.8161Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a511927b-bd3b-4cf8-8901-c2079a959918",
+      "license": "Unlicense"
+    },
+    {
+      "id": "65854393-177a-4901-8607-c20d7532ac10",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Iron Cross",
+      "aliases": [],
+      "instructions": []
+    },
+    "es": {
+      "name": "Cruz de hierro"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "a44d22d0-f1e3-4a96-aaeb-3461fee5bec6",
+  "slug": "narrow-stance-squats",
+  "source_id": "Narrow_Stance_Squats",
+  "created_at": "2026-08-15T19:30:17.634168Z",
+  "updated_at": "2026-08-15T19:30:17.634168Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b13dd505-c08d-4417-8297-4abcb839229b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ad88a4bd-4741-47c8-9535-24360dd860a4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Narrow Stance Squats",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a less-than-shoulder-width narrow stance with the toes slightly pointed out. Feet should be around 3-6 inches apart. Keep your head up at all times (looking down will get you off balance) and maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances discussed in the foot stances section).",
+        "Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot mainly as you straighten the legs again and go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadillas con postura estrecha",
+      "instructions": [
+        "Este ejercicio es mejor hacerlo dentro de un rack de sentadillas por seguridad. Para comenzar, primero coloca la barra en un soporte que se ajuste a tu altura. Una vez elegida la altura correcta y cargada la barra, métete bajo la barra y apoya la parte posterior de los hombros (ligeramente por debajo del cuello) sobre ella.",
+        "Sujeta la barra con ambos brazos a cada lado y levántala del rack empujando primero con las piernas y enderezando al mismo tiempo el torso.",
+        "Aléjate del rack y coloca las piernas con una postura estrecha, menor que el ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Los pies deben estar separados unos 8-15 cm. Mantén la cabeza en alto en todo momento (mirar hacia abajo te hará perder el equilibrio) y mantén la espalda recta. Esta será tu posición inicial. (Nota: Para esta explicación usaremos la postura media descrita arriba, que trabaja el desarrollo general; sin embargo, puedes elegir cualquiera de las tres posturas explicadas en la sección de posturas de los pies).",
+        "Empieza a bajar lentamente la barra doblando las rodillas mientras mantienes una postura recta con la cabeza en alto. Continúa bajando hasta que el ángulo entre el muslo y las pantorrillas sea ligeramente menor de 90 grados (que es el punto en el que los muslos quedan por debajo de la paralela al suelo). Inhala mientras realizas esta parte del movimiento. Consejo: Si realizaste el ejercicio correctamente, la parte delantera de las rodillas debe formar una línea recta imaginaria con los dedos de los pies, perpendicular al frente. Si tus rodillas sobrepasan esa línea imaginaria (si pasan de los dedos de los pies), estás sometiendo la rodilla a un estrés excesivo y el ejercicio se ha realizado de forma incorrecta.",
+        "Empieza a subir la barra mientras exhalas, empujando el suelo principalmente con el talón mientras estiras las piernas de nuevo y vuelves a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

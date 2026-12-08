@@ -1,0 +1,53 @@
+{
+  "id": "01ee1c3a-6c61-4c2b-906c-2d8b97470faa",
+  "slug": "cable-russian-twists",
+  "source_id": "Cable_Russian_Twists",
+  "created_at": "2026-08-15T19:20:49.994461Z",
+  "updated_at": "2026-08-15T19:20:49.994461Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d8f38b4c-ceaa-4dbc-abe4-0b4adacf8283",
+      "license": "Unlicense"
+    },
+    {
+      "id": "27106187-6542-4360-9f49-0b0714d967e7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Russian Twists",
+      "aliases": [],
+      "instructions": [
+        "Connect a standard handle attachment, and position the cable to a middle pulley position.",
+        "Lie on a stability ball perpendicular to the cable and grab the handle with one hand. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable.",
+        "Grab the handle with both hands and fully extend your arms above your chest. You hands should be directly in-line with the pulley. If not, adjust the pulley up or down until they are.",
+        "Keep your hips elevated and abs engaged. Rotate your torso away from the pulley for a full-quarter rotation. Your body should be flat from head to knees.",
+        "Pause for a moment and in a slow and controlled manner reset to the starting position. You should still have side tension on the cable in the resting position.",
+        "Repeat the same movement to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Giros rusos en polea",
+      "instructions": [
+        "Conecta un agarre estándar y coloca el cable en una posición de polea media.",
+        "Acuéstate sobre un balón de estabilidad perpendicular al cable y toma la manija con una mano. Debes quedar aproximadamente a un brazo de distancia de la polea, con el peso tensando el cable.",
+        "Toma la manija con ambas manos y extiende por completo los brazos sobre el pecho. Las manos deben quedar alineadas con la polea. Si no es así, sube o baja la polea hasta que lo estén.",
+        "Mantén las caderas elevadas y los abdominales activados. Rota el torso alejándote de la polea un cuarto de vuelta completo. El cuerpo debe quedar plano de la cabeza a las rodillas.",
+        "Haz una pausa y, de forma lenta y controlada, vuelve a la posición inicial. Debes seguir sintiendo tensión lateral en el cable en la posición de descanso.",
+        "Repite el mismo movimiento hasta el fallo.",
+        "Luego, cambia de posición y repite la misma serie de movimientos del lado opuesto."
+      ]
+    }
+  }
+}

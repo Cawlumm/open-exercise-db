@@ -1,0 +1,55 @@
+{
+  "id": "1e643174-23a3-45f7-8814-9e587017a63f",
+  "slug": "underhand-cable-pulldowns",
+  "source_id": "Underhand_Cable_Pulldowns",
+  "created_at": "2026-08-15T19:38:32.723381Z",
+  "updated_at": "2026-08-15T19:38:32.723381Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ba9f1ffd-e759-4599-9071-c06a54ed9f34",
+      "license": "Unlicense"
+    },
+    {
+      "id": "218b7772-d782-4506-9cc1-58718e5f3404",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Underhand Cable Pulldowns",
+      "aliases": [],
+      "instructions": [
+        "Sit down on a pull-down machine with a wide bar attached to the top pulley. Adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the pull-down bar with the palms facing your torso (a supinated grip). Make sure that the hands are placed closer than the shoulder width.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "As you breathe out, pull the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the fully contracted position and keep the elbows close to your body. The upper torso should remain stationary as your bring the bar to you and only the arms should move. The forearms should do no other work other than hold the bar.",
+        "After a second on the contracted position, while breathing in, slowly bring the bar back to the starting position when your arms are fully extended and the lats are fully stretched.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalones en polea con agarre supino",
+      "instructions": [
+        "Siéntate en una máquina de jalones con una barra ancha sujeta a la polea alta. Ajusta la almohadilla para las rodillas de la máquina a tu estatura. Estas almohadillas evitan que la resistencia unida a la barra te levante el cuerpo.",
+        "Toma la barra de jalón con las palmas hacia el torso (agarre supino). Asegúrate de que las manos queden más juntas que el ancho de los hombros.",
+        "Con ambos brazos extendidos frente a ti sosteniendo la barra con el ancho de agarre elegido, inclina el torso hacia atrás unos 30 grados, formando una curva en la zona lumbar y sacando el pecho. Esta es tu posición inicial.",
+        "Mientras exhalas, jala la barra hacia abajo hasta que toque la parte alta del pecho, llevando los hombros y los brazos superiores hacia abajo y atrás. Consejo: concéntrate en apretar los músculos de la espalda al llegar a la posición de contracción total y mantén los codos cerca del cuerpo. La parte superior del torso debe permanecer quieta mientras llevas la barra hacia ti y solo deben moverse los brazos. Los antebrazos no deben hacer más trabajo que sostener la barra.",
+        "Después de un segundo en la posición de contracción, mientras inhalas, lleva lentamente la barra de vuelta a la posición inicial, con los brazos totalmente extendidos y los dorsales totalmente estirados.",
+        "Repite este movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

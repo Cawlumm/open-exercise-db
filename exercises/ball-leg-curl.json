@@ -1,0 +1,52 @@
+{
+  "id": "dbf7135c-e269-4550-81f7-af945c82bc3b",
+  "slug": "ball-leg-curl",
+  "source_id": "Ball_Leg_Curl",
+  "created_at": "2026-08-15T19:17:39.508384Z",
+  "updated_at": "2026-08-15T19:17:39.508384Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes"
+  ],
+  "category": "strength",
+  "equipment": "exercise-ball",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c926d970-7ed6-41b9-8f5e-bb151f242c55",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f7dcfce4-7955-4940-bc1b-1b5d7bb29488",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Ball Leg Curl",
+      "aliases": [],
+      "instructions": [
+        "Begin on the floor laying on your back with your feet on top of the ball.",
+        "Position the ball so that when your legs are extended your ankles are on top of the ball. This will be your starting position.",
+        "Raise your hips off of the ground, keeping your weight on the shoulder blades and your feet.",
+        "Flex the knees, pulling the ball as close to you as you can, contracting the hamstrings.",
+        "After a brief pause, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Curl de piernas con balón",
+      "instructions": [
+        "Comienza acostado boca arriba en el suelo con los pies sobre el balón.",
+        "Coloca el balón de modo que, con las piernas extendidas, los tobillos queden sobre el balón. Esta será tu posición inicial.",
+        "Levanta la cadera del suelo, manteniendo el peso sobre las escápulas y los pies.",
+        "Flexiona las rodillas, jalando el balón hacia ti tanto como puedas y contrayendo los isquiotibiales.",
+        "Después de una breve pausa, regresa a la posición inicial."
+      ]
+    }
+  }
+}

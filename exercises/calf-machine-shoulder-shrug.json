@@ -1,0 +1,47 @@
+{
+  "id": "fc011127-d0bf-4149-9279-03c4ea2f2eaa",
+  "slug": "calf-machine-shoulder-shrug",
+  "source_id": "Calf-Machine_Shoulder_Shrug",
+  "created_at": "2026-08-15T19:21:02.224521Z",
+  "updated_at": "2026-08-15T19:21:02.224521Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1ecc0645-3677-469c-9fed-598de6a4ce2c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c342904a-d5d1-4648-931a-6019edae6829",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Calf-Machine Shoulder Shrug",
+      "aliases": [],
+      "instructions": [
+        "Position yourself on the calf machine so that the shoulder pads are above your shoulders. Your torso should be straight with the arms extended normally by your side. This will be your starting position.",
+        "Raise your shoulders up towards your ears as you exhale and hold the contraction for a full second.",
+        "Slowly return to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Encogimientos de hombros en máquina de pantorrillas",
+      "instructions": [
+        "Colócate en la máquina de pantorrillas de modo que las almohadillas para los hombros queden sobre tus hombros. El torso debe estar recto y los brazos extendidos de forma natural a los costados. Esta será tu posición inicial.",
+        "Eleva los hombros hacia las orejas mientras exhalas y mantén la contracción un segundo completo.",
+        "Vuelve lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

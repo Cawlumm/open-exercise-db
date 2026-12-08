@@ -1,0 +1,44 @@
+{
+  "id": "b6448f0d-e292-4aad-935e-54730f315710",
+  "slug": "standing-hamstring-and-calf-stretch",
+  "source_id": "Standing_Hamstring_and_Calf_Stretch",
+  "created_at": "2026-08-15T19:36:53.372448Z",
+  "updated_at": "2026-08-15T19:36:53.372448Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9fefced1-8817-40ac-a68c-96cc520f2f94",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1a3e3e0f-0405-4203-a476-56071595a876",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Hamstring and Calf Stretch",
+      "aliases": [],
+      "instructions": [
+        "Being by looping a belt, band, or rope around one foot. While standing, place that foot forward.",
+        "Bend your back leg, while keeping the front one straight. Now raise the toes of your front foot off of the ground and lean forward.",
+        "Using the belt, pull on the top of the foot to increase the stretch in the calf. Hold for 10-20 seconds and repeat with the other foot."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de isquiotibiales y pantorrilla de pie",
+      "instructions": [
+        "Comienza pasando un cinturón, banda o cuerda alrededor de un pie. De pie, adelanta ese pie.",
+        "Flexiona la pierna trasera, manteniendo recta la delantera. Ahora levanta los dedos del pie delantero del suelo e inclínate hacia adelante.",
+        "Con el cinturón, jala la parte superior del pie para aumentar el estiramiento en la pantorrilla. Mantén de 10 a 20 segundos y repite con el otro pie."
+      ]
+    }
+  }
+}

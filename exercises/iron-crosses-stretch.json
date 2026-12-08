@@ -1,0 +1,45 @@
+{
+  "id": "82ccc99d-f3c5-45ec-8ddb-e09848d86559",
+  "slug": "iron-crosses-stretch",
+  "source_id": "Iron_Crosses_stretch",
+  "created_at": "2026-08-15T19:27:46.053579Z",
+  "updated_at": "2026-08-15T19:27:46.053579Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5aabe2f6-dd92-4174-a35c-17a8f5d7ef41",
+      "license": "Unlicense"
+    },
+    {
+      "id": "656986d8-428c-4abe-86db-acc2860b3673",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Iron Crosses (stretch)",
+      "aliases": [],
+      "instructions": [
+        "Lie face down on the floor, with your arms extended out to your side, palms pressed to the floor. This will be your starting position.",
+        "To begin, flex one knee and bring that leg across the back of your body, attempting to touch it to the ground near the opposite hand.",
+        "Promptly return the leg to the starting postion, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
+      ]
+    },
+    "es": {
+      "name": "Cruces de hierro (estiramiento)",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo, con los brazos extendidos a los costados y las palmas presionadas contra el piso. Esta será tu posición inicial.",
+        "Para empezar, flexiona una rodilla y lleva esa pierna por detrás de tu cuerpo, intentando tocar el suelo cerca de la mano contraria.",
+        "Regresa rápidamente la pierna a la posición inicial y repite de inmediato con la otra pierna. Continúa alternando durante 10-20 repeticiones."
+      ]
+    }
+  }
+}

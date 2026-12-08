@@ -1,0 +1,49 @@
+{
+  "id": "16e54959-e477-42d6-98e0-337bb83249d8",
+  "slug": "cable-incline-triceps-extension",
+  "source_id": "Cable_Incline_Triceps_Extension",
+  "created_at": "2026-08-15T19:20:22.53073Z",
+  "updated_at": "2026-08-15T19:20:22.53073Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d77e2ed7-39cd-4286-8c46-fe92975c06c1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ff04c9b1-f652-4fbf-a5e8-b94859731753",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Incline Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
+        "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) narrow grip (less than shoulder width) and keep your elbows tucked in to your sides. Your upper arms should create around a 25 degree angle when measured from the floor.",
+        "Keeping the upper arms stationary, extend the arms as you flex the triceps. Breathe out during this portion of the movement and hold the contraction for a second.",
+        "Slowly go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps en polea en banco inclinado",
+      "instructions": [
+        "Acuéstate en un banco inclinado, de espaldas a una polea alta que tenga una barra recta.",
+        "Toma la barra recta por encima de la cabeza con agarre prono (palmas hacia abajo) cerrado (menos que el ancho de los hombros) y mantén los codos pegados a los costados. La parte superior de los brazos debe formar un ángulo de unos 25 grados respecto al suelo.",
+        "Manteniendo quietos los brazos, extiéndelos mientras contraes los tríceps. Exhala durante esta parte del movimiento y mantén la contracción un segundo.",
+        "Vuelve lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

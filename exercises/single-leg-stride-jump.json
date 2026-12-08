@@ -1,0 +1,50 @@
+{
+  "id": "67d8a7cc-c011-4906-a245-f1db85f2b13e",
+  "slug": "single-leg-stride-jump",
+  "source_id": "Single-Leg_Stride_Jump",
+  "created_at": "2026-08-15T19:35:04.931615Z",
+  "updated_at": "2026-08-15T19:35:04.931615Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4f708052-4d2c-48fe-8452-53a2d055d680",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cde8ea0a-f3c9-448d-86d7-f92971bb6153",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single-Leg Stride Jump",
+      "aliases": [],
+      "instructions": [
+        "Stand to the side of a box with your inside foot on top of it, close to the edge.",
+        "Begin by swinging the arms upward as you push through the top leg, jumping upward as high as possible. Attempt to drive the opposite knee upward.",
+        "Land in the same position that you started, using your inside leg to decelerate the impact."
+      ]
+    },
+    "es": {
+      "name": "Salto de zancada a una pierna",
+      "instructions": [
+        "Colócate de lado junto a un cajón, con el pie interior sobre él, cerca del borde.",
+        "Comienza balanceando los brazos hacia arriba mientras empujas con la pierna de arriba y saltas lo más alto posible. Intenta impulsar la rodilla contraria hacia arriba.",
+        "Aterriza en la misma posición de inicio, usando la pierna interior para amortiguar el impacto."
+      ]
+    }
+  }
+}

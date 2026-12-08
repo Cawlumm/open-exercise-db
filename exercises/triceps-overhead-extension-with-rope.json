@@ -1,0 +1,47 @@
+{
+  "id": "3e64dc05-f0d4-4b1a-a042-e9203e3a4a1b",
+  "slug": "triceps-overhead-extension-with-rope",
+  "source_id": "Triceps_Overhead_Extension_with_Rope",
+  "created_at": "2026-08-15T19:38:18.201832Z",
+  "updated_at": "2026-08-15T19:38:18.201832Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "66b52f9e-ea57-47a9-b9a3-209f4d2d0bb2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "654ccda5-1017-4fe2-bf86-57f65d9daa1d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Triceps Overhead Extension with Rope",
+      "aliases": [],
+      "instructions": [
+        "Attach a rope to a low pulley. After selecting an appropriate weight, grasp the rope with both hands and face away from the cable.",
+        "Position your hands behind your head with your elbows point straight up. Your elbows should start out flexed, and you can stagger your stance and lean gently away from the machine to create greater stability. This will be your starting position.",
+        "To perform the movement, extend through the elbow while keeping the upper arm in position, raising your hands above your head.",
+        "Squeeze your triceps at the top of the movement, and slowly lower the weight back to the start position."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps con cuerda por encima de la cabeza",
+      "instructions": [
+        "Sujeta una cuerda a una polea baja. Después de seleccionar un peso adecuado, toma la cuerda con ambas manos y colócate de espaldas al cable.",
+        "Coloca las manos detrás de la cabeza con los codos apuntando directamente hacia arriba. Los codos deben empezar flexionados, y puedes adelantar un pie y inclinarte suavemente alejándote de la máquina para lograr mayor estabilidad. Esta será tu posición inicial.",
+        "Para hacer el movimiento, extiende los codos manteniendo el brazo superior en su sitio, elevando las manos por encima de la cabeza.",
+        "Aprieta los tríceps en la parte alta del movimiento y baja lentamente el peso de vuelta a la posición inicial."
+      ]
+    }
+  }
+}

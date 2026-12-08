@@ -1,0 +1,49 @@
+{
+  "id": "50e7f01c-0c04-48d1-8953-7a581525233e",
+  "slug": "reverse-crunch",
+  "source_id": "Reverse_Crunch",
+  "created_at": "2026-08-15T19:33:00.423568Z",
+  "updated_at": "2026-08-15T19:33:00.423568Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fe3c3f92-d026-4a0d-a6b6-8e0e1809f2a0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "943f68c8-420a-4dd1-bc38-c3979581ab96",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Crunch",
+      "aliases": [],
+      "instructions": [
+        "Lie down on the floor with your legs fully extended and arms to the side of your torso with the palms on the floor. Your arms should be stationary for the entire exercise.",
+        "Move your legs up so that your thighs are perpendicular to the floor and feet are together and parallel to the floor. This is the starting position.",
+        "While inhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the floor. At the end of this movement your knees will be touching your chest.",
+        "Hold the contraction for a second and move your legs back to the starting position while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Crunch inverso",
+      "instructions": [
+        "Acuéstate en el suelo con las piernas totalmente extendidas y los brazos a los lados del torso, con las palmas en el suelo. Los brazos deben permanecer quietos durante todo el ejercicio.",
+        "Sube las piernas de modo que los muslos queden perpendiculares al suelo y los pies juntos y paralelos al suelo. Esta es la posición inicial.",
+        "Mientras inhalas, lleva las piernas hacia el torso al tiempo que giras la pelvis hacia atrás y despegas la cadera del suelo. Al final del movimiento, las rodillas deben tocar el pecho.",
+        "Mantén la contracción durante un segundo y regresa las piernas a la posición inicial mientras exhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "8ea551ce-dee9-424f-9139-d233b784157a",
+  "slug": "hamstring-stretch",
+  "source_id": "Hamstring_Stretch",
+  "created_at": "2026-08-15T19:26:42.540221Z",
+  "updated_at": "2026-08-15T19:26:42.540221Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "59bfde23-9466-4995-bb27-58c01f7bf83f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "41dbaa68-7b2f-464a-a222-f97200fb5d74",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hamstring Stretch",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back with one leg extended above you, with the hip at ninety degrees. Keep the other leg flat on the floor.",
+        "Loop a belt, band, or rope over the ball of your foot. This will be your starting position.",
+        "Pull on the belt to create tension in the calves and hamstrings. Hold this stretch for 10-30 seconds, and repeat with the other leg."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de isquiotibiales",
+      "instructions": [
+        "Acuéstate boca arriba con una pierna extendida hacia arriba, con la cadera a noventa grados. Mantén la otra pierna apoyada en el suelo.",
+        "Pasa un cinturón, banda o cuerda por la planta del pie, justo debajo de los dedos. Esta será tu posición inicial.",
+        "Jala el cinturón para generar tensión en las pantorrillas y los isquiotibiales. Mantén este estiramiento de 10 a 30 segundos y repite con la otra pierna."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "494fb34a-d6b0-4ed5-95a2-8e81619664c9",
+  "slug": "bent-over-low-pulley-side-lateral",
+  "source_id": "Bent_Over_Low-Pulley_Side_Lateral",
+  "created_at": "2026-08-15T19:19:12.983453Z",
+  "updated_at": "2026-08-15T19:19:12.983453Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "lower-back",
+    "middle-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "87efc49d-5e0c-4a38-b922-d5dd58257922",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5a1aec30-ff1a-420e-9aa0-a3471022d503",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bent Over Low-Pulley Side Lateral",
+      "aliases": [],
+      "instructions": [
+        "Select a weight and hold the handle of the low pulley with your right hand.",
+        "Bend at the waist until your torso is nearly parallel to the floor. Your legs should be slightly bent with your left hand placed on your lower left thigh. Your right arm should be hanging from your shoulder in front of you and with a slight bend at the elbow. This will be your starting position.",
+        "Raise your right arm, elbow slightly bent, to the side until the arm is parallel to the floor and in line with your right ear. Breathe out as you perform this step.",
+        "Slowly lower the weight back to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions and repeat the movement with the other arm."
+      ]
+    },
+    "es": {
+      "name": "Elevación lateral inclinado con polea baja",
+      "instructions": [
+        "Selecciona un peso y sujeta el asa de la polea baja con la mano derecha.",
+        "Inclínate por la cintura hasta que el torso quede casi paralelo al suelo. Las piernas deben estar ligeramente flexionadas y la mano izquierda apoyada en la parte baja del muslo izquierdo. El brazo derecho debe colgar desde el hombro al frente, con una ligera flexión en el codo. Esta será tu posición inicial.",
+        "Sube el brazo derecho, con el codo ligeramente flexionado, hacia el lado hasta que el brazo quede paralelo al suelo y alineado con tu oreja derecha. Exhala mientras realizas este paso.",
+        "Baja lentamente el peso a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado y luego repite el movimiento con el otro brazo."
+      ]
+    }
+  }
+}

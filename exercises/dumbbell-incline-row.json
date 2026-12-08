@@ -1,0 +1,52 @@
+{
+  "id": "6ae43ce5-6b66-4628-8d33-850eedd0519e",
+  "slug": "dumbbell-incline-row",
+  "source_id": "Dumbbell_Incline_Row",
+  "created_at": "2026-08-15T19:24:05.702374Z",
+  "updated_at": "2026-08-15T19:24:05.702374Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "forearms",
+    "lats",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9f86e766-7619-4aed-b203-4909fc1ba4ae",
+      "license": "Unlicense"
+    },
+    {
+      "id": "320bb2b6-fdd0-4320-80ec-33896590a9ec",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Incline Row",
+      "aliases": [],
+      "instructions": [
+        "Using a neutral grip, lean into an incline bench.",
+        "Take a dumbbell in each hand with a neutral grip, beginning with the arms straight. This will be your starting position.",
+        "Retract the shoulder blades and flex the elbows to row the dumbbells to your side.",
+        "Pause at the top of the motion, and then return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Remo inclinado con mancuernas",
+      "instructions": [
+        "Con un agarre neutro, apóyate sobre un banco inclinado.",
+        "Toma una mancuerna en cada mano con agarre neutro, empezando con los brazos estirados. Esta será tu posición inicial.",
+        "Retrae los omóplatos y flexiona los codos para remar las mancuernas hacia los costados.",
+        "Haz una pausa en la parte alta del movimiento y luego regresa a la posición inicial."
+      ]
+    }
+  }
+}

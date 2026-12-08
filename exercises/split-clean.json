@@ -1,0 +1,59 @@
+{
+  "id": "3bb9dcdf-dc16-4c9a-ac8f-33c609a0d62e",
+  "slug": "split-clean",
+  "source_id": "Split_Clean",
+  "created_at": "2026-08-15T19:36:08.340486Z",
+  "updated_at": "2026-08-15T19:36:08.340486Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "shoulders",
+    "traps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d10c46c9-3745-4291-b4fb-a16e6857398f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a260cdb9-a091-42e1-b2e6-cdb65548bed0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Split Clean",
+      "aliases": [],
+      "instructions": [
+        "With a barbell on the floor close to the shins, take an overhand grip just outside the legs. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
+        "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. Move the weight with control as you continue to above the knees.",
+        "Next comes the second pull, the main source of acceleration for the clean. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward. There should be no need to actively pull through the arms to accelerate the weight; at the end of the second pull, the body should be fully extended, leaning slightly back, with the arms still extended.",
+        "As full extension is achieved, transition into the third pull by aggressively shrugging and flexing the arms with the elbows up and out. At peak extension, aggressively pull yourself down, rotating your elbows under the bar as you do so.",
+        "Receive the bar with the feet split, aggressively moving one foot forward and one foot back. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed. Continue to descend to the bottom position, which will help in the recovery.",
+        "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Bring the feet together as you stand up."
+      ]
+    },
+    "es": {
+      "name": "Cargada con tijera",
+      "instructions": [
+        "Con una barra en el suelo cerca de las espinillas, toma un agarre prono justo por fuera de las piernas. Baja la cadera con el peso concentrado en los talones, la espalda recta, la cabeza mirando al frente, el pecho arriba y los hombros justo por delante de la barra. Esta será tu posición inicial.",
+        "Comienza el primer jalón empujando con los talones y extendiendo las rodillas. El ángulo de tu espalda debe mantenerse igual y los brazos deben permanecer rectos. Mueve el peso con control hasta pasar las rodillas.",
+        "Sigue el segundo jalón, la principal fuente de aceleración de la cargada. Cuando la barra se acerque a la mitad del muslo, comienza a extender las caderas. Con un movimiento de salto, acelera extendiendo caderas, rodillas y tobillos, usando la velocidad para subir la barra. No debería ser necesario jalar activamente con los brazos para acelerar el peso; al final del segundo jalón, el cuerpo debe estar completamente extendido, inclinado ligeramente hacia atrás, con los brazos aún extendidos.",
+        "Al alcanzar la extensión completa, pasa al tercer jalón encogiendo con fuerza los hombros y flexionando los brazos con los codos arriba y hacia afuera. En el punto máximo de extensión, jálate hacia abajo con fuerza, rotando los codos por debajo de la barra mientras lo haces.",
+        "Recibe la barra con los pies en tijera, moviendo con fuerza un pie hacia adelante y el otro hacia atrás. La barra debe quedar apoyada sobre los hombros protraídos, rozando ligeramente la garganta, con las manos relajadas. Continúa descendiendo hasta la posición más baja, lo que ayudará en la recuperación.",
+        "Recupérate de inmediato empujando con los talones, manteniendo el torso erguido y los codos arriba. Junta los pies al ponerte de pie."
+      ]
+    }
+  }
+}

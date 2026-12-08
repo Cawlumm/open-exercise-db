@@ -1,0 +1,41 @@
+{
+  "id": "b89121fb-3b1f-4305-8747-6b849f6a48f8",
+  "slug": "one-arm-kettlebell-swings",
+  "source_id": "One-Arm_Kettlebell_Swings",
+  "created_at": "2026-08-15T19:30:49.695992Z",
+  "updated_at": "2026-08-15T19:30:49.695992Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "lower-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "728f1a52-fdba-4335-b529-4b07bebe950b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "482e3003-cc01-4936-a649-7b1d8643f63d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Swings",
+      "aliases": [],
+      "instructions": []
+    },
+    "es": {
+      "name": "Swing con kettlebell a un brazo"
+    }
+  }
+}

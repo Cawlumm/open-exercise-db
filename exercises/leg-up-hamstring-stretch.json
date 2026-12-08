@@ -1,0 +1,45 @@
+{
+  "id": "bb409d05-bf11-4ea7-b3a1-47c647f9358e",
+  "slug": "leg-up-hamstring-stretch",
+  "source_id": "Leg-Up_Hamstring_Stretch",
+  "created_at": "2026-08-15T19:28:51.34407Z",
+  "updated_at": "2026-08-15T19:28:51.34407Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d98d2b1e-ce87-4d57-a0bf-d1408dcbd86c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3257f664-f0f4-4823-951c-e0376c7ee365",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leg-Up Hamstring Stretch",
+      "aliases": [],
+      "instructions": [
+        "Lie flat on your back, bend one knee, and put that foot flat on the floor to stabilize your spine.",
+        "Extend the other leg in the air. If you're tight, you wont be able to straighten it. That's okay. Extend the knee so that the sole of the lifted foot faces the ceiling (or as close as you can get it).",
+        "Slowly straighten the legs as much as possible and then pull the leg toward your nose. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de isquiotibiales con pierna arriba",
+      "instructions": [
+        "Acuéstate boca arriba, dobla una rodilla y apoya ese pie plano en el suelo para estabilizar la columna.",
+        "Extiende la otra pierna en el aire. Si estás tenso, no podrás estirarla por completo. Está bien. Extiende la rodilla de modo que la planta del pie levantado mire al techo (o lo más cerca que puedas).",
+        "Estira lentamente las piernas todo lo posible y luego jala la pierna hacia la nariz. Cambia de lado."
+      ]
+    }
+  }
+}

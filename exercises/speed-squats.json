@@ -1,0 +1,56 @@
+{
+  "id": "b50532dc-0b34-4383-b8b2-0f914d41615e",
+  "slug": "speed-squats",
+  "source_id": "Speed_Squats",
+  "created_at": "2026-08-15T19:36:01.828194Z",
+  "updated_at": "2026-08-15T19:36:01.828194Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fc464ac6-f43e-462f-9f73-688b673c9eae",
+      "license": "Unlicense"
+    },
+    {
+      "id": "dce1ea59-485b-430b-b96c-4648af6b5aed",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Speed Squats",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance which targets overall development; however you can choose any of the three stances discussed in the foot stances section).",
+        "Begin to lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the bar as fast as possible without involving momentum as you exhale by pushing the floor with the heel of your foot mainly as you straighten the legs again and go back to the starting position. Note: You should perform these exercises as fast as possible but without breaking perfect form and without involving momentum.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadillas de velocidad",
+      "instructions": [
+        "Este ejercicio se realiza mejor dentro de un rack para sentadillas por seguridad. Para comenzar, ajusta primero la barra en un rack a la altura que mejor se adapte a tu estatura. Una vez elegida la altura correcta y cargada la barra, colócate debajo y apoya la parte posterior de los hombros (ligeramente por debajo del cuello) sobre ella.",
+        "Sujeta la barra con ambas manos a cada lado y sácala del soporte empujando primero con las piernas y enderezando el torso al mismo tiempo.",
+        "Aléjate del rack y coloca las piernas en una postura media, al ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Mantén la cabeza arriba en todo momento, ya que mirar hacia abajo te desequilibra, y mantén también la espalda recta. Esta será tu posición inicial. (Nota: Para esta explicación usaremos la postura media, que trabaja el desarrollo general; sin embargo, puedes elegir cualquiera de las tres posturas de pies descritas en la sección de posturas.)",
+        "Comienza a bajar la barra flexionando las rodillas mientras mantienes una postura recta con la cabeza arriba. Continúa hasta que el ángulo entre el muslo y la pantorrilla sea ligeramente menor a 90 grados (el punto en que los muslos quedan por debajo del paralelo con el suelo). Inhala durante esta parte del movimiento. Consejo: Si realizaste el ejercicio correctamente, el frente de las rodillas debe formar una línea recta imaginaria con los dedos de los pies, perpendicular al frente. Si tus rodillas pasan esa línea imaginaria (si sobrepasan los dedos de los pies), estás ejerciendo un estrés excesivo sobre la rodilla y el ejercicio se ha realizado de forma incorrecta.",
+        "Comienza a subir la barra lo más rápido posible sin usar impulso, mientras exhalas, empujando el suelo principalmente con el talón y enderezando las piernas de nuevo hasta volver a la posición inicial. Nota: Debes realizar estos ejercicios lo más rápido posible, pero sin perder la forma perfecta y sin usar impulso.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

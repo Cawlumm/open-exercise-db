@@ -1,0 +1,49 @@
+{
+  "id": "27393729-820a-4e62-be0f-0e184913559c",
+  "slug": "sit-up",
+  "source_id": "Sit-Up",
+  "created_at": "2026-08-15T19:35:11.564246Z",
+  "updated_at": "2026-08-15T19:35:11.564246Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2ad1c350-9385-4f10-9b9c-7de6f027b6de",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fab477cd-f2f3-472a-9746-059b6b880cad",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sit-Up",
+      "aliases": [],
+      "instructions": [
+        "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+        "Place your hands behind your head and lock them together by clasping your fingers. This is the starting position.",
+        "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Breathe out when performing this part of the exercise.",
+        "Once you feel the contraction for a second, lower your upper body back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominales (sit-up)",
+      "instructions": [
+        "Acuéstate en el suelo y coloca los pies debajo de algo que no se mueva, o pide a un compañero que te los sostenga. Tus piernas deben estar flexionadas por las rodillas.",
+        "Coloca las manos detrás de la cabeza y entrelaza los dedos. Esta es la posición inicial.",
+        "Eleva la parte superior del cuerpo hasta formar una V imaginaria con los muslos. Exhala durante esta parte del ejercicio.",
+        "Cuando sientas la contracción durante un segundo, baja el torso de nuevo a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

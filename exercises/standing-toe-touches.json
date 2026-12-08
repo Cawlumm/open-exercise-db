@@ -1,0 +1,44 @@
+{
+  "id": "9f5c86e7-bc55-4cc5-9cea-3ad313cd35ad",
+  "slug": "standing-toe-touches",
+  "source_id": "Standing_Toe_Touches",
+  "created_at": "2026-08-15T19:37:22.943971Z",
+  "updated_at": "2026-08-15T19:37:22.943971Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7c5bb182-442f-47cc-9956-a0b221dd71ec",
+      "license": "Unlicense"
+    },
+    {
+      "id": "532ac2f1-5303-4540-ada1-cac5cfbf20d9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Toe Touches",
+      "aliases": [],
+      "instructions": [
+        "Stand with some space in front and behind you.",
+        "Bend at the waist, keeping your legs straight, until you can relax and let your upper body hang down in front of you. Let your arms and hands hang down naturally. Hold for 10 to 20 seconds."
+      ]
+    },
+    "es": {
+      "name": "Toques de punta de pie de pie",
+      "instructions": [
+        "Párate con algo de espacio delante y detrás de ti.",
+        "Inclínate por la cintura, manteniendo las piernas rectas, hasta que puedas relajarte y dejar que la parte superior del cuerpo cuelgue frente a ti. Deja que los brazos y las manos cuelguen de forma natural. Mantén de 10 a 20 segundos."
+      ]
+    }
+  }
+}

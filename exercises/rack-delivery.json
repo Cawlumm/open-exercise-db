@@ -1,0 +1,48 @@
+{
+  "id": "3f7f8880-b49b-4036-8eab-c407feb2f835",
+  "slug": "rack-delivery",
+  "source_id": "Rack_Delivery",
+  "created_at": "2026-08-15T19:32:38.880594Z",
+  "updated_at": "2026-08-15T19:32:38.880594Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "forearms",
+    "traps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ad108205-c64b-43b7-b16a-a1992eace219",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1c020204-5d18-4fa8-9d99-16a971996b95",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rack Delivery",
+      "aliases": [],
+      "instructions": [
+        "This drill teaches the delivery of the barbell to the rack position on the shoulders. Begin holding a bar in the scarecrow position, with the upper arms parallel to the floor, and the forearms hanging down. Use a hook grip, with your fingers wrapped over your thumbs.",
+        "Begin by rotating the elbows around the bar, delivering the bar to the shoulders. As your elbows come forward, relax your grip. The shoulders should be protracted, providing a shelf for the bar, which should lightly contact the throat.",
+        "It is important that the bar stay close to the body at all times, as with a heavier load any distance will result in an unwanted collision. As the movement becomes smoother, speed and load can be increased before progressing further."
+      ]
+    },
+    "es": {
+      "name": "Entrega a la posición de rack",
+      "instructions": [
+        "Este ejercicio de técnica enseña a llevar la barra a la posición de rack sobre los hombros. Comienza sosteniendo una barra en la posición de espantapájaros, con la parte superior de los brazos paralela al suelo y los antebrazos colgando hacia abajo. Usa un agarre de gancho, con los dedos envolviendo los pulgares.",
+        "Comienza rotando los codos alrededor de la barra, llevándola a los hombros. A medida que los codos avanzan hacia adelante, relaja el agarre. Los hombros deben estar protraídos, formando una repisa para la barra, que debe rozar ligeramente la garganta.",
+        "Es importante que la barra se mantenga cerca del cuerpo en todo momento, ya que con una carga más pesada cualquier distancia provocará un golpe no deseado. A medida que el movimiento se vuelva más fluido, puedes aumentar la velocidad y la carga antes de avanzar más."
+      ]
+    }
+  }
+}

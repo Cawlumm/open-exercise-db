@@ -1,0 +1,58 @@
+{
+  "id": "45462487-9a48-451d-8283-79f3cb8484d3",
+  "slug": "atlas-stones",
+  "source_id": "Atlas_Stones",
+  "created_at": "2026-08-15T19:17:27.33275Z",
+  "updated_at": "2026-08-15T19:17:27.33275Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "abdominals",
+    "adductors",
+    "biceps",
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3fe76f6c-c15a-4390-a582-650d5175658a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d7d74c21-e765-46af-be4e-c0098fabd726",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Atlas Stones",
+      "aliases": [],
+      "instructions": [
+        "Begin with the atlas stone between your feet. Bend at the hips to wrap your arms vertically around the Atlas Stone, attempting to get your fingers underneath the stone. Many stones will have a small flat portion on the bottom, which will make the stone easier to hold.",
+        "Pulling the stone into your torso, drive through the back half of your feet to pull the stone from the ground.",
+        "As the stone passes the knees, lap it by sitting backward, pulling the stone on top of your thighs.",
+        "Sit low, getting the stone high onto your chest as you change your grip to reach over the stone. Stand, driving through with your hips. Close distance to the loading platform, and lean back, extending the hips to get the stone as high as possible."
+      ]
+    },
+    "es": {
+      "name": "Piedras Atlas",
+      "instructions": [
+        "Comienza con la piedra Atlas entre tus pies. Inclínate por la cadera para rodear la piedra con los brazos en vertical, intentando meter los dedos por debajo de ella. Muchas piedras tienen una pequeña parte plana en la base, lo que facilita sujetarlas.",
+        "Jalando la piedra contra el torso, empuja con la parte trasera de los pies para despegarla del suelo.",
+        "Cuando la piedra pase las rodillas, apóyala en los muslos sentándote hacia atrás, subiendo la piedra sobre ellos.",
+        "Mantente abajo, subiendo la piedra alto sobre el pecho mientras cambias el agarre para rodearla por encima. Ponte de pie, empujando con la cadera. Acércate a la plataforma de carga, inclínate hacia atrás y extiende la cadera para subir la piedra lo más alto posible."
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "43ea8413-ea77-42da-903c-acea6c3be58b",
+  "slug": "hang-snatch-below-knees",
+  "source_id": "Hang_Snatch_-_Below_Knees",
+  "created_at": "2026-08-15T19:26:49.030021Z",
+  "updated_at": "2026-08-15T19:26:49.030021Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abdominals",
+    "calves",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders",
+    "traps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "aa7af964-ccac-4e1b-8fe0-80be1d2fb609",
+      "license": "Unlicense"
+    },
+    {
+      "id": "64381d32-9384-4438-9ee0-cef4c4e5a5a6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hang Snatch - Below Knees",
+      "aliases": [],
+      "instructions": [
+        "Begin with a wide grip on the bar, with an overhand or hook grip. The feet should be directly below the hips with the feet turned out. Your knees should be slightly bent, and the torso inclined forward. The spine should be fully extended and the head facing forward. The bar should be just below the knees. This will be your starting position.",
+        "Aggressively extend through the legs and hips. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+        "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. Receive the bar with your body as low as possible and the arms fully extended overhead.",
+        "Return to a standing position with the weight overhead, and then return the weight to the floor under control."
+      ]
+    },
+    "es": {
+      "name": "Arrancada colgante - Debajo de las rodillas",
+      "instructions": [
+        "Comienza con un agarre amplio en la barra, prono o de gancho. Los pies deben quedar justo debajo de la cadera, con las puntas hacia afuera. Tus rodillas deben estar ligeramente flexionadas y el torso inclinado hacia adelante. La columna debe estar totalmente extendida y la cabeza mirando al frente. La barra debe quedar justo debajo de las rodillas. Esta será tu posición inicial.",
+        "Extiende agresivamente las piernas y la cadera. En el punto máximo de extensión, encoge los hombros y deja que los codos se flexionen hacia los lados.",
+        "Mientras mueves los pies a la posición de recepción, jálate con fuerza por debajo de la barra mientras la elevas sobre la cabeza. Recibe la barra con el cuerpo lo más bajo posible y los brazos totalmente extendidos sobre la cabeza.",
+        "Vuelve a una posición de pie con el peso sobre la cabeza y luego regresa el peso al suelo de forma controlada."
+      ]
+    }
+  }
+}

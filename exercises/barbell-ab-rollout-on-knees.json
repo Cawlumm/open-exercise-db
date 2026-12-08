@@ -1,0 +1,50 @@
+{
+  "id": "6335917b-a4a7-4f3e-ab2a-c54431d0dc57",
+  "slug": "barbell-ab-rollout-on-knees",
+  "source_id": "Barbell_Ab_Rollout_-_On_Knees",
+  "created_at": "2026-08-15T19:17:55.337188Z",
+  "updated_at": "2026-08-15T19:17:55.337188Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "lower-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bec4c0d1-6711-43ae-8f9d-f64557acf767",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4c0a8d03-d248-40ec-bdd5-d6d4d7b01511",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Ab Rollout - On Knees",
+      "aliases": [],
+      "instructions": [
+        "Hold an Olympic barbell loaded with 5-10lbs on each side and kneel on the floor.",
+        "Now place the barbell on the floor in front of you so that you are on all your hands and knees (as in a kneeling push up position). This will be your starting position.",
+        "Slowly roll the barbell straight forward, stretching your body into a straight position. Tip: Go down as far as you can without touching the floor with your body. Breathe in during this portion of the movement.",
+        "After a second pause at the stretched position, start pulling yourself back to the starting position as you breathe out. Tip: Go slowly and keep your abs tight at all times."
+      ]
+    },
+    "es": {
+      "name": "Rueda abdominal con barra - de rodillas",
+      "instructions": [
+        "Sostén una barra olímpica cargada con 5-10 lbs de cada lado y arrodíllate en el suelo.",
+        "Ahora coloca la barra en el suelo frente a ti de modo que quedes apoyado sobre manos y rodillas (como en una flexión de brazos con las rodillas apoyadas). Esta será tu posición inicial.",
+        "Rueda lentamente la barra hacia adelante, estirando el cuerpo hasta quedar en línea recta. Consejo: baja tanto como puedas sin tocar el suelo con el cuerpo. Inhala durante esta parte del movimiento.",
+        "Después de una pausa de un segundo en la posición estirada, comienza a regresar a la posición inicial mientras exhalas. Consejo: ve despacio y mantén los abdominales apretados en todo momento."
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "c6be46e5-38b7-4586-b1d6-9b9ec40ea056",
+  "slug": "return-push-from-stance",
+  "source_id": "Return_Push_from_Stance",
+  "created_at": "2026-08-15T19:32:46.618058Z",
+  "updated_at": "2026-08-15T19:32:46.618058Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "537d6e98-7f3b-4ae9-bf27-7ef0a68294ed",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f3d3bcc0-a328-4b50-a3de-b718303df22f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Return Push from Stance",
+      "aliases": [],
+      "instructions": [
+        "You will need a partner for this drill.",
+        "Begin in an athletic 2 or 3 point stance.",
+        "At the signal, move into a position to receive the pass from your partner.",
+        "Catch the medicine ball with both hands and immediately throw it back to your partner.",
+        "You can modify this drill by running different routes."
+      ]
+    },
+    "es": {
+      "name": "Devolución de pase desde postura",
+      "instructions": [
+        "Necesitarás un compañero para este ejercicio.",
+        "Comienza en una postura atlética de 2 o 3 apoyos.",
+        "A la señal, muévete a una posición para recibir el pase de tu compañero.",
+        "Atrapa el balón medicinal con ambas manos y devuélveselo de inmediato a tu compañero.",
+        "Puedes modificar este ejercicio corriendo diferentes rutas."
+      ]
+    }
+  }
+}

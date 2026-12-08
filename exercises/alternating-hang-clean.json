@@ -1,0 +1,52 @@
+{
+  "id": "e6a1e7dc-0a39-4f21-9ef6-1c5c9b7b116f",
+  "slug": "alternating-hang-clean",
+  "source_id": "Alternating_Hang_Clean",
+  "created_at": "2026-08-15T19:17:02.541715Z",
+  "updated_at": "2026-08-15T19:17:02.541715Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "biceps",
+    "calves",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "cfba2eef-391b-4704-8ef4-e4bc78241ccd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "01780195-8af0-464d-bdb8-c8a3e3562b23",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternating Hang Clean",
+      "aliases": [],
+      "instructions": [
+        "Place two kettlebells between your feet. To get in the starting position, push your butt back and look straight ahead.",
+        "Clean one kettlebell to your shoulder and hold on to the other kettlebell in a hanging position. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist as you do so.",
+        "Lower the cleaned kettlebell to a hanging position and clean the alternate kettlebell. Repeat."
+      ]
+    },
+    "es": {
+      "name": "Clean colgado alterno",
+      "instructions": [
+        "Coloca dos kettlebells entre tus pies. Para adoptar la posición inicial, lleva la cadera hacia atrás y mira al frente.",
+        "Haz un clean de una kettlebell hasta el hombro y sujeta la otra en posición colgante. Lleva la kettlebell al hombro extendiendo las piernas y la cadera mientras la jalas hacia el hombro. Gira la muñeca al hacerlo.",
+        "Baja la kettlebell a la posición colgante y haz el clean con la otra kettlebell. Repite."
+      ]
+    }
+  }
+}

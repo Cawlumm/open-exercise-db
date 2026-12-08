@@ -1,0 +1,45 @@
+{
+  "id": "b453808f-e35e-4926-a797-7fe935d88f58",
+  "slug": "crucifix",
+  "source_id": "Crucifix",
+  "created_at": "2026-08-15T19:22:43.245423Z",
+  "updated_at": "2026-08-15T19:22:43.245423Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f1f54828-254c-4d70-80fc-339b53d0fbdf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "29a44f6d-ad03-429b-8c3f-dd679443167e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Crucifix",
+      "aliases": [],
+      "instructions": [
+        "In the crucifix, you statically hold weights out to the side for time. While the event can be practiced using dumbbells, it is best to practice with one of the various implements used, such as axes and hammers, as it feels different.",
+        "Begin standing, and raise your arms out to the side holding the implements. Your arms should be parallel to the ground. In competition, judges or sensors are used to let you know when you break parallel. Hold for as long as you can. Typically, the weights should be heavy enough that you fail in 30-60 seconds."
+      ]
+    },
+    "es": {
+      "name": "Crucifijo",
+      "instructions": [
+        "En el crucifijo, sostienes pesos de forma estática hacia los lados durante un tiempo. Aunque la prueba puede practicarse con mancuernas, lo mejor es practicar con alguno de los implementos que se usan, como hachas y martillos, ya que se siente diferente.",
+        "Comienza de pie y eleva los brazos hacia los lados sosteniendo los implementos. Los brazos deben quedar paralelos al suelo. En competencia, se usan jueces o sensores que te avisan cuando bajas de la paralela. Mantén tanto tiempo como puedas. Normalmente, los pesos deben ser lo bastante pesados como para que falles en 30 a 60 segundos."
+      ]
+    }
+  }
+}

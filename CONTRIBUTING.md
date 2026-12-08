@@ -1,83 +1,97 @@
 # Contributing to open-exercise-db
 
-Thanks for the interest — this is a background, single-maintainer project, so please read
-the "moderation SLA" note below before submitting anything time-sensitive.
+Thanks for the interest. This is a background, single-maintainer project: reviews are
+best-effort, so a pull request that sits for a while is not a rejection.
 
-## Code contributions
+The data lives in this repository and every change is a pull request. When it merges,
+`.github/workflows/snapshot.yml` publishes it to GitHub Pages; there is nothing else to deploy.
 
-Standard fork + PR flow:
+## The files
 
-1. Fork the repo, create a branch off `main`.
-2. Match the existing layout and keep PRs scoped to one change. Binaries live in
-   `backend/cmd/` (`api-server`, importers); everything else is under `backend/internal/`
-   (`api` handlers, `store` SQL, `model` types, `database`, `config`, `media`, `ratelimit`, ...).
-   `docs/CONVENTIONS.md` explains the layering.
-3. Needs Go 1.26 and, for the store/database tests, Postgres: `docker compose up -d postgres`
-   (the compose service is named `postgres`; the default `.env.example` DSN points at it).
-   Then `cd backend && go test ./...` must pass; add tests for new behavior. Without a database
-   those tests skip locally; CI sets `OEDB_REQUIRE_POSTGRES=1` so they cannot skip there, and you
-   can set it yourself to make a missing database a failure.
-4. Open a PR against `main` describing what changed and why.
+```
+exercises/<slug>.json   one exercise per file; the file name is its slug
+images/<id>.jpg         its images (.jpg, .png or .webp), named by image id
+taxonomy.json           the languages and the allowed value of every facet
+```
 
-## Data contributions (the actual point of this project)
+An exercise file:
 
-Sign in with GitHub (`GET /api/v1/auth/github`), then use `POST /api/v1/submissions` with a
-`type` of:
+```json
+{
+  "id": "3490fcdf-080a-4731-8f29-a59e0adbb85a",
+  "slug": "3-4-sit-up",
+  "source_id": "3_4_Sit-Up",
+  "created_at": "2026-08-15T19:16:06.960184Z",
+  "updated_at": "2026-08-15T19:16:06.960184Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [{ "id": "347372d9-e7eb-49b0-a6ba-5fc5da7a3610", "license": "Unlicense" }],
+  "translations": {
+    "en": { "name": "3/4 Sit-Up", "aliases": [], "instructions": ["Lie down on the floor…", "…"] },
+    "es": { "name": "Abdominales 3/4", "instructions": ["Acuéstate en el suelo…", "…"] }
+  }
+}
+```
 
-- `create` — propose a new exercise.
-- `edit` — suggest a change to an existing exercise (set `target_exercise_id`).
-- `translation` — add or improve a translation (set `target_exercise_id` and `locale`).
+- `id` is a lowercase UUID and never changes: apps store it. Generate one for a new exercise
+  (`uuidgen | tr A-Z a-z`). Never reuse or change an existing one.
+- `muscle_group`, `secondary_muscles`, `category`, `equipment`, `mechanic`, `force` and `level`
+  take the `slug` values in `taxonomy.json`. `mechanic`, `force` and `level` may be left out.
+- `translations.en` needs `name`, `aliases` and `instructions` (`[]` for none of either). Any other
+  language in `taxonomy.json` holds only the fields really translated; a missing field falls
+  back to English. Mark a machine translation nobody has checked with
+  `"name_machine_origin": true` (or `aliases_…`, `instructions_…`).
+- Optional: `attribution_text`, `video_ids`, and `attribution_text` on an image.
+- Bump `updated_at` (RFC 3339, UTC) when you change an exercise.
 
-`GET /api/v1/submissions/mine` lists your own. The full schema is in the generated OpenAPI
-docs at `/docs`.
+**Images are immutable.** A published image URL must always return the same bytes, because
+apps cache it. To replace an image, add the new file under a new id and point the exercise at
+it; never overwrite a file in `images/`. The publisher refuses to change a published image.
+Keep images under 2 MB (they are around 100 KB today: about 800 px wide, JPEG).
 
-Every submission goes through human review before it's published — nothing you submit is
-visible through the public API until a moderator approves it.
+**Removing an exercise** is deleting its file and its images. Apps keep it for history and hide
+it. A pull request that removes more than half the catalog, or a whole language, will not
+publish without a maintainer confirming it.
 
-### Moderation SLA
+## Check your change
 
-Honest expectation: this is a single-maintainer, background project. Review turnaround is
-best-effort, not guaranteed. If your submission sits for a while, that's not a rejection —
-please be patient, or feel free to ping the PR/submission if it's been a long time.
+CI runs the same checks on every pull request. Locally, with Go 1.26:
 
-### Description style guide
+```bash
+cd backend
+go run ./cmd/build-snapshot -check   # validates every file and image
+go test ./...                         # the builder's own tests
+```
 
-- Write instructions as complete, numbered steps — not sentence fragments.
-- Prefer plain, direct language over marketing copy.
-- Cite a `source_url` if you're adapting from another dataset, even when the text itself is
-  original — provenance matters for an open data project.
+`-check` rejects unknown or misspelled fields, a file name that does not match its `slug`,
+duplicate or malformed ids, taxonomy values not in `taxonomy.json`, missing English text, an
+image that is missing, unreadable or not used by any exercise, and an image shared by two
+exercises. It lists every problem at once.
 
-### Translation style guide
+To see what would be published: `go run ./cmd/build-snapshot -out /tmp/catalog`.
 
-- Translate meaning, not word-for-word — instructions should read naturally in the target
-  language.
-- If you're not a native/fluent speaker, say so in the submission notes so reviewers can
-  weight that appropriately.
-- Machine-translated drafts seeded at bootstrap are marked `origin: machine` and shown as
-  "needs review" — correcting one of these into a human-verified translation is a great
-  first contribution.
+## Style
 
-### Duplicate-detection guidance
-
-Search existing exercises (including aliases) before submitting a new one. If you're unsure
-whether something is a duplicate or a genuinely distinct variant, say so in the submission
-notes — reviewers can merge/redirect if needed.
-
-### Image/video guidelines
-
-- Images and videos must be your own work or already CC0/permissively licensed — no
-  watermarks, no content you don't have the rights to redistribute.
-- Videos: keep them focused on the movement itself; there's a duration cap (see
-  `docs/DESIGN.md` for the current limit).
-- If you'd rather link than upload, an external URL (e.g. a YouTube demo) is accepted for
-  videos.
+- **Instructions** are complete steps, one per array item: not fragments, not marketing.
+- **Translations** carry meaning, not word-for-word text, and read naturally in the target
+  language. If you are not fluent, say so in the pull request.
+- **Duplicates:** search the existing names and aliases first. If you are unsure whether
+  something is a variant or a duplicate, say so in the pull request.
+- **Provenance:** set `source_url` when you adapt from another dataset, even when the text is
+  your own.
 
 ## Licensing of contributions
 
-**Data:** by submitting data (exercises, edits, translations, images, descriptions) you
-dedicate your contribution to the public domain under [CC0 1.0](DATA_LICENSE). Only submit
-what you wrote yourself or what is already CC0/public domain; do not copy from sources with
-share-alike or attribution terms (for example wger, which is CC-BY-SA). Provenance is tracked
-internally as a courtesy, but no attribution is required downstream.
+**Data:** by contributing data (exercises, edits, translations, images, descriptions) you
+dedicate it to the public domain under [CC0 1.0](DATA_LICENSE). Only contribute what you wrote
+or made yourself, or what is already CC0/public domain. Do not copy from sources with
+share-alike or attribution terms (for example wger, which is CC-BY-SA).
 
 **Code:** contributions to the code are licensed under the project's [MIT license](LICENSE).

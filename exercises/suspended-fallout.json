@@ -1,0 +1,53 @@
+{
+  "id": "84c00a79-970c-47b3-ae10-4f004fb2a9fb",
+  "slug": "suspended-fallout",
+  "source_id": "Suspended_Fallout",
+  "created_at": "2026-08-15T19:37:52.879879Z",
+  "updated_at": "2026-08-15T19:37:52.879879Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "lower-back",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "01be6cf1-57b1-488e-94c8-6188945bf487",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0df58637-b744-49c9-971b-848e2e684196",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Suspended Fallout",
+      "aliases": [],
+      "instructions": [
+        "Adjust the straps so the handles are at an appropriate height, below waist level.",
+        "Begin standing and grasping the handles. Lean into the straps, moving to an incline push-up position. This will be your starting position.",
+        "Keeping your arms straight, lean further into the suspension straps, bringing your body closer to the ground, allowing your shoulders to extend, raising your arms up and over your head.",
+        "Maintain a neutral spine and keep the rest of your body straight, your shoulders being the only joints allowed to move.",
+        "Pause during the peak contraction, and then return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Fallout en suspensión",
+      "instructions": [
+        "Ajusta las correas de modo que las asas queden a una altura adecuada, por debajo de la cintura.",
+        "Empieza de pie, sujetando las asas. Inclínate hacia las correas hasta una posición de flexión inclinada. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos, inclínate más hacia las correas de suspensión, acercando el cuerpo al suelo y dejando que los hombros se extiendan, llevando los brazos hacia arriba y por encima de la cabeza.",
+        "Mantén la columna neutra y el resto del cuerpo recto; los hombros deben ser las únicas articulaciones que se muevan.",
+        "Haz una pausa en la contracción máxima y luego vuelve a la posición inicial."
+      ]
+    }
+  }
+}

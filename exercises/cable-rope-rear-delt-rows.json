@@ -1,0 +1,54 @@
+{
+  "id": "e6fb66e1-6fc2-4abb-827f-58fbaf08cdf0",
+  "slug": "cable-rope-rear-delt-rows",
+  "source_id": "Cable_Rope_Rear-Delt_Rows",
+  "created_at": "2026-08-15T19:20:47.760658Z",
+  "updated_at": "2026-08-15T19:20:47.760658Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d3c3d6e5-dbe6-4da1-ad8d-1930c480ba89",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1cdb9bb6-363c-496c-9e28-86994a1af167",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Rope Rear-Delt Rows",
+      "aliases": [],
+      "instructions": [
+        "Sit in the same position on a low pulley row station as you would if you were doing seated cable rows for the back.",
+        "Attach a rope to the pulley and grasp it with an overhand grip. Your arms should be extended and parallel to the floor with the elbows flared out.",
+        "Keep your lower back upright and slide your hips back so that your knees are slightly bent. This will be your starting position.",
+        "Pull the cable attachment towards your upper chest, just below the neck, as you keep your elbows up and out to the sides. Continue this motion as you exhale until the elbows travel slightly behind the back. Tip: Keep your upper arms horizontal, perpendicular to the torso and parallel to the floor throughout the motion.",
+        "Go back to the initial position where the arms are extended and the shoulders are stretched forward. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Remo para deltoides posterior con cuerda en polea",
+      "instructions": [
+        "Siéntate en la misma posición en una estación de remo con polea baja que usarías para hacer remo sentado en polea para la espalda.",
+        "Engancha una cuerda a la polea y tómala con agarre prono. Los brazos deben estar extendidos y paralelos al suelo, con los codos abiertos hacia afuera.",
+        "Mantén la zona lumbar erguida y desliza las caderas hacia atrás de modo que las rodillas queden ligeramente flexionadas. Esta será tu posición inicial.",
+        "Jala el agarre hacia la parte alta del pecho, justo debajo del cuello, manteniendo los codos arriba y hacia los lados. Continúa este movimiento mientras exhalas hasta que los codos pasen ligeramente por detrás de la espalda. Consejo: mantén la parte superior de los brazos horizontal, perpendicular al torso y paralela al suelo durante todo el movimiento.",
+        "Vuelve a la posición inicial, con los brazos extendidos y los hombros estirados hacia adelante. Inhala durante esta parte del movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

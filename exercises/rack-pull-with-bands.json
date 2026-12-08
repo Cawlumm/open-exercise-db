@@ -1,0 +1,51 @@
+{
+  "id": "99f091b3-5e31-4a32-837c-b6f410f0652e",
+  "slug": "rack-pull-with-bands",
+  "source_id": "Rack_Pull_with_Bands",
+  "created_at": "2026-08-15T19:32:40.434431Z",
+  "updated_at": "2026-08-15T19:32:40.434431Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9742fc7c-2979-4ba1-bab7-9d421b5e4163",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6367e151-4d94-4538-a01e-c2a7a3121962",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rack Pull with Bands",
+      "aliases": [],
+      "instructions": [
+        "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Attach bands to the base of the rack, or secure them with dumbbells. Attach the other end to the bar. You may need to choke the bands to provide tension.",
+        "Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
+        "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement. Return the weight to the pins and repeat."
+      ]
+    },
+    "es": {
+      "name": "Rack pull con bandas",
+      "instructions": [
+        "Colócate en un rack de potencia con la barra sobre los pines. Los pines deben ajustarse al punto deseado: justo debajo de las rodillas, justo por encima o a la mitad del muslo. Fija las bandas a la base del rack o asegúralas con mancuernas. Conecta el otro extremo a la barra. Puede que necesites acortar las bandas para generar tensión.",
+        "Colócate contra la barra en la posición correcta de peso muerto. Tus pies deben estar debajo de las caderas, el agarre a la anchura de los hombros, la espalda arqueada y las caderas hacia atrás para activar los isquiotibiales. Como el peso suele ser alto, puedes usar un agarre mixto, un agarre de gancho o usar straps para ayudarte a sostener el peso.",
+        "Con la cabeza mirando al frente, extiende las caderas y las rodillas, jalando el peso hacia arriba y atrás hasta el bloqueo. Asegúrate de llevar los hombros hacia atrás al completar el movimiento. Regresa el peso a los pines y repite."
+      ]
+    }
+  }
+}

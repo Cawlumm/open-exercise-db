@@ -1,0 +1,46 @@
+{
+  "id": "c133ecd0-d923-44ab-a1e7-6a1ef568b49a",
+  "slug": "seated-front-deltoid",
+  "source_id": "Seated_Front_Deltoid",
+  "created_at": "2026-08-15T19:34:06.888716Z",
+  "updated_at": "2026-08-15T19:34:06.888716Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "static",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4ef46984-5611-4832-bddd-54709334f99a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "55a1510e-6cd6-4cb6-8764-5298e5bc36f9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Front Deltoid",
+      "aliases": [],
+      "instructions": [
+        "Sit upright on the floor with your legs bent, your partner standing behind you. Stick your arms straight out to your sides, with your palms facing the ground. Attempt to move them as far behind you as possible, as your assistant holds your wrists. This will be your starting position.",
+        "Keeping your elbows straight, attempt to move your arms to the front, with your partner gently restraining you to prevent any actual movement for 10-20 seconds.",
+        "Now, relax your muscles and allow your partner to gently increase the stretch on the shoulders and chest. Hold for 10 to 20 seconds."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de deltoides anterior sentado",
+      "instructions": [
+        "Siéntate erguido en el suelo con las piernas flexionadas y tu compañero de pie detrás de ti. Extiende los brazos rectos a los lados, con las palmas hacia el suelo. Intenta llevarlos lo más atrás posible, mientras tu ayudante te sujeta las muñecas. Esta será tu posición inicial.",
+        "Manteniendo los codos rectos, intenta llevar los brazos hacia el frente, mientras tu compañero te contiene suavemente para evitar cualquier movimiento real durante 10-20 segundos.",
+        "Ahora relaja los músculos y deja que tu compañero aumente suavemente el estiramiento en los hombros y el pecho. Mantén de 10 a 20 segundos."
+      ]
+    }
+  }
+}

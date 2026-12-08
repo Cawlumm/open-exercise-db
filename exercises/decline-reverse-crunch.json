@@ -1,0 +1,49 @@
+{
+  "id": "4e8b427a-2304-4d22-aa10-1c3643e55b2f",
+  "slug": "decline-reverse-crunch",
+  "source_id": "Decline_Reverse_Crunch",
+  "created_at": "2026-08-15T19:23:19.349872Z",
+  "updated_at": "2026-08-15T19:23:19.349872Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ef4bd4ed-573a-49e7-be71-16962963ff79",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b020d5d7-8c61-49b3-8bce-d7a07b3bcbe0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Reverse Crunch",
+      "aliases": [],
+      "instructions": [
+        "Lie on your back on a decline bench and hold on to the top of the bench with both hands. Don't let your body slip down from this position.",
+        "Hold your legs parallel to the floor using your abs to hold them there while keeping your knees and feet together. Tip: Your legs should be fully extended with a slight bend on the knee. This will be your starting position.",
+        "While exhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the bench. At the end of this movement your knees will be touching your chest.",
+        "Hold the contraction for a second and move your legs back to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominales inversos declinados",
+      "instructions": [
+        "Acuéstate boca arriba en un banco declinado y sujétate de la parte superior del banco con ambas manos. No dejes que tu cuerpo se deslice hacia abajo desde esta posición.",
+        "Mantén las piernas paralelas al suelo usando los abdominales para sostenerlas, con las rodillas y los pies juntos. Consejo: tus piernas deben estar completamente extendidas con una ligera flexión de rodilla. Esta será tu posición inicial.",
+        "Mientras exhalas, lleva las piernas hacia el torso al tiempo que enrollas la pelvis hacia atrás y levantas las caderas del banco. Al final de este movimiento tus rodillas tocarán tu pecho.",
+        "Mantén la contracción un segundo y regresa las piernas a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

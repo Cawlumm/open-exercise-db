@@ -1,0 +1,42 @@
+{
+  "id": "479072a3-3fc2-4aad-8440-3f39801db3ef",
+  "slug": "one-handed-hang",
+  "source_id": "One_Handed_Hang",
+  "created_at": "2026-08-15T19:31:12.639405Z",
+  "updated_at": "2026-08-15T19:31:12.639405Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6c5805f7-17ef-49c5-b1db-0ff9f18bc56c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c3df132a-0c41-448a-b32c-f4de75f1515a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Handed Hang",
+      "aliases": [],
+      "instructions": [
+        "Grab onto a chinup bar with one hand, using a pronated grip. Keep your feet on the floor or a step. Allow the majority of your weight to hang from that hand, while keeping your feet on the ground. Hold for 10-20 seconds and switch sides."
+      ]
+    },
+    "es": {
+      "name": "Suspensión con una mano",
+      "instructions": [
+        "Agarra una barra de dominadas con una mano, con agarre prono. Mantén los pies en el suelo o sobre un escalón. Deja que la mayor parte de tu peso cuelgue de esa mano, sin despegar los pies del suelo. Mantén de 10 a 20 segundos y cambia de lado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "6a2d3770-f932-4dc8-8f55-2b4eb8cbf13d",
+  "slug": "kneeling-cable-triceps-extension",
+  "source_id": "Kneeling_Cable_Triceps_Extension",
+  "created_at": "2026-08-15T19:28:31.927815Z",
+  "updated_at": "2026-08-15T19:28:31.927815Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3c059a5f-9b22-4cd3-a9fe-07a9a3c94c97",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9b42f2e3-d300-40a9-8b5c-1daae1570a54",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Cable Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Place a bench sideways in front of a high pulley machine.",
+        "Hold a straight bar attachment above your head with your hands about 6 inches apart with your palms facing down.",
+        "Face away from the machine and kneel.",
+        "Place your head and the back of your upper arms on the bench. Your elbows should be bent with the forearms pointing towards the high pulley. This will be your starting position.",
+        "While keeping your upper arms close to your head at all times with the elbows in, press the bar out in a semicircular motion until the elbows are locked and your arms are parallel to the floor. Contract the triceps hard and keep this position for a second. Exhale as you perform this movement.",
+        "Slowly return to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps de rodillas en polea",
+      "instructions": [
+        "Coloca un banco de lado frente a una máquina de polea alta.",
+        "Sujeta un accesorio de barra recta por encima de la cabeza con las manos separadas unos 15 cm y las palmas hacia abajo.",
+        "Da la espalda a la máquina y arrodíllate.",
+        "Apoya la cabeza y la parte posterior de la parte superior de los brazos en el banco. Los codos deben estar flexionados y los antebrazos apuntando hacia la polea alta. Esta será tu posición inicial.",
+        "Mientras mantienes la parte superior de los brazos cerca de la cabeza en todo momento y los codos hacia adentro, empuja la barra hacia afuera en un movimiento semicircular hasta que los codos queden extendidos y los brazos paralelos al suelo. Contrae con fuerza los tríceps y mantén esta posición durante un segundo. Exhala mientras realizas este movimiento.",
+        "Vuelve lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

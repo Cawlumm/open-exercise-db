@@ -1,0 +1,51 @@
+{
+  "id": "288b6275-f26e-443e-8464-326ee5a22703",
+  "slug": "reverse-hyperextension",
+  "source_id": "Reverse_Hyperextension",
+  "created_at": "2026-08-15T19:33:07.521193Z",
+  "updated_at": "2026-08-15T19:33:07.521193Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0cb47960-c191-4fd5-8820-cc7273b07382",
+      "license": "Unlicense"
+    },
+    {
+      "id": "712e8912-fa03-49cc-a419-75cb20208f49",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Hyperextension",
+      "aliases": [],
+      "instructions": [
+        "Place your feet between the pads after loading an appropriate weight. Lay on the top pad, allowing your hips to hang off the back, while grasping the handles to hold your position.",
+        "To begin the movement, flex the hips, pulling the legs forward.",
+        "Reverse the motion by extending the hips, kicking the leg back. It is very important not to over-extend the hip on this movement, stopping short of your full range of motion.",
+        "Return by again flexing the hip, pulling the carriage forward as far as you can.",
+        "Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Hiperextensión inversa",
+      "instructions": [
+        "Coloca los pies entre las almohadillas después de cargar un peso adecuado. Acuéstate boca abajo sobre la almohadilla superior, dejando que la cadera quede colgando por detrás, mientras te sujetas de las asas para mantener la posición.",
+        "Para comenzar el movimiento, flexiona la cadera llevando las piernas hacia adelante.",
+        "Invierte el movimiento extendiendo la cadera y pateando las piernas hacia atrás. Es muy importante no hiperextender la cadera en este movimiento; detente antes del rango completo de movimiento.",
+        "Regresa flexionando de nuevo la cadera, llevando el carro hacia adelante tanto como puedas.",
+        "Repite el número deseado de repeticiones."
+      ]
+    }
+  }
+}

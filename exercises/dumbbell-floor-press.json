@@ -1,0 +1,48 @@
+{
+  "id": "b97ff14f-a86c-4b3b-a972-6e144cf50dca",
+  "slug": "dumbbell-floor-press",
+  "source_id": "Dumbbell_Floor_Press",
+  "created_at": "2026-08-15T19:24:01.805282Z",
+  "updated_at": "2026-08-15T19:24:01.805282Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "powerlifting",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3c9b6a16-eca9-45e8-9627-ae9fc1e488b6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "39b72663-525b-4bac-9e2e-407fbd14270b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Floor Press",
+      "aliases": [],
+      "instructions": [
+        "Lay on the floor holding dumbbells in your hands. Your knees can be bent. Begin with the weights fully extended above you.",
+        "Lower the weights until your upper arm comes in contact with the floor. You can tuck your elbows to emphasize triceps size and strength, or to focus on your chest angle your arms to the side.",
+        "Pause at the bottom, and then bring the weight together at the top by extending through the elbows."
+      ]
+    },
+    "es": {
+      "name": "Press de suelo con mancuernas",
+      "instructions": [
+        "Acuéstate en el suelo sosteniendo mancuernas en las manos. Puedes tener las rodillas flexionadas. Empieza con las pesas completamente extendidas sobre ti.",
+        "Baja las pesas hasta que la parte superior del brazo toque el suelo. Puedes pegar los codos al cuerpo para enfatizar el tamaño y la fuerza de los tríceps, o abrir los brazos hacia los lados para enfocarte en el pecho.",
+        "Haz una pausa abajo y luego junta las pesas arriba extendiendo los codos."
+      ]
+    }
+  }
+}

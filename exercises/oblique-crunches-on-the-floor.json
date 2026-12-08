@@ -1,0 +1,49 @@
+{
+  "id": "62163eb6-ad30-46d7-ba88-082af11d6806",
+  "slug": "oblique-crunches-on-the-floor",
+  "source_id": "Oblique_Crunches_-_On_The_Floor",
+  "created_at": "2026-08-15T19:30:24.648434Z",
+  "updated_at": "2026-08-15T19:30:24.648434Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5bb305d5-1f06-4522-ba83-f63efd27504c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "61906e04-69a1-4a95-bb90-884b8991f5e4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Oblique Crunches - On The Floor",
+      "aliases": [],
+      "instructions": [
+        "Start out by lying on your right side with your legs lying on top of each other. Make sure your knees are bent a little bit.",
+        "Place your left hand behind your head.",
+        "Once you are in this set position, begin by moving your left elbow up as you would perform a normal crunch except this time the main emphasis is on your obliques.",
+        "Crunch as high as you can, hold the contraction for a second and then slowly drop back down into the starting position.",
+        "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (elevation) part of the exercise."
+      ]
+    },
+    "es": {
+      "name": "Crunch oblicuo en el suelo",
+      "instructions": [
+        "Comienza acostándote sobre el lado derecho con las piernas una sobre la otra. Asegúrate de que las rodillas estén un poco dobladas.",
+        "Coloca la mano izquierda detrás de la cabeza.",
+        "Una vez en esta posición, empieza subiendo el codo izquierdo como si hicieras un crunch normal, pero esta vez el énfasis principal está en los oblicuos.",
+        "Haz el crunch lo más alto que puedas, mantén la contracción durante un segundo y luego baja lentamente a la posición inicial.",
+        "Recuerda inhalar durante la parte excéntrica (de bajada) del ejercicio y exhalar durante la parte concéntrica (de subida)."
+      ]
+    }
+  }
+}

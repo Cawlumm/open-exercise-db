@@ -1,0 +1,45 @@
+{
+  "id": "ae990a01-fe1a-4a81-b755-10d4593bc551",
+  "slug": "calf-stretch-elbows-against-wall",
+  "source_id": "Calf_Stretch_Elbows_Against_Wall",
+  "created_at": "2026-08-15T19:21:12.090384Z",
+  "updated_at": "2026-08-15T19:21:12.090384Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "96cf4070-bdb1-4d06-86b3-0c91df0c40ff",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9a671c50-10c7-4680-95b2-f84e536d50fe",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Calf Stretch Elbows Against Wall",
+      "aliases": [],
+      "instructions": [
+        "Stand facing a wall from a couple feet away.",
+        "Lean against the wall, placing your weight on your forearms.",
+        "Attempt to keep your heels on the ground. Hold for 10-20 seconds. You may move further or closer the wall, making it more or less difficult, respectively."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de pantorrillas con codos contra la pared",
+      "instructions": [
+        "Párate de frente a una pared, a un par de pies de distancia.",
+        "Inclínate contra la pared, apoyando tu peso en los antebrazos.",
+        "Intenta mantener los talones en el suelo. Mantén de 10 a 20 segundos. Puedes alejarte o acercarte a la pared para hacerlo más o menos difícil, respectivamente."
+      ]
+    }
+  }
+}

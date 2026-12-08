@@ -1,0 +1,48 @@
+{
+  "id": "066741e7-8736-4c5a-95b7-9c13f7061be8",
+  "slug": "suspended-row",
+  "source_id": "Suspended_Row",
+  "created_at": "2026-08-15T19:37:57.144733Z",
+  "updated_at": "2026-08-15T19:37:57.144733Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "141dfb22-b9f2-4063-9f6a-69dcb4e133f5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d476a5cb-d122-4af2-b255-ea3d5810d3f7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Suspended Row",
+      "aliases": [],
+      "instructions": [
+        "Suspend your straps at around chest height. Take a handle in each hand and lean back. Keep your body erect and your head and chest up. Your arms should be fully extended. This will be your starting position.",
+        "Begin by flexing the elbow to initiate the movement. Protract your shoulder blades as you do so.",
+        "At the completion of the motion pause, and then return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Remo en suspensión",
+      "instructions": [
+        "Suspende las correas a la altura del pecho, aproximadamente. Toma un asa con cada mano e inclínate hacia atrás. Mantén el cuerpo erguido y la cabeza y el pecho arriba. Los brazos deben estar totalmente extendidos. Esta será tu posición inicial.",
+        "Comienza flexionando los codos para iniciar el movimiento. Protrae las escápulas mientras lo haces.",
+        "Al completar el movimiento, haz una pausa y luego vuelve a la posición inicial."
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "311e6d24-0ed8-4693-8e6c-824a3aab2e21",
+  "slug": "cocoons",
+  "source_id": "Cocoons",
+  "created_at": "2026-08-15T19:22:29.206438Z",
+  "updated_at": "2026-08-15T19:22:29.206438Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "59f01b97-cace-4c96-8481-325e241fe52c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "29a32f1d-0255-4da6-a289-10b0935eabad",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cocoons",
+      "aliases": [],
+      "instructions": [
+        "Begin by lying on your back on the ground. Your legs should be straight and your arms extended behind your head. This will be your starting position.",
+        "To perform the movement, tuck the knees toward your chest, rotating your pelvis to lift your glutes from the floor. As you do so, flex the spine, bringing your arms back over your head to perform a simultaneous crunch motion.",
+        "After a brief pause, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Capullos",
+      "instructions": [
+        "Comienza acostado boca arriba en el suelo. Las piernas deben estar rectas y los brazos extendidos detrás de la cabeza. Esta será tu posición inicial.",
+        "Para realizar el movimiento, lleva las rodillas hacia el pecho, rotando la pelvis para despegar los glúteos del suelo. Al hacerlo, flexiona la columna, llevando los brazos de vuelta sobre la cabeza para hacer un crunch simultáneo.",
+        "Tras una breve pausa, vuelve a la posición inicial."
+      ]
+    }
+  }
+}

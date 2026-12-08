@@ -1,0 +1,46 @@
+{
+  "id": "8c401814-8d96-4f26-9f6c-f1748682e660",
+  "slug": "pull-through",
+  "source_id": "Pull_Through",
+  "created_at": "2026-08-15T19:32:17.315709Z",
+  "updated_at": "2026-08-15T19:32:17.315709Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2211775a-4c29-4929-bc53-18e196ddb9bc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e56239dd-4ed3-429b-ae65-f036e94fa27e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pull Through",
+      "aliases": [],
+      "instructions": [
+        "Begin standing a few feet in front of a low pulley with a rope or handle attached. Face away from the machine, straddling the cable, with your feet set wide apart.",
+        "Begin the movement by reaching through your legs as far as possible, bending at the hips. Keep your knees slightly bent. Keeping your arms straight, extend through the hip to stand straight up. Avoid pulling upward through the shoulders; all of the motion should originate through the hips."
+      ]
+    },
+    "es": {
+      "name": "Pull through en polea",
+      "instructions": [
+        "Comienza de pie, a unos pocos metros frente a una polea baja con una cuerda o manija conectada. Mira en dirección contraria a la máquina, con el cable entre las piernas y los pies bien separados.",
+        "Comienza el movimiento estirándote entre las piernas lo más lejos posible, flexionando las caderas. Mantén las rodillas ligeramente flexionadas. Con los brazos rectos, extiende la cadera para ponerte de pie por completo. Evita jalar hacia arriba con los hombros; todo el movimiento debe originarse en las caderas."
+      ]
+    }
+  }
+}

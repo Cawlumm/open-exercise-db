@@ -1,0 +1,48 @@
+{
+  "id": "77631dcf-25d4-4a9d-8e13-fd9647eba0e2",
+  "slug": "single-leg-high-box-squat",
+  "source_id": "Single-Leg_High_Box_Squat",
+  "created_at": "2026-08-15T19:34:59.492506Z",
+  "updated_at": "2026-08-15T19:34:59.492506Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "18126847-b369-446b-958c-324d13d9ee11",
+      "license": "Unlicense"
+    },
+    {
+      "id": "99498dff-fdde-41e5-a2da-5347966a78d5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single-Leg High Box Squat",
+      "aliases": [],
+      "instructions": [
+        "Position a box in a rack. Secure a band or rope in place above the box.",
+        "Standing in front of it, step onto the box to a full standing position, letting your other leg remain unsupported. Hold onto the band for balance",
+        ". Continue stepping up and down on the same leg before switching to the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla a una pierna en cajón alto",
+      "instructions": [
+        "Coloca un cajón en un rack. Fija una banda elástica o una cuerda en un punto por encima del cajón.",
+        "De pie frente al cajón, sube a él hasta quedar de pie por completo, dejando la otra pierna sin apoyo. Sujétate de la banda para mantener el equilibrio.",
+        "Continúa subiendo y bajando con la misma pierna antes de cambiar al lado opuesto."
+      ]
+    }
+  }
+}

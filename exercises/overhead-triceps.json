@@ -1,0 +1,46 @@
+{
+  "id": "101cda14-f0bb-41ed-bb10-44c3eaf1f4e0",
+  "slug": "overhead-triceps",
+  "source_id": "Overhead_Triceps",
+  "created_at": "2026-08-15T19:31:29.434867Z",
+  "updated_at": "2026-08-15T19:31:29.434867Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "lats"
+  ],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "static",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f6fe1193-90b0-4279-b520-66c47ecd997a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3745dd95-8018-447c-8c00-94558bf7a2ea",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Overhead Triceps",
+      "aliases": [],
+      "instructions": [
+        "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your elbow and wrist. This will be your starting position.",
+        "Attempt to extend the arm straight into the air as your partner prevents you from doing actually doing so.",
+        "After 10-20 seconds, relax the arm and allow your partner to further stretch the tricep by applying gentle pressure to the wrist. Hold for 10-20 seconds, and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de tríceps sobre la cabeza",
+      "instructions": [
+        "Siéntate erguido en el suelo con tu compañero detrás de ti. Levanta un brazo en línea recta hacia arriba y flexiona el codo, intentando tocarte la espalda con la mano. Tu compañero debe sujetarte el codo y la muñeca. Esta será tu posición inicial.",
+        "Intenta extender el brazo en línea recta hacia el aire mientras tu compañero te lo impide.",
+        "Después de 10 a 20 segundos, relaja el brazo y deja que tu compañero estire aún más el tríceps aplicando una presión suave sobre la muñeca. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

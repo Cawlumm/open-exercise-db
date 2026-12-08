@@ -1,0 +1,50 @@
+{
+  "id": "4d5ef3c8-6d42-4b3b-9150-c30ca4ff658e",
+  "slug": "kneeling-single-arm-high-pulley-row",
+  "source_id": "Kneeling_Single-Arm_High_Pulley_Row",
+  "created_at": "2026-08-15T19:28:38.051543Z",
+  "updated_at": "2026-08-15T19:28:38.051543Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6f6c5a3b-f9d2-4c7d-9960-f15d6331bd0e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a71644b7-ac7c-4e38-9108-c0f3c3aa6854",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Single-Arm High Pulley Row",
+      "aliases": [],
+      "instructions": [
+        "Attach a single handle to a high pulley and make your weight selection.",
+        "Kneel in front of the cable tower, taking the cable with one hand with your arm extended. This will be your starting position.",
+        "Starting with your palm facing forward, pull the weight down to your torso by flexing the elbow and retract the shoulder blade. As you do so, rotate the wrist so that at the completion of the movement, your palm is now facing you.",
+        "After a brief pause, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Remo de rodillas a un brazo en polea alta",
+      "instructions": [
+        "Conecta una manija sencilla a una polea alta y selecciona el peso.",
+        "Arrodíllate frente a la torre de poleas y toma el cable con una mano, con el brazo extendido. Esta será tu posición inicial.",
+        "Comenzando con la palma hacia adelante, jala el peso hacia el torso flexionando el codo y retrayendo la escápula. Mientras lo haces, gira la muñeca de modo que al terminar el movimiento la palma quede hacia ti.",
+        "Después de una breve pausa, vuelve a la posición inicial."
+      ]
+    }
+  }
+}

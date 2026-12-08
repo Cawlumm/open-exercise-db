@@ -1,0 +1,55 @@
+{
+  "id": "2c600bed-c59b-4eeb-9990-59d947c67c74",
+  "slug": "front-cone-hops-or-hurdle-hops",
+  "source_id": "Front_Cone_Hops_or_hurdle_hops",
+  "created_at": "2026-08-15T19:26:09.374152Z",
+  "updated_at": "2026-08-15T19:26:09.374152Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2250898e-ee43-4a57-a586-ac8d9f6bb888",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9871a9ae-0dd5-4dc4-a340-91513ac51658",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Cone Hops (or hurdle hops)",
+      "aliases": [],
+      "instructions": [
+        "Set up a row of cones or other small barriers, placing them a few feet apart.",
+        "Stand in front of the first cone with your feet shoulder width apart. This will be your starting position.",
+        "Begin by jumping with both feet over the first cone, swinging both arms as you jump.",
+        "Absorb the impact of landing by bending the knees, rebounding out of the first leap by jumping over the next cone.",
+        "Continue until you have jumped over all of the cones."
+      ]
+    },
+    "es": {
+      "name": "Saltos frontales sobre conos (o sobre vallas)",
+      "instructions": [
+        "Prepara una fila de conos u otras barreras pequeñas, colocándolos a un par de pies de distancia entre sí.",
+        "Párate frente al primer cono con los pies separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Empieza saltando con ambos pies sobre el primer cono, balanceando ambos brazos al saltar.",
+        "Absorbe el impacto del aterrizaje flexionando las rodillas y rebota del primer salto saltando sobre el siguiente cono.",
+        "Continúa hasta haber saltado sobre todos los conos."
+      ]
+    }
+  }
+}

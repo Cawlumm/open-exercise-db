@@ -1,0 +1,43 @@
+{
+  "id": "29ef03a1-4c48-4fd7-aede-27ba3ecb86eb",
+  "slug": "side-neck-stretch",
+  "source_id": "Side_Neck_Stretch",
+  "created_at": "2026-08-15T19:34:47.82118Z",
+  "updated_at": "2026-08-15T19:34:47.82118Z",
+  "muscle_group": "neck",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "52ac8d57-b36f-4ccb-ad47-e37e4180ecb6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ffbddbc4-afb3-4098-aaa0-797e8683d45d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Neck Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start with your shoulders relaxed, gently tilt your head towards your shoulder.",
+        "Assist stretch with a gentle pull on the side of the head."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento lateral de cuello",
+      "instructions": [
+        "Comienza con los hombros relajados e inclina suavemente la cabeza hacia el hombro.",
+        "Ayuda al estiramiento con un suave tirón en el costado de la cabeza."
+      ]
+    }
+  }
+}

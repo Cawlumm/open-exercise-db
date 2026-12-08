@@ -1,0 +1,43 @@
+{
+  "id": "55285ed2-5de9-4e23-a806-a32e6dafc856",
+  "slug": "quadriceps-smr",
+  "source_id": "Quadriceps-SMR",
+  "created_at": "2026-08-15T19:32:35.561078Z",
+  "updated_at": "2026-08-15T19:32:35.561078Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "08f79b8f-d635-4c05-8552-fc301900fc99",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ae67a1a5-cfc6-43d5-b306-7ea64c6dc0f6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Quadriceps-SMR",
+      "aliases": [],
+      "instructions": [
+        "Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.",
+        "Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de cuádriceps con rodillo",
+      "instructions": [
+        "Acuéstate boca abajo en el suelo con tu peso apoyado en las manos o los antebrazos. Coloca un rodillo de espuma debajo de una pierna, sobre el cuádriceps, y mantén el pie despegado del suelo. Asegúrate de relajar la pierna lo más posible. Esta será tu posición inicial.",
+        "Trasladando a la pierna que vas a estirar todo el peso que puedas tolerar, rueda sobre el rodillo desde arriba de la rodilla hasta debajo de la cadera, manteniendo los puntos de tensión de 10 a 30 segundos. Cambia de lado."
+      ]
+    }
+  }
+}

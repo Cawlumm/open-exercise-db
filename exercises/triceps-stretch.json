@@ -1,0 +1,43 @@
+{
+  "id": "ef311a07-9f34-40e6-8082-015613443975",
+  "slug": "triceps-stretch",
+  "source_id": "Triceps_Stretch",
+  "created_at": "2026-08-15T19:38:23.610635Z",
+  "updated_at": "2026-08-15T19:38:23.610635Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "lats"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "288676f4-30e1-4bca-b0e1-2ad99dd1a965",
+      "license": "Unlicense"
+    },
+    {
+      "id": "835088c1-08a1-468f-a21e-f1b65bef52e8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Triceps Stretch",
+      "aliases": [],
+      "instructions": [
+        "Reach your hand behind your head, grasp your elbow and gently pull. Hold for 10 to 20 seconds, then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de tríceps",
+      "instructions": [
+        "Lleva la mano detrás de la cabeza, sujeta el codo y jala suavemente. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

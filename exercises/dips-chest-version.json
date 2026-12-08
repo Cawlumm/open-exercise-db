@@ -1,0 +1,50 @@
+{
+  "id": "2f541ee5-0218-495a-85b8-84d6753c5c14",
+  "slug": "dips-chest-version",
+  "source_id": "Dips_-_Chest_Version",
+  "created_at": "2026-08-15T19:23:29.133871Z",
+  "updated_at": "2026-08-15T19:23:29.133871Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "50bc60cd-5ab0-4476-816e-ebb862b991de",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a400753b-545f-4bc6-b47f-7c3bc44ab9de",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dips - Chest Version",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need access to parallel bars. To get yourself into the starting position, hold your body at arms length (arms locked) above the bars.",
+        "While breathing in, lower yourself slowly with your torso leaning forward around 30 degrees or so and your elbows flared out slightly until you feel a slight stretch in the chest.",
+        "Once you feel the stretch, use your chest to bring your body back to the starting position as you breathe out. Tip: Remember to squeeze the chest at the top of the movement for a second.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Fondos - versión para pecho",
+      "instructions": [
+        "Para este ejercicio necesitarás unas barras paralelas. Para llegar a la posición inicial, sostén el cuerpo con los brazos extendidos (bloqueados) sobre las barras.",
+        "Mientras inhalas, baja lentamente con el torso inclinado hacia adelante unos 30 grados y los codos ligeramente abiertos, hasta sentir un ligero estiramiento en el pecho.",
+        "Cuando sientas el estiramiento, usa el pecho para regresar el cuerpo a la posición inicial mientras exhalas. Consejo: recuerda apretar el pecho un segundo en la parte alta del movimiento.",
+        "Repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

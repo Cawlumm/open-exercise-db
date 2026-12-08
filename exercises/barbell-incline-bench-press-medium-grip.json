@@ -1,0 +1,52 @@
+{
+  "id": "651d075b-c0f2-4cf9-88ab-9952bb6b93f0",
+  "slug": "barbell-incline-bench-press-medium-grip",
+  "source_id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "created_at": "2026-08-15T19:18:15.213648Z",
+  "updated_at": "2026-08-15T19:18:15.213648Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1923f153-41fb-41f9-a5ac-db6f6703e376",
+      "license": "Unlicense"
+    },
+    {
+      "id": "73bbd670-0bdf-42b2-9fdc-cf429f39030b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Incline Bench Press - Medium Grip",
+      "aliases": [],
+      "instructions": [
+        "Lie back on an incline bench. Using a medium-width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+        "As you breathe in, come down slowly until you feel the bar on you upper chest.",
+        "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly again. Tip: it should take at least twice as long to go down than to come up.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ]
+    },
+    "es": {
+      "name": "Press de banca inclinado con barra - agarre medio",
+      "instructions": [
+        "Acuéstate en un banco inclinado. Con un agarre de ancho medio (un agarre que forme un ángulo de 90 grados entre los antebrazos y la parte superior de los brazos a mitad del movimiento), levanta la barra del rack y sostenla recta sobre ti con los brazos bloqueados. Esta será tu posición inicial.",
+        "Mientras inhalas, baja lentamente hasta sentir la barra sobre la parte alta del pecho.",
+        "Después de una pausa de un segundo, regresa la barra a la posición inicial mientras exhalas y empujas la barra con los músculos del pecho. Bloquea los brazos en la posición contraída, aprieta el pecho, mantén un segundo y luego empieza a bajar lentamente otra vez. Consejo: bajar debe tomar al menos el doble de tiempo que subir.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cuando termines, coloca la barra de nuevo en el rack."
+      ]
+    }
+  }
+}

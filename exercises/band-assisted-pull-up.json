@@ -1,0 +1,50 @@
+{
+  "id": "fedc49b1-d5a4-40b3-9ad5-a60c4a28980a",
+  "slug": "band-assisted-pull-up",
+  "source_id": "Band_Assisted_Pull-Up",
+  "created_at": "2026-08-15T19:17:41.535745Z",
+  "updated_at": "2026-08-15T19:17:41.535745Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "abdominals",
+    "forearms",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "27096268-2c88-40a4-9a04-58db63ceb40a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "38370538-e144-47ed-87ef-93af576d00c1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Band Assisted Pull-Up",
+      "aliases": [],
+      "instructions": [
+        "Choke the band around the center of the pullup bar. You can use different bands to provide varying levels of assistance.",
+        "Pull the end of the band down, and place one bent knee into the loop, ensuring it won't slip out. Take a medium to wide grip on the bar. This will be your starting position.",
+        "Pull yourself upward by contracting the lats as you flex the elbow. The elbow should be driven to your side. Pull to the front, attempting to get your chin over the bar. Avoid swinging or jerking movements.",
+        "After a brief pause, return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Dominadas asistidas con banda elástica",
+      "instructions": [
+        "Pasa la banda por el centro de la barra de dominadas, haciendo un nudo corredizo. Puedes usar distintas bandas para obtener diferentes niveles de asistencia.",
+        "Jala el extremo de la banda hacia abajo y coloca una rodilla flexionada en el lazo, asegurándote de que no se salga. Toma la barra con un agarre medio a amplio. Esta será tu posición inicial.",
+        "Sube el cuerpo contrayendo los dorsales mientras flexionas el codo. El codo debe dirigirse hacia tu costado. Sube hacia el frente, intentando pasar la barbilla por encima de la barra. Evita balancearte o hacer movimientos bruscos.",
+        "Después de una breve pausa, regresa a la posición inicial."
+      ]
+    }
+  }
+}

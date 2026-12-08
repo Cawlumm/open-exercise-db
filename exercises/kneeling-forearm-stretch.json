@@ -1,0 +1,43 @@
+{
+  "id": "c6509dc9-d074-4534-b220-20b6c3460c68",
+  "slug": "kneeling-forearm-stretch",
+  "source_id": "Kneeling_Forearm_Stretch",
+  "created_at": "2026-08-15T19:28:33.190876Z",
+  "updated_at": "2026-08-15T19:28:33.190876Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7d358dce-551a-4c33-b183-09cd6eec0135",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4128afb2-e9a1-4096-b8ae-4a45a919c891",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Forearm Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start by kneeling on a mat with your palms flat and your fingers pointing back toward your knees.",
+        "Slowly lean back keeping your palms flat on the floor until you feel a stretch in your wrists and forearms. Hold for 20-30 seconds."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de antebrazos de rodillas",
+      "instructions": [
+        "Comienza arrodillado sobre una colchoneta con las palmas planas y los dedos apuntando hacia atrás, hacia las rodillas.",
+        "Inclínate lentamente hacia atrás manteniendo las palmas planas en el suelo hasta que sientas un estiramiento en las muñecas y los antebrazos. Mantén durante 20-30 segundos."
+      ]
+    }
+  }
+}

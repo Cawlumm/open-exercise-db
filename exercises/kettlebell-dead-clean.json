@@ -1,0 +1,51 @@
+{
+  "id": "6d67e49f-d422-4b33-b685-fa3e0e35f475",
+  "slug": "kettlebell-dead-clean",
+  "source_id": "Kettlebell_Dead_Clean",
+  "created_at": "2026-08-15T19:28:04.255648Z",
+  "updated_at": "2026-08-15T19:28:04.255648Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b7296c38-96ac-49a0-9d44-18a68b926bd5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5d069db2-f61f-4bf3-8b74-3306c2f71599",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Dead Clean",
+      "aliases": [],
+      "instructions": [
+        "Place kettlebell between your feet. To get in the starting position, push your butt back and look straight ahead.",
+        "Clean the kettlebell to your shoulder. Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so.",
+        "Lower the kettlebell, keeping the hamstrings loaded by keeping your back straight and your butt out."
+      ]
+    },
+    "es": {
+      "name": "Cargada desde el suelo con kettlebell",
+      "instructions": [
+        "Coloca la kettlebell entre tus pies. Para adoptar la posición inicial, lleva los glúteos hacia atrás y mira al frente.",
+        "Haz una cargada de la kettlebell hasta el hombro. Lleva la kettlebell a los hombros extendiendo las piernas y la cadera mientras la subes hacia el hombro. La muñeca debe rotar mientras lo haces.",
+        "Baja la kettlebell manteniendo los isquiotibiales cargados, con la espalda recta y los glúteos hacia atrás."
+      ]
+    }
+  }
+}

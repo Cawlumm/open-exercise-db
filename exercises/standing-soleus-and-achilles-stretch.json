@@ -1,0 +1,43 @@
+{
+  "id": "d32785b8-9c48-47b9-beef-3911f87225e9",
+  "slug": "standing-soleus-and-achilles-stretch",
+  "source_id": "Standing_Soleus_And_Achilles_Stretch",
+  "created_at": "2026-08-15T19:37:21.533105Z",
+  "updated_at": "2026-08-15T19:37:21.533105Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "452b9449-4544-4cbb-94fe-e5f6a7cb2788",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c357fbfe-1467-4c28-9281-3950ca0d093d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Soleus And Achilles Stretch",
+      "aliases": [],
+      "instructions": [
+        "Stand with your feet hip-distance apart, one foot slightly in front of the other.",
+        "Bend both knees, keeping your back heel on the floor. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de sóleo y tendón de Aquiles de pie",
+      "instructions": [
+        "Párate con los pies separados al ancho de las caderas y un pie ligeramente adelante del otro.",
+        "Flexiona ambas rodillas manteniendo el talón de atrás apoyado en el suelo. Cambia de lado."
+      ]
+    }
+  }
+}

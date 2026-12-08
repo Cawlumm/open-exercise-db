@@ -1,0 +1,45 @@
+{
+  "id": "9c39bb0c-b690-4a2f-9ee1-fd867afd949d",
+  "slug": "walking-treadmill",
+  "source_id": "Walking_Treadmill",
+  "created_at": "2026-08-15T19:38:46.23611Z",
+  "updated_at": "2026-08-15T19:38:46.23611Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7c7dcd0c-e075-424e-a40d-404896a8cf2e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b7ca43ca-b676-4f6c-9f0f-b61037ca0d38",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Walking, Treadmill",
+      "aliases": [],
+      "instructions": [
+        "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+        "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than walking outside. When walking, you should move at a moderate to fast pace, not a leisurely one. Being an activity of lower intensity, walking doesn't burn as many calories as some other activities, but still provides great benefit. A 150 lb person will burn about 175 calories walking 4 miles per hour for 30 minutes, compared to 450 calories running twice as fast. Maintain proper posture as you walk, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+      ]
+    },
+    "es": {
+      "name": "Caminar en cinta",
+      "instructions": [
+        "Para empezar, sube a la cinta y selecciona la opción deseada en el menú. La mayoría de las cintas tienen un ajuste manual, o puedes elegir un programa. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. La inclinación se puede ajustar para cambiar la intensidad del entrenamiento.",
+        "Las cintas ofrecen comodidad y beneficios cardiovasculares, y por lo general tienen menos impacto que caminar al aire libre. Al caminar, debes moverte a un ritmo de moderado a rápido, no a paso tranquilo. Al ser una actividad de menor intensidad, caminar no quema tantas calorías como otras actividades, pero aun así ofrece grandes beneficios. Una persona de 150 lb quemará unas 175 calorías caminando a 4 millas por hora durante 30 minutos, frente a 450 calorías corriendo al doble de velocidad. Mantén una postura correcta al caminar y sujétate de los agarraderos solo cuando sea necesario, por ejemplo al bajar de la cinta o al revisar tu frecuencia cardíaca."
+      ]
+    }
+  }
+}

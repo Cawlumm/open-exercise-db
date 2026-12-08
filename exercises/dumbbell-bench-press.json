@@ -1,0 +1,52 @@
+{
+  "id": "3e7284f4-151e-4227-a9c6-c6834e97c638",
+  "slug": "dumbbell-bench-press",
+  "source_id": "Dumbbell_Bench_Press",
+  "created_at": "2026-08-15T19:23:53.989701Z",
+  "updated_at": "2026-08-15T19:23:53.989701Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "dc0901e9-8895-4cdd-818b-23edb3013607",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9e5fcdb6-1aea-444a-8c1a-6b60b0c72bd6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Bench Press",
+      "aliases": [],
+      "instructions": [
+        "Lie down on a flat bench with a dumbbell in each hand resting on top of your thighs. The palms of your hands will be facing each other.",
+        "Then, using your thighs to help raise the dumbbells up, lift the dumbbells one at a time so that you can hold them in front of you at shoulder width.",
+        "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. The dumbbells should be just to the sides of your chest, with your upper arm and forearm creating a 90 degree angle. Be sure to maintain full control of the dumbbells at all times. This will be your starting position.",
+        "Then, as you breathe out, use your chest to push the dumbbells up. Lock your arms at the top of the lift and squeeze your chest, hold for a second and then begin coming down slowly. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
+        "Repeat the movement for the prescribed amount of repetitions of your training program."
+      ]
+    },
+    "es": {
+      "name": "Press de banca con mancuernas",
+      "instructions": [
+        "Acuéstate en un banco plano con una mancuerna en cada mano apoyada sobre los muslos. Las palmas de las manos estarán una frente a la otra.",
+        "Luego, usando los muslos para ayudarte a subir las mancuernas, levántalas una a la vez para poder sostenerlas frente a ti a la altura de los hombros.",
+        "Una vez a la altura de los hombros, gira las muñecas hacia adelante para que las palmas queden mirando hacia afuera. Las mancuernas deben quedar justo a los lados del pecho, con el brazo y el antebrazo formando un ángulo de 90 grados. Asegúrate de mantener el control total de las mancuernas en todo momento. Esta será tu posición inicial.",
+        "Luego, mientras exhalas, empuja las mancuernas hacia arriba con el pecho. Bloquea los brazos en la parte alta del movimiento y aprieta el pecho, sostén un segundo y luego empieza a bajar lentamente. Consejo: lo ideal es que bajar el peso tarde aproximadamente el doble que subirlo.",
+        "Repite el movimiento el número de repeticiones indicado en tu programa de entrenamiento."
+      ]
+    }
+  }
+}

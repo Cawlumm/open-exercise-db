@@ -1,0 +1,47 @@
+{
+  "id": "d0aaae8a-8901-4dfc-8ab2-fe9d59a354e4",
+  "slug": "kettlebell-seesaw-press",
+  "source_id": "Kettlebell_Seesaw_Press",
+  "created_at": "2026-08-15T19:28:14.730402Z",
+  "updated_at": "2026-08-15T19:28:14.730402Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d95e3519-4bd4-4217-8647-466ba6af2a65",
+      "license": "Unlicense"
+    },
+    {
+      "id": "513fef6a-c09f-471c-afce-24a47a10ae63",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Seesaw Press",
+      "aliases": [],
+      "instructions": [
+        "Clean two kettlebells two your shoulders.",
+        "Press one kettlebell.",
+        "Lower the kettlebell and immediately press the other kettlebell. Make sure to do the same amount of reps on both sides."
+      ]
+    },
+    "es": {
+      "name": "Press de balancín con kettlebell",
+      "instructions": [
+        "Haz una cargada de dos kettlebells hasta los hombros.",
+        "Empuja una kettlebell hacia arriba.",
+        "Baja la kettlebell e inmediatamente empuja la otra. Asegúrate de hacer el mismo número de repeticiones con ambos lados."
+      ]
+    }
+  }
+}

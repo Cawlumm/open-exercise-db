@@ -1,0 +1,49 @@
+{
+  "id": "bacba2ae-c48a-4374-93c4-37b7e4b9d721",
+  "slug": "front-cable-raise",
+  "source_id": "Front_Cable_Raise",
+  "created_at": "2026-08-15T19:26:07.348243Z",
+  "updated_at": "2026-08-15T19:26:07.348243Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6eae2c4b-e1ed-4349-ba42-738f23f3e99d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c98bda9f-aa79-4183-a609-4d64bc3f6ae1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Cable Raise",
+      "aliases": [],
+      "instructions": [
+        "Select the weight on a low pulley machine and grasp the single hand cable attachment that is attached to the low pulley with your left hand.",
+        "Face away from the pulley and put your arm straight down with the hand cable attachment in front of your thighs at arms' length with the palms of the hand facing your thighs. This will be your starting position.",
+        "While maintaining the torso stationary (no swinging), lift the left arm to the front with a slight bend on the elbow and the palms of the hand always faces down. Continue to go up until you arm is slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top.",
+        "Now as you inhale lower the arm back down slowly to the starting position.",
+        "Once all of the recommended amount of repetitions have been performed for this arm, switch arms and perform the exercise with the right one."
+      ]
+    },
+    "es": {
+      "name": "Elevación frontal en polea",
+      "instructions": [
+        "Selecciona el peso en una máquina de polea baja y toma con la mano izquierda el agarre individual conectado a la polea baja.",
+        "Colócate de espaldas a la polea y deja el brazo recto hacia abajo con el agarre frente a tus muslos, con el brazo extendido y la palma de la mano mirando hacia los muslos. Esta será tu posición inicial.",
+        "Manteniendo el torso quieto (sin balancearte), sube el brazo izquierdo al frente con una ligera flexión de codo y con la palma de la mano siempre mirando hacia abajo. Continúa subiendo hasta que el brazo quede ligeramente por encima de la paralela al suelo. Exhala durante esta parte del movimiento y haz una pausa de un segundo arriba.",
+        "Ahora, mientras inhalas, baja lentamente el brazo a la posición inicial.",
+        "Una vez realizadas todas las repeticiones recomendadas con este brazo, cambia de brazo y haz el ejercicio con el derecho."
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "7b788cb1-1f8d-44c4-8003-ce8d7af6c7e5",
+  "slug": "see-saw-press-alternating-side-press",
+  "source_id": "See-Saw_Press_Alternating_Side_Press",
+  "created_at": "2026-08-15T19:34:29.790894Z",
+  "updated_at": "2026-08-15T19:34:29.790894Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "248a6542-4877-4dd9-96cc-72de645986c2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "22dc9236-c5ba-4b40-a10c-8e4fa406cbae",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "See-Saw Press (Alternating Side Press)",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell with each hand and stand up erect.",
+        "Clean (lift) the dumbbells to the chest/shoulder level and then rotate your wrists so that your palms are facing towards you as if you were getting ready to perform an Arnold Press. This will be your starting position.",
+        "Now start extending your left arm overhead as you rotate the wrist so that the palm of your hand faces forward as you go up. Your elbows should come out also as you lift the weight. Simultaneously, you will also be bending from your hip to your opposite side. Tip: If you perform the exercise correctly, is should look as if you are trying to reach for something overhead on the right hand side of your body, but with your left arm. Breathe out as you perform this movement.",
+        "Once you reach the top position breathe in. Then, with the weight fully extended overhead and you bent over to your right hand side, begin the movement to the left side.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press de balancín (press lateral alterno)",
+      "instructions": [
+        "Toma una mancuerna en cada mano y ponte de pie, erguido.",
+        "Sube (cargada) las mancuernas hasta la altura del pecho y los hombros y luego gira las muñecas de modo que las palmas queden hacia ti, como si te prepararas para hacer un press Arnold. Esta será tu posición inicial.",
+        "Ahora comienza a extender el brazo izquierdo por encima de la cabeza mientras giras la muñeca para que la palma de la mano mire hacia adelante al subir. Los codos también deben abrirse al levantar el peso. Al mismo tiempo, te inclinarás desde la cadera hacia el lado opuesto. Consejo: si haces el ejercicio correctamente, debería parecer que intentas alcanzar algo por encima de ti, del lado derecho de tu cuerpo, pero con el brazo izquierdo. Exhala mientras realizas este movimiento.",
+        "Una vez que llegues a la posición alta, inhala. Luego, con el peso completamente extendido sobre la cabeza y tú inclinado hacia tu lado derecho, comienza el movimiento hacia el lado izquierdo.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

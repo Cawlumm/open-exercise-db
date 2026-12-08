@@ -1,0 +1,49 @@
+{
+  "id": "3f1f7be5-8dce-4212-ba23-3e5e68e4235c",
+  "slug": "reverse-barbell-curl",
+  "source_id": "Reverse_Barbell_Curl",
+  "created_at": "2026-08-15T19:32:56.440006Z",
+  "updated_at": "2026-08-15T19:32:56.440006Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "93b96bf4-dc6d-4e51-80ea-fccaeca3fb14",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2c6803d6-0727-4805-916d-a7af59c413e0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Barbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Stand up with your torso upright while holding a barbell at shoulder width with the elbows close to the torso. The palm of your hands should be facing down (pronated grip). This will be your starting position.",
+        "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
+        "Slowly begin to bring the bar back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl inverso con barra",
+      "instructions": [
+        "Ponte de pie con el torso erguido mientras sostienes una barra con las manos a la anchura de los hombros y los codos pegados al torso. Las palmas de las manos deben mirar hacia abajo (agarre prono). Esta será tu posición inicial.",
+        "Mientras mantienes los brazos quietos, flexiona los codos para subir el peso contrayendo los bíceps mientras exhalas. Solo deben moverse los antebrazos. Continúa el movimiento hasta que los bíceps estén completamente contraídos y la barra esté a la altura de los hombros. Mantén la contracción durante un segundo mientras aprietas el músculo.",
+        "Lentamente, comienza a bajar la barra a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

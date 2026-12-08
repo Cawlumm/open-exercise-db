@@ -1,0 +1,44 @@
+{
+  "id": "a8fc8e01-5d68-45d4-bb37-609e3f50db89",
+  "slug": "side-leg-raises",
+  "source_id": "Side_Leg_Raises",
+  "created_at": "2026-08-15T19:34:45.260261Z",
+  "updated_at": "2026-08-15T19:34:45.260261Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "34918607-fae7-4f3e-9b97-1fae75665279",
+      "license": "Unlicense"
+    },
+    {
+      "id": "da9ecc59-fdab-43b8-a85d-97101753e8a4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Leg Raises",
+      "aliases": [],
+      "instructions": [
+        "Stand next to a chair, which you may hold onto as a support. Stand on one leg. This will be your starting position.",
+        "Keeping your leg straight, raise it as far out to the side as possible, and swing it back down, allowing it to cross the opposite leg.",
+        "Repeat this swinging motion 5-10 times, increasing the range of motion as you do so."
+      ]
+    },
+    "es": {
+      "name": "Elevaciones laterales de pierna",
+      "instructions": [
+        "Párate junto a una silla, de la que puedes sujetarte como apoyo. Apóyate sobre una pierna. Esta será tu posición inicial.",
+        "Manteniendo la pierna recta, súbela hacia el lado lo más lejos posible y balancéala hacia abajo, dejando que cruce la pierna opuesta.",
+        "Repite este movimiento de balanceo de 5 a 10 veces, aumentando el rango de movimiento a medida que avanzas."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "30f34118-d80e-40e7-9dee-34901ac1ecc6",
+  "slug": "round-the-world-shoulder-stretch",
+  "source_id": "Round_The_World_Shoulder_Stretch",
+  "created_at": "2026-08-15T19:33:29.790324Z",
+  "updated_at": "2026-08-15T19:33:29.790324Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "chest"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8f788ecf-9cd8-4719-a715-6822f97e1727",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6a18965d-0ade-4f20-9bdc-a8dddabec0f0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Round The World Shoulder Stretch",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight with your legs together, holding a bodybar or broomstick.",
+        "Hold the pole behind your hips with a wider than shoulder width grip. Your palms should be down and your thumbs facing out.",
+        "Slowly lift your arms up behind your head. Don't force it if it gets hard to lift further."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de hombros alrededor del mundo",
+      "instructions": [
+        "Ponte de pie, derecho, con las piernas juntas, sosteniendo una barra ligera o un palo de escoba.",
+        "Sostén el palo detrás de la cadera con un agarre más ancho que los hombros. Las palmas deben mirar hacia abajo y los pulgares hacia afuera.",
+        "Levanta lentamente los brazos por detrás de la cabeza. No fuerces si te cuesta subir más."
+      ]
+    }
+  }
+}

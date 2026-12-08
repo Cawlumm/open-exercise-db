@@ -1,0 +1,47 @@
+{
+  "id": "030fd24e-c40a-4e02-987c-8faf03143b70",
+  "slug": "good-morning-off-pins",
+  "source_id": "Good_Morning_off_Pins",
+  "created_at": "2026-08-15T19:26:31.495443Z",
+  "updated_at": "2026-08-15T19:26:31.495443Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abdominals",
+    "glutes",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "a06ee28f-b740-40a5-ab64-75b9a6ef9477",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f61e7bc2-dcbb-4cec-bcdc-f28b7e34963b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Good Morning off Pins",
+      "aliases": [],
+      "instructions": [
+        "Begin with a bar on a rack at about the same height as your stomach. Bend over underneath the bar and rack the bar across the rear of your shoulders as you would a power squat, not on top of your shoulders. At the proper height, you should be near parallel to the floor when bent over. Keep your back tight, shoulder blades pinched together, and your knees slightly bent. Keep your back arched and your cervical spine in proper alignment.",
+        "Begin the motion by extending through the hips with your glutes and hamstrings, and you are standing with the weight. Slowly lower the weight back to the pins returning to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Buenos días desde los topes",
+      "instructions": [
+        "Comienza con una barra en un rack a aproximadamente la altura de tu estómago. Inclínate por debajo de la barra y colócala sobre la parte posterior de los hombros como en una sentadilla de powerlifting, no sobre la parte superior de los hombros. A la altura correcta, debes quedar casi paralelo al suelo al inclinarte. Mantén la espalda firme, los omóplatos juntos y las rodillas ligeramente flexionadas. Mantén la espalda arqueada y la columna cervical bien alineada.",
+        "Comienza el movimiento extendiendo la cadera con los glúteos y los isquiotibiales hasta quedar de pie con el peso. Baja lentamente el peso de vuelta a los topes, regresando a la posición inicial."
+      ]
+    }
+  }
+}

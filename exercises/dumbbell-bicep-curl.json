@@ -1,0 +1,49 @@
+{
+  "id": "b5f1caba-5956-48cd-8e7e-502296c541f7",
+  "slug": "dumbbell-bicep-curl",
+  "source_id": "Dumbbell_Bicep_Curl",
+  "created_at": "2026-08-15T19:23:57.987525Z",
+  "updated_at": "2026-08-15T19:23:57.987525Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9a122260-4f4f-48ba-b42d-6809ce93906c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3aa20f1f-5704-472b-bb0b-676f7ec665c0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Bicep Curl",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight with a dumbbell in each hand at arm's length. Keep your elbows close to your torso and rotate the palms of your hands until they are facing forward. This will be your starting position.",
+        "Now, keeping the upper arms stationary, exhale and curl the weights while contracting your biceps. Continue to raise the weights until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a brief pause as you squeeze your biceps.",
+        "Then, inhale and slowly begin to lower the dumbbells back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps con mancuernas",
+      "instructions": [
+        "Párate derecho con una mancuerna en cada mano con los brazos extendidos. Mantén los codos cerca del torso y gira las palmas de las manos hasta que miren hacia adelante. Esta será tu posición inicial.",
+        "Ahora, manteniendo los brazos quietos, exhala y sube las pesas en curl mientras contraes los bíceps. Sigue subiendo las pesas hasta que los bíceps estén completamente contraídos y las mancuernas queden a la altura de los hombros. Mantén la posición contraída con una breve pausa mientras aprietas los bíceps.",
+        "Luego, inhala y empieza a bajar lentamente las mancuernas a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

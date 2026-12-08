@@ -1,0 +1,47 @@
+{
+  "id": "6e10df40-faac-4b04-9abb-10b6b3abdffb",
+  "slug": "chair-lower-back-stretch",
+  "source_id": "Chair_Lower_Back_Stretch",
+  "created_at": "2026-08-15T19:21:33.804041Z",
+  "updated_at": "2026-08-15T19:21:33.804041Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "lower-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "48472f16-d5fd-4353-bbad-5ed12fffdefc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "250f9251-fb3a-4d83-ac80-91421c577928",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chair Lower Back Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit upright on a chair.",
+        "Bend to one side with your arm over your head. You can hold onto the chair with your free hand.",
+        "Hold for 10 seconds, and repeat for your other side."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento lateral en silla",
+      "instructions": [
+        "Siéntate erguido en una silla.",
+        "Inclínate hacia un lado con el brazo por encima de la cabeza. Puedes sujetarte de la silla con la mano libre.",
+        "Mantén 10 segundos y repite hacia el otro lado."
+      ]
+    }
+  }
+}

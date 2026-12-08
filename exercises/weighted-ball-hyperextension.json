@@ -1,0 +1,51 @@
+{
+  "id": "b5fe734f-96cb-4e1b-aad5-81c6efd20e8e",
+  "slug": "weighted-ball-hyperextension",
+  "source_id": "Weighted_Ball_Hyperextension",
+  "created_at": "2026-08-15T19:38:47.639871Z",
+  "updated_at": "2026-08-15T19:38:47.639871Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "exercise-ball",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ce643e6a-d115-4222-ab9d-a819bc3ecef1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9e696db5-51e8-47a9-8f5d-606b381ff584",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Weighted Ball Hyperextension",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down on an exercise ball with your torso pressing against the ball and parallel to the floor. The ball of your feet should be pressed against the floor to help keep you balanced. Place a weighted plate under your chin or behind your neck. This is the starting position.",
+        "Slowly raise your torso up by bending at the waist and lower back. Remember to exhale during this movement.",
+        "Hold the contraction on your lower back for a second and lower your torso back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions prescribed in your program."
+      ]
+    },
+    "es": {
+      "name": "Hiperextensión con balón y peso",
+      "instructions": [
+        "Para empezar, acuéstate sobre un balón de ejercicio con el torso apoyado en el balón y paralelo al suelo. La parte delantera de los pies debe presionar contra el suelo para ayudarte a mantener el equilibrio. Coloca un disco bajo el mentón o detrás del cuello. Esta es la posición inicial.",
+        "Sube lentamente el torso flexionando por la cintura y la zona lumbar. Recuerda exhalar durante este movimiento.",
+        "Mantén la contracción en la zona lumbar durante un segundo y baja el torso de vuelta a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones indicado en tu programa."
+      ]
+    }
+  }
+}

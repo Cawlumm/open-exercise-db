@@ -1,0 +1,49 @@
+{
+  "id": "6ae24477-281a-4a61-824f-21fbaff17536",
+  "slug": "barbell-incline-shoulder-raise",
+  "source_id": "Barbell_Incline_Shoulder_Raise",
+  "created_at": "2026-08-15T19:18:17.300601Z",
+  "updated_at": "2026-08-15T19:18:17.300601Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "705bfb39-823e-4de1-91c7-cfb051260123",
+      "license": "Unlicense"
+    },
+    {
+      "id": "da3fee0c-5055-45d2-9639-501e62d598f6",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Incline Shoulder Raise",
+      "aliases": [],
+      "instructions": [
+        "Lie back on an Incline Bench. Using a medium width grip (a grip that is slightly wider than shoulder width), lift the bar from the rack and hold it straight over you with your arms straight. This will be your starting position.",
+        "While keeping the arms straight, lift the bar by protracting your shoulder blades, raising the shoulders from the bench as you breathe out.",
+        "Bring back the bar to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de hombros con barra en banco inclinado",
+      "instructions": [
+        "Acuéstate en un banco inclinado. Con un agarre de ancho medio (un agarre ligeramente más ancho que los hombros), levanta la barra del rack y sostenla recta sobre ti con los brazos estirados. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos, sube la barra protrayendo las escápulas, despegando los hombros del banco mientras exhalas.",
+        "Regresa la barra a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

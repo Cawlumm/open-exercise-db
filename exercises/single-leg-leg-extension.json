@@ -1,0 +1,47 @@
+{
+  "id": "5c7eb679-ccce-4c0b-835a-024eaad802cd",
+  "slug": "single-leg-leg-extension",
+  "source_id": "Single-Leg_Leg_Extension",
+  "created_at": "2026-08-15T19:35:03.609736Z",
+  "updated_at": "2026-08-15T19:35:03.609736Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ea65e3b5-0075-43ff-abdd-bf8b235a84e4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f3ce3bad-a464-43c8-8887-dc9237a0d990",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single-Leg Leg Extension",
+      "aliases": [],
+      "instructions": [
+        "Seat yourself in the machine and adjust it so that you are positioned properly. The pad should be against the lower part of the shin but not in contact with the ankle. Adjust the seat so that the pivot point is in line with your knee. Select a weight appropriate for your abilities.",
+        "Maintaining good posture, fully extend one leg, pausing at the top of the motion.",
+        "Return to the starting position without letting the weight stop, keeping tension on the muscle.",
+        "Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de pierna a una pierna",
+      "instructions": [
+        "Siéntate en la máquina y ajústala para quedar bien posicionado. El cojín debe apoyarse en la parte baja de la espinilla, sin tocar el tobillo. Ajusta el asiento de modo que el eje de giro quede alineado con tu rodilla. Selecciona un peso adecuado a tu nivel.",
+        "Manteniendo una buena postura, extiende por completo una pierna y haz una pausa en la parte alta del movimiento.",
+        "Vuelve a la posición inicial sin dejar que el peso se detenga, manteniendo la tensión en el músculo.",
+        "Repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

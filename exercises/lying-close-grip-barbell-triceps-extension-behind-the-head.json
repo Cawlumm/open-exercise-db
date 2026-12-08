@@ -1,0 +1,49 @@
+{
+  "id": "98fd86d6-d4b5-419b-ac1b-838c1e094642",
+  "slug": "lying-close-grip-barbell-triceps-extension-behind-the-head",
+  "source_id": "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head",
+  "created_at": "2026-08-15T19:29:30.943563Z",
+  "updated_at": "2026-08-15T19:29:30.943563Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f7ecec4a-9eee-46a2-8267-a88a38b7c35a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "29ab6ce6-bda9-47bb-bd2e-74f75c4333c7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Close-Grip Barbell Triceps Extension Behind The Head",
+      "aliases": [],
+      "instructions": [
+        "While holding a barbell or EZ Curl bar with a pronated grip (palms facing forward), lie on your back on a flat bench with your head close to the end of the bench. Tip: If you are holding a barbell grab it using a shoulder-width grip and if you are using an E-Z Bar grab it on the inner handles.",
+        "Extend your arms in front of you and slowly bring the bar back in a semi circular motion (while keeping the arms extended) to a position over your head. At the end of this step your arms should be overhead and parallel to the floor. This will be your starting position. Tip: Keep your elbows in at all times.",
+        "As you inhale, lower the bar by bending at the elbows and while keeping the upper arm stationary. Keep lowering the bar until your forearms are perpendicular to the floor.",
+        "As you exhale bring the bar back up to the starting position by pushing the bar up in a semi-circular motion until the lower arms are also parallel to the floor. Contract the triceps hard at the top of the movement for a second. Tip: Again, only the forearms should move. The upper arms should remain stationary at all times.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps acostado con barra y agarre cerrado detrás de la cabeza",
+      "instructions": [
+        "Mientras sostienes una barra o una barra Z con un agarre prono (palmas hacia adelante), acuéstate boca arriba en un banco plano con la cabeza cerca del extremo del banco. Consejo: Si usas una barra recta, tómala con un agarre al ancho de los hombros; si usas una barra Z, tómala por las asas interiores.",
+        "Extiende los brazos frente a ti y lleva lentamente la barra hacia atrás en un movimiento semicircular (manteniendo los brazos extendidos) hasta una posición sobre la cabeza. Al final de este paso, los brazos deben estar por encima de la cabeza y paralelos al suelo. Esta será tu posición inicial. Consejo: Mantén los codos hacia adentro en todo momento.",
+        "Mientras inhalas, baja la barra doblando los codos y manteniendo quieta la parte superior de los brazos. Sigue bajando la barra hasta que los antebrazos queden perpendiculares al suelo.",
+        "Mientras exhalas, sube la barra de vuelta a la posición inicial empujándola en un movimiento semicircular hasta que los antebrazos también queden paralelos al suelo. Contrae con fuerza los tríceps en la parte alta del movimiento durante un segundo. Consejo: Una vez más, solo deben moverse los antebrazos. La parte superior de los brazos debe permanecer quieta en todo momento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

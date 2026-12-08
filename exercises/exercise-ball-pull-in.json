@@ -1,0 +1,49 @@
+{
+  "id": "312f896a-4bd4-4777-bc87-4f49df5efb1b",
+  "slug": "exercise-ball-pull-in",
+  "source_id": "Exercise_Ball_Pull-In",
+  "created_at": "2026-08-15T19:25:13.458089Z",
+  "updated_at": "2026-08-15T19:25:13.458089Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "exercise-ball",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2a374268-cd86-452d-abab-661d1b42794e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "09b9a2b0-afd0-4fd4-9eac-0bb55882664c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Exercise Ball Pull-In",
+      "aliases": [],
+      "instructions": [
+        "Place an exercise ball nearby and lay on the floor in front of it with your hands on the floor shoulder width apart in a push-up position.",
+        "Now place your lower shins on top of an exercise ball. Tip: At this point your legs should be fully extended with the shins on top of the ball and the upper body should be in a push-up type of position being supported by your two extended arms in front of you. This will be your starting position.",
+        "While keeping your back completely straight and the upper body stationary, pull your knees in towards your chest as you exhale, allowing the ball to roll forward under your ankles. Squeeze your abs and hold that position for a second.",
+        "Now slowly straighten your legs, rolling the ball back to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Rodillas al pecho en balón de ejercicio",
+      "instructions": [
+        "Coloca un balón de ejercicio cerca y acuéstate en el suelo frente a él con las manos en el suelo separadas al ancho de los hombros, en posición de flexión.",
+        "Ahora coloca la parte baja de las espinillas sobre el balón de ejercicio. Consejo: en este punto tus piernas deben estar completamente extendidas con las espinillas sobre el balón y la parte superior del cuerpo en una posición de tipo flexión, sostenida por tus dos brazos extendidos frente a ti. Esta será tu posición inicial.",
+        "Manteniendo la espalda completamente recta y la parte superior del cuerpo quieta, jala las rodillas hacia el pecho mientras exhalas, dejando que el balón ruede hacia adelante bajo tus tobillos. Aprieta los abdominales y mantén esa posición un segundo.",
+        "Ahora estira lentamente las piernas, haciendo rodar el balón de regreso a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

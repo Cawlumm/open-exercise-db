@@ -1,0 +1,47 @@
+{
+  "id": "da52b337-88ba-4221-a832-8034745888a3",
+  "slug": "tricep-dumbbell-kickback",
+  "source_id": "Tricep_Dumbbell_Kickback",
+  "created_at": "2026-08-15T19:38:15.592247Z",
+  "updated_at": "2026-08-15T19:38:15.592247Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6a2be68a-0053-4639-9f1a-4c985e9c9929",
+      "license": "Unlicense"
+    },
+    {
+      "id": "937aff97-9650-4321-bcdd-1144f518ecba",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Tricep Dumbbell Kickback",
+      "aliases": [],
+      "instructions": [
+        "Start with a dumbbell in each hand and your palms facing your torso. Keep your back straight with a slight bend in the knees and bend forward at the waist. Your torso should be almost parallel to the floor. Make sure to keep your head up. Your upper arms should be close to your torso and parallel to the floor. Your forearms should be pointed towards the floor as you hold the weights. There should be a 90-degree angle formed between your forearm and upper arm. This is your starting position.",
+        "Now, while keeping your upper arms stationary, exhale and use your triceps to lift the weights until the arm is fully extended. Focus on moving the forearm.",
+        "After a brief pause at the top contraction, inhale and slowly lower the dumbbells back down to the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Patada de tríceps con mancuerna",
+      "instructions": [
+        "Empieza con una mancuerna en cada mano y las palmas mirando hacia el torso. Mantén la espalda recta con una ligera flexión en las rodillas e inclínate hacia adelante por la cintura. El torso debe quedar casi paralelo al suelo. Asegúrate de mantener la cabeza arriba. Los brazos superiores deben estar cerca del torso y paralelos al suelo. Los antebrazos deben apuntar hacia el suelo mientras sostienes los pesos. Debe formarse un ángulo de 90 grados entre el antebrazo y el brazo superior. Esta es tu posición inicial.",
+        "Ahora, manteniendo los brazos superiores quietos, exhala y usa los tríceps para levantar los pesos hasta que el brazo quede totalmente extendido. Concéntrate en mover el antebrazo.",
+        "Después de una breve pausa en la contracción máxima, inhala y baja lentamente las mancuernas de vuelta a la posición inicial.",
+        "Repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

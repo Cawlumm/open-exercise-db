@@ -1,0 +1,49 @@
+{
+  "id": "bcbadb59-aa52-448f-aeb2-2f2af8b3bf7b",
+  "slug": "cable-lying-triceps-extension",
+  "source_id": "Cable_Lying_Triceps_Extension",
+  "created_at": "2026-08-15T19:20:35.313607Z",
+  "updated_at": "2026-08-15T19:20:35.313607Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2eec1f36-dcf5-41b2-84f8-2bf396dc7eda",
+      "license": "Unlicense"
+    },
+    {
+      "id": "01e76c2a-c27d-441e-96ba-4b9af8f87ad1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cable Lying Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Lie on a flat bench and grasp the straight bar attachment of a low pulley with a narrow overhand grip. Tip: The easiest way to do this is to have someone hand you the bar as you lay down.",
+        "With your arms extended, position the bar over your torso. Your arms and your torso should create a 90-degree angle. This will be your starting position.",
+        "Lower the bar by bending at the elbow while keeping the upper arms stationary and elbows in. Go down until the bar lightly touches your forehead. Breathe in as you perform this portion of the movement.",
+        "Flex the triceps as you lift the bar back to its starting position. Exhale as you perform this portion of the movement.",
+        "Hold for a second at the contracted position and repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps acostado en polea",
+      "instructions": [
+        "Acuéstate en un banco plano y toma la barra recta de una polea baja con agarre prono cerrado. Consejo: lo más fácil es que alguien te pase la barra mientras te acuestas.",
+        "Con los brazos extendidos, coloca la barra sobre el torso. Los brazos y el torso deben formar un ángulo de 90 grados. Esta será tu posición inicial.",
+        "Baja la barra flexionando los codos, manteniendo quietos los brazos y los codos pegados. Baja hasta que la barra toque suavemente la frente. Inhala durante esta parte del movimiento.",
+        "Contrae los tríceps mientras subes la barra de vuelta a la posición inicial. Exhala durante esta parte del movimiento.",
+        "Mantén un segundo en la posición de contracción y repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

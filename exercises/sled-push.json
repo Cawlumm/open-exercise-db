@@ -1,0 +1,49 @@
+{
+  "id": "7cfbcd8f-59d1-45ff-b4e0-efe4160b37d9",
+  "slug": "sled-push",
+  "source_id": "Sled_Push",
+  "created_at": "2026-08-15T19:35:19.457729Z",
+  "updated_at": "2026-08-15T19:35:19.457729Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "chest",
+    "glutes",
+    "hamstrings",
+    "triceps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "96259733-7194-4510-aced-413755851edd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2656f23c-fa48-4964-8556-4fb920a755e9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sled Push",
+      "aliases": [],
+      "instructions": [
+        "Load your pushing sled with the desired weight.",
+        "Take an athletic posture, leaning into the sled with your arms fully extended, grasping the handles. Push the sled as fast as possible, focusing on extending your hips and knees to strengthen your posterior chain."
+      ]
+    },
+    "es": {
+      "name": "Empuje de trineo",
+      "instructions": [
+        "Carga el trineo de empuje con el peso deseado.",
+        "Adopta una postura atlética, inclinándote sobre el trineo con los brazos completamente extendidos y agarrando las asas. Empuja el trineo lo más rápido posible, concentrándote en extender caderas y rodillas para fortalecer la cadena posterior."
+      ]
+    }
+  }
+}

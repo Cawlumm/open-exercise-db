@@ -1,0 +1,49 @@
+{
+  "id": "87fd75d3-fcb1-415e-b92b-09cecfd2c535",
+  "slug": "scissor-kick",
+  "source_id": "Scissor_Kick",
+  "created_at": "2026-08-15T19:33:38.747337Z",
+  "updated_at": "2026-08-15T19:33:38.747337Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0971fcb4-282c-466d-887b-85b53e864ed8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a8c118e8-5ac8-401f-a5b0-0ef3d2616654",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Scissor Kick",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down with your back pressed against the floor or on an exercise mat (optional). Your arms should be fully extended to the sides with your palms facing down. Note: The arms should be stationary the entire time.",
+        "With a slight bend at the knees, lift your legs up so that your heels are about 6 inches off the ground. This is the starting position.",
+        "Now lift your left leg up to about a 45 degree angle while your right leg is lowered until the heel is about 2-3 inches from the ground.",
+        "Switch movements by raising your right leg up and lowering your left leg. Remember to breathe while performing this exercise.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Patada de tijera",
+      "instructions": [
+        "Para comenzar, acuéstate con la espalda pegada al suelo o sobre una colchoneta de ejercicio (opcional). Los brazos deben estar completamente extendidos a los lados con las palmas hacia abajo. Nota: los brazos deben permanecer quietos todo el tiempo.",
+        "Con una ligera flexión de las rodillas, levanta las piernas de modo que los talones queden a unas 6 pulgadas del suelo. Esta es la posición inicial.",
+        "Ahora levanta la pierna izquierda hasta un ángulo de unos 45 grados mientras bajas la pierna derecha hasta que el talón quede a unas 2-3 pulgadas del suelo.",
+        "Cambia el movimiento levantando la pierna derecha y bajando la izquierda. Recuerda respirar mientras realizas este ejercicio.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

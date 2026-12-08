@@ -1,0 +1,51 @@
+{
+  "id": "de905bd7-3b58-4208-93ad-c5a046574974",
+  "slug": "smith-machine-reverse-calf-raises",
+  "source_id": "Smith_Machine_Reverse_Calf_Raises",
+  "created_at": "2026-08-15T19:35:43.849987Z",
+  "updated_at": "2026-08-15T19:35:43.849987Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fd3d329d-5d7a-4c39-9636-b93c3fbf41c0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f74229bc-72bc-4411-93e4-755d06670f3a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Reverse Calf Raises",
+      "aliases": [],
+      "instructions": [
+        "Adjust the barbell on the smith machine to fit your height and align a raised platform right under the bar.",
+        "Stand on the platform with the heels of your feet secured on top of it with the balls of your feet extending off it. Position your toes facing forward with a shoulder width stance.",
+        "Now, place your shoulders under the barbell while maintaining the foot positioning described and push the barbell up by extending your hips and knees until your torso is standing erect. The knees should be kept with a slight bend; never locked. This will be your starting position. Tip: The barbell on your back is only for balance purposes.",
+        "Raise the balls of your feet as you breathe out by extending your toes as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position for a second before you start to go back down.",
+        "Slowly go back down to the starting position as you breathe in by lowering the balls of your feet and toes.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas invertida en máquina Smith",
+      "instructions": [
+        "Ajusta la barra de la máquina Smith a tu estatura y alinea una plataforma elevada justo debajo de la barra.",
+        "Párate sobre la plataforma con los talones apoyados en ella y la parte delantera de los pies fuera de la plataforma. Coloca los dedos de los pies hacia adelante, con los pies separados al ancho de los hombros.",
+        "Ahora, coloca los hombros debajo de la barra manteniendo la posición de los pies descrita y empuja la barra hacia arriba extendiendo caderas y rodillas hasta quedar erguido. Las rodillas deben mantenerse ligeramente flexionadas, nunca bloqueadas. Esta será tu posición inicial. Consejo: La barra sobre tu espalda sirve solo para el equilibrio.",
+        "Eleva la parte delantera de los pies mientras exhalas, extendiendo los dedos lo más alto posible y contrayendo la pantorrilla. Asegúrate de mantener la rodilla quieta en todo momento. No debe haber flexión en ningún momento. Mantén la posición de contracción un segundo antes de empezar a bajar.",
+        "Regresa despacio a la posición inicial mientras inhalas, bajando la parte delantera de los pies y los dedos.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

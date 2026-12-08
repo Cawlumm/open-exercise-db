@@ -1,0 +1,47 @@
+{
+  "id": "e4c87a72-fbd1-412f-8af9-752e92a498be",
+  "slug": "kettlebell-pass-between-the-legs",
+  "source_id": "Kettlebell_Pass_Between_The_Legs",
+  "created_at": "2026-08-15T19:28:09.377436Z",
+  "updated_at": "2026-08-15T19:28:09.377436Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "cc77d000-ba98-4a3b-bd55-d28451b4aaff",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bd414d38-01ab-4ea0-a09d-aee59ad72f60",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Pass Between The Legs",
+      "aliases": [],
+      "instructions": [
+        "Place one kettlebell between your legs and take a comfortable stance. Bend over by pushing your butt out and keeping your back flat.",
+        "Pick up a kettlebell and pass it to your other hand between your legs, in the fashion of a \"W\". Go back and forth for several repetitions."
+      ]
+    },
+    "es": {
+      "name": "Pase de kettlebell entre las piernas",
+      "instructions": [
+        "Coloca una kettlebell entre tus piernas y adopta una postura cómoda. Inclínate llevando los glúteos hacia atrás y manteniendo la espalda plana.",
+        "Toma una kettlebell y pásala a la otra mano por entre las piernas, formando una \"W\". Repite de un lado a otro durante varias repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a3419cd5-3e09-47f0-b118-43b4bb993779",
+  "slug": "triceps-pushdown-rope-attachment",
+  "source_id": "Triceps_Pushdown_-_Rope_Attachment",
+  "created_at": "2026-08-15T19:38:20.940252Z",
+  "updated_at": "2026-08-15T19:38:20.940252Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "805252d1-d3a0-4e62-8926-ce6be7e55eba",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ad6d1952-12ab-48bf-a4c0-800666db7b86",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Triceps Pushdown - Rope Attachment",
+      "aliases": [],
+      "instructions": [
+        "Attach a rope attachment to a high pulley and grab with a neutral grip (palms facing each other).",
+        "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the rope with the palms facing each other. This is your starting position.",
+        "Using the triceps, bring the rope down as you bring each side of the rope to the side of your thighs. At the end of the movement the arms are fully extended and perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+        "After holding for a second, at the contracted position, bring the rope slowly up to the starting point. Breathe in as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón de tríceps en polea con cuerda",
+      "instructions": [
+        "Sujeta un accesorio de cuerda a una polea alta y tómalo con agarre neutro (palmas enfrentadas).",
+        "De pie, con el torso recto y una inclinación mínima hacia adelante, acerca los brazos superiores al cuerpo, perpendiculares al suelo. Los antebrazos deben apuntar hacia arriba, hacia la polea, mientras sostienen la cuerda con las palmas enfrentadas. Esta es tu posición inicial.",
+        "Usando los tríceps, baja la cuerda llevando cada extremo hacia el lado de los muslos. Al final del movimiento los brazos quedan totalmente extendidos y perpendiculares al suelo. Los brazos superiores deben permanecer siempre quietos junto al torso y solo deben moverse los antebrazos. Exhala mientras haces este movimiento.",
+        "Después de mantener un segundo en la posición de contracción, sube la cuerda lentamente hasta el punto de partida. Inhala mientras haces este paso.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

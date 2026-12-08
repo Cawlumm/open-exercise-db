@@ -1,46 +1,46 @@
-// Package snapshot builds the static catalog published on the catalog branch.
+// Package snapshot validates the catalog data files in this repository and
+// builds the static catalog published on the catalog branch (GitHub Pages).
 //
-// It reads only the public HTTP API, so the publishing workflow needs no
-// database credentials. Output is deterministic: an unchanged catalog yields
+// The repository is the source of truth: exercises/*.json, images/ and
+// taxonomy.json. Output is deterministic: an unchanged catalog yields
 // byte-identical files and no new manifest.
 package snapshot
 
 import (
 	"bytes"
-	"context"
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
 	"io"
-	"net/http"
-	"net/url"
 	"os"
 	"path/filepath"
-	"sort"
 	"strconv"
 	"strings"
 	"time"
 )
 
 // heartbeatAfter is how stale published_at may get before the manifest is
-// rewritten with a fresh one, so consumers can tell a quiet catalog from a
-// dead publisher.
-const heartbeatAfter = 24 * time.Hour
+// rewritten with a fresh one. Lyftr v1.0.0-beta.10 and beta.11 refuse a
+// manifest whose published_at is over 48 h old, so the daily scheduled run
+// keeps those installs syncing. It is well under a day so that every daily run
+// refreshes it even when GitHub starts the schedule early or late (24 h would
+// let a run at 23h59m skip, leaving ~48 h until the next). Drop it once those
+// versions are unsupported.
+const heartbeatAfter = 6 * time.Hour
 
 const (
-	UserAgent         = "open-exercise-db-snapshot/1 (+https://github.com/Cawlumm/open-exercise-db)"
-	DefaultAPI        = "https://oedb-api-o4dqddih5q-uk.a.run.app"
-	SchemaVersion     = 1
-	maxRetryAfter     = 60 * time.Second
-	maxTries          = 3
-	pageSize          = 100
-	maxPages          = 1000
-	maxBody           = 64 << 20
+	SchemaVersion = 1
+	// DefaultSource names the catalog's origin in the manifest. Consumers key
+	// their catalog identity on it.
+	DefaultSource = "https://github.com/Cawlumm/open-exercise-db"
+	// DefaultImageBase is where the published images live. Absolute, so a
+	// consumer needs no knowledge of the host it read the manifest from.
+	DefaultImageBase  = "https://cawlumm.github.io/open-exercise-db/v1/images"
 	manifestRelPath   = "v1/manifest.json"
-	requestTimeout    = 60 * time.Second
-	attemptsPerBuild  = 2
+	imagesRelDir      = "v1/images"
+	taxonomyRelPath   = "v1/taxonomy.json"
 	shrinkNumerator   = 1
 	shrinkDenominator = 2
 )
@@ -64,15 +64,13 @@ type Manifest struct {
 
 // Config drives Build.
 type Config struct {
-	API             string
+	Data            *Data
 	Out             string
+	Source          string // manifest source; DefaultSource if empty
+	ImageBase       string // prefix of published image URLs; DefaultImageBase if empty
 	ConfirmRemovals bool
-	Client          *http.Client
 	Now             func() time.Time
-	Sleep           func(context.Context, time.Duration) error
 	Log             io.Writer
-
-	Requests int // count of HTTP requests issued, filled in by Build
 }
 
 // Result reports what Build did.
@@ -82,68 +80,50 @@ type Result struct {
 	PublishedAt string
 	Locales     []Locale
 	Bytes       map[string]int
-}
-
-type validationError struct{ msg string }
-
-func (e *validationError) Error() string { return e.msg }
-
-func invalid(format string, a ...any) error {
-	return &validationError{fmt.Sprintf(format, a...)}
+	NewImages   int
 }
 
 type collection struct {
 	code  string
-	items []item
+	items [][]byte
 }
 
-type item struct {
-	id  string
-	raw json.RawMessage
-}
-
-// Build collects the catalog, validates it and writes any changes under Out.
-func Build(ctx context.Context, cfg *Config) (*Result, error) {
-	cfg.API = strings.TrimRight(cfg.API, "/")
-	if cfg.Client == nil {
-		cfg.Client = &http.Client{Timeout: requestTimeout}
-	}
+// Build renders the catalog and writes any changes under Out.
+func Build(cfg *Config) (*Result, error) {
 	if cfg.Now == nil {
 		cfg.Now = time.Now
-	}
-	if cfg.Sleep == nil {
-		cfg.Sleep = sleepCtx
 	}
 	if cfg.Log == nil {
 		cfg.Log = io.Discard
 	}
+	if cfg.Source == "" {
+		cfg.Source = DefaultSource
+	}
+	if cfg.ImageBase == "" {
+		cfg.ImageBase = DefaultImageBase
+	}
+	cfg.ImageBase = strings.TrimRight(cfg.ImageBase, "/")
 
 	old, err := readManifest(cfg.Out)
 	if err != nil {
 		return nil, fmt.Errorf("existing manifest is unreadable, refusing to skip the shrink guard: %w", err)
 	}
 
-	var cols []collection
-	for attempt := 1; attempt <= attemptsPerBuild; attempt++ {
-		cols, err = collect(ctx, cfg)
-		if err == nil {
-			err = validate(cols)
-		}
-		var ve *validationError
-		if err == nil || !errors.As(err, &ve) {
-			break
-		}
-		fmt.Fprintf(cfg.Log, "validation failed (attempt %d/%d): %v\n", attempt, attemptsPerBuild, err)
+	cols, err := Render(cfg.Data, cfg.ImageBase)
+	if err != nil {
+		return nil, err
 	}
+	if err := checkShrink(cfg, old, cols); err != nil {
+		return nil, err
+	}
+	// Checked before anything is written: a published image URL must never
+	// start serving different bytes.
+	newImages, err := checkImages(cfg)
 	if err != nil {
 		return nil, err
 	}
 
-	if err := checkShrink(cfg, old, cols); err != nil {
-		return nil, err
-	}
-
-	res := &Result{Bytes: map[string]int{}}
+	res := &Result{Bytes: map[string]int{}, NewImages: len(newImages)}
 	files := map[string][]byte{}
 	for _, c := range cols {
 		body := encode(c.items)
@@ -154,11 +134,36 @@ func Build(ctx context.Context, cfg *Config) (*Result, error) {
 		res.Bytes[name] = len(body)
 		res.Locales = append(res.Locales, Locale{Code: c.code, File: name, Total: len(c.items), SHA256: hexSum})
 	}
+	tb, err := json.MarshalIndent(cfg.Data.Taxonomy, "", "  ")
+	if err != nil {
+		return nil, fmt.Errorf("encode taxonomy: %w", err)
+	}
+	tb = append(tb, '\n')
+
+	dir := filepath.Join(cfg.Out, "v1")
+	if err := os.MkdirAll(filepath.Join(cfg.Out, imagesRelDir), 0o755); err != nil {
+		return nil, fmt.Errorf("create %s: %w", dir, err)
+	}
+	if err := writeAtomic(filepath.Join(cfg.Out, ".nojekyll"), nil); err != nil {
+		return nil, err
+	}
+	for _, img := range newImages {
+		b, err := os.ReadFile(img.Path)
+		if err != nil {
+			return nil, err
+		}
+		if err := writeAtomic(filepath.Join(cfg.Out, imagesRelDir, img.Name), b); err != nil {
+			return nil, err
+		}
+	}
+	if err := writeIfChanged(filepath.Join(cfg.Out, taxonomyRelPath), tb); err != nil {
+		return nil, err
+	}
 
 	now := cfg.Now().UTC()
 	res.GeneratedAt = now.Format(time.RFC3339)
 	res.PublishedAt = res.GeneratedAt
-	if old != nil && sameShas(old.Locales, res.Locales) {
+	if old != nil && old.Source == cfg.Source && sameShas(old.Locales, res.Locales) {
 		res.GeneratedAt = old.GeneratedAt
 		res.Locales = old.Locales
 		pub, perr := time.Parse(time.RFC3339, old.PublishedAt)
@@ -169,33 +174,134 @@ func Build(ctx context.Context, cfg *Config) (*Result, error) {
 		files = nil // data files already published
 	}
 	res.Changed = true
-	m := Manifest{SchemaVersion: SchemaVersion, GeneratedAt: res.GeneratedAt, PublishedAt: res.PublishedAt, Source: cfg.API, Locales: res.Locales}
+	m := Manifest{SchemaVersion: SchemaVersion, GeneratedAt: res.GeneratedAt, PublishedAt: res.PublishedAt, Source: cfg.Source, Locales: res.Locales}
 	mb, err := json.MarshalIndent(m, "", "  ")
 	if err != nil {
 		return nil, fmt.Errorf("encode manifest: %w", err)
 	}
 	mb = append(mb, '\n')
-
-	dir := filepath.Join(cfg.Out, "v1")
-	if err := os.MkdirAll(dir, 0o755); err != nil {
-		return nil, fmt.Errorf("create %s: %w", dir, err)
-	}
-	if err := writeAtomic(filepath.Join(cfg.Out, ".nojekyll"), nil); err != nil {
-		return nil, err
-	}
 	for name, body := range files {
-		p := filepath.Join(dir, name)
-		if existing, err := os.ReadFile(p); err == nil && bytes.Equal(existing, body) {
-			continue
-		}
-		if err := writeAtomic(p, body); err != nil {
+		if err := writeIfChanged(filepath.Join(dir, name), body); err != nil {
 			return nil, err
 		}
 	}
+	// The manifest last, so it never names a file that is not there yet.
 	if err := writeAtomic(filepath.Join(cfg.Out, manifestRelPath), mb); err != nil {
 		return nil, err
 	}
 	return res, nil
+}
+
+// checkImages returns the images not yet published, and refuses if a
+// published image would change bytes under the same name. Removed images stay
+// published: installed clients may still hold their URLs.
+func checkImages(cfg *Config) ([]ImageFile, error) {
+	var fresh []ImageFile
+	for _, ex := range cfg.Data.Exercises {
+		for _, ref := range ex.Images {
+			img := cfg.Data.Images[ref.ID]
+			pub, err := os.ReadFile(filepath.Join(cfg.Out, imagesRelDir, img.Name))
+			if errors.Is(err, os.ErrNotExist) {
+				fresh = append(fresh, img)
+				continue
+			}
+			if err != nil {
+				return nil, err
+			}
+			cur, err := os.ReadFile(img.Path)
+			if err != nil {
+				return nil, err
+			}
+			if !bytes.Equal(pub, cur) {
+				return nil, fmt.Errorf("refusing to publish: images/%s differs from the published copy; a changed image needs a new id", img.Name)
+			}
+		}
+	}
+	return fresh, nil
+}
+
+// Render builds each locale's published items, en first, then the other
+// locales in taxonomy order. Each item has the shape the retired API's export
+// served, so existing consumers read it unchanged.
+func Render(d *Data, imageBase string) ([]collection, error) {
+	var cols []collection
+	for _, code := range d.Taxonomy.Locales {
+		c := collection{code: code}
+		for _, ex := range d.Exercises {
+			b, err := marshal(publish(d, ex, code, imageBase))
+			if err != nil {
+				return nil, fmt.Errorf("encode %s: %w", ex.Slug, err)
+			}
+			c.items = append(c.items, b)
+		}
+		cols = append(cols, c)
+	}
+	return cols, nil
+}
+
+func publish(d *Data, ex ExerciseFile, code, imageBase string) Exercise {
+	out := Exercise{
+		ID: ex.ID, Slug: ex.Slug, SourceID: ex.SourceID, Status: "published",
+		CreatedAt: ex.CreatedAt, UpdatedAt: ex.UpdatedAt, RevisionID: RevisionID(ex),
+		MuscleGroup: ex.MuscleGroup, SecondaryMuscles: ex.SecondaryMuscles,
+		Category: ex.Category, Equipment: ex.Equipment,
+		Mechanic: ex.Mechanic, Force: ex.Force, Level: ex.Level,
+		Images: []Image{}, VideoIDs: ex.VideoIDs,
+		License: ex.License, AttributionText: ex.AttributionText, SourceURL: ex.SourceURL,
+	}
+	if out.VideoIDs == nil {
+		out.VideoIDs = []string{}
+	}
+	for _, ref := range ex.Images {
+		f := d.Images[ref.ID]
+		u := imageBase + "/" + f.Name
+		w, h := f.Width, f.Height
+		out.Images = append(out.Images, Image{
+			ID: ref.ID, URL: u, Width: &w, Height: &h, ContentType: f.ContentType,
+			License: ref.License, AttributionText: ref.AttributionText,
+			Variants: []ImageVariant{{Name: "full", URL: u, Width: &w, Height: &h, ContentType: f.ContentType}},
+		})
+	}
+	en, tr := ex.Translations["en"], ex.Translations[code]
+	t := Translation{
+		RequestedLocale: code,
+		Name:            en.Name, NameLocale: "en",
+		Aliases: en.Aliases, AliasesLocale: "en",
+		Instructions: en.Instructions, InstructionsLocale: "en",
+	}
+	if code != "en" {
+		if tr.Name != "" {
+			t.Name, t.NameLocale, t.NameMachineOrigin = tr.Name, code, tr.NameMachineOrigin
+		}
+		if tr.Aliases != nil {
+			t.Aliases, t.AliasesLocale, t.AliasesMachineOrigin = tr.Aliases, code, tr.AliasesMachineOrigin
+		}
+		if tr.Instructions != nil {
+			t.Instructions, t.InstructionsLocale, t.InstructionsMachineOrigin = tr.Instructions, code, tr.InstructionsMachineOrigin
+		}
+	}
+	out.Translation = t
+	return out
+}
+
+// RevisionID is derived from the exercise's content, so it changes exactly
+// when the exercise does and nobody maintains it by hand. UUID-shaped because
+// consumers stored the API's revision UUIDs in the same column.
+func RevisionID(ex ExerciseFile) string {
+	b, _ := marshal(ex)
+	s := sha256.Sum256(b)
+	h := hex.EncodeToString(s[:16])
+	return h[0:8] + "-" + h[8:12] + "-" + h[12:16] + "-" + h[16:20] + "-" + h[20:32]
+}
+
+func marshal(v any) ([]byte, error) {
+	var b bytes.Buffer
+	enc := json.NewEncoder(&b)
+	enc.SetEscapeHTML(false)
+	if err := enc.Encode(v); err != nil {
+		return nil, err
+	}
+	return bytes.TrimRight(b.Bytes(), "\n"), nil
 }
 
 func sameShas(a, b []Locale) bool {
@@ -244,6 +350,13 @@ func checkShrink(cfg *Config, old *Manifest, cols []collection) error {
 	return nil
 }
 
+func writeIfChanged(path string, body []byte) error {
+	if existing, err := os.ReadFile(path); err == nil && bytes.Equal(existing, body) {
+		return nil
+	}
+	return writeAtomic(path, body)
+}
+
 func writeAtomic(path string, data []byte) error {
 	tmp, err := os.CreateTemp(filepath.Dir(path), ".tmp-*")
 	if err != nil {
@@ -267,263 +380,17 @@ func writeAtomic(path string, data []byte) error {
 	return nil
 }
 
-func encode(items []item) []byte {
+func encode(items [][]byte) []byte {
 	var b bytes.Buffer
 	b.WriteString(`{"exercises":[`)
 	for i, it := range items {
 		if i > 0 {
 			b.WriteByte(',')
 		}
-		b.Write(it.raw)
+		b.Write(it)
 	}
 	b.WriteString(`],"total":`)
 	b.WriteString(strconv.Itoa(len(items)))
 	b.WriteString("}\n")
 	return b.Bytes()
-}
-
-func validate(cols []collection) error {
-	if len(cols) == 0 || cols[0].code != "en" {
-		return invalid("en locale missing")
-	}
-	enIDs := map[string]bool{}
-	for _, c := range cols {
-		if len(c.items) == 0 {
-			return invalid("locale %s: zero exercises", c.code)
-		}
-		seen := map[string]bool{}
-		for _, it := range c.items {
-			if seen[it.id] {
-				return invalid("locale %s: duplicate id %s", c.code, it.id)
-			}
-			seen[it.id] = true
-		}
-		if c.code == "en" {
-			enIDs = seen
-			continue
-		}
-		if len(seen) != len(enIDs) {
-			return invalid("locale %s has %d ids, en has %d", c.code, len(seen), len(enIDs))
-		}
-		for id := range seen {
-			if !enIDs[id] {
-				return invalid("locale %s has id %s that en lacks", c.code, id)
-			}
-		}
-	}
-	return nil
-}
-
-type listBody struct {
-	Exercises []json.RawMessage `json:"exercises"`
-	Locales   []struct {
-		Code string `json:"code"`
-	} `json:"locales"`
-	Total *int `json:"total"`
-}
-
-func collect(ctx context.Context, cfg *Config) ([]collection, error) {
-	codes, err := fetchLocales(ctx, cfg)
-	if err != nil {
-		return nil, err
-	}
-	var cols []collection
-	en, err := fetchExport(ctx, cfg)
-	if err != nil {
-		return nil, err
-	}
-	cols = append(cols, en)
-	for _, code := range codes {
-		if code == "en" {
-			continue
-		}
-		c, err := fetchLocale(ctx, cfg, code)
-		if err != nil {
-			return nil, err
-		}
-		cols = append(cols, c)
-	}
-	return cols, nil
-}
-
-func fetchLocales(ctx context.Context, cfg *Config) ([]string, error) {
-	set := map[string]bool{"en": true}
-	got := 0
-	for page := 1; page <= maxPages; page++ {
-		var lb listBody
-		if err := getJSON(ctx, cfg, fmt.Sprintf("/api/v1/meta/locales?per_page=50&page=%d", page), &lb); err != nil {
-			return nil, err
-		}
-		for _, l := range lb.Locales {
-			set[l.Code] = true
-		}
-		got += len(lb.Locales)
-		if lb.Total == nil && len(lb.Locales) > 0 {
-			return nil, fmt.Errorf("GET /api/v1/meta/locales: response has locales but no total")
-		}
-		if len(lb.Locales) == 0 || lb.Total == nil || got >= *lb.Total {
-			break
-		}
-	}
-	var others []string
-	for c := range set {
-		if c != "en" {
-			others = append(others, c)
-		}
-	}
-	sort.Strings(others)
-	return append([]string{"en"}, others...), nil
-}
-
-func fetchExport(ctx context.Context, cfg *Config) (collection, error) {
-	var lb listBody
-	if err := getJSON(ctx, cfg, "/api/v1/exercises/export", &lb); err != nil {
-		return collection{}, err
-	}
-	return toCollection("en", lb.Exercises, lb.Total)
-}
-
-func fetchLocale(ctx context.Context, cfg *Config, code string) (collection, error) {
-	var all []json.RawMessage
-	var total *int
-	for page := 1; page <= maxPages; page++ {
-		var lb listBody
-		path := fmt.Sprintf("/api/v1/exercises?locale=%s&per_page=%d&page=%d", url.QueryEscape(code), pageSize, page)
-		if err := getJSON(ctx, cfg, path, &lb); err != nil {
-			return collection{}, err
-		}
-		total = lb.Total
-		all = append(all, lb.Exercises...)
-		if len(lb.Exercises) == 0 || (total != nil && len(all) >= *total) {
-			break
-		}
-	}
-	return toCollection(code, all, total)
-}
-
-func toCollection(code string, raws []json.RawMessage, total *int) (collection, error) {
-	if total == nil {
-		return collection{}, invalid("locale %s: response has no total", code)
-	}
-	if len(raws) != *total {
-		return collection{}, invalid("locale %s: collected %d exercises, API reports total %d", code, len(raws), *total)
-	}
-	c := collection{code: code}
-	for _, r := range raws {
-		var head struct {
-			ID     string `json:"id"`
-			Status string `json:"status"`
-		}
-		if err := json.Unmarshal(r, &head); err != nil || head.ID == "" {
-			return collection{}, invalid("locale %s: exercise without a usable id", code)
-		}
-		if head.Status != "published" {
-			return collection{}, invalid("locale %s: exercise %s has status %q", code, head.ID, head.Status)
-		}
-		var buf bytes.Buffer
-		if err := json.Compact(&buf, r); err != nil {
-			return collection{}, invalid("locale %s: exercise %s: %v", code, head.ID, err)
-		}
-		c.items = append(c.items, item{id: head.ID, raw: buf.Bytes()})
-	}
-	sort.Slice(c.items, func(i, j int) bool { return c.items[i].id < c.items[j].id })
-	return c, nil
-}
-
-func sleepCtx(ctx context.Context, d time.Duration) error {
-	t := time.NewTimer(d)
-	defer t.Stop()
-	select {
-	case <-ctx.Done():
-		return ctx.Err()
-	case <-t.C:
-		return nil
-	}
-}
-
-const transientBackoff = 2 * time.Second
-
-// getJSON retries a 429 up to maxTries times (honouring Retry-After) and a 5xx
-// or network error once after a short backoff.
-func getJSON(ctx context.Context, cfg *Config, path string, dst any) error {
-	rateLimited, transient := 0, 0
-	for {
-		status, hdr, body, err := doGet(ctx, cfg, path)
-		switch {
-		case err != nil:
-			if ctx.Err() != nil {
-				return ctx.Err()
-			}
-			if transient++; transient > 1 {
-				return fmt.Errorf("GET %s: %w", path, err)
-			}
-			fmt.Fprintf(cfg.Log, "%v on %s, retrying\n", err, path)
-			if err := cfg.Sleep(ctx, transientBackoff); err != nil {
-				return err
-			}
-		case status == http.StatusTooManyRequests:
-			wait := retryAfter(hdr.Get("Retry-After"), cfg.Now())
-			if rateLimited++; rateLimited >= maxTries {
-				return fmt.Errorf("GET %s: 429 after %d tries (Retry-After %s)", path, maxTries, wait)
-			}
-			fmt.Fprintf(cfg.Log, "429 on %s, waiting %s\n", path, wait)
-			if err := cfg.Sleep(ctx, wait); err != nil {
-				return err
-			}
-		case status >= 500:
-			if transient++; transient > 1 {
-				return fmt.Errorf("GET %s: HTTP %d", path, status)
-			}
-			fmt.Fprintf(cfg.Log, "HTTP %d on %s, retrying\n", status, path)
-			if err := cfg.Sleep(ctx, transientBackoff); err != nil {
-				return err
-			}
-		case status < 200 || status > 299:
-			return fmt.Errorf("GET %s: HTTP %d", path, status)
-		default:
-			if err := json.Unmarshal(body, dst); err != nil {
-				return fmt.Errorf("GET %s: decode: %w", path, err)
-			}
-			return nil
-		}
-	}
-}
-
-func doGet(ctx context.Context, cfg *Config, path string) (int, http.Header, []byte, error) {
-	cctx, cancel := context.WithTimeout(ctx, requestTimeout)
-	defer cancel()
-	req, err := http.NewRequestWithContext(cctx, http.MethodGet, cfg.API+path, nil)
-	if err != nil {
-		return 0, nil, nil, err
-	}
-	req.Header.Set("User-Agent", UserAgent)
-	req.Header.Set("Accept", "application/json")
-	cfg.Requests++
-	resp, err := cfg.Client.Do(req)
-	if err != nil {
-		return 0, nil, nil, err
-	}
-	defer resp.Body.Close()
-	body, err := io.ReadAll(io.LimitReader(resp.Body, maxBody))
-	if err != nil {
-		return 0, nil, nil, fmt.Errorf("read body: %w", err)
-	}
-	return resp.StatusCode, resp.Header, body, nil
-}
-
-func retryAfter(h string, now time.Time) time.Duration {
-	h = strings.TrimSpace(h)
-	d := time.Second
-	if secs, err := strconv.Atoi(h); err == nil {
-		d = time.Duration(secs) * time.Second
-	} else if t, err := http.ParseTime(h); err == nil {
-		d = t.Sub(now)
-	}
-	if d < time.Second {
-		d = time.Second
-	}
-	if d > maxRetryAfter {
-		d = maxRetryAfter
-	}
-	return d
 }

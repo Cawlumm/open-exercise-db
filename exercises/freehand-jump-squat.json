@@ -1,0 +1,55 @@
+{
+  "id": "290c2d0c-ecb0-4ba2-b986-c758ed6c29b0",
+  "slug": "freehand-jump-squat",
+  "source_id": "Freehand_Jump_Squat",
+  "created_at": "2026-08-15T19:25:54.92648Z",
+  "updated_at": "2026-08-15T19:25:54.92648Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fe3f4f87-b4f0-48a4-acd2-60babcfdbe4a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "11a92a82-9e52-46ec-864f-1fc84cb58ff2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Freehand Jump Squat",
+      "aliases": [],
+      "instructions": [
+        "Cross your arms over your chest.",
+        "With your head up and your back straight, position your feet at shoulder width.",
+        "Keeping your back straight and chest up, squat down as you inhale until your upper thighs are parallel, or lower, to the floor.",
+        "Now pressing mainly with the ball of your feet, jump straight up in the air as high as possible, using the thighs like springs. Exhale during this portion of the movement.",
+        "When you touch the floor again, immediately squat down and jump again.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla con salto sin peso",
+      "instructions": [
+        "Cruza los brazos sobre el pecho.",
+        "Con la cabeza en alto y la espalda recta, coloca los pies al ancho de los hombros.",
+        "Manteniendo la espalda recta y el pecho arriba, baja en sentadilla mientras inhalas hasta que la parte alta de los muslos quede paralela, o más abajo, al suelo.",
+        "Ahora, empujando principalmente con la parte delantera de los pies, salta hacia arriba lo más alto posible, usando los muslos como resortes. Exhala durante esta parte del movimiento.",
+        "Cuando vuelvas a tocar el suelo, baja de inmediato en sentadilla y salta otra vez.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

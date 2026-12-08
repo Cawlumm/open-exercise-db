@@ -1,0 +1,49 @@
+{
+  "id": "64278e61-9800-492d-bd95-bbe6e0c72c87",
+  "slug": "seated-good-mornings",
+  "source_id": "Seated_Good_Mornings",
+  "created_at": "2026-08-15T19:34:09.580914Z",
+  "updated_at": "2026-08-15T19:34:09.580914Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "49140309-1a62-45a7-936f-57f42723fd7d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1d5d7418-41f4-4488-a74c-4b57c5afe51c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Good Mornings",
+      "aliases": [],
+      "instructions": [
+        "Set up a box in a power rack. The pins should be set at an appropriate height. Begin by stepping under the bar and placing it across the back of the shoulders, not on top of your traps. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders.",
+        "Remove the bar from the rack, creating a tight arch in your lower back. Keep your head facing forward. With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. This will be your starting position.",
+        "Keeping the bar tight, bend forward at the hips as much as possible. If you set the pins to what would be parallel, you not only have a safety if you fail, but know when to stop.",
+        "Pause just above the pins and reverse the motion until your torso it upright."
+      ]
+    },
+    "es": {
+      "name": "Buenos días sentado",
+      "instructions": [
+        "Coloca un cajón en un rack de potencia. Los pines deben estar a una altura adecuada. Métete debajo de la barra y colócala sobre la parte posterior de los hombros, no sobre los trapecios. Junta los omóplatos y gira los codos hacia adelante, como si intentaras doblar la barra sobre tus hombros.",
+        "Saca la barra del rack manteniendo un arco firme en la zona lumbar. Mantén la cabeza mirando al frente. Con la espalda, los hombros y el core firmes, empuja las rodillas y los glúteos hacia afuera y comienza el descenso. Lleva la cadera hacia atrás hasta sentarte en el cajón. Esta será tu posición inicial.",
+        "Manteniendo la barra firme, inclínate hacia adelante desde la cadera tanto como puedas. Si colocas los pines a la altura que sería el paralelo, no solo tienes un seguro si fallas, sino que sabes cuándo detenerte.",
+        "Haz una pausa justo encima de los pines e invierte el movimiento hasta que el torso quede erguido."
+      ]
+    }
+  }
+}

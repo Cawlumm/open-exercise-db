@@ -1,0 +1,51 @@
+{
+  "id": "06a6089a-71cd-439e-a1f8-fd29911d0217",
+  "slug": "isometric-wipers",
+  "source_id": "Isometric_Wipers",
+  "created_at": "2026-08-15T19:27:51.249764Z",
+  "updated_at": "2026-08-15T19:27:51.249764Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7fdb16c2-68f2-402a-bfa1-4071dad9df91",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3c358b2c-5e65-4b61-94f2-e7ca0e42cd0b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Isometric Wipers",
+      "aliases": [],
+      "instructions": [
+        "Assume a push-up position, supporting your weight on your hands and toes while keeping your body straight. Your hands should be just outside of shoulder width. This will be your starting position.",
+        "Begin by shifting your body weight as far to one side as possible, allowing the elbow on that side to flex as you lower your body.",
+        "Reverse the motion by extending the flexed arm, pushing yourself up and then dropping to the other side.",
+        "Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Limpiaparabrisas isométricos",
+      "instructions": [
+        "Adopta una posición de flexión de brazos, apoyando tu peso en las manos y los dedos de los pies mientras mantienes el cuerpo recto. Las manos deben quedar justo por fuera del ancho de los hombros. Esta será tu posición inicial.",
+        "Comienza trasladando el peso de tu cuerpo lo más posible hacia un lado, dejando que el codo de ese lado se flexione mientras bajas el cuerpo.",
+        "Invierte el movimiento extendiendo el brazo flexionado, empujándote hacia arriba y luego bajando hacia el otro lado.",
+        "Repite el número deseado de repeticiones."
+      ]
+    }
+  }
+}

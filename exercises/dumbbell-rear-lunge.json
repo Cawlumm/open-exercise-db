@@ -1,0 +1,51 @@
+{
+  "id": "2b6651f7-d245-4bb4-ac94-567c5eb0219f",
+  "slug": "dumbbell-rear-lunge",
+  "source_id": "Dumbbell_Rear_Lunge",
+  "created_at": "2026-08-15T19:24:29.42588Z",
+  "updated_at": "2026-08-15T19:24:29.42588Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "74a0d7ee-8620-4509-b22d-b55cdc6692a4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e972baa3-f344-48b9-aa7f-6e9386d7025a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Rear Lunge",
+      "aliases": [],
+      "instructions": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+        "Step backward with your right leg around two feet or so from the left foot and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Tip: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground. Keep the torso upright during the lunge; flexible hip flexors are important. A long lunge emphasizes the Gluteus Maximus; a short lunge emphasizes Quadriceps.",
+        "Push up and go back to the starting position as you exhale. Tip: Use the ball of your feet to push in order to accentuate the quadriceps. To focus on the glutes, press with your heels.",
+        "Now repeat with the opposite leg."
+      ]
+    },
+    "es": {
+      "name": "Zancada hacia atrás con mancuernas",
+      "instructions": [
+        "Párate con el torso erguido sosteniendo dos mancuernas a los costados. Esta será tu posición inicial.",
+        "Da un paso hacia atrás con la pierna derecha, a unos 60 cm del pie izquierdo, y baja el cuerpo manteniendo el torso erguido y el equilibrio. Inhala mientras bajas. Consejo: como en otros ejercicios, no dejes que la rodilla se adelante más allá de los dedos de los pies al bajar, ya que esto pone un estrés excesivo en la articulación de la rodilla. Asegúrate de mantener la espinilla delantera perpendicular al suelo. Mantén el torso erguido durante la zancada; es importante tener flexores de cadera flexibles. Una zancada larga enfatiza el glúteo mayor; una zancada corta enfatiza los cuádriceps.",
+        "Empuja hacia arriba y regresa a la posición inicial mientras exhalas. Consejo: empuja con la parte delantera de los pies para acentuar los cuádriceps. Para enfocarte en los glúteos, empuja con los talones.",
+        "Ahora repite con la pierna opuesta."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "3fd5a096-1418-4182-8257-c4cc18555b07",
+  "slug": "press-sit-up",
+  "source_id": "Press_Sit-Up",
+  "created_at": "2026-08-15T19:32:13.078657Z",
+  "updated_at": "2026-08-15T19:32:13.078657Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "afe5230b-c62f-4654-aa76-b095c322f4f5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "eae83f2f-ba5e-48c1-bfab-acc8e259b059",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Press Sit-Up",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down on a bench with a barbell resting on your chest. Position your legs so they are secure on the extension of the abdominal bench. This is the starting position.",
+        "While inhaling, tighten your abdominals and glutes. Simultaneously curl your torso as you do when performing a sit-up and press the barbell to an overhead position while exhaling. Tip: Use your arms to push the barbell out as you perform this exercise while still focusing on the abdominal muscles.",
+        "Lower your upper body back down to the starting position while bringing the barbell back down to your torso. Remember to breathe in while lowering the body.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominal con press",
+      "instructions": [
+        "Para comenzar, acuéstate en un banco con una barra apoyada sobre el pecho. Coloca las piernas de modo que queden aseguradas en la extensión del banco para abdominales. Esta es la posición inicial.",
+        "Mientras inhalas, aprieta los abdominales y los glúteos. Al mismo tiempo, flexiona el torso como en un abdominal y presiona la barra hasta quedar sobre la cabeza mientras exhalas. Consejo: usa los brazos para empujar la barra mientras haces este ejercicio, sin dejar de enfocarte en los músculos abdominales.",
+        "Baja la parte superior del cuerpo de vuelta a la posición inicial mientras regresas la barra al torso. Recuerda inhalar mientras bajas el cuerpo.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

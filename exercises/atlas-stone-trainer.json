@@ -1,0 +1,53 @@
+{
+  "id": "1381180c-95d1-4555-ab85-a4cd201ef6d8",
+  "slug": "atlas-stone-trainer",
+  "source_id": "Atlas_Stone_Trainer",
+  "created_at": "2026-08-15T19:17:25.448222Z",
+  "updated_at": "2026-08-15T19:17:25.448222Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "biceps",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c6dd0085-5f10-49ca-8a9d-a3960ebb41b0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7cdd4955-dec1-4f44-ba4a-d54482c99954",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Atlas Stone Trainer",
+      "aliases": [],
+      "instructions": [
+        "This trainer is effective for developing Atlas Stone strength for those who don't have access to stones, and are typically made from bar ends or heavy pipe.",
+        "Begin by loading the desired weight onto the bar. Straddle the weight, wrapping your arms around the implement, bending at the hips.",
+        "Begin by pulling the weight up past the knees, extending through the hips. As the weight clears the knees, it can be lapped by resting it on your thighs and sitting back, hugging it tightly to your chest.",
+        "Finish the movement by extending through your hips and knees to raise the weight as high as possible. The weight can be returned to the lap or to the ground for successive repetitions."
+      ]
+    },
+    "es": {
+      "name": "Entrenador de piedra Atlas",
+      "instructions": [
+        "Este ejercicio es eficaz para desarrollar la fuerza para las piedras Atlas cuando no se tiene acceso a piedras; suele hacerse con extremos de barra o tubo pesado.",
+        "Comienza cargando el peso deseado en la barra. Colócate a horcajadas sobre el peso, rodeándolo con los brazos e inclinándote por la cadera.",
+        "Comienza jalando el peso hacia arriba pasando las rodillas, extendiendo la cadera. Cuando el peso supere las rodillas, puedes apoyarlo sobre los muslos sentándote hacia atrás, abrazándolo con fuerza contra el pecho.",
+        "Termina el movimiento extendiendo la cadera y las rodillas para levantar el peso lo más alto posible. Puedes regresar el peso a los muslos o al suelo para las repeticiones siguientes."
+      ]
+    }
+  }
+}

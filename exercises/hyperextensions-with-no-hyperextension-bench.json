@@ -1,0 +1,52 @@
+{
+  "id": "f871e341-4cdb-47d1-baac-e1c0bbf62603",
+  "slug": "hyperextensions-with-no-hyperextension-bench",
+  "source_id": "Hyperextensions_With_No_Hyperextension_Bench",
+  "created_at": "2026-08-15T19:27:10.304974Z",
+  "updated_at": "2026-08-15T19:27:10.304974Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "888d9d5a-fd4e-4eee-982a-9746c4c02fa6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "75d1bf3d-0505-4c2b-aa58-184f980ee627",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hyperextensions With No Hyperextension Bench",
+      "aliases": [],
+      "instructions": [
+        "With someone holding down your legs, slide yourself down to the edge a flat bench until your hips hang off the end of the bench. Tip: Your entire upper body should be hanging down towards the floor. Also, you will be in the same position as if you were on a hyperextension bench but the range of motion will be shorter due to the height of the flat bench vs. that of the hyperextension bench.",
+        "With your body straight, cross your arms in front of you (my preference) or behind your head. This will be your starting position. Tip: You can also hold a weight plate for extra resistance in front of you under your crossed arms.",
+        "Start bending forward slowly at the waist as far as you can while keeping your back flat. Inhale as you perform this movement. Keep moving forward until you almost touch the floor or you feel a nice stretch on the hamstrings (whichever comes first). Tip: Never round the back as you perform this exercise.",
+        "Slowly raise your torso back to the initial position as you exhale. Tip: Avoid the temptation to arch your back past a straight line. Also, do not swing the torso at any time in order to protect the back from injury.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Hiperextensiones sin banco de hiperextensiones",
+      "instructions": [
+        "Con alguien sujetándote las piernas, deslízate hacia el borde de un banco plano hasta que la cadera quede fuera del extremo del banco. Consejo: todo el torso debe colgar hacia el suelo. Además, estarás en la misma posición que en un banco de hiperextensiones, pero el rango de movimiento será menor debido a la altura del banco plano comparada con la del banco de hiperextensiones.",
+        "Con el cuerpo recto, cruza los brazos frente a ti (mi preferencia) o detrás de la cabeza. Esta será tu posición inicial. Consejo: también puedes sostener un disco frente a ti, bajo los brazos cruzados, para añadir resistencia.",
+        "Comienza a inclinarte hacia adelante lentamente por la cintura tanto como puedas, manteniendo la espalda plana. Inhala mientras realizas este movimiento. Sigue avanzando hasta casi tocar el suelo o sentir un buen estiramiento en los isquiotibiales (lo que ocurra primero). Consejo: nunca redondees la espalda al hacer este ejercicio.",
+        "Sube lentamente el torso hasta la posición inicial mientras exhalas. Consejo: evita la tentación de arquear la espalda más allá de una línea recta. Además, no balancees el torso en ningún momento para proteger la espalda de lesiones.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

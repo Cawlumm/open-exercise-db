@@ -1,0 +1,52 @@
+{
+  "id": "a8ac9b8b-19d5-42d0-ac0e-162301824674",
+  "slug": "yoke-walk",
+  "source_id": "Yoke_Walk",
+  "created_at": "2026-08-15T19:39:19.367266Z",
+  "updated_at": "2026-08-15T19:39:19.367266Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abdominals",
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6a4be940-0c94-4dd2-8d50-4d9eedcb5e74",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6bf18422-8389-4b7a-ae23-fb5efdecf8d5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Yoke Walk",
+      "aliases": [],
+      "instructions": [
+        "The yoke is usually done with a yoke apparatus, but is sometimes seen with refrigerators or other heavy objects.",
+        "Begin by racking the apparatus across the back of the shoulders. With your head looking forward and back arched, lift the yoke by driving through the heels.",
+        "Begin walking as quickly as possible using short, quick steps. You may hold the side posts of the yoke to help steady it and hold it in position. Continue for the given distance as fast as possible, usually 75-100 feet."
+      ]
+    },
+    "es": {
+      "name": "Caminata con yugo",
+      "instructions": [
+        "El yugo suele hacerse con un aparato de yugo, pero a veces se ve con refrigeradores u otros objetos pesados.",
+        "Comienza apoyando el aparato sobre la parte posterior de los hombros. Con la cabeza mirando al frente y la espalda arqueada, levanta el yugo empujando con los talones.",
+        "Empieza a caminar lo más rápido posible dando pasos cortos y rápidos. Puedes sujetar los postes laterales del yugo para ayudar a estabilizarlo y mantenerlo en posición. Continúa la distancia indicada lo más rápido posible, normalmente de 23 a 30 metros (75-100 pies)."
+      ]
+    }
+  }
+}

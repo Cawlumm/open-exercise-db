@@ -1,0 +1,49 @@
+{
+  "id": "e68195fc-22f6-4b18-aca7-152f0ad360e6",
+  "slug": "lying-supine-dumbbell-curl",
+  "source_id": "Lying_Supine_Dumbbell_Curl",
+  "created_at": "2026-08-15T19:29:49.839133Z",
+  "updated_at": "2026-08-15T19:29:49.839133Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e917d06b-7e9a-4e82-a30c-0bc5db23fec9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f5ebe760-988a-40f9-b7f1-4251b244b82e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Supine Dumbbell Curl",
+      "aliases": [],
+      "instructions": [
+        "Lie down on a flat bench face up while holding a dumbbell in each arm on top of your thighs.",
+        "Bring the dumbbells to the sides with the arms extended and the palms of the hands facing your thighs (neutral grip).",
+        "While keeping the arms close to your torso and elbows in, slowly lower your arms (as you keep them extended with a slight bend at the elbows) as far down towards the floor as you can go. Once you cannot go down any further, lock your upper arms in that position and that will be your starting position.",
+        "As you breathe out, slowly begin to curl the weights up as you simultaneously rotate your wrists so that the palms of the hands face up. Continue curling the weight until your biceps are fully contracted and squeeze hard at the top position for a second. Tip: Only the forearms should move. Upper arms should remain stationary and elbows should stay in throughout the movement.",
+        "Return back to the starting position very slowly."
+      ]
+    },
+    "es": {
+      "name": "Curl con mancuernas acostado boca arriba",
+      "instructions": [
+        "Acuéstate boca arriba en un banco plano sosteniendo una mancuerna en cada mano sobre los muslos.",
+        "Lleva las mancuernas a los costados con los brazos extendidos y las palmas de las manos mirando hacia los muslos (agarre neutro).",
+        "Mientras mantienes los brazos cerca del torso y los codos hacia adentro, baja lentamente los brazos (manteniéndolos extendidos con una ligera flexión en los codos) lo más que puedas hacia el suelo. Cuando no puedas bajar más, fija la parte superior de los brazos en esa posición y esa será tu posición inicial.",
+        "Mientras exhalas, empieza lentamente a subir los pesos al mismo tiempo que giras las muñecas de modo que las palmas queden hacia arriba. Continúa subiendo el peso hasta que los bíceps estén completamente contraídos y aprieta con fuerza en la posición superior durante un segundo. Consejo: Solo deben moverse los antebrazos. La parte superior de los brazos debe permanecer quieta y los codos hacia adentro durante todo el movimiento.",
+        "Vuelve a la posición inicial muy lentamente."
+      ]
+    }
+  }
+}

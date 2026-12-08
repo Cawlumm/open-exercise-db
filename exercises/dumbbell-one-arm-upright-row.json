@@ -1,0 +1,52 @@
+{
+  "id": "f0a302c1-a566-4f6c-827d-4ca440fcbf6b",
+  "slug": "dumbbell-one-arm-upright-row",
+  "source_id": "Dumbbell_One-Arm_Upright_Row",
+  "created_at": "2026-08-15T19:24:23.624563Z",
+  "updated_at": "2026-08-15T19:24:23.624563Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bc0a8f09-5ffa-442d-80b8-01afdecbde52",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0da3f660-5075-4da9-97dc-e0b570f90971",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell One-Arm Upright Row",
+      "aliases": [],
+      "instructions": [
+        "Grab a dumbbell and stand up straight with your arm extended in front of you with a slight bend at the elbows and your back straight. This will be your starting position. Tip: The dumbbell should be resting on top of your thigh with the palm of your hands facing your thighs.",
+        "Keep the other hand can be kept fully extended to the side, by the waist or grabbing a fixed surface. This will be your starting position.",
+        "Use your side shoulders to lift the dumbbell as you exhale. The dumbbell should be close to the body as you move it up. Continue to lift it until the dumbbell is nearly in line with your chin. Tip: Your elbows should drive the motion. As you lift the dumbbell, your elbow should always be higher than your forearm. Also, keep your torso stationary and pause for a second at the top of the movement.",
+        "Lower the dumbbell back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions and switch arms."
+      ]
+    },
+    "es": {
+      "name": "Remo al mentón a un brazo con mancuerna",
+      "instructions": [
+        "Toma una mancuerna y párate derecho con el brazo extendido frente a ti con una ligera flexión de codo y la espalda recta. Esta será tu posición inicial. Consejo: la mancuerna debe descansar sobre el muslo con la palma de la mano mirando hacia los muslos.",
+        "Mantén la otra mano completamente extendida hacia el lado, junto a la cintura, o sujeta a una superficie fija. Esta será tu posición inicial.",
+        "Usa la parte lateral de los hombros para subir la mancuerna mientras exhalas. La mancuerna debe quedar cerca del cuerpo mientras la subes. Sigue subiéndola hasta que la mancuerna quede casi a la altura del mentón. Consejo: tus codos deben dirigir el movimiento. Al subir la mancuerna, el codo siempre debe quedar más alto que el antebrazo. Además, mantén el torso quieto y haz una pausa de un segundo en la parte alta del movimiento.",
+        "Baja la mancuerna lentamente a la posición inicial. Inhala durante esta parte del movimiento.",
+        "Repite el número de repeticiones recomendado y cambia de brazo."
+      ]
+    }
+  }
+}

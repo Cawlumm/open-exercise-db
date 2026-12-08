@@ -1,0 +1,58 @@
+{
+  "id": "478a5235-256e-4392-98e1-1c81688dab1d",
+  "slug": "reverse-band-sumo-deadlift",
+  "source_id": "Reverse_Band_Sumo_Deadlift",
+  "created_at": "2026-08-15T19:32:55.111531Z",
+  "updated_at": "2026-08-15T19:32:55.111531Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9615418d-cf0a-4c29-8503-641950fd8b76",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f2c52fb1-5b6b-46d3-a09b-d85be180a0e1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Band Sumo Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Begin with a bar loaded on the floor inside of a power rack. Attach bands to the top of the rack, using either pegs or the frame itself. Attach the other end to the barbell.",
+        "Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip. Relax the shoulders, which in effect lengthens your arms.",
+        "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
+        "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
+        "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto sumo con banda elástica inversa",
+      "instructions": [
+        "Comienza con una barra cargada en el suelo dentro de un rack de potencia. Sujeta bandas elásticas a la parte superior del rack, usando los ganchos o la propia estructura. Sujeta el otro extremo a la barra.",
+        "Acércate a la barra de modo que quede sobre la mitad de los pies. Los pies deben estar muy separados, cerca de los topes de los discos. Flexiona la cadera para agarrar la barra. Los brazos deben quedar justo debajo de los hombros, por dentro de las piernas, y puedes usar un agarre prono, un agarre mixto o un agarre en gancho. Relaja los hombros, lo que en la práctica alarga tus brazos.",
+        "Toma aire y luego baja la cadera, mirando al frente con la cabeza y el pecho en alto. Empuja contra el suelo, abriendo los pies hacia los lados, con el peso en la parte trasera de los pies. Extiende la cadera y las rodillas.",
+        "Cuando la barra pase por las rodillas, inclínate hacia atrás y lleva la cadera hacia la barra, juntando los omóplatos.",
+        "Devuelve el peso al suelo flexionando la cadera y controlando la carga durante el descenso."
+      ]
+    }
+  }
+}

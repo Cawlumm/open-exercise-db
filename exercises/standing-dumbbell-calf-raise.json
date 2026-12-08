@@ -1,0 +1,47 @@
+{
+  "id": "f3de84f7-47c5-4157-9c56-f6c521deab0b",
+  "slug": "standing-dumbbell-calf-raise",
+  "source_id": "Standing_Dumbbell_Calf_Raise",
+  "created_at": "2026-08-15T19:36:41.733024Z",
+  "updated_at": "2026-08-15T19:36:41.733024Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "918c0fe7-0766-4bb3-86f4-6c6f80dff3fa",
+      "license": "Unlicense"
+    },
+    {
+      "id": "50bf94a5-3ded-446c-9238-6613584e30ae",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Dumbbell Calf Raise",
+      "aliases": [],
+      "instructions": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. Place the ball of the foot on a sturdy and stable wooden board (that is around 2-3 inches tall) while your heels extend off and touch the floor. This will be your starting position.",
+        "With the toes pointing either straight (to hit all parts equally), inwards (for emphasis on the outer head) or outwards (for emphasis on the inner head), raise the heels off the floor as you exhale by contracting the calves. Hold the top contraction for a second.",
+        "As you inhale, go back to the starting position by slowly lowering the heels.",
+        "Repeat for the recommended amount of times."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrillas de pie con mancuernas",
+      "instructions": [
+        "Párate con el torso erguido sosteniendo dos mancuernas en las manos a los costados. Coloca la parte delantera del pie sobre una tabla de madera firme y estable (de unos 5 a 7 cm de alto) mientras los talones quedan fuera y tocan el suelo. Esta será tu posición inicial.",
+        "Con los dedos de los pies apuntando al frente (para trabajar todas las partes por igual), hacia adentro (para enfatizar la cabeza externa) o hacia afuera (para enfatizar la cabeza interna), eleva los talones del suelo mientras exhalas, contrayendo las pantorrillas. Mantén la contracción en la parte alta un segundo.",
+        "Al inhalar, vuelve a la posición inicial bajando lentamente los talones.",
+        "Repite el número de veces recomendado."
+      ]
+    }
+  }
+}

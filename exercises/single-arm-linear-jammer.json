@@ -1,0 +1,50 @@
+{
+  "id": "11d6dac6-3117-4fe3-a93d-c5215b6207be",
+  "slug": "single-arm-linear-jammer",
+  "source_id": "Single-Arm_Linear_Jammer",
+  "created_at": "2026-08-15T19:34:55.506226Z",
+  "updated_at": "2026-08-15T19:34:55.506226Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "38addd03-04db-4d0f-bc91-3e82008f64e2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8a620aa0-8609-456c-8853-8aca666b4fb4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single-Arm Linear Jammer",
+      "aliases": [],
+      "instructions": [
+        "Position a bar into a landmine or securely anchor it in a corner. Load the bar to an appropriate weight.",
+        "Raise the bar from the floor, taking it to your shoulders with one or both hands. Adopt a wide stance. This will be your starting position.",
+        "Perform the movement by extending the elbow, pressing the weight up. Move explosively, extending the hips and knees fully to produce maximal force.",
+        "Return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Jammer lineal a un brazo",
+      "instructions": [
+        "Coloca una barra en un landmine o fíjala firmemente en una esquina. Carga la barra con un peso adecuado.",
+        "Levanta la barra del suelo, llevándola a los hombros con una o ambas manos. Adopta una postura amplia. Esta será tu posición inicial.",
+        "Realiza el movimiento extendiendo el codo, empujando el peso hacia arriba. Muévete de forma explosiva, extendiendo por completo la cadera y las rodillas para generar la máxima fuerza.",
+        "Regresa a la posición inicial."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "d736fd62-f3eb-4e13-b11c-1b81630f167c",
+  "slug": "oblique-crunches",
+  "source_id": "Oblique_Crunches",
+  "created_at": "2026-08-15T19:30:23.286784Z",
+  "updated_at": "2026-08-15T19:30:23.286784Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6b8b773f-6d91-4454-afe0-aa1cb9f89c74",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8f5301b3-2d0c-4f22-9fd7-6496f396ece5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Oblique Crunches",
+      "aliases": [],
+      "instructions": [
+        "Lie flat on the floor with your lower back pressed to the ground. For this exercise, you will need to put one hand beside your head and the other to the side against the floor.",
+        "Make sure your feet are elevated and resting on a flat surface.",
+        "Now lift the shoulder in which your hand is touching your head.",
+        "Simply elevate your shoulder and body upward until you touch your knee. For example, if you have your right hand besides your head, then you want to elevate your body upwards until your right elbow touches your left knee. The same variation can be applied doing the inverse and using your left elbow to touch your right knee.",
+        "After your knee touches your elbow, lower your body until you have reached the starting position.",
+        "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (upward) part of the exercise.",
+        "Continue alternating in this manner until all of the recommended repetitions for each side have been completed."
+      ]
+    },
+    "es": {
+      "name": "Crunch oblicuo",
+      "instructions": [
+        "Acuéstate plano en el suelo con la zona lumbar pegada al suelo. Para este ejercicio, deberás poner una mano junto a la cabeza y la otra a un lado, contra el suelo.",
+        "Asegúrate de que los pies estén elevados y apoyados en una superficie plana.",
+        "Ahora levanta el hombro del lado de la mano que toca la cabeza.",
+        "Simplemente eleva el hombro y el cuerpo hacia arriba hasta tocar la rodilla. Por ejemplo, si tienes la mano derecha junto a la cabeza, debes elevar el cuerpo hasta que el codo derecho toque la rodilla izquierda. La misma variante se puede aplicar a la inversa, usando el codo izquierdo para tocar la rodilla derecha.",
+        "Después de que la rodilla toque el codo, baja el cuerpo hasta llegar a la posición inicial.",
+        "Recuerda inhalar durante la parte excéntrica (de bajada) del ejercicio y exhalar durante la parte concéntrica (de subida).",
+        "Continúa alternando de esta manera hasta completar todas las repeticiones recomendadas para cada lado."
+      ]
+    }
+  }
+}

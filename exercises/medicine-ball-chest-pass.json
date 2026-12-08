@@ -1,0 +1,52 @@
+{
+  "id": "930c0b32-101a-472c-92ce-1363b7e334c8",
+  "slug": "medicine-ball-chest-pass",
+  "source_id": "Medicine_Ball_Chest_Pass",
+  "created_at": "2026-08-15T19:30:00.268098Z",
+  "updated_at": "2026-08-15T19:30:00.268098Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "49b8c88e-e143-43ac-b8e3-a1a14e404a9e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "533b8b0d-d13b-443a-a67e-1807ca96016f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Medicine Ball Chest Pass",
+      "aliases": [],
+      "instructions": [
+        "You will need a partner for this exercise. Lacking one, this movement can be performed against a wall.",
+        "Begin facing your partner holding the medicine ball at your torso with both hands.",
+        "Pull the ball to your chest, and reverse the motion by extending through the elbows. For sports applications, you can take a step as you throw.",
+        "Your partner should catch the ball, and throw it back to you.",
+        "Receive the throw with both hands at chest height."
+      ]
+    },
+    "es": {
+      "name": "Pase de pecho con balón medicinal",
+      "instructions": [
+        "Necesitarás un compañero para este ejercicio. Si no tienes uno, este movimiento se puede hacer contra una pared.",
+        "Comienza de frente a tu compañero sosteniendo el balón medicinal a la altura del torso con ambas manos.",
+        "Lleva el balón al pecho e invierte el movimiento extendiendo los codos. Para aplicaciones deportivas, puedes dar un paso al lanzar.",
+        "Tu compañero debe atrapar el balón y lanzártelo de vuelta.",
+        "Recibe el lanzamiento con ambas manos a la altura del pecho."
+      ]
+    }
+  }
+}

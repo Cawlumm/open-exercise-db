@@ -1,0 +1,53 @@
+{
+  "id": "4db2db41-e910-4ec9-ac20-5cac76fc91b9",
+  "slug": "standing-barbell-press-behind-neck",
+  "source_id": "Standing_Barbell_Press_Behind_Neck",
+  "created_at": "2026-08-15T19:36:26.759594Z",
+  "updated_at": "2026-08-15T19:36:26.759594Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ee7e1861-0192-4876-b46d-94eb8f0a026d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b974c9bd-6892-4cdc-b428-8759b9f7483d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Barbell Press Behind Neck",
+      "aliases": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for easier pick up of the bar. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Your back should be kept straight while performing this exercise. This will be your starting position.",
+        "Elevate the barbell overhead by fully extending your arms while breathing out.",
+        "Hold the contraction for a second and lower the barbell back down to the starting position by inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press tras nuca con barra de pie",
+      "instructions": [
+        "Este ejercicio se realiza mejor dentro de un rack para sentadillas para sacar la barra con mayor facilidad. Para comenzar, ajusta primero la barra en un rack a la altura que mejor se adapte a tu estatura. Una vez elegida la altura correcta y cargada la barra, colócate debajo y apoya la parte posterior de los hombros (ligeramente por debajo del cuello) sobre ella.",
+        "Sujeta la barra con ambas manos a cada lado y sácala del soporte empujando primero con las piernas y enderezando el torso al mismo tiempo.",
+        "Aléjate del rack y coloca las piernas en una postura media, al ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Mantén la espalda recta mientras haces este ejercicio. Esta será tu posición inicial.",
+        "Eleva la barra sobre la cabeza extendiendo por completo los brazos mientras exhalas.",
+        "Mantén la contracción un segundo y baja la barra de nuevo a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

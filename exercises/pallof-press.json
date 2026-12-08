@@ -1,0 +1,55 @@
+{
+  "id": "3b14a904-6144-4584-8a5f-d2e584ce23d1",
+  "slug": "pallof-press",
+  "source_id": "Pallof_Press",
+  "created_at": "2026-08-15T19:31:30.831703Z",
+  "updated_at": "2026-08-15T19:31:30.831703Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7863a47e-5581-4d62-bb7b-84092dea8343",
+      "license": "Unlicense"
+    },
+    {
+      "id": "65ebff85-d8f6-4233-be95-d15cb1f299d5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Pallof Press",
+      "aliases": [],
+      "instructions": [
+        "Connect a standard handle to a tower, and—if possible—position the cable to shoulder height. If not, a low pulley will suffice.",
+        "With your side to the cable, grab the handle with both hands and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable.",
+        "With your feet positioned hip-width apart and knees slightly bent, hold the cable to the middle of your chest. This will be your starting position.",
+        "Press the cable away from your chest, fully extending both arms. You core should be tight and engaged.",
+        "Hold the repetition for several seconds before returning to the starting position.",
+        "At the conclusion of the set, repeat facing the other direction."
+      ]
+    },
+    "es": {
+      "name": "Press Pallof",
+      "instructions": [
+        "Conecta una manija estándar a la torre y, si es posible, coloca el cable a la altura de los hombros. Si no, una polea baja será suficiente.",
+        "Con el costado hacia el cable, toma la manija con ambas manos y aléjate de la torre. Debes quedar aproximadamente a un brazo de distancia de la polea, con la tensión del peso en el cable.",
+        "Con los pies separados a la anchura de las caderas y las rodillas ligeramente flexionadas, sostén el cable a la altura del centro del pecho. Esta será tu posición inicial.",
+        "Empuja el cable alejándolo del pecho, extendiendo por completo ambos brazos. El core debe estar firme y activado.",
+        "Mantén la repetición durante varios segundos antes de volver a la posición inicial.",
+        "Al terminar la serie, repite mirando en la dirección contraria."
+      ]
+    }
+  }
+}

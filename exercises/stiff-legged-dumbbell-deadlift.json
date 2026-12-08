@@ -1,0 +1,52 @@
+{
+  "id": "d15d4aca-4dfa-44be-90c1-63e94b9bf49f",
+  "slug": "stiff-legged-dumbbell-deadlift",
+  "source_id": "Stiff-Legged_Dumbbell_Deadlift",
+  "created_at": "2026-08-15T19:37:32.206444Z",
+  "updated_at": "2026-08-15T19:37:32.206444Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7dce2942-4158-43ef-8fe1-d2fdc6f64aac",
+      "license": "Unlicense"
+    },
+    {
+      "id": "24788589-e266-462f-a2ef-7dd60f4b2953",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Stiff-Legged Dumbbell Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Grasp a couple of dumbbells holding them by your side at arm's length.",
+        "Stand with your torso straight and your legs spaced using a shoulder width or narrower stance. The knees should be slightly bent. This is your starting position.",
+        "Keeping the knees stationary, lower the dumbbells to over the top of your feet by bending at the waist while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Exhale as you perform this movement",
+        "Start bringing your torso up straight again by extending your hips and waist until you are back at the starting position. Inhale as you perform this movement.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con mancuernas y piernas rígidas",
+      "instructions": [
+        "Toma un par de mancuernas y sostenlas a los costados con los brazos extendidos.",
+        "Párate con el torso recto y las piernas separadas al ancho de los hombros o más juntas. Las rodillas deben estar ligeramente flexionadas. Esta es tu posición inicial.",
+        "Manteniendo las rodillas quietas, baja las mancuernas por encima de los pies flexionando la cintura mientras mantienes la espalda recta. Sigue avanzando como si fueras a recoger algo del suelo hasta que sientas un estiramiento en los isquiotibiales. Exhala mientras haces este movimiento.",
+        "Empieza a subir el torso de nuevo hasta quedar recto, extendiendo las caderas y la cintura, hasta volver a la posición inicial. Inhala mientras haces este movimiento.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

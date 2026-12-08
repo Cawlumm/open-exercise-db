@@ -1,0 +1,48 @@
+{
+  "id": "4e825703-0a14-4949-8442-855b9f468c9b",
+  "slug": "incline-inner-biceps-curl",
+  "source_id": "Incline_Inner_Biceps_Curl",
+  "created_at": "2026-08-15T19:27:29.157574Z",
+  "updated_at": "2026-08-15T19:27:29.157574Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "57460fed-d46d-4b40-9eb4-cf15332fd6c3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a088864f-6053-43c5-82f7-3745a32471b1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Inner Biceps Curl",
+      "aliases": [],
+      "instructions": [
+        "Hold a dumbbell in each hand and lie back on an incline bench.",
+        "The dumbbells should be at arm's length hanging at your sides and your palms should be facing out. This will be your starting position.",
+        "Now as you exhale curl the weight outward and up while keeping your forearms in line with your side deltoids. Continue the curl until the dumbbells are at shoulder height and to the sides of your deltoids. Tip: The end of the movement should look similar to a double biceps pose.",
+        "After a second contraction at the top of the movement, start to inhale and slowly lower the weights back to the starting position using the same path used to bring them up.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps interno en banco inclinado",
+      "instructions": [
+        "Sostén una mancuerna en cada mano y recuéstate en un banco inclinado.",
+        "Las mancuernas deben colgar a los costados con los brazos extendidos y las palmas mirando hacia afuera. Esta será tu posición inicial.",
+        "Ahora, mientras exhalas, flexiona el peso hacia afuera y hacia arriba manteniendo los antebrazos alineados con los deltoides laterales. Continúa el curl hasta que las mancuernas estén a la altura de los hombros y a los lados de los deltoides. Consejo: el final del movimiento debe parecerse a una pose de doble bíceps.",
+        "Después de un segundo de contracción en la parte alta del movimiento, comienza a inhalar y baja lentamente los pesos a la posición inicial siguiendo la misma trayectoria que usaste para subirlos.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

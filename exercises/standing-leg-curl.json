@@ -1,0 +1,49 @@
+{
+  "id": "7b3fe5ba-0566-40e0-b3a7-f8a27d11310a",
+  "slug": "standing-leg-curl",
+  "source_id": "Standing_Leg_Curl",
+  "created_at": "2026-08-15T19:36:59.772774Z",
+  "updated_at": "2026-08-15T19:36:59.772774Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "db871ea2-5787-4c17-b226-2e35b5463b28",
+      "license": "Unlicense"
+    },
+    {
+      "id": "242aa702-e0d1-47a2-afc1-3611739e909f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Leg Curl",
+      "aliases": [],
+      "instructions": [
+        "Adjust the machine lever to fit your height and lie with your torso bent at the waist facing forward around 30-45 degrees (since an angled position is more favorable for hamstrings recruitment) with the pad of the lever on the back of your right leg (just a few inches under the calves) and the front of the right leg on top of the machine pad.",
+        "Keeping the torso bent forward, ensure your leg is fully stretched and grab the side handles of the machine. Position your toes straight. This will be your starting position.",
+        "As you exhale, curl your right leg up as far as possible without lifting the upper leg from the pad. Once you hit the fully contracted position, hold it for a second.",
+        "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions.",
+        "Perform the same exercise now for the left leg."
+      ]
+    },
+    "es": {
+      "name": "Curl de pierna de pie",
+      "instructions": [
+        "Ajusta la palanca de la máquina a tu estatura y colócate con el torso inclinado por la cintura hacia adelante unos 30 a 45 grados (ya que una posición inclinada es más favorable para reclutar los isquiotibiales), con el cojín de la palanca en la parte posterior de la pierna derecha (a pocos centímetros por debajo de las pantorrillas) y la parte delantera de la pierna derecha apoyada sobre el cojín de la máquina.",
+        "Manteniendo el torso inclinado hacia adelante, asegúrate de que la pierna esté completamente estirada y toma las asas laterales de la máquina. Coloca los dedos de los pies rectos. Esta será tu posición inicial.",
+        "Al exhalar, flexiona la pierna derecha hacia arriba lo más que puedas sin despegar el muslo del cojín. Cuando llegues a la posición de contracción completa, mantenla un segundo.",
+        "Al inhalar, regresa las piernas a la posición inicial. Repite el número de repeticiones recomendado.",
+        "Ahora realiza el mismo ejercicio con la pierna izquierda."
+      ]
+    }
+  }
+}

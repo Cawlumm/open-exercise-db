@@ -1,0 +1,48 @@
+{
+  "id": "cfd8f486-fcab-40f7-a66c-8b13277a9b64",
+  "slug": "alternating-kettlebell-row",
+  "source_id": "Alternating_Kettlebell_Row",
+  "created_at": "2026-08-15T19:17:07.381632Z",
+  "updated_at": "2026-08-15T19:17:07.381632Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "add79c60-f951-4f93-80b1-a8877cdb9940",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e6c7238f-573c-4074-afb5-7d51e9800f61",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Alternating Kettlebell Row",
+      "aliases": [],
+      "instructions": [
+        "Place two kettlebells in front of your feet. Bend your knees slightly and push your butt out as much as possible. As you bend over to get into the starting position grab both kettlebells by the handles.",
+        "Pull one kettlebell off of the floor while holding on to the other kettlebell. Retract the shoulder blade of the working side, as you flex the elbow, drawing the kettlebell towards your stomach or rib cage.",
+        "Lower the kettlebell in the working arm and repeat with your other arm."
+      ]
+    },
+    "es": {
+      "name": "Remo alterno con kettlebell",
+      "instructions": [
+        "Coloca dos kettlebells frente a tus pies. Flexiona ligeramente las rodillas y lleva la cadera hacia atrás tanto como puedas. Al inclinarte hacia adelante para adoptar la posición inicial, sujeta ambas kettlebells por las asas.",
+        "Levanta una kettlebell del suelo mientras sostienes la otra. Retrae la escápula del lado que trabaja mientras flexionas el codo, llevando la kettlebell hacia el abdomen o la caja torácica.",
+        "Baja la kettlebell del brazo que trabaja y repite con el otro brazo."
+      ]
+    }
+  }
+}

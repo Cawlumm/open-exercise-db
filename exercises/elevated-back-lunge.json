@@ -1,0 +1,50 @@
+{
+  "id": "48616309-bfbe-4373-9d6d-275b1b757e61",
+  "slug": "elevated-back-lunge",
+  "source_id": "Elevated_Back_Lunge",
+  "created_at": "2026-08-15T19:25:04.875866Z",
+  "updated_at": "2026-08-15T19:25:04.875866Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2531b166-eb11-4d25-870a-1c295577c55d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "80ba3e65-f829-4ca8-8db0-7a0d6db12f09",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Elevated Back Lunge",
+      "aliases": [],
+      "instructions": [
+        "Position a bar onto a rack at shoulder height loaded to an appropriate weight. Place a short, raised platform behind you.",
+        "Rack the bar onto your upper back, keeping your back arched and tight. Step onto your raised platform with both feet. This will be your starting position.",
+        "Begin by stepping backwards with one leg. Descend by flexing your hips and knees until your knee touches the floor.",
+        "Pause, and extend through the hips and knees to rise up, returning all the way to the starting position before alternating."
+      ]
+    },
+    "es": {
+      "name": "Zancada hacia atrás elevada",
+      "instructions": [
+        "Coloca una barra en un soporte a la altura de los hombros, cargada con un peso apropiado. Coloca una plataforma corta y elevada detrás de ti.",
+        "Carga la barra sobre la parte alta de la espalda, manteniendo la espalda arqueada y firme. Sube a tu plataforma elevada con ambos pies. Esta será tu posición inicial.",
+        "Empieza dando un paso hacia atrás con una pierna. Desciende flexionando caderas y rodillas hasta que la rodilla toque el suelo.",
+        "Haz una pausa y extiende caderas y rodillas para subir, regresando por completo a la posición inicial antes de alternar."
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "28b1e1ee-2caf-4595-9373-8a2c9daca5d7",
+  "slug": "front-leg-raises",
+  "source_id": "Front_Leg_Raises",
+  "created_at": "2026-08-15T19:26:14.978924Z",
+  "updated_at": "2026-08-15T19:26:14.978924Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fb2bbf36-d43f-4fc4-9acc-8a3cb2844f8a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "75dca036-e9e7-4ed5-8613-4bbda5c40519",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Leg Raises",
+      "aliases": [],
+      "instructions": [
+        "Stand next to a chair or other support, holding on with one hand.",
+        "Swing your leg forward, keeping the leg straight. Continue with a downward swing, bringing the leg as far back as your flexibility allows. Repeat 5-10 times, and then switch legs."
+      ]
+    },
+    "es": {
+      "name": "Elevaciones frontales de pierna",
+      "instructions": [
+        "Párate junto a una silla u otro soporte, sujetándote con una mano.",
+        "Balancea la pierna hacia adelante, manteniéndola recta. Continúa con un balanceo hacia atrás, llevando la pierna lo más atrás que tu flexibilidad te permita. Repite 5-10 veces y luego cambia de pierna."
+      ]
+    }
+  }
+}

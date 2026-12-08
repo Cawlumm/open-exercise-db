@@ -1,0 +1,47 @@
+{
+  "id": "c7568064-889d-4723-9b4f-888242768ec8",
+  "slug": "cat-stretch",
+  "source_id": "Cat_Stretch",
+  "created_at": "2026-08-15T19:21:23.850332Z",
+  "updated_at": "2026-08-15T19:21:23.850332Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "middle-back",
+    "traps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fc3ef203-11f7-49c5-abbf-8604058504b6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5cb9bb3e-4716-4ef6-b0ea-7b9f32531e96",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cat Stretch",
+      "aliases": [],
+      "instructions": [
+        "Position yourself on the floor on your hands and knees.",
+        "Pull your belly in and round your spine, lower back, shoulders, and neck, letting your head drop.",
+        "Hold for 15 seconds."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento del gato",
+      "instructions": [
+        "Colócate en el suelo a cuatro apoyos, sobre manos y rodillas.",
+        "Mete el abdomen y redondea la columna, la zona lumbar, los hombros y el cuello, dejando caer la cabeza.",
+        "Mantén 15 segundos."
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "45d4ed91-2355-4d61-a5be-42100ff0079d",
+  "slug": "one-arm-high-pulley-cable-side-bends",
+  "source_id": "One-Arm_High-Pulley_Cable_Side_Bends",
+  "created_at": "2026-08-15T19:30:32.739395Z",
+  "updated_at": "2026-08-15T19:30:32.739395Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "26fcbc0a-74e3-4315-a37b-4420260eb9b9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "21d68911-8a56-4cb7-a89b-aac7ae7e9ede",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm High-Pulley Cable Side Bends",
+      "aliases": [],
+      "instructions": [
+        "Connect a standard handle to a tower. Move cable to highest pulley position.",
+        "Stand with side to cable. With one hand, reach up and grab handle with underhand grip.",
+        "Pull down cable until elbow touches your side and the handle is by your shoulder.",
+        "Position feet hip-width apart. Place free hand on hip to help gauge pivot point.",
+        "Keep arm in static position. Contract oblique to bring the weight down in a side crunch.",
+        "Once you reach maximum contraction, slowly release the weight to the starting position. The weight stack should never be unloaded in a resting position. The aim is constant tension during the set.",
+        "Repeat to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ]
+    },
+    "es": {
+      "name": "Flexiones laterales en polea alta a un brazo",
+      "instructions": [
+        "Conecta una manija estándar a la torre. Lleva el cable a la posición de polea más alta.",
+        "Colócate de lado respecto al cable. Con una mano, estírate hacia arriba y toma la manija con agarre supino.",
+        "Jala el cable hacia abajo hasta que el codo toque tu costado y la manija quede junto a tu hombro.",
+        "Separa los pies a la anchura de las caderas. Coloca la mano libre en la cadera para ayudarte a identificar el punto de giro.",
+        "Mantén el brazo en posición estática. Contrae el oblicuo para bajar el peso en un crunch lateral.",
+        "Al llegar a la contracción máxima, suelta lentamente el peso hasta la posición inicial. La pila de pesas nunca debe quedar descargada en reposo. El objetivo es mantener tensión constante durante la serie.",
+        "Repite hasta el fallo.",
+        "Luego, cámbiate de posición y repite la misma serie de movimientos del lado contrario."
+      ]
+    }
+  }
+}

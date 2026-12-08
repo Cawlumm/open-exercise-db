@@ -1,0 +1,55 @@
+{
+  "id": "84320d92-aefd-4086-9d59-61b5329f2d69",
+  "slug": "lateral-bound",
+  "source_id": "Lateral_Bound",
+  "created_at": "2026-08-15T19:28:43.4693Z",
+  "updated_at": "2026-08-15T19:28:43.4693Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [
+    "abductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fdf91283-ca8d-40cb-a579-1847a2dd4707",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0ae7d1a4-d18d-4b4e-8e2e-0be6ec1d0495",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lateral Bound",
+      "aliases": [],
+      "instructions": [
+        "Assume a half squat position facing 90 degrees from your direction of travel. This will be your starting position.",
+        "Allow your lead leg to do a countermovement inward as you shift your weight to the outside leg.",
+        "Immediately push off and extend, attempting to bound to the side as far as possible.",
+        "Upon landing, immediately push off in the opposite direction, returning to your original start position.",
+        "Continue back and forth for several repetitions."
+      ]
+    },
+    "es": {
+      "name": "Salto lateral",
+      "instructions": [
+        "Adopta una posición de media sentadilla mirando a 90 grados de tu dirección de avance. Esta será tu posición inicial.",
+        "Deja que la pierna delantera haga un contramovimiento hacia adentro mientras trasladas tu peso a la pierna exterior.",
+        "Impúlsate de inmediato y extiéndete, intentando saltar hacia un lado lo más lejos posible.",
+        "Al aterrizar, impúlsate de inmediato en la dirección opuesta, regresando a tu posición inicial.",
+        "Continúa de un lado a otro durante varias repeticiones."
+      ]
+    }
+  }
+}

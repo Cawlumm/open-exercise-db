@@ -1,0 +1,48 @@
+{
+  "id": "b3fd9bc6-0ae0-48e7-91d6-4c1144ed0968",
+  "slug": "plyo-kettlebell-pushups",
+  "source_id": "Plyo_Kettlebell_Pushups",
+  "created_at": "2026-08-15T19:31:56.665385Z",
+  "updated_at": "2026-08-15T19:31:56.665385Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "647ac1b9-4ca7-46a9-a94d-fb775e74f258",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a1904d38-d8c9-46ee-8997-2aef02d89d35",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Plyo Kettlebell Pushups",
+      "aliases": [],
+      "instructions": [
+        "Place a kettlebell on the floor. Place yourself in a pushup position, on your toes with one hand on the ground and one hand holding the kettlebell, with your elbows extended. This will be your starting position.",
+        "Begin by lowering yourself as low as you can, keeping your back straight.",
+        "Quickly and forcefully reverse direction, pushing yourself up to the other side of the kettlebell, switching hands as you do so. Continue the movement by descending and repeating the movement back and forth."
+      ]
+    },
+    "es": {
+      "name": "Flexiones pliométricas con kettlebell",
+      "instructions": [
+        "Coloca una kettlebell en el suelo. Ponte en posición de flexión, sobre las puntas de los pies, con una mano en el suelo y la otra sosteniendo la kettlebell, con los codos extendidos. Esta será tu posición inicial.",
+        "Comienza bajando lo más que puedas, manteniendo la espalda recta.",
+        "Invierte la dirección de forma rápida y explosiva, empujándote hacia el otro lado de la kettlebell y cambiando de mano al hacerlo. Continúa el movimiento descendiendo y repitiéndolo de un lado a otro."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "f6045239-e7c5-4e45-9849-836911797277",
+  "slug": "incline-push-up-wide",
+  "source_id": "Incline_Push-Up_Wide",
+  "created_at": "2026-08-15T19:27:36.813155Z",
+  "updated_at": "2026-08-15T19:27:36.813155Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5883e55d-109b-49de-b8c5-bf1f2fcdfebe",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7345e2ef-145a-43e0-ae2e-e9862f63bdec",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Push-Up Wide",
+      "aliases": [],
+      "instructions": [
+        "Stand facing a Smith machine bar or sturdy elevated platform at an appropriate height.",
+        "Place your hands on the bar, with your hands wider than shoulder width.",
+        "Position your feet back from the bar with arms and body straight. Your arms should be perpendicular to the body. This will be your starting position.",
+        "Keeping your body straight, lower your chest to the bar by bending the arms.",
+        "Return to the starting position by extending the elbows, pressing yourself back up."
+      ]
+    },
+    "es": {
+      "name": "Flexiones inclinadas con agarre amplio",
+      "instructions": [
+        "Párate frente a la barra de una máquina Smith o una plataforma elevada y firme, a una altura adecuada.",
+        "Coloca las manos sobre la barra, más anchas que los hombros.",
+        "Coloca los pies hacia atrás, lejos de la barra, con los brazos y el cuerpo rectos. Los brazos deben quedar perpendiculares al cuerpo. Esta será tu posición inicial.",
+        "Manteniendo el cuerpo recto, baja el pecho hasta la barra flexionando los brazos.",
+        "Regresa a la posición inicial extendiendo los codos y empujándote hacia arriba."
+      ]
+    }
+  }
+}

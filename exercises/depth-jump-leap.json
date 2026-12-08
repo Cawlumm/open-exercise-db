@@ -1,0 +1,53 @@
+{
+  "id": "51b9ca45-bf6e-4d19-b3a4-ddd4a00c577f",
+  "slug": "depth-jump-leap",
+  "source_id": "Depth_Jump_Leap",
+  "created_at": "2026-08-15T19:23:25.260022Z",
+  "updated_at": "2026-08-15T19:23:25.260022Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "27b29798-7653-45c4-bf4b-b8628036a042",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6a1af377-d90f-4c7d-b658-97b9f7d1534a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Depth Jump Leap",
+      "aliases": [],
+      "instructions": [
+        "For this drill you will need two boxes or benches, one 12 to 16 inches high and the other 22 to 26 inches high.",
+        "Stand on one of the two boxes with arms at the sides; feet should be together and slightly off the edge as in the depth jump. Place the other box approximately two or three feet in front of and facing the performer.",
+        "Begin by dropping off the initial box, landing and simultaneously taking off with both feet.",
+        "Rebound by driving upward and outward as intensely as possible, using the arms and full extension of the body to jump onto the higher box. Again, allow the legs to absorb the impact."
+      ]
+    },
+    "es": {
+      "name": "Salto de caída con salto largo",
+      "instructions": [
+        "Para este ejercicio necesitarás dos cajones o bancos, uno de 30 a 40 cm de altura y el otro de 55 a 65 cm.",
+        "Párate sobre uno de los dos cajones con los brazos a los costados; los pies deben estar juntos y ligeramente fuera del borde, como en el salto de caída. Coloca el otro cajón a unos 60-90 cm frente a ti.",
+        "Empieza dejándote caer del primer cajón, aterrizando e impulsándote de inmediato con ambos pies.",
+        "Rebota empujando hacia arriba y hacia adelante con la mayor intensidad posible, usando los brazos y la extensión completa del cuerpo para saltar sobre el cajón más alto. Una vez más, deja que las piernas absorban el impacto."
+      ]
+    }
+  }
+}

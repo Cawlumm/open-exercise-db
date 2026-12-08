@@ -1,0 +1,52 @@
+{
+  "id": "8b476599-dc87-4054-b157-09471e723666",
+  "slug": "mixed-grip-chin",
+  "source_id": "Mixed_Grip_Chin",
+  "created_at": "2026-08-15T19:30:07.292161Z",
+  "updated_at": "2026-08-15T19:30:07.292161Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f4e44b99-9830-401d-9c48-57bca5be667c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "20904010-9d54-4aa6-a7d3-b6417cdf4a52",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Mixed Grip Chin",
+      "aliases": [],
+      "instructions": [
+        "Using a spacing that is just about 1 inch wider than shoulder width, grab a pull-up bar with the palms of one hand facing forward and the palms of the other hand facing towards you. This will be your starting position.",
+        "Now start to pull yourself up as you exhale. Tip: With the arm that has the palms facing up concentrate on using the back muscles in order to perform the movement. The elbow of that arm should remain close to the torso. With the other arm that has the palms facing forward, the elbows will be away but in line with the torso. You will concentrate on using the lats to pull your body up.",
+        "After a second contraction at the top, start to slowly come down as you inhale.",
+        "Repeat for the recommended amount of repetitions.",
+        "On the following set, switch grips; so if you had the right hand with the palms facing you and the left one with the palms facing forward, on the next set you will have the palms facing forward for the right hand and facing you for the left."
+      ]
+    },
+    "es": {
+      "name": "Dominadas con agarre mixto",
+      "instructions": [
+        "Con una separación de aproximadamente 2,5 cm más ancha que los hombros, sujeta una barra de dominadas con la palma de una mano hacia adelante y la palma de la otra mano hacia ti. Esta será tu posición inicial.",
+        "Ahora empieza a subir mientras exhalas. Consejo: Con el brazo que tiene la palma hacia arriba, concéntrate en usar los músculos de la espalda para realizar el movimiento. El codo de ese brazo debe permanecer cerca del torso. Con el otro brazo, que tiene la palma hacia adelante, el codo estará separado pero alineado con el torso. Te concentrarás en usar los dorsales para subir el cuerpo.",
+        "Después de una contracción de un segundo arriba, empieza a bajar lentamente mientras inhalas.",
+        "Repite el número de repeticiones recomendado.",
+        "En la siguiente serie, cambia los agarres; es decir, si tenías la mano derecha con la palma hacia ti y la izquierda con la palma hacia adelante, en la siguiente serie tendrás la palma hacia adelante en la mano derecha y hacia ti en la izquierda."
+      ]
+    }
+  }
+}

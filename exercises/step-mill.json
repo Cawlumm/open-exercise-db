@@ -1,0 +1,45 @@
+{
+  "id": "0b34daa8-3f95-49ef-b08d-8b47e33bfbd4",
+  "slug": "step-mill",
+  "source_id": "Step_Mill",
+  "created_at": "2026-08-15T19:37:29.421977Z",
+  "updated_at": "2026-08-15T19:37:29.421977Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "af740067-944c-40e1-9ea9-77cff306cb87",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0fcab508-655c-428a-a7d2-7f56d851273c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Step Mill",
+      "aliases": [],
+      "instructions": [
+        "To begin, step onto the stepmill and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Use caution so that you don't trip as you climb the stairs. It is recommended that you maintain your grip on the handles so that you don't fall.",
+        "Stepmills offer convenience, cardiovascular benefits, and usually have less impact than running outside while offering a similar rate of calories burned. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+      ]
+    },
+    "es": {
+      "name": "Escaladora",
+      "instructions": [
+        "Para empezar, sube a la escaladora y selecciona la opción deseada en el menú. Puedes elegir un ajuste manual o un programa. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. Ten cuidado de no tropezar al subir los escalones. Se recomienda mantener las manos en los agarraderos para no caerte.",
+        "Las escaladoras ofrecen comodidad y beneficios cardiovasculares, y por lo general tienen menos impacto que correr al aire libre, con un gasto calórico similar. Suelen ser mucho más exigentes que otros equipos de cardio. Una persona de 150 lb normalmente quema más de 300 calorías en 30 minutos, frente a unas 175 calorías caminando."
+      ]
+    }
+  }
+}

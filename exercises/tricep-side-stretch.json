@@ -1,0 +1,42 @@
+{
+  "id": "14af420c-ffbe-4e7f-a32b-21f999770c60",
+  "slug": "tricep-side-stretch",
+  "source_id": "Tricep_Side_Stretch",
+  "created_at": "2026-08-15T19:38:16.808707Z",
+  "updated_at": "2026-08-15T19:38:16.808707Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1f136ee7-0fc1-4dfc-953f-b9b6fb00587d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "85e877f8-2b3a-4bea-bb98-92b93d71a4a5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Tricep Side Stretch",
+      "aliases": [],
+      "instructions": [
+        "Bring right arm across your body and over your left shoulder, holding your elbow with your left hand, until you feel a stretch in your tricep. Then repeat for your other arm."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento lateral de tríceps",
+      "instructions": [
+        "Lleva el brazo derecho cruzando el cuerpo y por encima del hombro izquierdo, sujetando el codo con la mano izquierda, hasta que sientas un estiramiento en el tríceps. Luego repite con el otro brazo."
+      ]
+    }
+  }
+}

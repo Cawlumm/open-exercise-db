@@ -1,0 +1,50 @@
+{
+  "id": "911233bb-0142-43fc-8b69-f88fb9c95549",
+  "slug": "incline-push-up-depth-jump",
+  "source_id": "Incline_Push-Up_Depth_Jump",
+  "created_at": "2026-08-15T19:27:32.929448Z",
+  "updated_at": "2026-08-15T19:27:32.929448Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "09b466d6-11bd-4f8e-ba1c-375d6b8190a6",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f8ac6156-bdb5-49b0-9451-4fb5343a3272",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Incline Push-Up Depth Jump",
+      "aliases": [],
+      "instructions": [
+        "For this drill you will need a box about 12 inches high, and two thick mats or aerobics steps.",
+        "Place the steps just outside of your shoulders, and place your feet on top of the box so that you are in an incline pushup position, your hands just inside the steps. This will be your starting position.",
+        "Begin by bending at the elbows to lower your body, quickly reversing position to push your body off of the ground. As you leave the ground, move your hands onto the steps, bending your elbows to absorb the impact.",
+        "Repeat the motion to return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Flexiones inclinadas con salto de profundidad",
+      "instructions": [
+        "Para este ejercicio necesitarás un cajón de unas 12 pulgadas de altura y dos colchonetas gruesas o steps de aeróbicos.",
+        "Coloca los steps justo por fuera de los hombros y apoya los pies sobre el cajón de modo que quedes en posición de flexión inclinada, con las manos justo por dentro de los steps. Esta será tu posición inicial.",
+        "Comienza flexionando los codos para bajar el cuerpo e invierte rápidamente la posición para empujar tu cuerpo lejos del suelo. Al despegar, mueve las manos sobre los steps, flexionando los codos para amortiguar el impacto.",
+        "Repite el movimiento para regresar a la posición inicial."
+      ]
+    }
+  }
+}

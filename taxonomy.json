@@ -1,0 +1,198 @@
+{
+  "locales": [
+    "en",
+    "es"
+  ],
+  "muscle_group": [
+    {
+      "slug": "abdominals",
+      "label": "Abdominals"
+    },
+    {
+      "slug": "abductors",
+      "label": "Abductors"
+    },
+    {
+      "slug": "adductors",
+      "label": "Adductors"
+    },
+    {
+      "slug": "biceps",
+      "label": "Biceps"
+    },
+    {
+      "slug": "calves",
+      "label": "Calves"
+    },
+    {
+      "slug": "chest",
+      "label": "Chest"
+    },
+    {
+      "slug": "forearms",
+      "label": "Forearms"
+    },
+    {
+      "slug": "glutes",
+      "label": "Glutes"
+    },
+    {
+      "slug": "hamstrings",
+      "label": "Hamstrings"
+    },
+    {
+      "slug": "lats",
+      "label": "Lats"
+    },
+    {
+      "slug": "lower-back",
+      "label": "Lower back"
+    },
+    {
+      "slug": "middle-back",
+      "label": "Middle back"
+    },
+    {
+      "slug": "neck",
+      "label": "Neck"
+    },
+    {
+      "slug": "quadriceps",
+      "label": "Quadriceps"
+    },
+    {
+      "slug": "shoulders",
+      "label": "Shoulders"
+    },
+    {
+      "slug": "traps",
+      "label": "Traps"
+    },
+    {
+      "slug": "triceps",
+      "label": "Triceps"
+    }
+  ],
+  "equipment": [
+    {
+      "slug": "bands",
+      "label": "Bands"
+    },
+    {
+      "slug": "barbell",
+      "label": "Barbell"
+    },
+    {
+      "slug": "body-only",
+      "label": "Body only"
+    },
+    {
+      "slug": "cable",
+      "label": "Cable"
+    },
+    {
+      "slug": "dumbbell",
+      "label": "Dumbbell"
+    },
+    {
+      "slug": "e-z-curl-bar",
+      "label": "E-z curl bar"
+    },
+    {
+      "slug": "exercise-ball",
+      "label": "Exercise ball"
+    },
+    {
+      "slug": "foam-roll",
+      "label": "Foam roll"
+    },
+    {
+      "slug": "kettlebells",
+      "label": "Kettlebells"
+    },
+    {
+      "slug": "machine",
+      "label": "Machine"
+    },
+    {
+      "slug": "medicine-ball",
+      "label": "Medicine ball"
+    },
+    {
+      "slug": "none",
+      "label": "None"
+    },
+    {
+      "slug": "other",
+      "label": "Other"
+    }
+  ],
+  "category": [
+    {
+      "slug": "cardio",
+      "label": "Cardio"
+    },
+    {
+      "slug": "olympic-weightlifting",
+      "label": "Olympic weightlifting"
+    },
+    {
+      "slug": "plyometrics",
+      "label": "Plyometrics"
+    },
+    {
+      "slug": "powerlifting",
+      "label": "Powerlifting"
+    },
+    {
+      "slug": "strength",
+      "label": "Strength"
+    },
+    {
+      "slug": "stretching",
+      "label": "Stretching"
+    },
+    {
+      "slug": "strongman",
+      "label": "Strongman"
+    }
+  ],
+  "mechanic": [
+    {
+      "slug": "compound",
+      "label": "Compound"
+    },
+    {
+      "slug": "isolation",
+      "label": "Isolation"
+    }
+  ],
+  "force": [
+    {
+      "slug": "pull",
+      "label": "Pull"
+    },
+    {
+      "slug": "push",
+      "label": "Push"
+    },
+    {
+      "slug": "static",
+      "label": "Static"
+    }
+  ],
+  "level": [
+    {
+      "slug": "beginner",
+      "label": "Beginner"
+    },
+    {
+      "slug": "intermediate",
+      "label": "Intermediate"
+    },
+    {
+      "slug": "expert",
+      "label": "Expert"
+    }
+  ]
+}

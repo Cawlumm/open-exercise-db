@@ -1,0 +1,52 @@
+{
+  "id": "4499896d-4721-4035-a867-b7cddc2606c7",
+  "slug": "smith-machine-one-arm-upright-row",
+  "source_id": "Smith_Machine_One-Arm_Upright_Row",
+  "created_at": "2026-08-15T19:35:39.926876Z",
+  "updated_at": "2026-08-15T19:35:39.926876Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "biceps",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f85160e9-5a8b-49af-8fd4-d0cca4b79fa9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "bea66707-d515-4555-884a-bcf688395526",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine One-Arm Upright Row",
+      "aliases": [],
+      "instructions": [
+        "With the bar at thigh level, load an appropriate weight.",
+        "Take a wide grip on the bar and unhook the weight, removing your off hand from the bar. Your arm should be extended as you stand up straight with your head and chest up. This will be your starting position.",
+        "Begin the movement by flexing the elbow, raising the upper arm with the elbow pointed out. Continue until your upper arm is parallel to the floor.",
+        "After a brief pause, return the weight to the starting position.",
+        "Repeat for the desired number of repetitions before engaging the hooks to rack the weight."
+      ]
+    },
+    "es": {
+      "name": "Remo al mentón a un brazo en máquina Smith",
+      "instructions": [
+        "Con la barra a la altura de los muslos, carga un peso adecuado.",
+        "Toma la barra con agarre amplio y desengancha el peso, quitando la otra mano de la barra. Tu brazo debe estar extendido mientras te mantienes erguido, con la cabeza y el pecho arriba. Esta será tu posición inicial.",
+        "Inicia el movimiento flexionando el codo y elevando la parte superior del brazo con el codo apuntando hacia afuera. Continúa hasta que la parte superior del brazo quede paralela al suelo.",
+        "Tras una breve pausa, regresa el peso a la posición inicial.",
+        "Repite el número de repeticiones deseado antes de enganchar los seguros para colocar el peso en el soporte."
+      ]
+    }
+  }
+}

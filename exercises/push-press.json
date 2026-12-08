@@ -1,0 +1,39 @@
+{
+  "id": "69c35d63-97a9-448a-be5b-d48d83b1c556",
+  "slug": "push-press",
+  "source_id": "Push_Press",
+  "created_at": "2026-08-15T19:32:25.3265Z",
+  "updated_at": "2026-08-15T19:32:25.3265Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "quadriceps",
+    "triceps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "88f5a3c8-94b0-4b0a-9892-bcdb267cc9af",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2518fec3-ef06-49ce-b98f-3c8e06d87577",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Push Press",
+      "aliases": [],
+      "instructions": []
+    },
+    "es": {
+      "name": "Push press"
+    }
+  }
+}

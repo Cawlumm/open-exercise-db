@@ -1,0 +1,51 @@
+{
+  "id": "d6563ecb-5734-486b-bc30-c4b8346ebf6a",
+  "slug": "one-arm-incline-lateral-raise",
+  "source_id": "One-Arm_Incline_Lateral_Raise",
+  "created_at": "2026-08-15T19:30:34.079092Z",
+  "updated_at": "2026-08-15T19:30:34.079092Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5ede4e6b-1207-4001-bcc6-6e222fbddee3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "65341b05-24e2-4d12-9ec4-d8af6982f634",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Incline Lateral Raise",
+      "aliases": [],
+      "instructions": [
+        "Lie down sideways on an incline bench press with a dumbbell in the hand. Make sure the shoulder is pressing against the incline bench and the arm is lying across your body with the palm around your navel.",
+        "Hold a dumbbell in your uppermost arm while keeping it extended in front of you parallel to the floor. This is your starting position.",
+        "While keeping the dumbbell parallel to the floor at all times, perform a lateral raise. Your arm should travel straight up until it is pointing at the ceiling. Tip: Exhale as you perform this movement. Hold the dumbbell in the position and feel the contraction in the shoulders for a second.",
+        "While inhaling lower the weight across your body back into the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "Switch arms and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Elevación lateral inclinada a un brazo",
+      "instructions": [
+        "Acuéstate de lado sobre un banco inclinado con una mancuerna en la mano. Asegúrate de que el hombro quede apoyado contra el banco inclinado y el brazo descanse atravesado sobre tu cuerpo, con la palma a la altura del ombligo.",
+        "Sostén la mancuerna con el brazo de arriba, manteniéndolo extendido frente a ti y paralelo al suelo. Esta es tu posición inicial.",
+        "Manteniendo la mancuerna paralela al suelo en todo momento, realiza una elevación lateral. El brazo debe subir en línea recta hasta apuntar al techo. Consejo: exhala mientras haces este movimiento. Mantén la mancuerna en esa posición y siente la contracción en los hombros durante un segundo.",
+        "Mientras inhalas, baja el peso atravesando el cuerpo hasta volver a la posición inicial.",
+        "Repite el movimiento el número de repeticiones indicado.",
+        "Cambia de brazo y repite el movimiento."
+      ]
+    }
+  }
+}

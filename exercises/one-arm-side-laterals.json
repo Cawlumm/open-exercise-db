@@ -1,0 +1,51 @@
+{
+  "id": "4bfe033c-c603-43d9-a184-11028df795e8",
+  "slug": "one-arm-side-laterals",
+  "source_id": "One-Arm_Side_Laterals",
+  "created_at": "2026-08-15T19:30:57.74493Z",
+  "updated_at": "2026-08-15T19:30:57.74493Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4d9e1cc4-2927-4e79-a4eb-6e39397cef39",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e885b877-c2f9-4566-8ae0-56f52cf215dc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Side Laterals",
+      "aliases": [],
+      "instructions": [
+        "Pick a dumbbell and place it in one of your hands. Your non lifting hand should be used to grab something steady such as an incline bench press. Lean towards your lifting arm and away from the hand that is gripping the incline bench as this will allow you to keep your balance.",
+        "Stand with a straight torso and have the dumbbell by your side at arm's length with the palm of the hand facing you. This will be your starting position.",
+        "While maintaining the torso stationary (no swinging), lift the dumbbell to your side with a slight bend on the elbow and your hand slightly tilted forward as if pouring water in a glass. Continue to go up until you arm is parallel to the floor. Exhale as you execute this movement and pause for a second at the top.",
+        "Lower the dumbbell back down slowly to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Elevaciones laterales a un brazo",
+      "instructions": [
+        "Toma una mancuerna y sujétala con una mano. Con la mano que no levanta, agárrate de algo firme, como un banco inclinado. Inclínate hacia el brazo que levanta y alejándote de la mano que sujeta el banco inclinado, ya que esto te ayudará a mantener el equilibrio.",
+        "Párate con el torso recto y la mancuerna a tu costado, con el brazo extendido y la palma de la mano hacia ti. Esta será tu posición inicial.",
+        "Manteniendo el torso quieto (sin balancearte), sube la mancuerna hacia el costado con una ligera flexión del codo y la mano ligeramente inclinada hacia adelante, como si vertieras agua en un vaso. Sigue subiendo hasta que el brazo quede paralelo al suelo. Exhala mientras haces este movimiento y haz una pausa de un segundo arriba.",
+        "Baja lentamente la mancuerna a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

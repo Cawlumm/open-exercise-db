@@ -1,0 +1,50 @@
+{
+  "id": "67614b26-cb23-49dd-b718-0ff0dacc418f",
+  "slug": "split-squat-with-dumbbells",
+  "source_id": "Split_Squat_with_Dumbbells",
+  "created_at": "2026-08-15T19:36:13.634384Z",
+  "updated_at": "2026-08-15T19:36:13.634384Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0e7ff4be-4297-4c92-b22e-70722663a997",
+      "license": "Unlicense"
+    },
+    {
+      "id": "df03ed98-8f59-4654-a7d7-1a5b738cd76d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Split Squat with Dumbbells",
+      "aliases": [],
+      "instructions": [
+        "Position yourself into a staggered stance with the rear foot elevated and front foot forward.",
+        "Hold a dumbbell in each hand, letting them hang at the sides. This will be your starting position.",
+        "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture througout the movement. Keep the front knee in line with the foot as you perform the exercise.",
+        "At the bottom of the movement, drive through the heel to extend the knee and hip to return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla dividida con mancuernas",
+      "instructions": [
+        "Colócate en una postura escalonada, con el pie trasero elevado y el pie delantero adelante.",
+        "Sostén una mancuerna en cada mano, dejándolas colgar a los lados. Esta será tu posición inicial.",
+        "Comienza descendiendo, flexionando rodilla y cadera para bajar el cuerpo. Mantén una buena postura durante todo el movimiento. Mantén la rodilla delantera alineada con el pie mientras haces el ejercicio.",
+        "En la parte baja del movimiento, empuja con el talón para extender rodilla y cadera y volver a la posición inicial."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "c44f3820-b114-42c7-8fe1-2fff267ae009",
+  "slug": "low-cable-crossover",
+  "source_id": "Low_Cable_Crossover",
+  "created_at": "2026-08-15T19:29:16.871911Z",
+  "updated_at": "2026-08-15T19:29:16.871911Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "aabdf627-369e-47ab-9f48-4eb1aabdd8db",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f018771b-42bc-4183-a728-feae5cec4865",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Low Cable Crossover",
+      "aliases": [],
+      "instructions": [
+        "To move into the starting position, place the pulleys at the low position, select the resistance to be used and grasp a handle in each hand.",
+        "Step forward, gaining tension in the pulleys. Your palms should be facing forward, hands below the waist, and your arms straight. This will be your starting position.",
+        "With a slight bend in your arms, draw your hands upward and toward the midline of your body. Your hands should come together in front of your chest, palms facing up.",
+        "Return your arms back to the starting position after a brief pause."
+      ]
+    },
+    "es": {
+      "name": "Cruce de poleas bajo",
+      "instructions": [
+        "Para colocarte en la posición inicial, pon las poleas en la posición baja, selecciona la resistencia que vas a usar y sujeta una manija con cada mano.",
+        "Da un paso al frente, generando tensión en las poleas. Las palmas deben mirar hacia adelante, las manos por debajo de la cintura y los brazos rectos. Esta será tu posición inicial.",
+        "Con una ligera flexión en los brazos, lleva las manos hacia arriba y hacia la línea media del cuerpo. Las manos deben juntarse frente al pecho, con las palmas hacia arriba.",
+        "Vuelve los brazos a la posición inicial después de una breve pausa."
+      ]
+    }
+  }
+}

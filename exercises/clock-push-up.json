@@ -1,0 +1,54 @@
+{
+  "id": "1afadc00-7b86-46af-b9d3-9dfbdef62f2a",
+  "slug": "clock-push-up",
+  "source_id": "Clock_Push-Up",
+  "created_at": "2026-08-15T19:22:12.297691Z",
+  "updated_at": "2026-08-15T19:22:12.297691Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8f47a401-7a40-4a18-8896-4546a752d057",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4ec12bee-92ab-45d4-9bde-041e8464d392",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Clock Push-Up",
+      "aliases": [],
+      "instructions": [
+        "Move into a prone position on the floor, supporting your weight on your hands and toes.",
+        "Your arms should be fully extended with the hands around shoulder width. Keep your body straight throughout the movement. This will be your starting position.",
+        "Descend by flexing at the elbow, lowering your chest toward the ground.",
+        "At the bottom, reverse the motion by pushing yourself up through elbow extension as quickly as possible until you are air borne. Aim to \"jump\" 12-18 inches to one side.",
+        "As you accelerate up, move your outside foot away from your direction of travel. Leaving the ground, shift your body about 30 degrees for the next repetition.",
+        "Return to the starting position and repeat the exercise, working all the way around until you are back where you started."
+      ]
+    },
+    "es": {
+      "name": "Flexiones reloj",
+      "instructions": [
+        "Colócate en posición prona en el suelo, apoyando tu peso en las manos y la punta de los pies.",
+        "Los brazos deben estar completamente extendidos, con las manos aproximadamente al ancho de los hombros. Mantén el cuerpo recto durante todo el movimiento. Esta será tu posición inicial.",
+        "Desciende flexionando los codos, bajando el pecho hacia el suelo.",
+        "Abajo, invierte el movimiento empujándote hacia arriba mediante la extensión de los codos lo más rápido posible hasta quedar en el aire. Intenta \"saltar\" de 30 a 45 cm (12 a 18 pulgadas) hacia un lado.",
+        "Mientras aceleras hacia arriba, mueve el pie exterior en dirección contraria a tu desplazamiento. Al despegar del suelo, gira el cuerpo unos 30 grados para la siguiente repetición.",
+        "Vuelve a la posición inicial y repite el ejercicio, dando toda la vuelta hasta regresar al punto de partida."
+      ]
+    }
+  }
+}

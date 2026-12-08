@@ -1,0 +1,51 @@
+{
+  "id": "205b1162-5247-4427-8f97-5d65a989cb4a",
+  "slug": "barbell-hack-squat",
+  "source_id": "Barbell_Hack_Squat",
+  "created_at": "2026-08-15T19:18:10.87882Z",
+  "updated_at": "2026-08-15T19:18:10.87882Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6d970b63-6ea0-449b-a782-77817d78f79e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "33f5ec83-faea-45c3-879f-59d8531cd9d7",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Hack Squat",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight while holding a barbell behind you at arms length and your feet at shoulder width. Tip: A shoulder width grip is best with the palms of your hands facing back. You can use wrist wraps for this exercise for a better grip. This will be your starting position.",
+        "While keeping your head and eyes up and back straight, squat until your upper thighs are parallel to the floor. Breathe in as you slowly go down.",
+        "Pressing mainly with the heel of the foot and squeezing the thighs, go back up as you breathe out.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla hack con barra",
+      "instructions": [
+        "Ponte de pie, derecho, sosteniendo una barra detrás de ti con los brazos extendidos y los pies al ancho de los hombros. Consejo: lo mejor es un agarre al ancho de los hombros con las palmas hacia atrás. Puedes usar muñequeras para tener mejor agarre. Esta será tu posición inicial.",
+        "Manteniendo la cabeza y la mirada en alto y la espalda recta, haz una sentadilla hasta que la parte superior de los muslos quede paralela al suelo. Inhala mientras bajas lentamente.",
+        "Empujando principalmente con el talón y apretando los muslos, sube mientras exhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

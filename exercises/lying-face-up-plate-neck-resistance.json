@@ -1,0 +1,47 @@
+{
+  "id": "95deb5fe-aa56-4c08-8b1d-9565413487e1",
+  "slug": "lying-face-up-plate-neck-resistance",
+  "source_id": "Lying_Face_Up_Plate_Neck_Resistance",
+  "created_at": "2026-08-15T19:29:37.642704Z",
+  "updated_at": "2026-08-15T19:29:37.642704Z",
+  "muscle_group": "neck",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9753e910-6a80-493f-9089-8e5477c4706a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6ffc4473-d90f-42e6-bf7a-bc9d81326f51",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Face Up Plate Neck Resistance",
+      "aliases": [],
+      "instructions": [
+        "Lie face up with your whole body straight on a flat bench while holding a weight plate on top of your forehead. Tip: You will need to position yourself so that your shoulders are slightly above the end of a flat bench in order for the traps, neck and head to be off the bench. This will be your starting position.",
+        "While keeping the plate secure on your forehead slowly lower your head back in a semi-circular motion as you breathe in.",
+        "Raise your head back up to the starting position in a semi-circular motion as you breathe out. Hold the contraction for a second.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Resistencia de cuello boca arriba con disco",
+      "instructions": [
+        "Acuéstate boca arriba con todo el cuerpo recto sobre un banco plano mientras sostienes un disco sobre la frente. Consejo: Deberás colocarte de modo que los hombros queden ligeramente por encima del extremo de un banco plano, para que los trapecios, el cuello y la cabeza queden fuera del banco. Esta será tu posición inicial.",
+        "Mientras mantienes el disco firme sobre la frente, baja lentamente la cabeza hacia atrás en un movimiento semicircular mientras inhalas.",
+        "Sube la cabeza de vuelta a la posición inicial en un movimiento semicircular mientras exhalas. Mantén la contracción durante un segundo.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

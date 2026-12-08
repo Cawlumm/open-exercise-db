@@ -1,0 +1,50 @@
+{
+  "id": "faa9c32f-c9bf-48f0-b454-899dbcb16493",
+  "slug": "trap-bar-deadlift",
+  "source_id": "Trap_Bar_Deadlift",
+  "created_at": "2026-08-15T19:38:14.164886Z",
+  "updated_at": "2026-08-15T19:38:14.164886Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d9c639fb-41f2-4a2e-85ee-2c2f41940cba",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b7ea9e8d-eaf8-4a76-bddf-f52400a80590",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Trap Bar Deadlift",
+      "aliases": [],
+      "instructions": [
+        "For this exercise load a trap bar, also known as a hex bar, to an appropriate weight resting on the ground. Stand in the center of the apparatus and grasp both handles.",
+        "Lower your hips, look forward with your head and keep your chest up.",
+        "Begin the movement by driving through the heels and extend your hips and knees. Avoid rounding your back at all times.",
+        "At the completion of the movement, lower the weight back to the ground under control."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con barra hexagonal",
+      "instructions": [
+        "Para este ejercicio, carga una barra hexagonal (también llamada barra trap) con un peso adecuado apoyada en el suelo. Párate en el centro del aparato y toma ambas asas.",
+        "Baja la cadera, mira al frente con la cabeza y mantén el pecho arriba.",
+        "Inicia el movimiento empujando con los talones y extendiendo la cadera y las rodillas. Evita redondear la espalda en todo momento.",
+        "Al completar el movimiento, baja el peso de nuevo al suelo con control."
+      ]
+    }
+  }
+}

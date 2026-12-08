@@ -1,0 +1,47 @@
+{
+  "id": "887fc9d2-67ae-461b-9f49-3581d5599214",
+  "slug": "dumbbell-shrug",
+  "source_id": "Dumbbell_Shrug",
+  "created_at": "2026-08-15T19:24:39.146269Z",
+  "updated_at": "2026-08-15T19:24:39.146269Z",
+  "muscle_group": "traps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "60a2b52e-298e-4c75-b575-69c5964d0aed",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b0dbc42f-7576-4127-b35d-51f38afa65b2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Shrug",
+      "aliases": [],
+      "instructions": [
+        "Stand erect with a dumbbell on each hand (palms facing your torso), arms extended on the sides.",
+        "Lift the dumbbells by elevating the shoulders as high as possible while you exhale. Hold the contraction at the top for a second. Tip: The arms should remain extended at all times. Refrain from using the biceps to help lift the dumbbells. Only the shoulders should be moving up and down.",
+        "Lower the dumbbells back to the original position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Encogimientos con mancuernas",
+      "instructions": [
+        "Párate erguido con una mancuerna en cada mano (palmas mirando hacia el torso) y los brazos extendidos a los costados.",
+        "Sube las mancuernas elevando los hombros lo más alto posible mientras exhalas. Mantén la contracción arriba un segundo. Consejo: los brazos deben permanecer extendidos en todo momento. Evita usar los bíceps para ayudar a subir las mancuernas. Solo los hombros deben subir y bajar.",
+        "Baja las mancuernas de nuevo a la posición original.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

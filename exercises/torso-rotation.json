@@ -1,0 +1,42 @@
+{
+  "id": "bb076a93-773d-46c0-acf7-e1dd28dd3446",
+  "slug": "torso-rotation",
+  "source_id": "Torso_Rotation",
+  "created_at": "2026-08-15T19:38:11.203131Z",
+  "updated_at": "2026-08-15T19:38:11.203131Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "exercise-ball",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f291ed3f-d03e-47d5-9875-ee53258e633f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2e91aa94-51f4-4d7b-987c-3f26f6ab122f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Torso Rotation",
+      "aliases": [],
+      "instructions": [
+        "Stand upright holding an exercise ball with both hands. Extend your arms so the ball is straight out in front of you. This will be your starting position.",
+        "Rotate your torso to one side, keeping your eyes on the ball as you move. Now, rotate back to the opposite direction. Repeat for 10-20 repetitions."
+      ]
+    },
+    "es": {
+      "name": "Rotación de torso",
+      "instructions": [
+        "Párate erguido sosteniendo un balón de ejercicio con ambas manos. Extiende los brazos de modo que el balón quede recto frente a ti. Esta será tu posición inicial.",
+        "Gira el torso hacia un lado, manteniendo la vista en el balón mientras te mueves. Ahora gira de vuelta hacia el lado opuesto. Repite de 10 a 20 repeticiones."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "9284bef0-471e-4a55-9764-3df01d3795dd",
+  "slug": "butt-ups",
+  "source_id": "Butt-Ups",
+  "created_at": "2026-08-15T19:20:02.355272Z",
+  "updated_at": "2026-08-15T19:20:02.355272Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e74985bb-d404-4fc1-a912-b5bf62711b21",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3fe41446-7e8f-41fd-abc9-ec05536d47c3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Butt-Ups",
+      "aliases": [],
+      "instructions": [
+        "Begin a pushup position but with your elbows on the ground and resting on your forearms. Your arms should be bent at a 90 degree angle.",
+        "Arch your back slightly out rather than keeping your back completely straight.",
+        "Raise your glutes toward the ceiling, squeezing your abs tightly to close the distance between your ribcage and hips. The end result will be that you'll end up in a high bridge position. Exhale as you perform this portion of the movement.",
+        "Lower back down slowly to your starting position as you breathe in. Tip: Don't let your back sag downwards.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de glúteos en plancha",
+      "instructions": [
+        "Comienza en posición de flexión, pero con los codos en el suelo y apoyado sobre los antebrazos. Los brazos deben quedar flexionados en un ángulo de 90 grados.",
+        "Arquea ligeramente la espalda hacia afuera en lugar de mantenerla completamente recta.",
+        "Eleva los glúteos hacia el techo, apretando fuerte los abdominales para acortar la distancia entre la caja torácica y las caderas. El resultado será una posición de puente alto. Exhala durante esta parte del movimiento.",
+        "Baja lentamente a la posición inicial mientras inhalas. Consejo: no dejes que la espalda se hunda.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

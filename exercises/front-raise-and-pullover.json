@@ -1,0 +1,53 @@
+{
+  "id": "a8a95dc2-24ca-4a61-b069-d04ce419b86d",
+  "slug": "front-raise-and-pullover",
+  "source_id": "Front_Raise_And_Pullover",
+  "created_at": "2026-08-15T19:26:18.372403Z",
+  "updated_at": "2026-08-15T19:26:18.372403Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "lats",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "056766c6-85dd-4fb9-bf40-dc19a2ca296d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b40c67de-554f-4fdb-ac42-074638394bed",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Front Raise And Pullover",
+      "aliases": [],
+      "instructions": [
+        "Lie on a flat bench while holding a barbell using a palms down grip that is about 15 inches apart.",
+        "Place the bar on your upper thighs, extend your arms and lock them while keeping a slight bend on the elbows. This will be your starting position.",
+        "Now raise the weight using a semicircular motion and keeping your arms straight as you inhale. Continue the same movement until the bar is on the other side above your head . (Tip: the bar will travel approximately 180-degrees). At this point your arms should be parallel to the floor with the palms of your hands facing the ceiling.",
+        "Now return the barbell to the starting position by reversing the motion as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación frontal y pullover",
+      "instructions": [
+        "Acuéstate en un banco plano sosteniendo una barra con agarre prono (palmas hacia abajo), con las manos separadas unas 15 pulgadas.",
+        "Apoya la barra sobre la parte superior de los muslos, extiende los brazos y bloquéalos manteniendo una ligera flexión en los codos. Esta será tu posición inicial.",
+        "Ahora levanta el peso con un movimiento semicircular, manteniendo los brazos rectos, mientras inhalas. Continúa el mismo movimiento hasta que la barra quede del otro lado, sobre tu cabeza. (Consejo: la barra recorrerá aproximadamente 180 grados). En este punto tus brazos deben quedar paralelos al suelo, con las palmas de las manos mirando al techo.",
+        "Ahora regresa la barra a la posición inicial invirtiendo el movimiento mientras exhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

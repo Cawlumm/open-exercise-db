@@ -1,0 +1,45 @@
+{
+  "id": "2c854635-2bbd-4acd-b429-951622447589",
+  "slug": "prone-manual-hamstring",
+  "source_id": "Prone_Manual_Hamstring",
+  "created_at": "2026-08-15T19:32:14.738503Z",
+  "updated_at": "2026-08-15T19:32:14.738503Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d93f374d-f761-410e-a9b6-c2b9ef015704",
+      "license": "Unlicense"
+    },
+    {
+      "id": "823b0c80-b2e0-4d96-9368-790826c2c16f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Prone Manual Hamstring",
+      "aliases": [],
+      "instructions": [
+        "You will need a partner for this exercise. Lay face down with your legs straight. Your assistant will place their hand on your heel.",
+        "To begin, flex the knee to curl your leg up. Your partner should provide resistance, starting light and increasing the pressure as the movement is completed. Communicate with your partner to monitor appropriate resistance levels.",
+        "Pause at the top, returning the leg to the starting position as your partner provides resistance going the other direction."
+      ]
+    },
+    "es": {
+      "name": "Curl de isquiotibiales manual boca abajo",
+      "instructions": [
+        "Necesitarás un compañero para este ejercicio. Acuéstate boca abajo con las piernas rectas. Tu asistente colocará su mano sobre tu talón.",
+        "Para comenzar, flexiona la rodilla para subir la pierna en curl. Tu compañero debe ofrecer resistencia, empezando suave y aumentando la presión a medida que se completa el movimiento. Comunícate con tu compañero para controlar los niveles de resistencia adecuados.",
+        "Haz una pausa arriba y regresa la pierna a la posición inicial mientras tu compañero ofrece resistencia en la dirección contraria."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "83e442dd-2629-40e9-8b69-bdc9887ce829",
+  "slug": "seated-overhead-stretch",
+  "source_id": "Seated_Overhead_Stretch",
+  "created_at": "2026-08-15T19:34:21.761021Z",
+  "updated_at": "2026-08-15T19:34:21.761021Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "245dd98a-f22a-4db9-a7de-2cb9bcbc4199",
+      "license": "Unlicense"
+    },
+    {
+      "id": "1877cba0-f397-4907-9513-7357bbd13955",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Overhead Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit up straight on an exercise mat.",
+        "Touch the soles of your feet together with your feet six to eight inches in front of your hips.",
+        "Place one hand on the floor beside you and your other hand behind your head.",
+        "Lift your elbow to the ceiling as you incline your torso to the other side. Hold for 10 to 20 seconds, then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento sentado por encima de la cabeza",
+      "instructions": [
+        "Siéntate derecho sobre una colchoneta de ejercicio.",
+        "Junta las plantas de los pies, con los pies a seis u ocho pulgadas frente a la cadera.",
+        "Apoya una mano en el suelo a tu lado y la otra mano detrás de la cabeza.",
+        "Levanta el codo hacia el techo mientras inclinas el torso hacia el otro lado. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

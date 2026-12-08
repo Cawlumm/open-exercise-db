@@ -1,0 +1,51 @@
+{
+  "id": "77f8b3f8-3371-4cc5-838d-1ab2da216249",
+  "slug": "cuban-press",
+  "source_id": "Cuban_Press",
+  "created_at": "2026-08-15T19:22:51.033285Z",
+  "updated_at": "2026-08-15T19:22:51.033285Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1572403b-ac17-430d-a828-bfe926a74aac",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ff769097-a697-4ce3-979c-40af872b6a84",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Cuban Press",
+      "aliases": [],
+      "instructions": [
+        "Take a dumbbell in each hand with a pronated grip in a standing position. Raise your upper arms so that they are parallel to the floor, allowing your lower arms to hang in the \"scarecrow\" position. This will be your starting position.",
+        "To initiate the movement, externally rotate the shoulders to move the upper arm 180 degrees. Keep the upper arms in place, rotating the upper arms until the wrists are directly above the elbows, the forearms perpendicular to the floor.",
+        "Now press the dumbbells by extending at the elbows, straightening your arms overhead.",
+        "Return to the starting position as you breathe in by reversing the steps.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Press cubano",
+      "instructions": [
+        "De pie, toma una mancuerna en cada mano con agarre prono. Eleva la parte superior de los brazos hasta que queden paralelos al suelo, dejando que los antebrazos cuelguen en la posición de \"espantapájaros\". Esta será tu posición inicial.",
+        "Para iniciar el movimiento, rota externamente los hombros para mover la parte superior del brazo 180 grados. Mantén los brazos en su lugar, rotándolos hasta que las muñecas queden justo encima de los codos y los antebrazos perpendiculares al suelo.",
+        "Ahora empuja las mancuernas extendiendo los codos, estirando los brazos por encima de la cabeza.",
+        "Vuelve a la posición inicial mientras inhalas, invirtiendo los pasos.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

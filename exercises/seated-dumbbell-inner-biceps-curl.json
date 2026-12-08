@@ -1,0 +1,51 @@
+{
+  "id": "dd878dba-2440-4655-9df8-c231d1bd5293",
+  "slug": "seated-dumbbell-inner-biceps-curl",
+  "source_id": "Seated_Dumbbell_Inner_Biceps_Curl",
+  "created_at": "2026-08-15T19:33:59.207967Z",
+  "updated_at": "2026-08-15T19:33:59.207967Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d86fe191-654e-4473-bd27-aa49592b0cac",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7ddf3fed-6df9-4c99-8a56-0fbff2192e70",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Dumbbell Inner Biceps Curl",
+      "aliases": [],
+      "instructions": [
+        "Sit on the end of a flat bench with a dumbbell in each hand being held at arms length. The elbows should be close to the torso.",
+        "Rotate the palms of the hands so that they are facing inward in a neutral position. This will be your starting position.",
+        "While holding the upper arms stationary, curl the dumbbells out and up, turning the palms out as you lift and keeping your forearms in line with your outer deltoids. Tips:",
+        "Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the dumbbells back to the starting position as your breathe in. Remember to rotate your arms as you lower the dumbbells so that you can switch back to a neutral grip.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps interno sentado con mancuernas",
+      "instructions": [
+        "Siéntate en el extremo de un banco plano con una mancuerna en cada mano, sostenidas con los brazos extendidos. Los codos deben estar pegados al torso.",
+        "Gira las palmas de las manos para que miren hacia adentro en posición neutra. Esta será tu posición inicial.",
+        "Mientras mantienes quietas las partes superiores de los brazos, sube las mancuernas hacia afuera y arriba, girando las palmas hacia afuera mientras levantas y manteniendo los antebrazos en línea con los deltoides externos. Consejos:",
+        "Solo deben moverse los antebrazos. Continúa el movimiento hasta que los bíceps estén completamente contraídos y las mancuernas estén a la altura de los hombros. Mantén la contracción durante un segundo mientras aprietas los bíceps.",
+        "Lentamente, comienza a bajar las mancuernas a la posición inicial mientras inhalas. Recuerda girar los brazos al bajar las mancuernas para volver a un agarre neutro.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

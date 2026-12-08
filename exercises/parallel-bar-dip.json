@@ -1,0 +1,50 @@
+{
+  "id": "9d44dd1a-f36a-4ebf-afa2-27e59d0ecfc0",
+  "slug": "parallel-bar-dip",
+  "source_id": "Parallel_Bar_Dip",
+  "created_at": "2026-08-15T19:31:39.203674Z",
+  "updated_at": "2026-08-15T19:31:39.203674Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1ac1ef8e-5369-4aec-9108-39946173ad16",
+      "license": "Unlicense"
+    },
+    {
+      "id": "093bda8c-399d-4c3c-9cdc-af607212c4fe",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Parallel Bar Dip",
+      "aliases": [],
+      "instructions": [
+        "Stand between a set of parallel bars. Place a hand on each bar, and then take a small jump to help you get into the starting position with your arms locked out.",
+        "Begin by flexing the elbow, lowering your body until your arms break 90 degrees. Avoid swinging, and maintain good posture throughout the descent.",
+        "Reverse the motion by extending the elbow, pushing yourself back up into the starting position.",
+        "Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Fondos en barras paralelas",
+      "instructions": [
+        "Párate entre un par de barras paralelas. Coloca una mano en cada barra y da un pequeño salto para ayudarte a llegar a la posición inicial con los brazos bloqueados.",
+        "Comienza flexionando los codos y bajando el cuerpo hasta que los brazos pasen los 90 grados. Evita balancearte y mantén una buena postura durante todo el descenso.",
+        "Invierte el movimiento extendiendo los codos y empujándote de vuelta a la posición inicial.",
+        "Repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

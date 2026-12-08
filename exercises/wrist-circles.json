@@ -1,0 +1,45 @@
+{
+  "id": "f89214ec-493d-496e-bb0b-0f57cffe7d9b",
+  "slug": "wrist-circles",
+  "source_id": "Wrist_Circles",
+  "created_at": "2026-08-15T19:39:15.534556Z",
+  "updated_at": "2026-08-15T19:39:15.534556Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "31e1cdb4-d370-4529-b65d-1cc03c834c36",
+      "license": "Unlicense"
+    },
+    {
+      "id": "98d5a981-59b3-4989-9739-baef64955638",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Wrist Circles",
+      "aliases": [],
+      "instructions": [
+        "Start by standing straight with your feet being shoulder width apart from each other. Elevate your arms to the side of you until they are fully extended and parallel to the floor at a height that is evenly aligned with your shoulders. Tip: Your torso and arms should form the letter \"T: Your palms should be facing down. This is the starting position.",
+        "Keeping your entire body stationary except for the wrists, begin to rotate both wrists forward in a circular motion. Tip: Pretend that you are trying to draw circles by using your hands as the brush. Breathe normally as you perform this exercise.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Círculos de muñeca",
+      "instructions": [
+        "Empieza de pie, derecho, con los pies separados al ancho de los hombros. Eleva los brazos a los costados hasta que estén totalmente extendidos y paralelos al suelo, a una altura alineada con los hombros. Consejo: el torso y los brazos deben formar la letra \"T\". Las palmas deben mirar hacia abajo. Esta es la posición inicial.",
+        "Manteniendo todo el cuerpo quieto excepto las muñecas, empieza a rotar ambas muñecas hacia adelante en un movimiento circular. Consejo: imagina que intentas dibujar círculos usando las manos como pincel. Respira con normalidad mientras haces este ejercicio.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "23ca1a6d-b790-4a01-ba4f-0631a1d6a0cb",
+  "slug": "one-arm-kettlebell-clean",
+  "source_id": "One-Arm_Kettlebell_Clean",
+  "created_at": "2026-08-15T19:30:35.251657Z",
+  "updated_at": "2026-08-15T19:30:35.251657Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back",
+    "shoulders",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "895c6bca-ba53-4a1c-88e8-271720cecf1f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "249ac466-b6f9-48b0-aea6-247860dbbedb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Clean",
+      "aliases": [],
+      "instructions": [
+        "Place a kettlebell between your feet. As you bend down to grab the kettlebell, push your butt back and keep your eyes looking forward.",
+        "Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so.",
+        "Return the weight to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Clean con kettlebell a un brazo",
+      "instructions": [
+        "Coloca una kettlebell entre tus pies. Al agacharte para tomarla, lleva los glúteos hacia atrás y mantén la mirada al frente.",
+        "Lleva la kettlebell hasta el hombro (clean) extendiendo las piernas y las caderas mientras la subes hacia el hombro. La muñeca debe rotar al hacerlo.",
+        "Regresa el peso a la posición inicial."
+      ]
+    }
+  }
+}

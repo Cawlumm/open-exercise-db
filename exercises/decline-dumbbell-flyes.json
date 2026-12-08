@@ -1,0 +1,49 @@
+{
+  "id": "7e56c850-3aa3-4399-bb36-c84f6f7e72af",
+  "slug": "decline-dumbbell-flyes",
+  "source_id": "Decline_Dumbbell_Flyes",
+  "created_at": "2026-08-15T19:23:08.896705Z",
+  "updated_at": "2026-08-15T19:23:08.896705Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b739e141-942b-4b77-9d0a-6e8df01bdae7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cff5b689-d774-49e3-a0c8-040eacb4d78b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Dumbbell Flyes",
+      "aliases": [],
+      "instructions": [
+        "Secure your legs at the end of the decline bench and lie down with a dumbbell on each hand on top of your thighs. The palms of your hand will be facing each other.",
+        "Once you are laying down, move the dumbbells in front of you at shoulder width. The palms of the hands should be facing each other and the arms should be perpendicular to the floor and fully extended. This will be your starting position.",
+        "With a slight bend on your elbows in order to prevent stress at the biceps tendon, lower your arms out at both sides in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms should remain stationary; the movement should only occur at the shoulder joint.",
+        "Return your arms back to the starting position as you squeeze your chest muscles and breathe out. Tip: Make sure to use the same arc of motion used to lower the weights.",
+        "Hold for a second at the contracted position and repeat the movement for the prescribed amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Aperturas declinadas con mancuernas",
+      "instructions": [
+        "Asegura tus piernas en el extremo del banco declinado y acuéstate con una mancuerna en cada mano sobre los muslos. Las palmas de las manos estarán una frente a la otra.",
+        "Una vez acostado, lleva las mancuernas frente a ti a la altura de los hombros. Las palmas deben mirarse entre sí y los brazos deben quedar perpendiculares al suelo y completamente extendidos. Esta será tu posición inicial.",
+        "Con una ligera flexión de codos para evitar tensión en el tendón del bíceps, baja los brazos hacia los costados en un arco amplio hasta sentir un estiramiento en el pecho. Inhala durante esta parte del movimiento. Consejo: recuerda que durante todo el movimiento los brazos deben permanecer fijos; el movimiento debe ocurrir solo en la articulación del hombro.",
+        "Regresa los brazos a la posición inicial mientras aprietas los músculos del pecho y exhalas. Consejo: usa el mismo arco de movimiento con el que bajaste las pesas.",
+        "Sostén un segundo en la posición contraída y repite el movimiento el número de repeticiones indicado."
+      ]
+    }
+  }
+}

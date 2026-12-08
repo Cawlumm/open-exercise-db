@@ -1,0 +1,57 @@
+{
+  "id": "8026fd0c-2efa-4a55-ad19-d04edaa5d63b",
+  "slug": "sumo-deadlift-with-bands",
+  "source_id": "Sumo_Deadlift_with_Bands",
+  "created_at": "2026-08-15T19:37:44.518821Z",
+  "updated_at": "2026-08-15T19:37:44.518821Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "adductors",
+    "forearms",
+    "glutes",
+    "lower-back",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2fb65f6d-c9de-4137-9e95-03c3a2a7f935",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5c69ab61-0c8b-4ca5-8009-793b0ba7936f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sumo Deadlift with Bands",
+      "aliases": [],
+      "instructions": [
+        "To deadlift with short bands, simply loop them over the bar before you start, and step into them to set up. Ensure that they under the back half of your foot, directly where you are driving into the floor.",
+        "Begin with a bar loaded on the ground. Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip.",
+        "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
+        "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
+        "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto sumo con bandas elásticas",
+      "instructions": [
+        "Para hacer peso muerto con bandas cortas, simplemente pásalas por la barra antes de empezar y métete dentro de ellas para prepararte. Asegúrate de que queden debajo de la mitad trasera del pie, justo donde empujas contra el suelo.",
+        "Empieza con una barra cargada en el suelo. Acércate a la barra de modo que quede sobre el medio de los pies. Los pies deben estar muy separados, cerca de los topes. Flexiona la cadera para tomar la barra. Los brazos deben quedar justo debajo de los hombros, por dentro de las piernas, y puedes usar agarre prono, agarre mixto o agarre de gancho.",
+        "Toma aire y luego baja la cadera, mirando al frente con la cabeza y el pecho arriba. Empuja contra el suelo abriendo los pies hacia afuera, con el peso en la mitad trasera de los pies. Extiende la cadera y las rodillas.",
+        "Cuando la barra pase las rodillas, inclínate hacia atrás y lleva la cadera hacia la barra, juntando las escápulas.",
+        "Devuelve el peso al suelo flexionando la cadera y controlando el peso durante el descenso."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "633fa1c9-53f0-4ddf-8b21-47f36234c3c7",
+  "slug": "hip-extension-with-bands",
+  "source_id": "Hip_Extension_with_Bands",
+  "created_at": "2026-08-15T19:26:59.43407Z",
+  "updated_at": "2026-08-15T19:26:59.43407Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "455a036a-e012-430a-a58d-8e69214ff9de",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5b43461d-3fa1-4546-9da5-06eeda967ba5",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Hip Extension with Bands",
+      "aliases": [],
+      "instructions": [
+        "Secure one end of the band to the lower portion of a post and attach the other to one ankle.",
+        "Facing the attachment point of the band, hold on to the column to stabilize yourself.",
+        "Keeping your head and your chest up, move the resisted leg back as far as you can while keeping the knee straight.",
+        "Return the leg to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Extensión de cadera con bandas elásticas",
+      "instructions": [
+        "Fija un extremo de la banda a la parte baja de un poste y sujeta el otro a un tobillo.",
+        "De frente al punto de anclaje de la banda, agárrate de la columna para estabilizarte.",
+        "Manteniendo la cabeza y el pecho arriba, lleva la pierna con resistencia hacia atrás lo más lejos que puedas mientras mantienes la rodilla recta.",
+        "Regresa la pierna a la posición inicial."
+      ]
+    }
+  }
+}

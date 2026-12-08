@@ -13,75 +13,47 @@
   <a href="https://github.com/Cawlumm/open-exercise-db/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/Cawlumm/open-exercise-db"></a>
   <img alt="code license" src="https://img.shields.io/badge/code%20license-MIT-blue">
   <img alt="data license" src="https://img.shields.io/badge/data%20license-CC0%201.0-lightgrey">
-  <img alt="status" src="https://img.shields.io/badge/status-early%20but%20live-yellow">
 </p>
 
 ---
 
 ## What is open-exercise-db?
 
-### An exercise database
+Exercises with their muscles, equipment, step-by-step instructions, images and translations:
+about 870 to start with, in English and Spanish. The data is public domain
+([CC0](DATA_LICENSE)), so any app can use it for anything, and the code is [MIT](LICENSE).
 
-Exercises with their muscles, equipment, step-by-step instructions, images and translations.
-About 870 to start with, in English and Spanish.
-
-### Made by everyone
-
-Anyone can add an exercise, fix one or translate it from inside an app that uses the
-database. Every change is reviewed before it is published, and every published change can
-be reverted.
-
-### For everyone
-
-The data is public domain ([CC0](DATA_LICENSE)), so any app can use it for anything, and the
-code is [MIT](LICENSE).
+**This repository is the database.** Every exercise is one JSON file in
+[`exercises/`](exercises), its images are in [`images/`](images), and the allowed muscle
+groups, equipment and other values are in [`taxonomy.json`](taxonomy.json). There is no
+server: a change is a pull request, and once it merges GitHub Pages publishes it.
 
 ## Use the data
 
-**The whole catalog**, for apps that keep a local copy: a static snapshot, rebuilt every 6
-hours and free to fetch.
+Read the published catalog from GitHub Pages. It is static, free to fetch and needs no key:
 
 ```
 https://cawlumm.github.io/open-exercise-db/v1/manifest.json
 ```
 
-**Live queries**, for search and single lookups: the API.
+The manifest lists one file per language, each holding every exercise, and every image has an
+absolute URL under `https://cawlumm.github.io/open-exercise-db/v1/images/`. The format, how to
+refresh and the fallback mirror are in [`docs/CATALOG.md`](docs/CATALOG.md). You can also just
+clone this repository and read the files.
 
-```bash
-curl -A "MyApp/1.0 (you@example.com)" \
-  "https://oedb-api-o4dqddih5q-uk.a.run.app/api/v1/exercises?q=squat"
-```
-
-Every request needs a `User-Agent` naming your app and a contact. Interactive docs are at
-[`/docs`](https://oedb-api-o4dqddih5q-uk.a.run.app/docs). Rate limits, the snapshot format and
-how to ask for more are in [`docs/API_POLICY.md`](docs/API_POLICY.md).
-
-**Versions.** The API follows [semantic versioning](docs/VERSIONING.md); each
-[release](https://github.com/Cawlumm/open-exercise-db/releases) has its notes and `openapi.json`,
-and [`CHANGELOG.md`](CHANGELOG.md) lists what changed.
+**The hosted API is retired.** Until December 2026 a live API answered at
+`oedb-api-…run.app` (search, single lookups, app submissions). It has been replaced by the
+static catalog above. Search the catalog in your own app: it is small enough to hold in memory.
 
 ## Contribute
 
-- **Exercises and translations**: apps submit them on their users' behalf with an app
-  credential. Every app is approved by hand while the project is small:
-  [ask for one](https://github.com/Cawlumm/open-exercise-db/issues/new?template=rate-limit-request.yml),
-  and see [how approval works](docs/API_POLICY.md#how-to-get-a-credential).
-- **Code**: fork, branch and open a pull request. [`CONTRIBUTING.md`](CONTRIBUTING.md) covers
-  setup and tests.
-- **Something wrong in the data?** [Open an issue](https://github.com/Cawlumm/open-exercise-db/issues/new/choose).
+Add an exercise, fix one or translate it with a pull request that edits the data files.
+CI checks every file (schema, ids, taxonomy values, images), and a maintainer reviews it.
+[`CONTRIBUTING.md`](CONTRIBUTING.md) shows the file format and how to check your change
+locally. Something wrong but no time for a PR?
+[Open an issue](https://github.com/Cawlumm/open-exercise-db/issues/new/choose).
 
 This is a one-person side project, so reviews are best-effort.
-
-## Run it yourself
-
-```bash
-git clone https://github.com/Cawlumm/open-exercise-db.git
-cd open-exercise-db && cp .env.example .env
-docker compose up -d --wait
-```
-
-Then load the starter catalog and see [`docs/SELF_HOSTING.md`](docs/SELF_HOSTING.md) for the
-details. How it is built and why: [`docs/DESIGN.md`](docs/DESIGN.md).
 
 ## Sources and related projects
 
@@ -89,7 +61,7 @@ open-exercise-db stands on other people's open work. Go check these out:
 
 - **[yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db)** (Unlicense):
   the day-one seed. Its ~870 exercises and their images were imported as-is, and every
-  imported revision keeps its `license` and `source_url`.
+  imported exercise keeps its `license` and `source_url`.
 - **[wrkout/exercises.json](https://github.com/wrkout/exercises.json)** by Ollie Jennings:
   the original dataset free-exercise-db restructured.
 - **[wger](https://github.com/wger-project/wger)**: a full self-hosted fitness tracker with a
@@ -98,9 +70,9 @@ open-exercise-db stands on other people's open work. Go check these out:
 - **[exercemus/exercises](https://github.com/exercemus/exercises)**: a static dataset that
   aggregates wger and free-exercise-db. Reference only, for the same reason.
 - **[Open Food Facts](https://world.openfoodfacts.org)**: the model this project follows for
-  community submissions, moderation and bulk data dumps.
-- **Spanish (`es`) translations** are machine-drafted (by an LLM) and marked as such in the API
-  (`*_machine_origin`) until a person reviews them.
+  open data and bulk dumps.
+- **Spanish (`es`) translations** were drafted with an LLM. Corrections from fluent speakers
+  are welcome; a contributed draft that nobody has checked yet is marked `*_machine_origin: true`.
 - **Logo** wordmark is set in [Inter](https://rsms.me/inter/) (SIL Open Font License),
   outlined to paths.
 

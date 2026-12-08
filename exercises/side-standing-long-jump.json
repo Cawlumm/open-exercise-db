@@ -1,0 +1,49 @@
+{
+  "id": "92586229-0945-4f9d-bb78-3ae303fbeabc",
+  "slug": "side-standing-long-jump",
+  "source_id": "Side_Standing_Long_Jump",
+  "created_at": "2026-08-15T19:34:49.11174Z",
+  "updated_at": "2026-08-15T19:34:49.11174Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bec6af40-b955-4cb8-b6f0-d329882b455a",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9a94968e-a73f-4b7a-8fbc-e29a907eb16c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Standing Long Jump",
+      "aliases": [],
+      "instructions": [
+        "Begin standing with your feet hip width apart in an athletic stance. Your head and chest should be up, knees and hips slightly bent. This will be your starting position.",
+        "Leaning to your right, extend through your hips, knees, and ankles to jump into the air. Block with the arms to lead the movement, jumping as far to your right as you can.",
+        "Land facing the same direction with your feet hip width apart, absorbing the impact through your lower body."
+      ]
+    },
+    "es": {
+      "name": "Salto largo lateral de pie",
+      "instructions": [
+        "Comienza de pie con los pies separados a la anchura de la cadera en una postura atlética. La cabeza y el pecho deben estar en alto, con las rodillas y la cadera ligeramente flexionadas. Esta será tu posición inicial.",
+        "Inclinándote hacia la derecha, extiende la cadera, las rodillas y los tobillos para saltar al aire. Impulsa los brazos para guiar el movimiento, saltando lo más lejos posible hacia tu derecha.",
+        "Aterriza mirando en la misma dirección con los pies separados a la anchura de la cadera, amortiguando el impacto con la parte inferior del cuerpo."
+      ]
+    }
+  }
+}

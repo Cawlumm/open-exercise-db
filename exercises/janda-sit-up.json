@@ -1,0 +1,47 @@
+{
+  "id": "dbef0a28-a998-4316-a517-4e63ae3746c3",
+  "slug": "janda-sit-up",
+  "source_id": "Janda_Sit-Up",
+  "created_at": "2026-08-15T19:27:55.141951Z",
+  "updated_at": "2026-08-15T19:27:55.141951Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6bde261a-e455-44dc-9a19-b8dd6ae41339",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7958e3ba-04fe-48c5-9aac-3cd3ca7596ed",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Janda Sit-Up",
+      "aliases": [],
+      "instructions": [
+        "Position your body on the floor in the basic sit-up position; knees to a ninety degree angle with feet flat on the floor and arms either crossed over your chest or to the sides. This will be your starting position.",
+        "As you strongly tighten your glutes and hamstrings, fill your lungs with air and in a slow (three to six second count) ascent, slowly exhale. Tip: It is important to tighten the glutes and hamstrings as this will cause the hip flexors to be inactivated in a process called reciprocal inhibition, which basically means that opposite muscles to the contracted ones will relax.",
+        "As you inhale, slowly go back in a controlled manner to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominal Janda",
+      "instructions": [
+        "Colócate en el suelo en la posición básica de abdominal: rodillas en un ángulo de noventa grados con los pies planos en el suelo y los brazos cruzados sobre el pecho o a los costados. Esta será tu posición inicial.",
+        "Mientras aprietas con fuerza los glúteos y los isquiotibiales, llena los pulmones de aire y, en un ascenso lento (de tres a seis segundos), exhala lentamente. Consejo: es importante apretar los glúteos y los isquiotibiales, ya que esto inactiva los flexores de cadera en un proceso llamado inhibición recíproca, que básicamente significa que los músculos opuestos a los contraídos se relajarán.",
+        "Mientras inhalas, regresa lentamente y de forma controlada a la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

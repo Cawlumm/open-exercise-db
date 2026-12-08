@@ -1,0 +1,50 @@
+{
+  "id": "abdfa12d-9b96-489d-932d-62d7ccb510c8",
+  "slug": "crossover-reverse-lunge",
+  "source_id": "Crossover_Reverse_Lunge",
+  "created_at": "2026-08-15T19:22:41.289956Z",
+  "updated_at": "2026-08-15T19:22:41.289956Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "abdominals",
+    "abductors",
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "62ff0f46-4ea3-4ec9-b948-8d3963ea4cae",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3e0e74bc-00e6-4115-8f04-52904fd37b41",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Crossover Reverse Lunge",
+      "aliases": [],
+      "instructions": [
+        "Stand with your feet shoulder width apart. This will be your starting position.",
+        "Perform a rear lunge by stepping back with one foot and flexing the hips and front knee. As you do so, rotate your torso across the front leg.",
+        "After a brief pause, return to the starting position and repeat on the other side, continuing in an alternating fashion."
+      ]
+    },
+    "es": {
+      "name": "Zancada hacia atrás cruzada",
+      "instructions": [
+        "Párate con los pies separados al ancho de los hombros. Esta será tu posición inicial.",
+        "Realiza una zancada hacia atrás dando un paso atrás con un pie y flexionando las caderas y la rodilla delantera. Al hacerlo, rota el torso cruzando sobre la pierna delantera.",
+        "Tras una breve pausa, vuelve a la posición inicial y repite del otro lado, continuando de forma alterna."
+      ]
+    }
+  }
+}

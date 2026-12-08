@@ -1,0 +1,51 @@
+{
+  "id": "e2f672f1-a570-4000-978a-be63b116901e",
+  "slug": "bench-sprint",
+  "source_id": "Bench_Sprint",
+  "created_at": "2026-08-15T19:19:01.051961Z",
+  "updated_at": "2026-08-15T19:19:01.051961Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fa500aa4-c39b-48dd-8d31-78306ea42c1d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "24f49100-b901-4ac2-b3db-c9328ec4d61b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bench Sprint",
+      "aliases": [],
+      "instructions": [
+        "Stand on the ground with one foot resting on a bench or box with your heel close to the edge.",
+        "Push off with your foot on top of the bench, extending through the hip and knee.",
+        "Land with the opposite foot on top of the box, returning your other foot back to the start position.",
+        "Continue alternating from one foot to another to complete the set."
+      ]
+    },
+    "es": {
+      "name": "Sprint sobre banco",
+      "instructions": [
+        "Párate en el suelo con un pie apoyado sobre un banco o cajón, con el talón cerca del borde.",
+        "Impúlsate con el pie que está sobre el banco, extendiendo la cadera y la rodilla.",
+        "Aterriza con el pie opuesto sobre el cajón, regresando el otro pie a la posición inicial.",
+        "Continúa alternando de un pie al otro hasta completar la serie."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "80c0ea2d-2b11-4eb4-b945-6621de026979",
+  "slug": "olympic-squat",
+  "source_id": "Olympic_Squat",
+  "created_at": "2026-08-15T19:30:25.875091Z",
+  "updated_at": "2026-08-15T19:30:25.875091Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6c90ec6a-2e46-4f32-a6e6-d98b97f44f52",
+      "license": "Unlicense"
+    },
+    {
+      "id": "388dbdbe-c3fa-430c-b53a-e048552302df",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Olympic Squat",
+      "aliases": [],
+      "instructions": [
+        "Begin with a barbell supported on top of the traps. The chest should be up, and the head facing forward. Adopt a hip width stance with the feet turned out as needed.",
+        "Descend by flexing the knees, refraining from moving the hips back as much as possible. This requires that the knees travel forward; ensure that they stay aligned with the feet. The goal is to keep the torso as upright as possible. Continue all the way down, keeping the weight on the front of the heel.",
+        "At the moment the upper legs contact the lower, reverse the motion, driving the weight upward."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla olímpica",
+      "instructions": [
+        "Comienza con una barra apoyada sobre los trapecios. El pecho debe estar en alto y la cabeza mirando al frente. Adopta una postura al ancho de las caderas con los pies hacia afuera según sea necesario.",
+        "Desciende flexionando las rodillas, evitando en lo posible llevar las caderas hacia atrás. Esto requiere que las rodillas avancen; asegúrate de que se mantengan alineadas con los pies. El objetivo es mantener el torso lo más erguido posible. Continúa hasta abajo, manteniendo el peso en la parte delantera del talón.",
+        "En el momento en que la parte superior de las piernas toque la inferior, invierte el movimiento, empujando el peso hacia arriba."
+      ]
+    }
+  }
+}

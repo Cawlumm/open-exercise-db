@@ -1,0 +1,47 @@
+{
+  "id": "08df392d-e77e-4d90-91a3-f9af095e9e15",
+  "slug": "elbows-back",
+  "source_id": "Elbows_Back",
+  "created_at": "2026-08-15T19:25:02.568371Z",
+  "updated_at": "2026-08-15T19:25:02.568371Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0faaf8ef-83ac-4a2b-90e6-1964d683a858",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c8674e78-5c40-4ec5-8ef1-c9a53c568493",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Elbows Back",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight.",
+        "Place both hands on your lower back, fingers pointing downward and elbows out.",
+        "Then gently pull your elbows back aiming to touch them together."
+      ]
+    },
+    "es": {
+      "name": "Codos hacia atrás",
+      "instructions": [
+        "Párate derecho.",
+        "Coloca ambas manos en la zona lumbar, con los dedos apuntando hacia abajo y los codos hacia afuera.",
+        "Luego jala suavemente los codos hacia atrás intentando juntarlos."
+      ]
+    }
+  }
+}

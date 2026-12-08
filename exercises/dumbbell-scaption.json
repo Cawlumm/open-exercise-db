@@ -1,0 +1,47 @@
+{
+  "id": "dd3cf17f-921c-4a69-8eb6-bd0ea58d949c",
+  "slug": "dumbbell-scaption",
+  "source_id": "Dumbbell_Scaption",
+  "created_at": "2026-08-15T19:24:31.335992Z",
+  "updated_at": "2026-08-15T19:24:31.335992Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "63380fe5-f3fd-4cb7-9e76-139ecd6fe2c9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b1ca5bf3-6b8b-43cc-96d1-837be2634704",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Scaption",
+      "aliases": [],
+      "instructions": [
+        "This corrective exercise strengthens the muscles that stabilize your shoulder blade. Hold a light weight in each hand, hanging at your sides. Your thumbs should pointing up.",
+        "Begin the movement raising your arms out in front of you, about 30 degrees off center. Your arms should be fully extended as you perform the movement.",
+        "Continue until your arms are parallel to the ground, and then return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Scaption con mancuernas",
+      "instructions": [
+        "Este ejercicio correctivo fortalece los músculos que estabilizan el omóplato. Sostén una pesa ligera en cada mano, colgando a los costados. Tus pulgares deben apuntar hacia arriba.",
+        "Inicia el movimiento subiendo los brazos al frente, unos 30 grados fuera del centro. Tus brazos deben estar completamente extendidos durante el movimiento.",
+        "Continúa hasta que los brazos queden paralelos al suelo y luego regresa a la posición inicial."
+      ]
+    }
+  }
+}

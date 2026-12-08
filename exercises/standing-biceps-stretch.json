@@ -1,0 +1,46 @@
+{
+  "id": "c74afebc-c830-4108-a2c5-142ee0cbb418",
+  "slug": "standing-biceps-stretch",
+  "source_id": "Standing_Biceps_Stretch",
+  "created_at": "2026-08-15T19:36:32.042718Z",
+  "updated_at": "2026-08-15T19:36:32.042718Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9d3fa125-980f-4679-9bb1-0fc4b0a9d27c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7eb81fa1-cf56-452f-ad35-a2495884ae1a",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Biceps Stretch",
+      "aliases": [],
+      "instructions": [
+        "Clasp your hands behind your back with your palms together, straighten arms and then rotate them so your palms face downward.",
+        "Raise your arms up and hold until you feel a stretch in your biceps."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de bíceps de pie",
+      "instructions": [
+        "Entrelaza las manos detrás de la espalda con las palmas juntas, estira los brazos y luego gíralos de modo que las palmas miren hacia abajo.",
+        "Levanta los brazos y mantén la posición hasta que sientas un estiramiento en los bíceps."
+      ]
+    }
+  }
+}

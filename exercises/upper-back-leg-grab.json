@@ -1,0 +1,45 @@
+{
+  "id": "e8348891-e516-4b21-aeee-727c093bc03a",
+  "slug": "upper-back-leg-grab",
+  "source_id": "Upper_Back-Leg_Grab",
+  "created_at": "2026-08-15T19:38:34.125484Z",
+  "updated_at": "2026-08-15T19:38:34.125484Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "lower-back",
+    "middle-back"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "29af4e77-779c-4a70-8c9a-aac48627c5c4",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4f89aaf7-6f48-46f4-9f54-6009ace7171e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Upper Back-Leg Grab",
+      "aliases": [],
+      "instructions": [
+        "While seated, bend forward to hug your thighs from underneath with both arms.",
+        "Keep your knees together and your legs extended out as you bring your chest down to your knees. You can also stretch your middle back by pulling your back away from your knees as your hugging them."
+      ]
+    },
+    "es": {
+      "name": "Abrazo de piernas para espalda alta",
+      "instructions": [
+        "Sentado, inclínate hacia adelante para abrazar los muslos por debajo con ambos brazos.",
+        "Mantén las rodillas juntas y las piernas extendidas mientras bajas el pecho hacia las rodillas. También puedes estirar la espalda media separando la espalda de las rodillas mientras las abrazas."
+      ]
+    }
+  }
+}

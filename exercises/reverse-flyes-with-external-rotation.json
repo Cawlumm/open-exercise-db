@@ -1,0 +1,53 @@
+{
+  "id": "15e0a3d6-dbf4-48ea-9e17-61982145046f",
+  "slug": "reverse-flyes-with-external-rotation",
+  "source_id": "Reverse_Flyes_With_External_Rotation",
+  "created_at": "2026-08-15T19:33:03.163522Z",
+  "updated_at": "2026-08-15T19:33:03.163522Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "274fafc8-8fd6-452f-9253-77595e5e8930",
+      "license": "Unlicense"
+    },
+    {
+      "id": "23f862e8-343d-4c8c-a07f-b9972d541e00",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Flyes With External Rotation",
+      "aliases": [],
+      "instructions": [
+        "To begin, lie down on an incline bench set at a 30-degree angle with the chest and stomach pressing against the incline.",
+        "Have the dumbbells in each hand with the palms facing down to the floor. Your arms should be in front of you so that they are perpendicular to the angle of the bench. Tip: Your elbows should have a slight bend. The legs should be stationary while applying pressure with the ball of your toes (your heels should not be touching the floor). This is the starting position.",
+        "Maintaining the slight bend of the elbows, move the weights out and away from each other in an arc motion while exhaling.",
+        "As you lift the weight, your wrist should externally rotate by 90-degrees so that you go from a palms down (pronated) grip to a palms facing each other (neutral) grip. Tip: Try to squeeze your shoulder blades together to get the best results from this exercise.",
+        "The arms should be elevated until they are level with the head.",
+        "Feel the contraction and slowly lower the weights back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Aperturas inversas con rotación externa",
+      "instructions": [
+        "Para comenzar, acuéstate boca abajo en un banco inclinado a 30 grados con el pecho y el abdomen apoyados contra el respaldo.",
+        "Sostén una mancuerna en cada mano con las palmas hacia el suelo. Tus brazos deben estar frente a ti, perpendiculares a la inclinación del banco. Consejo: los codos deben tener una ligera flexión. Las piernas deben permanecer quietas mientras presionas con la punta de los pies (los talones no deben tocar el suelo). Esta es la posición inicial.",
+        "Manteniendo una ligera flexión de los codos, lleva las mancuernas hacia afuera y separándolas en un movimiento de arco mientras exhalas.",
+        "Al levantar el peso, la muñeca debe rotar externamente 90 grados para pasar de un agarre prono (palmas hacia abajo) a un agarre neutro (palmas enfrentadas). Consejo: intenta juntar los omóplatos para obtener los mejores resultados de este ejercicio.",
+        "Los brazos deben elevarse hasta quedar a la altura de la cabeza.",
+        "Siente la contracción y baja lentamente las mancuernas a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

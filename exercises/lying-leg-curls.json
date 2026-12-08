@@ -1,0 +1,47 @@
+{
+  "id": "280234b0-c594-484f-a997-85a2e464f7fd",
+  "slug": "lying-leg-curls",
+  "source_id": "Lying_Leg_Curls",
+  "created_at": "2026-08-15T19:29:42.976076Z",
+  "updated_at": "2026-08-15T19:29:42.976076Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d7fdd093-1ee2-4d19-a509-0880718eafe2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "01bb672c-b348-4a00-8413-f3cd67df48dd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Leg Curls",
+      "aliases": [],
+      "instructions": [
+        "Adjust the machine lever to fit your height and lie face down on the leg curl machine with the pad of the lever on the back of your legs (just a few inches under the calves). Tip: Preferably use a leg curl machine that is angled as opposed to flat since an angled position is more favorable for hamstrings recruitment.",
+        "Keeping the torso flat on the bench, ensure your legs are fully stretched and grab the side handles of the machine. Position your toes straight (or you can also use any of the other two stances described on the foot positioning section). This will be your starting position.",
+        "As you exhale, curl your legs up as far as possible without lifting the upper legs from the pad. Once you hit the fully contracted position, hold it for a second.",
+        "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl femoral acostado",
+      "instructions": [
+        "Ajusta la palanca de la máquina a tu altura y acuéstate boca abajo en la máquina de curl de pierna con la almohadilla de la palanca sobre la parte posterior de las piernas (a unos pocos centímetros debajo de las pantorrillas). Consejo: De preferencia usa una máquina de curl de pierna inclinada en lugar de plana, ya que una posición inclinada favorece más el reclutamiento de los isquiotibiales.",
+        "Manteniendo el torso plano sobre el banco, asegúrate de que las piernas estén completamente estiradas y sujeta las asas laterales de la máquina. Coloca los dedos de los pies rectos (o puedes usar cualquiera de las otras dos posturas descritas en la sección de posición de los pies). Esta será tu posición inicial.",
+        "Mientras exhalas, flexiona las piernas hacia arriba lo más que puedas sin levantar la parte superior de las piernas de la almohadilla. Una vez que llegues a la posición de contracción completa, mantenla durante un segundo.",
+        "Mientras inhalas, lleva las piernas de vuelta a la posición inicial. Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "09dbd751-1bf0-454b-b082-0497f1ade0b5",
+  "slug": "decline-crunch",
+  "source_id": "Decline_Crunch",
+  "created_at": "2026-08-15T19:23:04.57544Z",
+  "updated_at": "2026-08-15T19:23:04.57544Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8b06a689-54ce-479e-bf03-70550ecc5be8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d1b9cc7e-e5bc-4c05-9a3a-98072dca617f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Crunch",
+      "aliases": [],
+      "instructions": [
+        "Secure your legs at the end of the decline bench and lie down.",
+        "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
+        "While pushing the small of your back down in the bench to better isolate your abdominal muscles, begin to roll your shoulders off it.",
+        "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the bench only about four inches, and your lower back should remain on the bench. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
+        "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominales declinados",
+      "instructions": [
+        "Asegura tus piernas en el extremo del banco declinado y acuéstate.",
+        "Ahora coloca las manos suavemente a ambos lados de la cabeza manteniendo los codos hacia adentro. Consejo: no entrelaces los dedos detrás de la cabeza.",
+        "Mientras presionas la parte baja de la espalda contra el banco para aislar mejor los abdominales, empieza a despegar los hombros del banco.",
+        "Sigue presionando con la zona lumbar lo más fuerte que puedas mientras contraes los abdominales y exhalas. Tus hombros deben despegarse del banco solo unos diez centímetros, y la zona lumbar debe permanecer sobre el banco. En la parte alta del movimiento, contrae los abdominales con fuerza y mantén la contracción un segundo. Consejo: concéntrate en un movimiento lento y controlado; no te hagas trampa usando impulso.",
+        "Después de la contracción de un segundo, empieza a bajar lentamente a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

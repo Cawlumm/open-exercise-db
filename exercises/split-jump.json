@@ -1,0 +1,53 @@
+{
+  "id": "a4dfa80e-39be-4974-a7a8-cda977cf5fc7",
+  "slug": "split-jump",
+  "source_id": "Split_Jump",
+  "created_at": "2026-08-15T19:36:10.875396Z",
+  "updated_at": "2026-08-15T19:36:10.875396Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "900e478c-e631-47a5-88f3-3a1ee0c5713f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "59d481d0-a8bf-4674-80ff-706034e76a03",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Split Jump",
+      "aliases": [],
+      "instructions": [
+        "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
+        "Ensure that the front knee is over the midline of the foot.",
+        "Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
+        "As you jump, bring your feet together, and move them back to their initial positions as you land.",
+        "Absorb the impact by reverting back to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Salto con zancada",
+      "instructions": [
+        "Adopta una posición de zancada con un pie adelante y la rodilla flexionada, y la rodilla trasera casi tocando el suelo.",
+        "Asegúrate de que la rodilla delantera quede sobre la línea media del pie.",
+        "Extendiendo ambas piernas, salta lo más alto posible, balanceando los brazos para ganar impulso.",
+        "Mientras saltas, junta los pies y vuelve a llevarlos a sus posiciones iniciales al aterrizar.",
+        "Absorbe el impacto volviendo a la posición inicial."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "e0e2ea6b-a3c5-4213-9364-c545c787a6af",
+  "slug": "frog-sit-ups",
+  "source_id": "Frog_Sit-Ups",
+  "created_at": "2026-08-15T19:25:58.895837Z",
+  "updated_at": "2026-08-15T19:25:58.895837Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0d657cc9-5a3e-41f8-8c6f-fb14f479a2b1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "75c7c798-b2d2-43dc-a92b-8bb48d6c1f55",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Frog Sit-Ups",
+      "aliases": [],
+      "instructions": [
+        "Lie with your back flat on the floor (or exercise mat) and your legs extended in front of you.",
+        "Now bend at the knees and place your outer thighs by the floor (or mat) as you make the soles of your feet touch each other.",
+        "Now try pushing both soles and bringing them up as near you as possible while you keep the outer thighs on the floor (or at least almost touching it). Tip: In this position your legs should create a diamond shape.",
+        "Now, cross your arms in front of you by touching the opposite shoulders. This will be your starting position.",
+        "As you exhale flatten your lower back to the floor while curling the torso upwards. Tip: This will be like performing the first 1/4 movement of a sit up. Hold at the top position for a second.",
+        "As you inhale, slowly lower back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominales de rana",
+      "instructions": [
+        "Acuéstate con la espalda plana en el suelo (o en una colchoneta) y las piernas extendidas frente a ti.",
+        "Ahora flexiona las rodillas y acerca la parte exterior de los muslos al suelo (o a la colchoneta) mientras juntas las plantas de los pies.",
+        "Ahora intenta empujar ambas plantas y acercarlas lo más posible a ti mientras mantienes la parte exterior de los muslos en el suelo (o al menos casi tocándolo). Consejo: en esta posición tus piernas deben formar una figura de diamante.",
+        "Ahora, cruza los brazos frente a ti tocando los hombros opuestos. Esta será tu posición inicial.",
+        "Mientras exhalas, aplana la zona lumbar contra el suelo y enrolla el torso hacia arriba. Consejo: será como hacer el primer 1/4 del movimiento de un abdominal. Mantén la posición alta un segundo.",
+        "Mientras inhalas, baja lentamente a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

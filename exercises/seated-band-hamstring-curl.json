@@ -1,0 +1,47 @@
+{
+  "id": "f2601269-c4e6-4fd3-a736-ab553b65f7db",
+  "slug": "seated-band-hamstring-curl",
+  "source_id": "Seated_Band_Hamstring_Curl",
+  "created_at": "2026-08-15T19:33:41.360809Z",
+  "updated_at": "2026-08-15T19:33:41.360809Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c63f4dab-ea36-4042-a5af-768f43567a48",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6e33017d-5b2d-403a-9cc1-c91c499b0ab4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Band Hamstring Curl",
+      "aliases": [],
+      "instructions": [
+        "Secure a band close to the ground and place a bench a couple feet away from it.",
+        "Seat yourself on the bench and secure the band behind your ankles, beginning with your legs straight. This will be your starting position.",
+        "Flex the knees, bringing your feet towards the bench. You may need to lean back slightly to keep your feet from striking the floor.",
+        "Pause at the completion of the movement, and then slowly return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Curl de isquiotibiales sentado con banda elástica",
+      "instructions": [
+        "Fija una banda elástica cerca del suelo y coloca un banco a un par de pies de distancia.",
+        "Siéntate en el banco y coloca la banda detrás de los tobillos, comenzando con las piernas rectas. Esta será tu posición inicial.",
+        "Flexiona las rodillas, llevando los pies hacia el banco. Quizá necesites inclinarte ligeramente hacia atrás para evitar que los pies golpeen el suelo.",
+        "Haz una pausa al completar el movimiento y luego regresa lentamente a la posición inicial."
+      ]
+    }
+  }
+}

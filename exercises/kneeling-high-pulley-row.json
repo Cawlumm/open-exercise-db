@@ -1,0 +1,48 @@
+{
+  "id": "5c812211-436e-492c-9ea3-55fd553ce16b",
+  "slug": "kneeling-high-pulley-row",
+  "source_id": "Kneeling_High_Pulley_Row",
+  "created_at": "2026-08-15T19:28:34.308195Z",
+  "updated_at": "2026-08-15T19:28:34.308195Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "biceps",
+    "middle-back"
+  ],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "24a1cba7-18d9-4628-9234-461c0b203dbb",
+      "license": "Unlicense"
+    },
+    {
+      "id": "483d672b-c00f-4ea1-ad06-643345b9fe4d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling High Pulley Row",
+      "aliases": [],
+      "instructions": [
+        "Select the appropriate weight using a pulley that is above your head. Attach a rope to the cable and kneel a couple of feet away, holding the rope out in front of you with both arms extended. This will be your starting position.",
+        "Initiate the movement by flexing the elbows and fully retracting your shoulders, pulling the rope toward your upper chest with your elbows out.",
+        "After pausing briefly, slowly return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Remo de rodillas en polea alta",
+      "instructions": [
+        "Selecciona el peso adecuado en una polea ubicada por encima de tu cabeza. Conecta una cuerda al cable y arrodíllate a un par de pasos de distancia, sosteniendo la cuerda frente a ti con ambos brazos extendidos. Esta será tu posición inicial.",
+        "Inicia el movimiento flexionando los codos y retrayendo por completo los hombros, llevando la cuerda hacia la parte superior del pecho con los codos hacia afuera.",
+        "Después de hacer una breve pausa, vuelve lentamente a la posición inicial."
+      ]
+    }
+  }
+}

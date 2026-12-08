@@ -1,0 +1,51 @@
+{
+  "id": "98d03bfc-7cb8-4efd-b296-0ec144bbb5b3",
+  "slug": "supine-two-arm-overhead-throw",
+  "source_id": "Supine_Two-Arm_Overhead_Throw",
+  "created_at": "2026-08-15T19:37:51.467798Z",
+  "updated_at": "2026-08-15T19:37:51.467798Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "chest",
+    "lats",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "aa71161f-429d-4580-a0fe-d71cb5bce32d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6fd48fd9-931e-4801-a88c-acad4e0fc942",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Supine Two-Arm Overhead Throw",
+      "aliases": [],
+      "instructions": [
+        "Lay on the ground on your back with your knees bent.",
+        "Hold the ball with both hands, extending the arms fully behind your head. This will be your starting position.",
+        "Initiate the movement at the shoulder, throwing the ball directly forward of you as you sit up, attempting to go for maximum distance.",
+        "The ball can be thrown to a partner or bounced off of a wall."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento por encima de la cabeza con dos brazos acostado",
+      "instructions": [
+        "Acuéstate boca arriba en el suelo con las rodillas flexionadas.",
+        "Sostén el balón con ambas manos, con los brazos totalmente extendidos detrás de la cabeza. Esta será tu posición inicial.",
+        "Inicia el movimiento desde los hombros, lanzando el balón directamente hacia adelante mientras te incorporas, intentando lograr la máxima distancia.",
+        "El balón puede lanzarse a un compañero o rebotarse contra una pared."
+      ]
+    }
+  }
+}

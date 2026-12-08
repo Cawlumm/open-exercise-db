@@ -1,0 +1,44 @@
+{
+  "id": "5e32c140-632b-4f00-ae5f-23b9b1a3516f",
+  "slug": "one-arm-kettlebell-row",
+  "source_id": "One-Arm_Kettlebell_Row",
+  "created_at": "2026-08-15T19:30:44.517205Z",
+  "updated_at": "2026-08-15T19:30:44.517205Z",
+  "muscle_group": "middle-back",
+  "secondary_muscles": [
+    "biceps",
+    "lats"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "87dc2d02-f5c9-4612-b958-28691904efde",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4a9de726-21f2-46a9-a2d0-c9693cbf1984",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Row",
+      "aliases": [],
+      "instructions": [
+        "Place a kettlebell in front of your feet. Bend your knees slightly and then push your butt out as much as possible as you bend over to get in the starting position. Grab the kettlebell and pull it to your stomach, retracting your shoulder blade and flexing the elbow. Keep your back straight. Lower and repeat."
+      ]
+    },
+    "es": {
+      "name": "Remo con kettlebell a un brazo",
+      "instructions": [
+        "Coloca una kettlebell frente a tus pies. Flexiona ligeramente las rodillas y luego saca los glúteos hacia atrás lo más posible al inclinarte para tomar la posición inicial. Toma la kettlebell y jálala hacia el abdomen, retrayendo la escápula y flexionando el codo. Mantén la espalda recta. Baja y repite."
+      ]
+    }
+  }
+}

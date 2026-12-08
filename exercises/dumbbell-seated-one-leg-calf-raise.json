@@ -1,0 +1,51 @@
+{
+  "id": "0d86a965-43c5-4901-97a6-13e3fde7d4ef",
+  "slug": "dumbbell-seated-one-leg-calf-raise",
+  "source_id": "Dumbbell_Seated_One-Leg_Calf_Raise",
+  "created_at": "2026-08-15T19:24:35.326428Z",
+  "updated_at": "2026-08-15T19:24:35.326428Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b0c0cd6e-f949-4c13-8a81-af07fdac2d6e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "352ebb8a-8c19-4f78-80fb-e03980d0aa47",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Seated One-Leg Calf Raise",
+      "aliases": [],
+      "instructions": [
+        "Place a block on the floor about 12 inches from a flat bench.",
+        "Sit on a flat bench and place a dumbbell on your upper left thigh about 3 inches above your knee.",
+        "Now place the ball of your left foot on the block. This will be your starting position.",
+        "Raise your toes up as high as possible as you exhale and you contract your calf muscle. Hold the contraction for a second.",
+        "Slowly return to the starting position, stretching as far down as possible.",
+        "Repeat for your prescribed number of repetitions and then repeat with the right leg."
+      ]
+    },
+    "es": {
+      "name": "Elevación de pantorrilla sentado a una pierna con mancuerna",
+      "instructions": [
+        "Coloca un bloque en el suelo a unos 30 cm de un banco plano.",
+        "Siéntate en un banco plano y coloca una mancuerna sobre la parte alta del muslo izquierdo, unos 7 cm por encima de la rodilla.",
+        "Ahora coloca la parte delantera del pie izquierdo sobre el bloque. Esta será tu posición inicial.",
+        "Levanta los talones lo más alto posible mientras exhalas y contraes el músculo de la pantorrilla. Mantén la contracción un segundo.",
+        "Regresa lentamente a la posición inicial, estirando lo más abajo posible.",
+        "Repite el número de repeticiones indicado y luego repite con la pierna derecha."
+      ]
+    }
+  }
+}

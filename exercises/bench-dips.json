@@ -1,0 +1,50 @@
+{
+  "id": "0da08478-35b4-4c18-ab93-9e923a363338",
+  "slug": "bench-dips",
+  "source_id": "Bench_Dips",
+  "created_at": "2026-08-15T19:18:51.554557Z",
+  "updated_at": "2026-08-15T19:18:51.554557Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "40bae934-b124-4b2a-835c-26d88b529e17",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c28d1eb4-1f03-4017-af88-67faba4b3d5e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bench Dips",
+      "aliases": [],
+      "instructions": [
+        "For this exercise you will need to place a bench behind your back. With the bench perpendicular to your body, and while looking away from it, hold on to the bench on its edge with the hands fully extended, separated at shoulder width. The legs will be extended forward, bent at the waist and perpendicular to your torso. This will be your starting position.",
+        "Slowly lower your body as you inhale by bending at the elbows until you lower yourself far enough to where there is an angle slightly smaller than 90 degrees between the upper arm and the forearm. Tip: Keep the elbows as close as possible throughout the movement. Forearms should always be pointing down.",
+        "Using your triceps to bring your torso up again, lift yourself back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Fondos en banco",
+      "instructions": [
+        "Para este ejercicio necesitas colocar un banco detrás de tu espalda. Con el banco perpendicular a tu cuerpo y de espaldas a él, sujeta el borde del banco con las manos totalmente extendidas, separadas al ancho de los hombros. Las piernas estarán extendidas al frente, flexionadas por la cintura y perpendiculares al torso. Esta será tu posición inicial.",
+        "Baja lentamente el cuerpo mientras inhalas, flexionando los codos hasta bajar lo suficiente para que haya un ángulo ligeramente menor a 90 grados entre el brazo y el antebrazo. Consejo: mantén los codos lo más cerca posible durante todo el movimiento. Los antebrazos deben apuntar siempre hacia abajo.",
+        "Usando los tríceps para subir de nuevo el torso, regresa a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

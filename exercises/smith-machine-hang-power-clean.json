@@ -1,0 +1,57 @@
+{
+  "id": "c39624fb-d5c0-4c93-81d2-0ead8c14bb21",
+  "slug": "smith-machine-hang-power-clean",
+  "source_id": "Smith_Machine_Hang_Power_Clean",
+  "created_at": "2026-08-15T19:35:34.129141Z",
+  "updated_at": "2026-08-15T19:35:34.129141Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6e7c9872-fbee-4054-9970-7466ce22a499",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d5286d05-6b3f-4dfe-a51a-2b98030596cd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Hang Power Clean",
+      "aliases": [],
+      "instructions": [
+        "Position the bar at knee height and load it to an appropriate weight.",
+        "Take a pronated grip on the bar outside of shoulder width and unhook the bar from the machine. Your arms should be fully extended with your head and chest up. Your elbows should be pointed out with your shoulders back and down. Your hips should be back, loading the tension into the hamstrings. This will be your starting position.",
+        "Initate the movement by forcefully extending the hips and knees, accelerating into the bar. Ensure that you keep your arms straight during this part of the motion.",
+        "Upon full extension, rebend the hips and knees to lower your receiving position.",
+        "Allow the arms to flex at this point, rotating the elbows around the bar to receive it on your shoulders.",
+        "Extend through the hips and knees to come to a standing position with the bar racked on your shoulders to complete the movement."
+      ]
+    },
+    "es": {
+      "name": "Cargada de potencia desde colgado en máquina Smith",
+      "instructions": [
+        "Coloca la barra a la altura de las rodillas y cárgala con un peso adecuado.",
+        "Toma la barra con agarre prono más ancho que los hombros y desengánchala de la máquina. Tus brazos deben estar completamente extendidos, con la cabeza y el pecho arriba. Los codos deben apuntar hacia afuera, con los hombros atrás y abajo. La cadera debe ir hacia atrás, cargando la tensión en los isquiotibiales. Esta será tu posición inicial.",
+        "Inicia el movimiento extendiendo con fuerza caderas y rodillas, acelerando hacia la barra. Asegúrate de mantener los brazos rectos durante esta parte del movimiento.",
+        "Al llegar a la extensión completa, vuelve a flexionar caderas y rodillas para bajar tu posición de recepción.",
+        "En este punto, deja que los brazos se flexionen, rotando los codos alrededor de la barra para recibirla sobre los hombros.",
+        "Extiende caderas y rodillas hasta quedar de pie con la barra apoyada sobre los hombros para completar el movimiento."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "046a55e7-b455-4a52-85a1-a23c2f72df09",
+  "slug": "standing-one-arm-dumbbell-curl-over-incline-bench",
+  "source_id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
+  "created_at": "2026-08-15T19:37:09.296093Z",
+  "updated_at": "2026-08-15T19:37:09.296093Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "bbd97333-f1aa-4e44-9a65-4e081075b8c8",
+      "license": "Unlicense"
+    },
+    {
+      "id": "9304903b-2037-47ca-a43e-65b02ff45594",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing One-Arm Dumbbell Curl Over Incline Bench",
+      "aliases": [],
+      "instructions": [
+        "Stand on the back side of an incline bench as if you were going to be a spotter for someone. Have a dumbbell in one hand and rest it across the incline bench with a supinated (palms up) grip.",
+        "Position your non lifting hand at the corner or side of the incline bench. The chest should be pressed against the top part of the incline and your feet should be pressed against the floor at a wide stance. This is the starting position.",
+        "While holding the upper arm stationary, curl the dumbbell upward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a second.",
+        "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms while performing this exercise."
+      ]
+    },
+    "es": {
+      "name": "Curl con mancuerna a un brazo sobre banco inclinado, de pie",
+      "instructions": [
+        "Párate en la parte trasera de un banco inclinado, como si fueras a ser el que asiste a alguien. Toma una mancuerna con una mano y apóyala sobre el banco inclinado con un agarre supino (palmas hacia arriba).",
+        "Coloca la mano que no trabaja en la esquina o el lado del banco inclinado. El pecho debe estar presionado contra la parte alta del respaldo inclinado y los pies firmes en el suelo, en una postura amplia. Esta es la posición inicial.",
+        "Manteniendo quieta la parte superior del brazo, sube la mancuerna haciendo el curl mientras contraes los bíceps y exhalas. Solo deben moverse los antebrazos. Continúa el movimiento hasta que los bíceps estén completamente contraídos y la mancuerna quede a la altura del hombro. Mantén la posición de contracción un segundo.",
+        "Comienza a bajar lentamente la mancuerna a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de brazo mientras realizas este ejercicio."
+      ]
+    }
+  }
+}

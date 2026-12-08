@@ -1,0 +1,55 @@
+{
+  "id": "74f74b80-c488-466a-9ff5-0cde0b4a47b9",
+  "slug": "muscle-up",
+  "source_id": "Muscle_Up",
+  "created_at": "2026-08-15T19:30:13.800311Z",
+  "updated_at": "2026-08-15T19:30:13.800311Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "abdominals",
+    "biceps",
+    "forearms",
+    "middle-back",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "4234c8b9-f744-48e4-9777-12bcf0d8c9a3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "763ec645-947b-48a3-8fce-d1f895dfb86d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Muscle Up",
+      "aliases": [],
+      "instructions": [
+        "Grip the rings using a false grip, with the base of your palms on top of the rings. Initiate a pull up by pulling the elbows down to your side, flexing the elbows.",
+        "As you reach the top position of the pull-up, pull the rings to your armpits as you roll your shoulders forward, allowing your elbows to move straight back behind you. This puts you into the proper position to continue into the dip portion of the movement.",
+        "Maintaining control and stability, extend through the elbow to complete the motion.",
+        "Use care when lowering yourself to the ground."
+      ]
+    },
+    "es": {
+      "name": "Muscle-up",
+      "instructions": [
+        "Sujeta las anillas con un agarre falso, con la base de las palmas sobre las anillas. Inicia una dominada jalando los codos hacia los costados, flexionando los codos.",
+        "Al llegar a la posición alta de la dominada, jala las anillas hacia las axilas mientras giras los hombros hacia adelante, dejando que los codos se muevan directamente hacia atrás. Esto te pone en la posición correcta para continuar con la parte de fondos del movimiento.",
+        "Manteniendo el control y la estabilidad, extiende los codos para completar el movimiento.",
+        "Ten cuidado al bajar al suelo."
+      ]
+    }
+  }
+}

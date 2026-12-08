@@ -1,0 +1,48 @@
+{
+  "id": "246e6068-cdb7-4e0b-99a2-f8de03eff25d",
+  "slug": "kneeling-arm-drill",
+  "source_id": "Kneeling_Arm_Drill",
+  "created_at": "2026-08-15T19:28:29.138711Z",
+  "updated_at": "2026-08-15T19:28:29.138711Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "04ed2245-4c45-4b44-b691-13c9b9ff28f7",
+      "license": "Unlicense"
+    },
+    {
+      "id": "19e1b0a2-17e1-4a0d-b5e5-02abbdbc788c",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Arm Drill",
+      "aliases": [],
+      "instructions": [
+        "This drill helps increase arm efficiency during the run. Begin kneeling, left foot in front, right knee down. Apply pressure through the front heel to keep your glutes and hamstrings activated.",
+        "Begin by blocking the arms in long, pendulum like swings. Close the arm angle, blocking with the arms as you would when jogging, progressing to a run and finally a sprint.",
+        "As soon as your hands pass the hip, accelerate them forward during the sprinting motion to move them as quickly as possible.",
+        "Switch knees and repeat."
+      ]
+    },
+    "es": {
+      "name": "Ejercicio de brazos de rodillas",
+      "instructions": [
+        "Este ejercicio ayuda a aumentar la eficiencia de los brazos durante la carrera. Comienza de rodillas, con el pie izquierdo adelante y la rodilla derecha en el suelo. Presiona con el talón delantero para mantener activados los glúteos y los isquiotibiales.",
+        "Empieza bloqueando con los brazos en balanceos largos, como un péndulo. Cierra el ángulo de los brazos, bloqueando como lo harías al trotar, y avanza progresivamente hacia una carrera y finalmente un sprint.",
+        "En cuanto tus manos pasen la cadera, acelera las manos hacia adelante durante el movimiento de sprint para moverlas lo más rápido posible.",
+        "Cambia de rodilla y repite."
+      ]
+    }
+  }
+}

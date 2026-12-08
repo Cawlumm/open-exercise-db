@@ -1,0 +1,54 @@
+{
+  "id": "eb06be80-af89-4578-9fe8-13c5bbe9dedc",
+  "slug": "circus-bell",
+  "source_id": "Circus_Bell",
+  "created_at": "2026-08-15T19:21:57.058257Z",
+  "updated_at": "2026-08-15T19:21:57.058257Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "traps",
+    "triceps"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7ee1825c-aed6-4190-a99c-1598905f9685",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fe4973b3-42e9-46cf-9a99-6574e08f8af0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Circus Bell",
+      "aliases": [],
+      "instructions": [
+        "The circus bell is an oversized dumbbell with a thick handle. Begin with the dumbbell between your feet, and grip the handle with both hands.",
+        "Clean the dumbbell by extending through your hips and knees to deliver the implement to the desired shoulder, letting go with the extra hand.",
+        "Ensure that you get one of the dumbbell heads behind the shoulder to keep from being thrown off balance. To raise it overhead, dip by flexing the knees, and the drive upwards as you extend the dumbbell overhead, leaning slightly away from it as you do so.",
+        "Carefully guide the bell back to the floor, keeping it under control as much as possible. It is best to perform this event on a thick rubber mat to prevent damage to the floor."
+      ]
+    },
+    "es": {
+      "name": "Mancuerna de circo",
+      "instructions": [
+        "La mancuerna de circo es una mancuerna de gran tamaño con un mango grueso. Comienza con la mancuerna entre los pies y toma el mango con ambas manos.",
+        "Haz la cargada de la mancuerna extendiendo caderas y rodillas para llevarla al hombro deseado, soltando la mano sobrante.",
+        "Asegúrate de que una de las cabezas de la mancuerna quede detrás del hombro para no perder el equilibrio. Para subirla por encima de la cabeza, haz un pequeño descenso flexionando las rodillas y luego impúlsate hacia arriba mientras extiendes la mancuerna sobre la cabeza, inclinándote ligeramente alejándote de ella.",
+        "Guía con cuidado la mancuerna de vuelta al suelo, manteniéndola bajo control tanto como puedas. Lo mejor es hacer este ejercicio sobre una colchoneta de goma gruesa para evitar daños en el piso."
+      ]
+    }
+  }
+}

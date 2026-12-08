@@ -1,0 +1,46 @@
+{
+  "id": "aa5a11eb-bde7-4345-a015-276b6b578725",
+  "slug": "overhead-lat",
+  "source_id": "Overhead_Lat",
+  "created_at": "2026-08-15T19:31:24.22641Z",
+  "updated_at": "2026-08-15T19:31:24.22641Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "stretching",
+  "equipment": "other",
+  "force": "static",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "245d0538-81dc-4bc3-b704-deb298df75cd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c5a61b3b-d6ac-4da1-b3af-39c03efdbdf2",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Overhead Lat",
+      "aliases": [],
+      "instructions": [
+        "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your tricep and wrist. This will be your starting position.",
+        "Attempt to pull your upper arm to your side as your partner prevents you from doing actually doing so.",
+        "After 10-20 seconds, relax the arm and allow your partner to further stretch the lat by applying gentle pressure to the tricep. Hold for 10-20 seconds, and then switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de dorsales sobre la cabeza",
+      "instructions": [
+        "Siéntate erguido en el suelo con tu compañero detrás de ti. Levanta un brazo en línea recta hacia arriba y flexiona el codo, intentando tocarte la espalda con la mano. Tu compañero debe sujetarte el tríceps y la muñeca. Esta será tu posición inicial.",
+        "Intenta jalar la parte superior del brazo hacia tu costado mientras tu compañero te lo impide.",
+        "Después de 10 a 20 segundos, relaja el brazo y deja que tu compañero estire aún más el dorsal aplicando una presión suave sobre el tríceps. Mantén de 10 a 20 segundos y luego cambia de lado."
+      ]
+    }
+  }
+}

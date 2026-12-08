@@ -1,0 +1,48 @@
+{
+  "id": "3293b773-a622-4f81-bfa4-74e7a880c339",
+  "slug": "barbell-hip-thrust",
+  "source_id": "Barbell_Hip_Thrust",
+  "created_at": "2026-08-15T19:18:12.938249Z",
+  "updated_at": "2026-08-15T19:18:12.938249Z",
+  "muscle_group": "glutes",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5c584847-f76a-43d7-b85b-3cc6212be322",
+      "license": "Unlicense"
+    },
+    {
+      "id": "507afe0b-315f-4975-b4be-0bb3d4ad2824",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Hip Thrust",
+      "aliases": [],
+      "instructions": [
+        "Begin seated on the ground with a bench directly behind you. Have a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise.",
+        "Roll the bar so that it is directly above your hips, and lean back against the bench so that your shoulder blades are near the top of it.",
+        "Begin the movement by driving through your feet, extending your hips vertically through the bar. Your weight should be supported by your shoulder blades and your feet. Extend as far as possible, then reverse the motion to return to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Hip thrust con barra",
+      "instructions": [
+        "Comienza sentado en el suelo con un banco justo detrás de ti. Ten una barra cargada sobre las piernas. Usar una barra gruesa o colocar un acolchado en la barra puede reducir mucho la molestia de este ejercicio.",
+        "Rueda la barra hasta que quede justo sobre tu cadera y recuéstate contra el banco de modo que los omóplatos queden cerca del borde superior.",
+        "Inicia el movimiento empujando con los pies, extendiendo la cadera en vertical a través de la barra. Tu peso debe estar apoyado en los omóplatos y los pies. Extiende lo más que puedas y luego invierte el movimiento para regresar a la posición inicial."
+      ]
+    }
+  }
+}

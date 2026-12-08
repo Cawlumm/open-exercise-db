@@ -1,0 +1,50 @@
+{
+  "id": "35e969d4-f483-4d0c-8ff9-4ad5f998c7c9",
+  "slug": "linear-acceleration-wall-drill",
+  "source_id": "Linear_Acceleration_Wall_Drill",
+  "created_at": "2026-08-15T19:29:10.305546Z",
+  "updated_at": "2026-08-15T19:29:10.305546Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "none",
+  "mechanic": "compound",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "644a3a1d-7635-4be8-99b8-5302cd5c0ace",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6f78fd27-cf2a-4664-9532-965a9ca262f1",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Linear Acceleration Wall Drill",
+      "aliases": [],
+      "instructions": [
+        "Lean at around 45 degrees against a wall. Your feet should be together, glutes contracted.",
+        "Begin by lifting your right knee quickly, pausing, and then driving it straight down into the ground.",
+        "Switch legs, raising the opposite knee, and then attacking the ground straight down.",
+        "Repeat once more with your right leg, and as soon as the right foot strikes the ground hammer them out rapidly, alternating left and right as fast as you can."
+      ]
+    },
+    "es": {
+      "name": "Ejercicio de aceleración lineal contra la pared",
+      "instructions": [
+        "Apóyate contra una pared con una inclinación de unos 45 grados. Los pies deben estar juntos y los glúteos contraídos.",
+        "Comienza levantando rápidamente la rodilla derecha, haciendo una pausa y luego llevándola directo hacia abajo contra el suelo.",
+        "Cambia de pierna, subiendo la rodilla opuesta y luego golpeando el suelo directo hacia abajo.",
+        "Repite una vez más con la pierna derecha y, en cuanto el pie derecho toque el suelo, golpea rápidamente alternando izquierda y derecha lo más rápido que puedas."
+      ]
+    }
+  }
+}

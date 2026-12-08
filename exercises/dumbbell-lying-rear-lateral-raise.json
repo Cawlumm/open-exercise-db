@@ -1,0 +1,49 @@
+{
+  "id": "37aa6e15-b664-4aa3-9ff3-ee02cf8df6a6",
+  "slug": "dumbbell-lying-rear-lateral-raise",
+  "source_id": "Dumbbell_Lying_Rear_Lateral_Raise",
+  "created_at": "2026-08-15T19:24:15.699642Z",
+  "updated_at": "2026-08-15T19:24:15.699642Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "29b3ab4e-0c00-446b-8eb9-a86062eff025",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2f796551-5634-4464-a87d-b579b4bb4cb8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Lying Rear Lateral Raise",
+      "aliases": [],
+      "instructions": [
+        "While holding a dumbbell in each hand, lay with your chest down on a slightly inclined (around 15 degrees when measured from the floor) adjustable bench.",
+        "Position the palms of the hands in a neutral manner (palms facing your torso) as you keep the arms extended with the elbows slightly bent. This will be your starting position.",
+        "Now raise the arms to the side until your elbows are at shoulder height and your arms are roughly parallel to the floor as you exhale. Tip: Maintain your arms perpendicular to the torso while keeping them extended throughout the movement. Also, keep the contraction at the top for a second.",
+        "Slowly lower the dumbbells to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions and then switch to the other arm."
+      ]
+    },
+    "es": {
+      "name": "Elevación lateral posterior acostado con mancuernas",
+      "instructions": [
+        "Sosteniendo una mancuerna en cada mano, acuéstate boca abajo con el pecho sobre un banco ajustable ligeramente inclinado (unos 15 grados respecto al suelo).",
+        "Coloca las palmas de las manos en posición neutra (palmas mirando hacia el torso) mientras mantienes los brazos extendidos con los codos ligeramente flexionados. Esta será tu posición inicial.",
+        "Ahora sube los brazos hacia los lados hasta que los codos queden a la altura de los hombros y los brazos casi paralelos al suelo mientras exhalas. Consejo: mantén los brazos perpendiculares al torso y extendidos durante todo el movimiento. Además, mantén la contracción arriba un segundo.",
+        "Baja lentamente las mancuernas a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado y luego cambia al otro brazo."
+      ]
+    }
+  }
+}

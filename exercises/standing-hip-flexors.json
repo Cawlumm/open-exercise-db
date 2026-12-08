@@ -1,0 +1,43 @@
+{
+  "id": "e52e722f-871f-4372-a253-d2f5b63c7e17",
+  "slug": "standing-hip-flexors",
+  "source_id": "Standing_Hip_Flexors",
+  "created_at": "2026-08-15T19:36:55.872442Z",
+  "updated_at": "2026-08-15T19:36:55.872442Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ab556f25-f543-4495-9bc3-3be601267757",
+      "license": "Unlicense"
+    },
+    {
+      "id": "132eafde-9505-4693-b64a-5949cbe32352",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Hip Flexors",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight with the spine vertical, the left foot slightly in front of the right.",
+        "Bend both knees and lift the back heel off the floor as you press the right hip forward. You can't get a thorough, deep stretch in this position, however, because it's hard to relax the hip flexor and stand on it at the same time. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de flexores de cadera de pie",
+      "instructions": [
+        "Párate erguido con la columna vertical y el pie izquierdo ligeramente adelante del derecho.",
+        "Flexiona ambas rodillas y levanta el talón trasero del suelo mientras empujas la cadera derecha hacia adelante. Sin embargo, en esta posición no puedes lograr un estiramiento profundo y completo, porque es difícil relajar el flexor de la cadera y apoyarte sobre él al mismo tiempo. Cambia de lado."
+      ]
+    }
+  }
+}

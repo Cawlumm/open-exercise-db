@@ -1,0 +1,52 @@
+{
+  "id": "924697ff-f3b2-43ea-8a9b-9f0ada65af04",
+  "slug": "barbell-step-ups",
+  "source_id": "Barbell_Step_Ups",
+  "created_at": "2026-08-15T19:18:41.802003Z",
+  "updated_at": "2026-08-15T19:18:41.802003Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7f171fd7-f77b-4f66-bc36-678b8400f23f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cc7bb148-845f-4b83-b63a-81da38b833bc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Step Ups",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight while holding a barbell placed on the back of your shoulders (slightly below the neck) and stand upright behind an elevated platform (such as the one used for spotting behind a flat bench). This is your starting position.",
+        "Place the right foot on the elevated platform. Step on the platform by extending the hip and the knee of your right leg. Use the heel mainly to lift the rest of your body up and place the foot of the left leg on the platform as well. Breathe out as you execute the force required to come up.",
+        "Step down with the left leg by flexing the hip and knee of the right leg as you inhale. Return to the original standing position by placing the right foot of to next to the left foot on the initial position.",
+        "Repeat with the right leg for the recommended amount of repetitions and then perform with the left leg."
+      ]
+    },
+    "es": {
+      "name": "Subidas al cajón con barra",
+      "instructions": [
+        "Ponte de pie, derecho, sosteniendo una barra apoyada sobre la parte posterior de los hombros (ligeramente por debajo del cuello), detrás de una plataforma elevada (como la que se usa para el apoyo detrás de un banco plano). Esta es tu posición inicial.",
+        "Coloca el pie derecho sobre la plataforma. Sube a la plataforma extendiendo la cadera y la rodilla de la pierna derecha. Usa principalmente el talón para elevar el resto del cuerpo y coloca también el pie de la pierna izquierda sobre la plataforma. Exhala mientras ejecutas la fuerza necesaria para subir.",
+        "Baja con la pierna izquierda flexionando la cadera y la rodilla de la pierna derecha mientras inhalas. Regresa a la posición original de pie colocando el pie derecho junto al izquierdo, en la posición inicial.",
+        "Repite con la pierna derecha el número de repeticiones recomendado y luego hazlo con la pierna izquierda."
+      ]
+    }
+  }
+}

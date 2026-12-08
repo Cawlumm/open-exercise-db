@@ -1,0 +1,49 @@
+{
+  "id": "391e3e7d-101f-49f5-ba38-4d97fbe56a31",
+  "slug": "ez-bar-curl",
+  "source_id": "EZ-Bar_Curl",
+  "created_at": "2026-08-15T19:24:55.022873Z",
+  "updated_at": "2026-08-15T19:24:55.022873Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "e-z-curl-bar",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "b467e419-2225-4561-8300-03b8a99b5194",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ef912f07-2776-4456-8fcb-2ef7c91d60cd",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "EZ-Bar Curl",
+      "aliases": [],
+      "instructions": [
+        "Stand up straight while holding an EZ curl bar at the wide outer handle. The palms of your hands should be facing forward and slightly tilted inward due to the shape of the bar. Keep your elbows close to your torso. This will be your starting position.",
+        "Now, while keeping your upper arms stationary, exhale and curl the weights forward while contracting the biceps. Focus on only moving your forearms.",
+        "Continue to raise the weight until your biceps are fully contracted and the bar is at shoulder level. Hold the top contracted position for a moment and squeeze the biceps.",
+        "Then inhale and slowly lower the bar back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps con barra Z",
+      "instructions": [
+        "Párate derecho sosteniendo una barra Z en el agarre exterior más ancho. Las palmas de las manos deben mirar hacia adelante y estar ligeramente inclinadas hacia adentro por la forma de la barra. Mantén los codos cerca del torso. Esta será tu posición inicial.",
+        "Ahora, manteniendo los brazos quietos, exhala y sube las pesas hacia adelante mientras contraes los bíceps. Concéntrate en mover solo los antebrazos.",
+        "Continúa subiendo el peso hasta que los bíceps estén completamente contraídos y la barra quede a la altura de los hombros. Mantén la posición contraída arriba un momento y aprieta los bíceps.",
+        "Luego inhala y baja lentamente la barra a la posición inicial.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

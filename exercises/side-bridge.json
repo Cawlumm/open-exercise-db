@@ -1,0 +1,37 @@
+{
+  "id": "4dfb2a41-c765-400f-ab36-1e3c0e80bbae",
+  "slug": "side-bridge",
+  "source_id": "Side_Bridge",
+  "created_at": "2026-08-15T19:34:38.660756Z",
+  "updated_at": "2026-08-15T19:34:38.660756Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "eb2915bc-c529-48a7-b038-4a04b197bf8f",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b841ae43-e85d-408b-a5bd-9d3f55daeebe",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Side Bridge",
+      "aliases": [],
+      "instructions": []
+    },
+    "es": {
+      "name": "Puente lateral"
+    }
+  }
+}

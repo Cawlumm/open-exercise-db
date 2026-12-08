@@ -1,0 +1,42 @@
+{
+  "id": "9bba1642-4cf8-4bcc-b5e2-c4394b4bca28",
+  "slug": "calves-smr",
+  "source_id": "Calves-SMR",
+  "created_at": "2026-08-15T19:21:16.085402Z",
+  "updated_at": "2026-08-15T19:21:16.085402Z",
+  "muscle_group": "calves",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fefe7c4b-8071-4cdf-8bc3-017aa046aa86",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6518c805-bdf2-42aa-9652-4086a7f272fb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Calves-SMR",
+      "aliases": [],
+      "instructions": [
+        "Begin seated on the floor. Place a foam roller underneath your lower leg. Your other leg can either be crossed over the opposite or be placed on the floor, supporting some of your weight. This will be your starting position.",
+        "Place your hands to your side or just behind you, and press down to raise your hips off of the floor, placing much of your weight against your calf muscle. Roll from below the knee to above the ankle, pausing at points of tension for 10-30 seconds. Repeat for the other leg."
+      ]
+    },
+    "es": {
+      "name": "Liberación miofascial de pantorrillas con rodillo de espuma",
+      "instructions": [
+        "Comienza sentado en el suelo. Coloca un rodillo de espuma debajo de la parte inferior de la pierna. La otra pierna puede ir cruzada sobre la opuesta o apoyada en el suelo, soportando parte de tu peso. Esta será tu posición inicial.",
+        "Coloca las manos a los costados o justo detrás de ti y empuja hacia abajo para elevar las caderas del suelo, cargando gran parte de tu peso contra el músculo de la pantorrilla. Rueda desde debajo de la rodilla hasta encima del tobillo, haciendo pausas en los puntos de tensión durante 10 a 30 segundos. Repite con la otra pierna."
+      ]
+    }
+  }
+}

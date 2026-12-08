@@ -1,0 +1,47 @@
+{
+  "id": "0fe53e0f-0651-4216-bee9-93c6871bf830",
+  "slug": "stairmaster",
+  "source_id": "Stairmaster",
+  "created_at": "2026-08-15T19:36:22.785714Z",
+  "updated_at": "2026-08-15T19:36:22.785714Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "3deefd2b-b74a-42ce-8b1e-f514a0e6382e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "7fe8bdf8-c8d2-4823-9a39-a756a8b84736",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Stairmaster",
+      "aliases": [],
+      "instructions": [
+        "To begin, step onto the stairmaster and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise.",
+        "Pump your legs up and down in an established rhythm, driving the pedals down but not all the way to the floor. It is recommended that you maintain your grip on the handles so that you don't fall. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+        "Stairmasters offer convenience, cardiovascular benefits, and usually have less impact than running outside. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+      ]
+    },
+    "es": {
+      "name": "Escaladora (Stairmaster)",
+      "instructions": [
+        "Para comenzar, sube a la escaladora y selecciona la opción deseada en el menú. Puedes elegir un ajuste manual o seleccionar un programa. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio.",
+        "Mueve las piernas hacia arriba y hacia abajo con un ritmo establecido, empujando los pedales hacia abajo pero sin llegar hasta el suelo. Se recomienda mantener las manos en los pasamanos para no caerte. Los pasamanos pueden usarse para monitorear tu frecuencia cardíaca y ayudarte a mantener una intensidad adecuada.",
+        "Las escaladoras ofrecen comodidad, beneficios cardiovasculares y normalmente tienen menos impacto que correr al aire libre. Suelen ser mucho más exigentes que otros equipos de cardio. Una persona de 150 lb quema normalmente más de 300 calorías en 30 minutos, en comparación con unas 175 calorías caminando."
+      ]
+    }
+  }
+}

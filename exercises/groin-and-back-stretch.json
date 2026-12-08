@@ -1,0 +1,45 @@
+{
+  "id": "a4acb7bd-09ca-40eb-9e38-b9fe7de71597",
+  "slug": "groin-and-back-stretch",
+  "source_id": "Groin_and_Back_Stretch",
+  "created_at": "2026-08-15T19:26:34.394478Z",
+  "updated_at": "2026-08-15T19:26:34.394478Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "compound",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "16b09f83-642f-406a-a7f1-b67948345006",
+      "license": "Unlicense"
+    },
+    {
+      "id": "e5c0d37d-cb33-4a94-9080-561ab7cc34eb",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Groin and Back Stretch",
+      "aliases": [],
+      "instructions": [
+        "Sit on the floor with your knees bent and feet together.",
+        "Interlock your fingers behind your head. This will be your starting position.",
+        "Curl downwards, bringing your elbows to the inside of your thighs. After a brief pause, return to the starting position with your head up and your back straight. Repeat for 10-20 repetitions."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de ingle y espalda",
+      "instructions": [
+        "Siéntate en el suelo con las rodillas flexionadas y los pies juntos.",
+        "Entrelaza los dedos detrás de la cabeza. Esta será tu posición inicial.",
+        "Enróllate hacia abajo, llevando los codos hacia la parte interna de los muslos. Después de una breve pausa, regresa a la posición inicial con la cabeza en alto y la espalda recta. Repite de 10 a 20 repeticiones."
+      ]
+    }
+  }
+}

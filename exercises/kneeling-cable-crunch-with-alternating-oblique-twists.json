@@ -1,0 +1,57 @@
+{
+  "id": "06f5f54e-5cde-4356-98a7-4db1e4274c8a",
+  "slug": "kneeling-cable-crunch-with-alternating-oblique-twists",
+  "source_id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists",
+  "created_at": "2026-08-15T19:28:30.501094Z",
+  "updated_at": "2026-08-15T19:28:30.501094Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5b77e20a-bdf4-47f0-9165-6befe9bf9ff2",
+      "license": "Unlicense"
+    },
+    {
+      "id": "eb0ad047-ff8b-4e2f-b7d8-e6040426b194",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kneeling Cable Crunch With Alternating Oblique Twists",
+      "aliases": [],
+      "instructions": [
+        "Connect a rope attachment to a high pulley cable and position a mat on the floor in front of it.",
+        "Grab the rope with both hands and kneel approximately two feet back from the tower.",
+        "Position the rope behind your head with your hands by your ears.",
+        "Keep your hands in the same place, contract your abs and pull downward on the rope in a crunching movement until your elbows reach your knees.",
+        "Pause briefly at the bottom and rise up in a slow and controlled manner until you reach the starting position.",
+        "Repeat the same downward movement until you're halfway down, at which time you'll begin rotating one of your elbows to the opposite knee.",
+        "Again, pause briefly at the bottom and rise up in a slow and controlled manner until you reach the starting position.",
+        "Repeat the same movement as before, but alternate the other elbow to the opposite knee.",
+        "Continue this series of movements to failure."
+      ]
+    },
+    "es": {
+      "name": "Crunch de rodillas en polea con giros oblicuos alternados",
+      "instructions": [
+        "Conecta un accesorio de cuerda a una polea alta y coloca una colchoneta en el suelo frente a ella.",
+        "Sujeta la cuerda con ambas manos y arrodíllate a unos 60 cm de la torre.",
+        "Coloca la cuerda detrás de la cabeza, con las manos junto a las orejas.",
+        "Mantén las manos en el mismo lugar, contrae los abdominales y tira de la cuerda hacia abajo con un movimiento de crunch hasta que los codos lleguen a las rodillas.",
+        "Haz una breve pausa abajo y sube de forma lenta y controlada hasta llegar a la posición inicial.",
+        "Repite el mismo movimiento hacia abajo hasta la mitad del recorrido, momento en el que empezarás a girar un codo hacia la rodilla opuesta.",
+        "De nuevo, haz una breve pausa abajo y sube de forma lenta y controlada hasta llegar a la posición inicial.",
+        "Repite el mismo movimiento, pero ahora alterna llevando el otro codo hacia la rodilla opuesta.",
+        "Continúa esta serie de movimientos hasta el fallo."
+      ]
+    }
+  }
+}

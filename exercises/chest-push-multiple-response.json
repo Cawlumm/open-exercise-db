@@ -1,0 +1,51 @@
+{
+  "id": "bfbd5346-3703-4571-a595-e1db3120d555",
+  "slug": "chest-push-multiple-response",
+  "source_id": "Chest_Push_multiple_response",
+  "created_at": "2026-08-15T19:21:43.47044Z",
+  "updated_at": "2026-08-15T19:21:43.47044Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "54ea3f1f-2091-4fac-bda9-95ffbc7fc605",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3f32b94f-47c2-4c21-bcb8-2202e83d7c2f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Chest Push (multiple response)",
+      "aliases": [],
+      "instructions": [
+        "Begin in a kneeling position facing a wall or utilize a partner. Hold the ball with both hands tight into the chest.",
+        "Execute the pass by exploding forward and outward with the hips while pushing the ball as hard as possible.",
+        "Follow through by falling forward, catching yourself with your hands.",
+        "Immediately return to an upright position. Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Empuje de pecho con balón (respuesta múltiple)",
+      "instructions": [
+        "Comienza de rodillas frente a una pared o con un compañero. Sostén el balón con ambas manos, bien pegado al pecho.",
+        "Realiza el pase explotando hacia adelante y hacia afuera con las caderas mientras empujas el balón con la mayor fuerza posible.",
+        "Acompaña el movimiento cayendo hacia adelante y amortiguando con las manos.",
+        "Vuelve de inmediato a una posición erguida. Repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

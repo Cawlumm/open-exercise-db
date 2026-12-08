@@ -1,0 +1,49 @@
+{
+  "id": "9b70a113-f504-4347-9dbc-c2d98ac186a7",
+  "slug": "lying-one-arm-lateral-raise",
+  "source_id": "Lying_One-Arm_Lateral_Raise",
+  "created_at": "2026-08-15T19:29:45.736682Z",
+  "updated_at": "2026-08-15T19:29:45.736682Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fe7073b2-e401-481b-aab8-5afbb675f733",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4d18887b-9e16-41da-bb5a-9f2c49e381c3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying One-Arm Lateral Raise",
+      "aliases": [],
+      "instructions": [
+        "While holding a dumbbell in one hand, lay with your chest down on a flat bench. The other hand can be used to hold to the leg of the bench for stability.",
+        "Position the palm of the hand that is holding the dumbbell in a neutral manner (palms facing your torso) as you keep the arm extended with the elbow slightly bent. This will be your starting position.",
+        "Now raise the arm with the dumbbell to the side until your elbow is at shoulder height and your arm is roughly parallel to the floor as you exhale. Tip: Maintain your arm perpendicular to the torso while keeping your arm extended throughout the movement. Also, keep the contraction at the top for a second.",
+        "Slowly lower the dumbbell to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación lateral acostado a un brazo",
+      "instructions": [
+        "Mientras sostienes una mancuerna en una mano, acuéstate con el pecho hacia abajo sobre un banco plano. La otra mano puede sujetarse de la pata del banco para mayor estabilidad.",
+        "Coloca la palma de la mano que sostiene la mancuerna en posición neutra (palma hacia el torso) mientras mantienes el brazo extendido con el codo ligeramente doblado. Esta será tu posición inicial.",
+        "Ahora sube el brazo con la mancuerna hacia un lado hasta que el codo esté a la altura del hombro y el brazo esté aproximadamente paralelo al suelo, mientras exhalas. Consejo: Mantén el brazo perpendicular al torso y extendido durante todo el movimiento. Además, mantén la contracción arriba durante un segundo.",
+        "Baja lentamente la mancuerna a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

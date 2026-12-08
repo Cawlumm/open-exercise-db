@@ -1,0 +1,50 @@
+{
+  "id": "5965d5da-7327-4472-a332-bee667cedab0",
+  "slug": "supine-chest-throw",
+  "source_id": "Supine_Chest_Throw",
+  "created_at": "2026-08-15T19:37:48.593837Z",
+  "updated_at": "2026-08-15T19:37:48.593837Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "medicine-ball",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "439f1e61-fdd3-4770-b4c0-b4fe01da769e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "33aed0fa-d0b6-4b2d-bcb7-e2006f0626dc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Supine Chest Throw",
+      "aliases": [],
+      "instructions": [
+        "This drill is great for chest passes when you lack a partner or a wall of sufficient strength. Lay on the ground on your back with your knees bent.",
+        "Begin with the ball on your chest, held with both hands on the bottom.",
+        "Explode up, extending through the elbow to throw the ball directly above you as high as possible.",
+        "Catch the ball with both hands as it comes down."
+      ]
+    },
+    "es": {
+      "name": "Lanzamiento de pecho acostado",
+      "instructions": [
+        "Este ejercicio es ideal para practicar pases de pecho cuando no tienes compañero o una pared lo bastante resistente. Acuéstate boca arriba en el suelo con las rodillas flexionadas.",
+        "Empieza con el balón sobre el pecho, sostenido con ambas manos por debajo.",
+        "Explota hacia arriba, extendiendo los codos para lanzar el balón directamente sobre ti lo más alto posible.",
+        "Atrapa el balón con ambas manos cuando baje."
+      ]
+    }
+  }
+}

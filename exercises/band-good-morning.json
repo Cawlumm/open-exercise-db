@@ -1,0 +1,48 @@
+{
+  "id": "3372aca6-70cb-4144-b557-2c86cae48c0f",
+  "slug": "band-good-morning",
+  "source_id": "Band_Good_Morning",
+  "created_at": "2026-08-15T19:17:43.501938Z",
+  "updated_at": "2026-08-15T19:17:43.501938Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back"
+  ],
+  "category": "powerlifting",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0c53a02d-6fdc-4109-b8e3-2f7b3c9ac9bf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "86265a20-0762-4074-9fa3-72714684245f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Band Good Morning",
+      "aliases": [],
+      "instructions": [
+        "Using a 41 inch band, stand on one end, spreading your feet a small amount. Bend at the hips to loop the end of the band behind your neck. This will be your starting position.",
+        "Keeping your legs straight, extend through the hips to come to a near vertical position.",
+        "Ensure that you do not round your back as you go down back to the starting position."
+      ]
+    },
+    "es": {
+      "name": "Buenos días con banda elástica",
+      "instructions": [
+        "Con una banda de 41 pulgadas, párate sobre un extremo con los pies un poco separados. Inclínate por la cadera para pasar el otro extremo de la banda por detrás del cuello. Esta será tu posición inicial.",
+        "Manteniendo las piernas rectas, extiende la cadera hasta quedar en una posición casi vertical.",
+        "Asegúrate de no redondear la espalda al regresar a la posición inicial."
+      ]
+    }
+  }
+}

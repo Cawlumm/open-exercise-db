@@ -1,0 +1,45 @@
+{
+  "id": "a0808f73-3c5e-4629-b9e5-a949a53183e9",
+  "slug": "upward-stretch",
+  "source_id": "Upward_Stretch",
+  "created_at": "2026-08-15T19:38:40.902526Z",
+  "updated_at": "2026-08-15T19:38:40.902526Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "chest",
+    "lats"
+  ],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "28945a24-43e3-436d-98d8-3a524a7e5b5b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c225169f-5ad3-4ee9-864e-ad02b55d9baa",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Upward Stretch",
+      "aliases": [],
+      "instructions": [
+        "Extend both hands straight above your head, palms touching.",
+        "Slowly push your hands up and back, keeping your back straight."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento hacia arriba",
+      "instructions": [
+        "Extiende ambas manos rectas por encima de la cabeza, con las palmas juntas.",
+        "Empuja lentamente las manos hacia arriba y hacia atrás, manteniendo la espalda recta."
+      ]
+    }
+  }
+}

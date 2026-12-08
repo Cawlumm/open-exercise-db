@@ -1,0 +1,49 @@
+{
+  "id": "bc72d259-b05d-48a1-b948-27708f528c2e",
+  "slug": "triceps-pushdown-v-bar-attachment",
+  "source_id": "Triceps_Pushdown_-_V-Bar_Attachment",
+  "created_at": "2026-08-15T19:38:22.303632Z",
+  "updated_at": "2026-08-15T19:38:22.303632Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "61340c8c-4b79-4858-a16c-26d32976efcf",
+      "license": "Unlicense"
+    },
+    {
+      "id": "52d74859-e0af-4575-a7b5-95d61c1e0c01",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Triceps Pushdown - V-Bar Attachment",
+      "aliases": [],
+      "instructions": [
+        "Attach a V-Bar to a high pulley and grab with an overhand grip (palms facing down) at shoulder width.",
+        "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the bar. The thumbs should be higher than the small finger. This is your starting position.",
+        "Using the triceps, bring the bar down until it touches the front of your thighs and the arms are fully extended perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+        "After a second hold at the contracted position, bring the V-Bar slowly up to the starting point. Breathe in as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Jalón de tríceps en polea con barra V",
+      "instructions": [
+        "Sujeta una barra V a una polea alta y tómala con agarre prono (palmas hacia abajo) al ancho de los hombros.",
+        "De pie, con el torso recto y una inclinación mínima hacia adelante, acerca los brazos superiores al cuerpo, perpendiculares al suelo. Los antebrazos deben apuntar hacia arriba, hacia la polea, mientras sostienen la barra. Los pulgares deben quedar más altos que los meñiques. Esta es tu posición inicial.",
+        "Usando los tríceps, baja la barra hasta que toque la parte delantera de los muslos y los brazos queden totalmente extendidos, perpendiculares al suelo. Los brazos superiores deben permanecer siempre quietos junto al torso y solo deben moverse los antebrazos. Exhala mientras haces este movimiento.",
+        "Después de mantener un segundo en la posición de contracción, sube la barra V lentamente hasta el punto de partida. Inhala mientras haces este paso.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

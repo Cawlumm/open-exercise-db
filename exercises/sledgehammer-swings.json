@@ -1,0 +1,53 @@
+{
+  "id": "eaeb7ad8-03ae-4dad-9892-c529961e632a",
+  "slug": "sledgehammer-swings",
+  "source_id": "Sledgehammer_Swings",
+  "created_at": "2026-08-15T19:35:23.575554Z",
+  "updated_at": "2026-08-15T19:35:23.575554Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "lats",
+    "middle-back",
+    "shoulders"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d5ac934f-5c8b-4ace-a8d7-91cfd24e5c10",
+      "license": "Unlicense"
+    },
+    {
+      "id": "308f426b-fa9e-4dd7-99e0-3d68f657c550",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sledgehammer Swings",
+      "aliases": [],
+      "instructions": [
+        "You will need a tire and a sledgehammer for this exercise. Stand in front of the tire about two feet away from it with a staggered stance. Grip the sledgehammer.",
+        "If you are right handed, your left hand should be at the bottom of the handle, and your right hand should be choking up closer to the head.",
+        "As you bring the sledge up, your right hand slides toward the head; as you swing down, your right hand will slide down to join your left hand. Slam it down as hard as you can against the tire. Control the bounce of the hammer off of the tire.",
+        "Repeat on the other side."
+      ]
+    },
+    "es": {
+      "name": "Golpes con almádena",
+      "instructions": [
+        "Necesitarás un neumático y una almádena para este ejercicio. Colócate frente al neumático a unos 60 cm de distancia, con los pies escalonados. Agarra la almádena.",
+        "Si eres diestro, la mano izquierda debe ir en la parte baja del mango y la derecha más cerca de la cabeza.",
+        "Al subir la almádena, la mano derecha se desliza hacia la cabeza; al bajar, se desliza hacia abajo para unirse a la mano izquierda. Golpea el neumático con toda tu fuerza. Controla el rebote del martillo contra el neumático.",
+        "Repite del otro lado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "2e0310aa-6d08-4fcc-92ef-fc613841bdf8",
+  "slug": "standing-palm-in-one-arm-dumbbell-press",
+  "source_id": "Standing_Palm-In_One-Arm_Dumbbell_Press",
+  "created_at": "2026-08-15T19:37:14.286796Z",
+  "updated_at": "2026-08-15T19:37:14.286796Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "d8fc2479-d891-42b1-9f58-d0bbc964f936",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3799b8c0-92c8-41df-bd8f-348564a4f255",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Standing Palm-In One-Arm Dumbbell Press",
+      "aliases": [],
+      "instructions": [
+        "Start by having a dumbbell in one hand with your arm fully extended to the side using a neutral grip. Use your other arm to hold on to an incline bench to keep your balance.",
+        "Your feet should be shoulder width apart from each other. Now slowly lift the dumbbell up until you create a 90 degree angle with your arm. Note: Your forearm should be perpendicular to the floor. Continue to maintain a neutral grip throughout the entire exercise.",
+        "Slowly lift the dumbbell up until your arm is fully extended. This the starting position.",
+        "While inhaling lower the weight down until your arm is at a 90 degree angle again.",
+        "Feel the contraction for a second and then lift the weight back up towards the starting position while exhaling. Remember to hold on to the incline bench and keep your feet positioned to keep balance during the exercise.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ]
+    },
+    "es": {
+      "name": "Press con mancuerna a un brazo de pie con palma hacia adentro",
+      "instructions": [
+        "Empieza con una mancuerna en una mano, con el brazo totalmente extendido a un costado y agarre neutro. Usa el otro brazo para sujetarte de un banco inclinado y mantener el equilibrio.",
+        "Los pies deben estar separados al ancho de los hombros. Ahora levanta lentamente la mancuerna hasta formar un ángulo de 90 grados con el brazo. Nota: el antebrazo debe quedar perpendicular al suelo. Mantén el agarre neutro durante todo el ejercicio.",
+        "Levanta lentamente la mancuerna hasta que el brazo quede totalmente extendido. Esta es la posición inicial.",
+        "Mientras inhalas, baja el peso hasta que el brazo vuelva a formar un ángulo de 90 grados.",
+        "Siente la contracción durante un segundo y luego sube el peso de nuevo hacia la posición inicial mientras exhalas. Recuerda sujetarte del banco inclinado y mantener los pies bien colocados para conservar el equilibrio durante el ejercicio.",
+        "Repite el número de repeticiones recomendado.",
+        "Cambia de brazo y repite el ejercicio."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "6c24a64f-b28b-47d2-b2de-8787a808a65a",
+  "slug": "decline-dumbbell-triceps-extension",
+  "source_id": "Decline_Dumbbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:23:10.963756Z",
+  "updated_at": "2026-08-15T19:23:10.963756Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0da903a9-81b2-48da-91e5-5b2fd7adf3dd",
+      "license": "Unlicense"
+    },
+    {
+      "id": "2fd4cbc7-0d79-40f8-b4fe-d6faba593dd8",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Decline Dumbbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Secure your legs at the end of the decline bench and lie down with a dumbbell on each hand on top of your thighs. The palms of your hand will be facing each other.",
+        "Once you are laying down, move the dumbbells in front of you at shoulder width. The palms of the hands should be facing each other and the arms should be perpendicular to the floor and fully extended. This will be your starting position.",
+        "As you breathe in and you keep the upper arms stationary (and elbows in), bring the dumbbells down slowly by moving your forearms in a semicircular motion towards you until your thumbs are next to your ears. Breathe in as you perform this portion of the movement.",
+        "Lift the dumbbells back to the starting position by contracting the triceps and exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps declinada con mancuernas",
+      "instructions": [
+        "Asegura tus piernas en el extremo del banco declinado y acuéstate con una mancuerna en cada mano sobre los muslos. Las palmas de las manos estarán una frente a la otra.",
+        "Una vez acostado, lleva las mancuernas frente a ti a la altura de los hombros. Las palmas deben mirarse entre sí y los brazos deben quedar perpendiculares al suelo y completamente extendidos. Esta será tu posición inicial.",
+        "Mientras inhalas y mantienes los brazos quietos (y los codos pegados), baja las mancuernas lentamente moviendo los antebrazos en un movimiento semicircular hacia ti hasta que tus pulgares queden junto a tus orejas. Inhala durante esta parte del movimiento.",
+        "Sube las mancuernas de nuevo a la posición inicial contrayendo los tríceps y exhalando.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "0db81e72-7eb7-4e84-a3aa-fe1e3d2c56ce",
+  "slug": "seated-head-harness-neck-resistance",
+  "source_id": "Seated_Head_Harness_Neck_Resistance",
+  "created_at": "2026-08-15T19:34:13.836484Z",
+  "updated_at": "2026-08-15T19:34:13.836484Z",
+  "muscle_group": "neck",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "1f6f00a4-32da-47a5-9f23-2b229205338c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "570962b6-2409-4bb9-9629-2e8584f4a896",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Seated Head Harness Neck Resistance",
+      "aliases": [],
+      "instructions": [
+        "Place a neck strap on the floor at the end of a flat bench. Once you have selected the weights, sit at the end of the flat bench with your feet wider than shoulder width apart from each other. Your toes should be pointed out.",
+        "Slowly move your torso forward until it is almost parallel with the floor. Using both hands, securely position the neck strap around your head. Tip: Make sure the weights are still lying on the floor to prevent any strain on the neck. Now grab the weight with both hands while elevating your torso back until it is almost perpendicular to the floor. Note: Your head and torso needs to be slightly tilted forward to perform this exercise.",
+        "Now place both hands on top of your knees. This is the starting position.",
+        "Slowly lower your neck down until your chin touches the upper part of your chest while breathing in.",
+        "While exhaling, bring your neck back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Resistencia de cuello sentado con arnés de cabeza",
+      "instructions": [
+        "Coloca una correa para el cuello en el suelo, al final de un banco plano. Una vez que hayas elegido las pesas, siéntate en el extremo del banco plano con los pies más separados que la anchura de los hombros. Las puntas de los pies deben apuntar hacia afuera.",
+        "Mueve lentamente el torso hacia adelante hasta que quede casi paralelo al suelo. Con ambas manos, coloca con firmeza la correa alrededor de la cabeza. Consejo: asegúrate de que las pesas sigan en el suelo para evitar cualquier tensión en el cuello. Ahora toma el peso con ambas manos mientras vuelves a elevar el torso hasta que quede casi perpendicular al suelo. Nota: la cabeza y el torso deben estar ligeramente inclinados hacia adelante para realizar este ejercicio.",
+        "Ahora coloca ambas manos sobre las rodillas. Esta es la posición inicial.",
+        "Baja lentamente el cuello hasta que el mentón toque la parte superior del pecho mientras inhalas.",
+        "Mientras exhalas, regresa el cuello a la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

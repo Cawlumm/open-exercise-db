@@ -1,0 +1,53 @@
+{
+  "id": "078bf574-50d3-495f-ace1-334ddc8bf6fb",
+  "slug": "speed-box-squat",
+  "source_id": "Speed_Box_Squat",
+  "created_at": "2026-08-15T19:36:00.3593Z",
+  "updated_at": "2026-08-15T19:36:00.3593Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "491121ba-9147-4e52-b579-80fe2f71067c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "8b3bc5ed-43a3-4d53-88ca-e551e658ae44",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Speed Box Squat",
+      "aliases": [],
+      "instructions": [
+        "Attach bands to the bar that are securely anchored near the ground. You may need to choke the bands to get adequate tension.",
+        "Use a box of an appropriate height for this exercise. Load the bar to a weight that still requires effort, but isn't so heavy that speed is compromised. Typically, that will be between 50-70% of your one rep max.",
+        "Position the bar on your upper back, shoulder blades retracted, back arched and everything tight head to toe. This will be the starting position.",
+        "Unrack the bar and position yourself in front of the box. Sit back with your hips until you are seated on the box, ensuring that you descend under control and don't crash onto the surface.",
+        "Pause briefly, and explode off of the box, extending through the hips and knees."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla al cajón de velocidad",
+      "instructions": [
+        "Engancha a la barra bandas elásticas que estén bien ancladas cerca del suelo. Es posible que tengas que acortar las bandas para obtener la tensión adecuada.",
+        "Usa un cajón de altura adecuada para este ejercicio. Carga la barra con un peso que aún requiera esfuerzo, pero que no sea tan pesado como para comprometer la velocidad. Normalmente será entre el 50 y el 70 % de tu repetición máxima.",
+        "Coloca la barra sobre la parte alta de la espalda, con los omóplatos retraídos, la espalda arqueada y todo tenso de la cabeza a los pies. Esta será la posición inicial.",
+        "Saca la barra del soporte y colócate frente al cajón. Lleva la cadera hacia atrás hasta sentarte en el cajón, asegurándote de descender con control y sin dejarte caer sobre la superficie.",
+        "Haz una breve pausa y sal del cajón de forma explosiva, extendiendo caderas y rodillas."
+      ]
+    }
+  }
+}

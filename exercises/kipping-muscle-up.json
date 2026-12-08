@@ -1,0 +1,57 @@
+{
+  "id": "4231a410-9f89-405e-9db4-c6d8180f4ebf",
+  "slug": "kipping-muscle-up",
+  "source_id": "Kipping_Muscle_Up",
+  "created_at": "2026-08-15T19:28:22.569695Z",
+  "updated_at": "2026-08-15T19:28:22.569695Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [
+    "abdominals",
+    "biceps",
+    "forearms",
+    "middle-back",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "89357d57-ff3a-43e7-aacd-81ef49853a15",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cd21cf4f-efe1-4fed-a7d2-58bbfa908930",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kipping Muscle Up",
+      "aliases": [],
+      "instructions": [
+        "Grip the rings using a false grip, with the base of your palms on top of the rings.",
+        "Begin with a movement swinging your legs backward slightly.",
+        "Counter that movement by swinging your legs forward and up, jerking your chin and chest back, pulling yourself up with both arms as you do so. As you reach the top position of the pull-up, pull the rings to your armpits as you roll your shoulders forward, allowing your elbows to move straight back behind you. This puts you into the proper position to continue into the dip portion of the movement.",
+        "Maintaining control and stability, extend through the elbow to complete the motion.",
+        "Use care when lowering yourself to the ground."
+      ]
+    },
+    "es": {
+      "name": "Muscle-up con kipping",
+      "instructions": [
+        "Toma las anillas con un agarre falso, con la base de las palmas sobre las anillas.",
+        "Comienza con un movimiento balanceando ligeramente las piernas hacia atrás.",
+        "Contrarresta ese movimiento llevando las piernas hacia adelante y arriba, echando la barbilla y el pecho hacia atrás y jalándote hacia arriba con ambos brazos. Al llegar a la parte alta de la dominada, jala las anillas hacia las axilas mientras giras los hombros hacia adelante, permitiendo que los codos se muevan directamente hacia atrás. Esto te coloca en la posición correcta para continuar con la fase de fondos del movimiento.",
+        "Manteniendo el control y la estabilidad, extiende los codos para completar el movimiento.",
+        "Ten cuidado al bajar al suelo."
+      ]
+    }
+  }
+}

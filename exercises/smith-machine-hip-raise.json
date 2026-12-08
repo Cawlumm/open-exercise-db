@@ -1,0 +1,47 @@
+{
+  "id": "0a30ffe7-63fa-41db-b3df-452f4f75aa1b",
+  "slug": "smith-machine-hip-raise",
+  "source_id": "Smith_Machine_Hip_Raise",
+  "created_at": "2026-08-15T19:35:35.68201Z",
+  "updated_at": "2026-08-15T19:35:35.68201Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f340796b-f9c4-4400-a845-9398badd209e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d38d4c7b-edb0-40cf-9dbd-1839af1c3381",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Smith Machine Hip Raise",
+      "aliases": [],
+      "instructions": [
+        "Position a bench in the rack and load the bar to an appropriate weight. Lie down on the bench, placing the bottom of your feet against the bar. Unlock the bar and extend your legs. You may need to use your hands to assist you. For added stability grasp the sides of the Smith Machine. This will be your starting position.",
+        "Initiate the movement by rotating your pelvis, flexing your spine to raise your hips off of the bench. Maintain a slight bend in the knees throughout the motion.",
+        "After a brief pause, return the hips to the bench.",
+        "Repeat for the desired number of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de cadera en máquina Smith",
+      "instructions": [
+        "Coloca un banco en el rack y carga la barra con un peso adecuado. Acuéstate en el banco, apoyando las plantas de los pies contra la barra. Desbloquea la barra y extiende las piernas. Quizá necesites ayudarte con las manos. Para mayor estabilidad, sujeta los lados de la máquina Smith. Esta será tu posición inicial.",
+        "Inicia el movimiento rotando la pelvis y flexionando la columna para elevar la cadera del banco. Mantén una ligera flexión en las rodillas durante todo el movimiento.",
+        "Tras una breve pausa, baja la cadera de nuevo al banco.",
+        "Repite el número de repeticiones deseado."
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "8a3d6171-7f1b-45d6-b20a-d473c9b76d38",
+  "slug": "box-squat-with-chains",
+  "source_id": "Box_Squat_with_Chains",
+  "created_at": "2026-08-15T19:19:56.489108Z",
+  "updated_at": "2026-08-15T19:19:56.489108Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "6e9f127b-d52b-4190-bc58-7b011c573f00",
+      "license": "Unlicense"
+    },
+    {
+      "id": "802bf795-f30b-442c-93bd-c9a2f6d7c6ea",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Box Squat with Chains",
+      "aliases": [],
+      "instructions": [
+        "Begin in a power rack with a box at the appropriate height behind you. Typically, you would aim for a box height that brings you to a parallel squat, but you can train higher or lower if desired.",
+        "To set up the chains, begin by looping the leader chain over the sleeves of the bar. The heavy chain should be attached using a snap hook. Adjust the length of the lead chain so that a few links are still on the floor at the top of the movement.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla al cajón con cadenas",
+      "instructions": [
+        "Comienza en un rack de potencia con un cajón a la altura adecuada detrás de ti. Normalmente se busca una altura de cajón que te lleve a una sentadilla paralela, pero puedes entrenar más alto o más bajo si lo deseas.",
+        "Para colocar las cadenas, empieza pasando la cadena guía por encima de los extremos de la barra. La cadena pesada debe engancharse con un mosquetón. Ajusta el largo de la cadena guía de modo que algunos eslabones sigan en el suelo en la parte alta del movimiento.",
+        "Comienza colocándote debajo de la barra y apoyándola sobre la parte posterior de los hombros. Junta los omóplatos y rota los codos hacia adelante, intentando curvar la barra sobre los hombros. Retira la barra del rack, mantén un arco firme en la zona lumbar y da un paso atrás hasta la posición. Separa más los pies para enfatizar la espalda, los glúteos, los aductores y los isquiotibiales, o júntalos más para trabajar más los cuádriceps. Mantén la cabeza mirando al frente.",
+        "Con la espalda, los hombros y el core firmes, empuja las rodillas y los glúteos hacia afuera y comienza el descenso. Siéntate hacia atrás con las caderas hasta quedar sentado en el cajón. Lo ideal es que las espinillas queden perpendiculares al suelo. Haz una pausa al llegar al cajón y relaja los flexores de la cadera. Nunca rebotes sobre el cajón.",
+        "Manteniendo el peso en los talones y empujando los pies y las rodillas hacia afuera, impúlsate hacia arriba desde el cajón, guiando el movimiento con la cabeza. Sigue subiendo manteniendo la tensión de la cabeza a los pies."
+      ]
+    }
+  }
+}

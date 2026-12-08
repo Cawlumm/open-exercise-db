@@ -1,0 +1,48 @@
+{
+  "id": "792f81c7-8478-4985-af9d-44940ae8dc1e",
+  "slug": "leverage-incline-chest-press",
+  "source_id": "Leverage_Incline_Chest_Press",
+  "created_at": "2026-08-15T19:29:03.262675Z",
+  "updated_at": "2026-08-15T19:29:03.262675Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "927e0d2f-810a-4b60-923c-c9b516d1a2b0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "4e51e8d4-dd44-4a24-a6aa-d29d0460b67f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Leverage Incline Chest Press",
+      "aliases": [],
+      "instructions": [
+        "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
+        "Press the handles forward by extending through the elbow.",
+        "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+      ]
+    },
+    "es": {
+      "name": "Press de pecho inclinado en máquina de palanca",
+      "instructions": [
+        "Carga un peso adecuado en las clavijas y ajusta el asiento a tu altura. Las manijas deben quedar cerca de la parte superior de los pectorales al comenzar el movimiento. El pecho y la cabeza deben estar en alto y las escápulas retraídas. Esta será tu posición inicial.",
+        "Empuja las manijas hacia adelante extendiendo los codos.",
+        "Después de una breve pausa arriba, devuelve el peso justo por encima de la posición inicial, manteniendo la tensión en los músculos al no apoyar el peso en los topes hasta terminar la serie."
+      ]
+    }
+  }
+}

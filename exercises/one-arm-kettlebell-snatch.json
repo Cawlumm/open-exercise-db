@@ -1,0 +1,52 @@
+{
+  "id": "4da2770d-f524-41a5-9e9d-8c5b40cc74e9",
+  "slug": "one-arm-kettlebell-snatch",
+  "source_id": "One-Arm_Kettlebell_Snatch",
+  "created_at": "2026-08-15T19:30:45.844952Z",
+  "updated_at": "2026-08-15T19:30:45.844952Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "traps",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "fc6edaa3-b1bf-4b0c-aceb-bf5be4bde2c0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f0657830-ea94-49e9-9f30-e81e8d22287d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One-Arm Kettlebell Snatch",
+      "aliases": [],
+      "instructions": [
+        "Place a kettlebell between your feet. Bend your knees and push your butt back to get in the proper starting position.",
+        "Look straight ahead and swing the kettlebell back between your legs.",
+        "Immediately reverse the direction and drive through with your hips and knees, accelerating the kettlebell upward. As the kettlebell rises to your shoulder rotate your hand and punch straight up, using momentum to receive the weight locked out overhead."
+      ]
+    },
+    "es": {
+      "name": "Snatch con kettlebell a un brazo",
+      "instructions": [
+        "Coloca una kettlebell entre tus pies. Flexiona las rodillas y lleva los glúteos hacia atrás para tomar la posición inicial correcta.",
+        "Mira al frente y balancea la kettlebell hacia atrás, entre las piernas.",
+        "Invierte la dirección de inmediato y empuja con las caderas y las rodillas, acelerando la kettlebell hacia arriba. Cuando la kettlebell suba hacia el hombro, rota la mano y empuja en línea recta hacia arriba, usando el impulso para recibir el peso con el brazo bloqueado sobre la cabeza."
+      ]
+    }
+  }
+}

@@ -1,11 +1,50 @@
 # Changelog
 
-All notable changes to the open-exercise-db API are recorded here. The format follows
+All notable changes to open-exercise-db are recorded here. The format follows
 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html); what a version means here is in
 [`docs/VERSIONING.md`](docs/VERSIONING.md).
 
 ## [Unreleased]
+
+The hosted API is retired. The repository is now the database, and GitHub Pages serves
+everything clients read. This is a breaking change for anyone who called the API; readers of
+the static catalog keep working.
+
+### Removed
+
+- The hosted API (`oedb-api-…run.app`): search, single lookups, `/exercises/export`, the
+  `/meta/*` taxonomy endpoints, `/images/{id}`, app credentials, submissions, moderation and
+  GitHub sign-in. Read the static catalog instead (`docs/CATALOG.md`). The server code
+  (`api-server`, Postgres store, R2 media, importers) and its docs are removed from `main` and
+  kept at the `v1.0.0` tag.
+- The deploy workflow and the Docker image.
+
+### Changed
+
+- The data lives in the repository: `exercises/<slug>.json`, `images/<id>.jpg` and
+  `taxonomy.json`, exported from the production database on 2026-12-08. Contributions are pull
+  requests to these files (`CONTRIBUTING.md`).
+- `build-snapshot` builds the catalog from the repository instead of reading the API, on every
+  merge to `main` and daily (previously every 6 hours).
+- Published image `url`s are absolute and served by GitHub Pages:
+  `https://cawlumm.github.io/open-exercise-db/v1/images/<id>.jpg`. Before, they were relative to
+  the API host.
+- The manifest's `source` is the repository URL. `revision_id` is derived from the exercise's
+  content, so it changes exactly when the exercise does.
+
+### Added
+
+- `build-snapshot -check` validates every data file and image, and runs in CI on every pull
+  request: strict JSON, file name = slug, unique UUIDs, taxonomy values, English text present,
+  images present, decodable and used.
+- `v1/images/` and `v1/taxonomy.json` on Pages. A published image never changes bytes; the
+  builder refuses to publish one that would.
+
+### Fixed
+
+- `clean` and `barbell-squat-to-a-bench` no longer have a blank instruction step (en and es).
+
 
 ## [1.0.0] - 2026-11-13
 
@@ -51,12 +90,12 @@ contributions with moderation, and the policy that governs them.
 ### Operations
 
 - Rate limits are tiered by cost (app, image, read, search, export, unidentified) and answer `429`
-  with `Retry-After` and `RateLimit-*` headers. See [`docs/API_POLICY.md`](docs/API_POLICY.md).
+  with `Retry-After` and `RateLimit-*` headers. See [`docs/API_POLICY.md`](https://github.com/Cawlumm/open-exercise-db/blob/v1.0.0/docs/API_POLICY.md).
 - Requests identify themselves with a `User-Agent` of the form `AppName/Version (Contact)`, or
   `X-OEDB-Client` from a browser; unidentified requests get a reduced budget rather than a
   rejection.
 - Errors are RFC 9457 `application/problem+json` documents whose `type` links to
-  [`docs/ERRORS.md`](docs/ERRORS.md).
+  [`docs/ERRORS.md`](https://github.com/Cawlumm/open-exercise-db/blob/v1.0.0/docs/ERRORS.md).
 - CORS is enabled for browser clients, and responses are compressed.
 - `GET /health` reports `status` and the running `version`.
 

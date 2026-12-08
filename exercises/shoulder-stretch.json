@@ -1,0 +1,40 @@
+{
+  "id": "af06623a-39fe-4ab7-9b9b-36092fdec609",
+  "slug": "shoulder-stretch",
+  "source_id": "Shoulder_Stretch",
+  "created_at": "2026-08-15T19:34:36.035996Z",
+  "updated_at": "2026-08-15T19:34:36.035996Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c383a38d-bff4-440a-82a0-50b74133ead1",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c7366bea-985e-4b88-8ae6-8090729944d3",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Shoulder Stretch",
+      "aliases": [],
+      "instructions": [
+        "Reach your left arm across your body and hold it straight."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de hombros",
+      "instructions": [
+        "Lleva el brazo izquierdo cruzando frente al cuerpo y mantenlo recto."
+      ]
+    }
+  }
+}

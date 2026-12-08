@@ -1,0 +1,55 @@
+{
+  "id": "87440301-7ce3-41d0-b429-52fd8e3fa3c8",
+  "slug": "lying-machine-squat",
+  "source_id": "Lying_Machine_Squat",
+  "created_at": "2026-08-15T19:29:44.40425Z",
+  "updated_at": "2026-08-15T19:29:44.40425Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7c87615e-52ae-401f-8d35-8d8899929408",
+      "license": "Unlicense"
+    },
+    {
+      "id": "56e6be3f-8502-42e4-a79d-1a1993cb9cc0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Lying Machine Squat",
+      "aliases": [],
+      "instructions": [
+        "Adjust the leg machine to a height that will allow you to get inside it with your knees bent and the thighs slightly below parallel.",
+        "Once you select the weight, position yourself inside the machine face up with the knees bent and thighs slightly below parallel to the platform. Make sure that the knees do not go past the toes. The angle created between the hamstrings and the calves should be one that is slightly less than 90 degrees (since your starting position requires you to start slightly below parallel). Your back and your head should be resting on the machine while your shoulders are pressed under the shoulder pads.",
+        "Place your hands by the handles and position your feet slightly pointing out at a shoulder width position. This will be your starting position.",
+        "While pressing with the balls of the feet as you breathe out, make your whole body erect as you squeeze the quads. Hold the contracted position for a second. Tip: Since you are starting below parallel, you can opt to use your hands to help you up by pressing on your thighs only on the first repetition.",
+        "Slowly squat down as you inhale but instead of going all the way down to the starting position, just stop once your thighs are parallel to the platform. The angle between your hamstrings and calves should be a 90-degree angle.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Sentadilla acostada en máquina",
+      "instructions": [
+        "Ajusta la máquina de piernas a una altura que te permita meterte en ella con las rodillas dobladas y los muslos ligeramente por debajo de la paralela.",
+        "Una vez que selecciones el peso, colócate dentro de la máquina boca arriba con las rodillas dobladas y los muslos ligeramente por debajo de la paralela con la plataforma. Asegúrate de que las rodillas no pasen de los dedos de los pies. El ángulo entre los isquiotibiales y las pantorrillas debe ser ligeramente menor de 90 grados (ya que tu posición inicial requiere empezar un poco por debajo de la paralela). La espalda y la cabeza deben descansar en la máquina mientras los hombros se presionan bajo las hombreras.",
+        "Coloca las manos en las asas y los pies ligeramente hacia afuera, a la altura de los hombros. Esta será tu posición inicial.",
+        "Mientras empujas con la parte delantera de los pies y exhalas, extiende todo el cuerpo hasta quedar erguido mientras aprietas los cuádriceps. Mantén la posición contraída durante un segundo. Consejo: Como empiezas por debajo de la paralela, puedes optar por usar las manos para ayudarte a subir presionando sobre los muslos, solo en la primera repetición.",
+        "Baja lentamente en sentadilla mientras inhalas, pero en lugar de bajar hasta la posición inicial, detente cuando los muslos estén paralelos a la plataforma. El ángulo entre los isquiotibiales y las pantorrillas debe ser de 90 grados.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

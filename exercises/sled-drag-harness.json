@@ -1,0 +1,47 @@
+{
+  "id": "af4d0290-f999-4e76-afa2-0edc7787f2df",
+  "slug": "sled-drag-harness",
+  "source_id": "Sled_Drag_-_Harness",
+  "created_at": "2026-08-15T19:35:15.418803Z",
+  "updated_at": "2026-08-15T19:35:15.418803Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "strongman",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "efc83b20-e8c5-4151-a656-4a3def90df71",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ffa1ab16-db99-46d9-b277-cd1d4ecfa4ca",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Sled Drag - Harness",
+      "aliases": [],
+      "instructions": [
+        "To begin, load the sled with the desired weight and attach the pulling strap. You can pull with handles, use a harness, or attach the pulling strap to a weight belt.",
+        "Whether pulling forwards or backwards, lean in the direction of travel and progress by extending through the hips and knees."
+      ]
+    },
+    "es": {
+      "name": "Arrastre de trineo con arnés",
+      "instructions": [
+        "Para comenzar, carga el trineo con el peso deseado y engancha la correa de tiro. Puedes jalar con asas, usar un arnés o sujetar la correa a un cinturón de pesas.",
+        "Ya sea que jales hacia adelante o hacia atrás, inclínate en la dirección del movimiento y avanza extendiendo caderas y rodillas."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a2071989-4c9d-4c58-ab70-ea372808e9c7",
+  "slug": "kettlebell-pirate-ships",
+  "source_id": "Kettlebell_Pirate_Ships",
+  "created_at": "2026-08-15T19:28:10.711654Z",
+  "updated_at": "2026-08-15T19:28:10.711654Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "abdominals"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "27014939-5c87-4bab-8af0-e393e6d42f9c",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c5d737b1-f17c-4c58-85e1-d9c8a3437628",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Pirate Ships",
+      "aliases": [],
+      "instructions": [
+        "With a wide stance, hold a kettlebell with both hands. Allow it to hang at waist level with your arms extended. This will be your starting position.",
+        "Initiate the movement by turning to one side, swinging the kettlebell to head height. Briefly pause at the top of the motion.",
+        "Allow the bell to drop as you rotate to the opposite side, again raising the kettlebell to head height.",
+        "Repeat for the desired amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Barcos piratas con kettlebell",
+      "instructions": [
+        "Con una postura amplia, sostén una kettlebell con ambas manos. Déjala colgar a la altura de la cintura con los brazos extendidos. Esta será tu posición inicial.",
+        "Inicia el movimiento girando hacia un lado, balanceando la kettlebell hasta la altura de la cabeza. Haz una breve pausa en la parte alta del movimiento.",
+        "Deja caer la kettlebell mientras rotas hacia el lado opuesto, volviendo a subirla hasta la altura de la cabeza.",
+        "Repite el número deseado de repeticiones."
+      ]
+    }
+  }
+}

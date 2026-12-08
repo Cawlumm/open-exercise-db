@@ -1,0 +1,52 @@
+{
+  "id": "4f6db9de-e892-4bc0-b9e9-9eb95577f141",
+  "slug": "snatch-deadlift",
+  "source_id": "Snatch_Deadlift",
+  "created_at": "2026-08-15T19:35:53.565035Z",
+  "updated_at": "2026-08-15T19:35:53.565035Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "olympic-weightlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "582cec0e-33c0-4fec-953e-b74269272006",
+      "license": "Unlicense"
+    },
+    {
+      "id": "d57d71f8-eec0-4e83-bbb9-b960aa549a16",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Snatch Deadlift",
+      "aliases": [],
+      "instructions": [
+        "The snatch deadlift strengthens the first pull of the snatch. Begin with a wide snatch grip with the barbell placed on the platform. The feet should be directly under the hips, with the feet turned out. Squat down to the bar, keeping the back in absolute extension with the head facing forward.",
+        "Initiate the movement by driving through the heels, raising the hips. The back angle should remain the same until the bar passes the knees.",
+        "At that point, drive your hips through the bar as you lay back. Return the bar to the platform by reversing the motion."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto de arranque",
+      "instructions": [
+        "El peso muerto de arranque fortalece el primer jalón del arranque. Comienza con un agarre amplio de arranque con la barra colocada en la plataforma. Los pies deben estar justo debajo de las caderas, con las puntas hacia afuera. Baja en sentadilla hasta la barra, manteniendo la espalda en extensión total con la cabeza mirando al frente.",
+        "Inicia el movimiento empujando con los talones, elevando la cadera. El ángulo de la espalda debe mantenerse igual hasta que la barra pase las rodillas.",
+        "En ese punto, lleva la cadera hacia la barra mientras te inclinas hacia atrás. Devuelve la barra a la plataforma invirtiendo el movimiento."
+      ]
+    }
+  }
+}

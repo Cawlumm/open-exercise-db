@@ -1,0 +1,45 @@
+{
+  "id": "98bb4203-8dbb-48d4-8cfe-035615ab2719",
+  "slug": "bicycling-stationary",
+  "source_id": "Bicycling_Stationary",
+  "created_at": "2026-08-15T19:19:26.827097Z",
+  "updated_at": "2026-08-15T19:19:26.827097Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "578ee6a7-ec32-4328-9e30-316d68377cea",
+      "license": "Unlicense"
+    },
+    {
+      "id": "3edf92b3-4ca2-49dc-a10a-091c53ec7513",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bicycling, Stationary",
+      "aliases": [],
+      "instructions": [
+        "To begin, seat yourself on the bike and adjust the seat to your height.",
+        "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+      ]
+    },
+    "es": {
+      "name": "Bicicleta estática",
+      "instructions": [
+        "Para comenzar, siéntate en la bicicleta y ajusta el asiento a tu altura.",
+        "Selecciona la opción deseada en el menú. Es posible que tengas que empezar a pedalear para encenderla. Puedes usar el modo manual o elegir un programa. Normalmente puedes ingresar tu edad y peso para estimar las calorías quemadas durante el ejercicio. El nivel de resistencia puede cambiarse durante el entrenamiento. Los manubrios pueden usarse para medir tu frecuencia cardíaca y ayudarte a mantener una intensidad adecuada."
+      ]
+    }
+  }
+}

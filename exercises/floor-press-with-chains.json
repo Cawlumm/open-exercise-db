@@ -1,0 +1,50 @@
+{
+  "id": "de2350cf-3d9c-467f-970b-f7c8c2ce851e",
+  "slug": "floor-press-with-chains",
+  "source_id": "Floor_Press_with_Chains",
+  "created_at": "2026-08-15T19:25:44.893814Z",
+  "updated_at": "2026-08-15T19:25:44.893814Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [
+    "chest",
+    "shoulders"
+  ],
+  "category": "powerlifting",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e6aae2eb-6268-4a28-9566-c50b6bdaaedc",
+      "license": "Unlicense"
+    },
+    {
+      "id": "18275526-aa7a-42cf-8321-df77affe83f0",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Floor Press with Chains",
+      "aliases": [],
+      "instructions": [
+        "Adjust the j-hooks so they are at the appropriate height to rack the bar. For this exercise, drape the chains directly over the end of the bar, trying to keep the ends away from the plates.",
+        "Begin lying on the floor with your head near the end of a power rack. Keeping your shoulder blades pulled together, pull the bar off of the hooks.",
+        "Lower the bar towards the bottom of your chest or upper stomach, squeezing the bar and attempting to pull it apart as you do so. Ensure that you tuck your elbows throughout the movement. Lower the bar until your upper arm contacts the ground and pause, preventing any slamming or bouncing of the weight.",
+        "Press the bar back up as fast as you can, keeping the bar, your wrists, and elbows in line as you do so."
+      ]
+    },
+    "es": {
+      "name": "Press de suelo con cadenas",
+      "instructions": [
+        "Ajusta los ganchos en J a la altura adecuada para colocar la barra. Para este ejercicio, cuelga las cadenas directamente sobre el extremo de la barra, procurando mantener los extremos lejos de los discos.",
+        "Comienza acostado en el suelo con la cabeza cerca del extremo de un rack de potencia. Manteniendo los omóplatos juntos, saca la barra de los ganchos.",
+        "Baja la barra hacia la parte baja del pecho o la parte alta del abdomen, apretando la barra e intentando separarla como si la partieras mientras lo haces. Asegúrate de mantener los codos pegados durante todo el movimiento. Baja la barra hasta que la parte superior del brazo toque el suelo y haz una pausa, evitando que el peso golpee o rebote.",
+        "Empuja la barra hacia arriba lo más rápido que puedas, manteniendo la barra, las muñecas y los codos alineados."
+      ]
+    }
+  }
+}

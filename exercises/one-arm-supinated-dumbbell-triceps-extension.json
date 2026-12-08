@@ -1,0 +1,53 @@
+{
+  "id": "aba3f0cc-0f40-4ce2-8edd-bcb73e9ce64d",
+  "slug": "one-arm-supinated-dumbbell-triceps-extension",
+  "source_id": "One_Arm_Supinated_Dumbbell_Triceps_Extension",
+  "created_at": "2026-08-15T19:31:09.843364Z",
+  "updated_at": "2026-08-15T19:31:09.843364Z",
+  "muscle_group": "triceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "c055e967-07a9-4f18-9574-c6ff3a5c7845",
+      "license": "Unlicense"
+    },
+    {
+      "id": "eae95c1a-bc29-474f-a6eb-92dfa92b510f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "One Arm Supinated Dumbbell Triceps Extension",
+      "aliases": [],
+      "instructions": [
+        "Lie flat on a bench while holding a dumbbell at arms length. Your arm should be perpendicular to your body. The palm of your hand should be facing towards your face as a supinated grip is required to perform this exercise.",
+        "Place your non lifting hand on your bicep for support.",
+        "Slowly begin to lower the dumbbell down as you breathe in.",
+        "Then, begin lifting the dumbbell upward as you contract the triceps. Remember to breathe out during the concentric (lifting part of the exercise).",
+        "Repeat until you have performed your set repetitions.",
+        "Switch arms and repeat the movement.",
+        "Switch arms again and repeat the movement."
+      ]
+    },
+    "es": {
+      "name": "Extensión de tríceps con mancuerna a un brazo, agarre supino",
+      "instructions": [
+        "Acuéstate en un banco plano sosteniendo una mancuerna con el brazo extendido. El brazo debe quedar perpendicular a tu cuerpo. La palma de la mano debe mirar hacia tu cara, ya que este ejercicio requiere un agarre supino.",
+        "Coloca la mano que no levanta el peso sobre el bíceps para sostenerlo.",
+        "Empieza a bajar lentamente la mancuerna mientras inhalas.",
+        "Luego empieza a subir la mancuerna contrayendo el tríceps. Recuerda exhalar durante la fase concéntrica (la parte de subida del ejercicio).",
+        "Repite hasta completar las repeticiones de tu serie.",
+        "Cambia de brazo y repite el movimiento.",
+        "Cambia de brazo otra vez y repite el movimiento."
+      ]
+    }
+  }
+}

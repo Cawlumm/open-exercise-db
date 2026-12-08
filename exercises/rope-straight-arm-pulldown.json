@@ -1,0 +1,47 @@
+{
+  "id": "b755e609-14ab-48a2-a8ba-bf5664340259",
+  "slug": "rope-straight-arm-pulldown",
+  "source_id": "Rope_Straight-Arm_Pulldown",
+  "created_at": "2026-08-15T19:33:28.493371Z",
+  "updated_at": "2026-08-15T19:33:28.493371Z",
+  "muscle_group": "lats",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "9102baea-e9a4-4805-8e74-bcd277d90316",
+      "license": "Unlicense"
+    },
+    {
+      "id": "fcc1b5ab-9c13-4aa2-afbc-1d935bf75145",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rope Straight-Arm Pulldown",
+      "aliases": [],
+      "instructions": [
+        "Attach a rope to a high pulley and make your weight selection. Stand a couple feet back from the pulley with your feet staggered and take the rope with both hands. Lean forward from the hip, keeping your back straight, with your arms extended up in front of you. This will be your starting position.",
+        "Keeping your arms straight, extend the shoulder to pull the rope down to your thighs.",
+        "Pause at the bottom of the motion, squeezing your lats.",
+        "Return to the starting position without allowing the weight to fully rest on the stack."
+      ]
+    },
+    "es": {
+      "name": "Jalón con cuerda y brazos rectos",
+      "instructions": [
+        "Conecta una cuerda a una polea alta y elige el peso. Párate a un par de pies de la polea con los pies escalonados y toma la cuerda con ambas manos. Inclínate hacia adelante desde la cadera, manteniendo la espalda recta, con los brazos extendidos hacia arriba frente a ti. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos, extiende el hombro para bajar la cuerda hasta los muslos.",
+        "Haz una pausa en la parte inferior del movimiento, apretando los dorsales.",
+        "Regresa a la posición inicial sin dejar que el peso descanse por completo sobre la pila."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "02c22162-4a7b-4cc3-b81b-a756ea4a3785",
+  "slug": "thigh-abductor",
+  "source_id": "Thigh_Abductor",
+  "created_at": "2026-08-15T19:38:05.654195Z",
+  "updated_at": "2026-08-15T19:38:05.654195Z",
+  "muscle_group": "abductors",
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "category": "strength",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ccce9c08-91e6-4b04-837f-cf83521f32df",
+      "license": "Unlicense"
+    },
+    {
+      "id": "a5c38fbf-5edc-40c9-97b2-332afaf83344",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Thigh Abductor",
+      "aliases": [],
+      "instructions": [
+        "To begin, sit down on the abductor machine and select a weight you are comfortable with. When your legs are positioned properly, grip the handles on each side. Your entire upper body (from the waist up) should be stationary. This is the starting position.",
+        "Slowly press against the machine with your legs to move them away from each other while exhaling.",
+        "Feel the contraction for a second and begin to move your legs back to the starting position while breathing in. Note: Remember to keep your upper body stationary to prevent any injuries from occurring.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abductor de muslo",
+      "instructions": [
+        "Para empezar, siéntate en la máquina de abductores y selecciona un peso con el que te sientas cómodo. Cuando las piernas estén bien colocadas, sujeta las asas a cada lado. Todo el torso (de la cintura hacia arriba) debe permanecer quieto. Esta es la posición inicial.",
+        "Empuja lentamente contra la máquina con las piernas para separarlas mientras exhalas.",
+        "Siente la contracción durante un segundo y empieza a devolver las piernas a la posición inicial mientras inhalas. Nota: recuerda mantener quieta la parte superior del cuerpo para evitar lesiones.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

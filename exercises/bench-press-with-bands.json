@@ -1,0 +1,56 @@
+{
+  "id": "655836f3-57c4-4d5b-9a90-138509810a8d",
+  "slug": "bench-press-with-bands",
+  "source_id": "Bench_Press_-_With_Bands",
+  "created_at": "2026-08-15T19:18:57.233633Z",
+  "updated_at": "2026-08-15T19:18:57.233633Z",
+  "muscle_group": "chest",
+  "secondary_muscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "0a0ca308-76f1-4791-8cff-8b3260a89aa3",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ba400258-201a-44b2-b575-d4866ef14d79",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bench Press - With Bands",
+      "aliases": [],
+      "instructions": [
+        "Using a flat bench secure a band under the leg of the bench that is nearest to your head.",
+        "Once the band is secure, grab it by both handles and lie down on the bench.",
+        "Extend your arms so that you are holding the band handles in front of you at shoulder width.",
+        "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
+        "Bring down the handles slowly until your elbow forms a 90 degree angle. Keep full control at all times.",
+        "As you breathe out, bring the handles up using your pectoral muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
+        "Repeat the movement for the prescribed amount of repetitions of your training program."
+      ]
+    },
+    "es": {
+      "name": "Press de banca con bandas elásticas",
+      "instructions": [
+        "Con un banco plano, asegura una banda debajo de la pata del banco más cercana a tu cabeza.",
+        "Una vez asegurada la banda, tómala por ambas asas y acuéstate en el banco.",
+        "Extiende los brazos de modo que sostengas las asas de la banda frente a ti al ancho de los hombros.",
+        "Una vez al ancho de los hombros, gira las muñecas hacia adelante de modo que las palmas de las manos miren en dirección contraria a ti. Esta será tu posición inicial.",
+        "Baja las asas lentamente hasta que el codo forme un ángulo de 90 grados. Mantén el control total en todo momento.",
+        "Mientras exhalas, sube las asas usando los músculos pectorales. Bloquea los brazos en la posición contraída, aprieta el pecho, mantén un segundo y luego empieza a bajar lentamente. Consejo: bajar debe tomar al menos el doble de tiempo que subir.",
+        "Repite el movimiento el número de repeticiones indicado en tu programa de entrenamiento."
+      ]
+    }
+  }
+}

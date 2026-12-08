@@ -1,0 +1,45 @@
+{
+  "id": "88ebca96-ea95-4e3b-979a-2f61f7621fb7",
+  "slug": "adductor",
+  "source_id": "Adductor",
+  "created_at": "2026-08-15T19:16:15.129894Z",
+  "updated_at": "2026-08-15T19:16:15.129894Z",
+  "muscle_group": "adductors",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "foam-roll",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "31189d70-2eeb-43a5-8555-ccffed239988",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5101ab13-865e-41c7-8ae0-f2acf748d136",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Adductor",
+      "aliases": [],
+      "instructions": [
+        "Lie face down with one leg on a foam roll.",
+        "Rotate the leg so that the foam roll contacts against your inner thigh. Shift as much weight onto the foam roll as can be tolerated.",
+        "While trying to relax the muscles if the inner thigh, roll over the foam between your hip and knee, holding points of tension for 10-30 seconds. Repeat with the other leg."
+      ]
+    },
+    "es": {
+      "name": "Aductor con rodillo de espuma",
+      "instructions": [
+        "Acuéstate boca abajo con una pierna sobre un rodillo de espuma.",
+        "Gira la pierna de modo que el rodillo haga contacto con la cara interna del muslo. Carga sobre el rodillo todo el peso que toleres.",
+        "Mientras intentas relajar los músculos de la cara interna del muslo, rueda sobre el rodillo entre la cadera y la rodilla, manteniendo los puntos de tensión de 10 a 30 segundos. Repite con la otra pierna."
+      ]
+    }
+  }
+}

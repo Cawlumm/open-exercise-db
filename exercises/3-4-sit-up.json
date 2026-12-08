@@ -1,0 +1,49 @@
+{
+  "id": "3490fcdf-080a-4731-8f29-a59e0adbb85a",
+  "slug": "3-4-sit-up",
+  "source_id": "3_4_Sit-Up",
+  "created_at": "2026-08-15T19:16:06.960184Z",
+  "updated_at": "2026-08-15T19:16:06.960184Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "347372d9-e7eb-49b0-a6ba-5fc5da7a3610",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f94c28c4-6040-4650-ad06-89b4b15cb08e",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "3/4 Sit-Up",
+      "aliases": [],
+      "instructions": [
+        "Lie down on the floor and secure your feet. Your legs should be bent at the knees.",
+        "Place your hands behind or to the side of your head. You will begin with your back on the ground. This will be your starting position.",
+        "Flex your hips and spine to raise your torso toward your knees.",
+        "At the top of the contraction your torso should be perpendicular to the ground. Reverse the motion, going only ¾ of the way down.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Abdominales 3/4",
+      "instructions": [
+        "Acuéstate en el suelo y fija los pies. Las piernas deben estar flexionadas por las rodillas.",
+        "Coloca las manos detrás de la cabeza o a los lados de ella. Comenzarás con la espalda apoyada en el suelo. Esta será tu posición inicial.",
+        "Flexiona las caderas y la columna para subir el torso hacia las rodillas.",
+        "En la parte alta de la contracción, el torso debe quedar perpendicular al suelo. Invierte el movimiento y baja solo ¾ del recorrido.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

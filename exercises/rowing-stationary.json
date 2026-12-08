@@ -1,0 +1,50 @@
+{
+  "id": "02764754-aab7-4fbe-960a-7885fc8273ec",
+  "slug": "rowing-stationary",
+  "source_id": "Rowing_Stationary",
+  "created_at": "2026-08-15T19:33:30.971434Z",
+  "updated_at": "2026-08-15T19:33:30.971434Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "biceps",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower-back",
+    "middle-back"
+  ],
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "959dc701-38d2-4584-b40c-d028086f904b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "b64c1f69-b54b-4cfe-b195-aa9d3322cf6d",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Rowing, Stationary",
+      "aliases": [],
+      "instructions": [
+        "To begin, seat yourself on the rower. Make sure that your heels are resting comfortably against the base of the foot pedals and that the straps are secured. Select the program that you wish to use, if applicable. Sit up straight and bend forward at the hips.",
+        "There are three phases of movement when using a rower. The first phase is when you come forward on the rower. Your knees are bent and against your chest. Your upper body is leaning slightly forward while still maintaining good posture. Next, push against the foot pedals and extend your legs while bringing your hands to your upper abdominal area, squeezing your shoulders back as you do so. To avoid straining your back, use primarily your leg and hip muscles.",
+        "The recovery phase simply involves straightening your arms, bending the knees, and bringing your body forward again as you transition back into the first phase."
+      ]
+    },
+    "es": {
+      "name": "Remo en máquina estática",
+      "instructions": [
+        "Para comenzar, siéntate en la máquina de remo. Asegúrate de que los talones descansen cómodamente contra la base de los pedales y de que las correas estén bien sujetas. Selecciona el programa que quieras usar, si corresponde. Siéntate derecho e inclínate hacia adelante desde la cadera.",
+        "Hay tres fases de movimiento al usar una máquina de remo. La primera fase es cuando te desplazas hacia adelante en la máquina. Las rodillas están flexionadas y cerca del pecho. La parte superior del cuerpo se inclina ligeramente hacia adelante manteniendo una buena postura. Luego, empuja contra los pedales y extiende las piernas mientras llevas las manos a la zona alta del abdomen, juntando los hombros hacia atrás. Para evitar forzar la espalda, usa principalmente los músculos de las piernas y la cadera.",
+        "La fase de recuperación consiste simplemente en estirar los brazos, flexionar las rodillas y llevar el cuerpo hacia adelante de nuevo mientras vuelves a la primera fase."
+      ]
+    }
+  }
+}

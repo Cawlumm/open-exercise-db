@@ -1,0 +1,48 @@
+{
+  "id": "1ceeb1ea-9370-4223-893b-8f20dbcf3ecc",
+  "slug": "single-leg-push-off",
+  "source_id": "Single_Leg_Push-off",
+  "created_at": "2026-08-15T19:35:10.219036Z",
+  "updated_at": "2026-08-15T19:35:10.219036Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "category": "plyometrics",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e564f046-8122-4617-8330-0dd025b39907",
+      "license": "Unlicense"
+    },
+    {
+      "id": "6552fecb-3be1-4e00-be26-eb8d5cafbb76",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Single Leg Push-off",
+      "aliases": [],
+      "instructions": [
+        "Stand on the ground with one foot resting on the box, heel close to the edge.",
+        "Push off with your foot on top of the box, trying to gain as much height as possible by extending through the hip and knee.",
+        "Land with the same foot on top of the box, returning your other foot back to the start position."
+      ]
+    },
+    "es": {
+      "name": "Impulso a una pierna sobre cajón",
+      "instructions": [
+        "Párate en el suelo con un pie apoyado sobre el cajón, con el talón cerca del borde.",
+        "Impúlsate con el pie que está sobre el cajón, tratando de ganar la mayor altura posible extendiendo la cadera y la rodilla.",
+        "Aterriza con el mismo pie sobre el cajón, regresando el otro pie a la posición inicial."
+      ]
+    }
+  }
+}

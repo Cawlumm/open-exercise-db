@@ -1,0 +1,47 @@
+{
+  "id": "bd78b1ec-c48c-43f0-872c-5e50d09c2745",
+  "slug": "high-cable-curls",
+  "source_id": "High_Cable_Curls",
+  "created_at": "2026-08-15T19:26:56.776212Z",
+  "updated_at": "2026-08-15T19:26:56.776212Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [],
+  "category": "strength",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "102c1b23-be3c-4d9d-bdb1-5564b0cb1c1e",
+      "license": "Unlicense"
+    },
+    {
+      "id": "57644a8d-60c1-4b57-9284-dc544d5e8a7b",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "High Cable Curls",
+      "aliases": [],
+      "instructions": [
+        "Stand between a couple of high pulleys and grab a handle in each arm. Position your upper arms in a way that they are parallel to the floor with the palms of your hands facing you. This will be your starting position.",
+        "Curl the handles towards you until they are next to your ears. Make sure that as you do so you flex your biceps and exhale. The upper arms should remain stationary and only the forearms should move. Hold for a second in the contracted position as you squeeze the biceps.",
+        "Slowly bring back the arms to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl de bíceps en polea alta",
+      "instructions": [
+        "Párate entre dos poleas altas y toma un asa con cada mano. Coloca la parte superior de los brazos de manera que queden paralelos al suelo, con las palmas de las manos mirando hacia ti. Esta será tu posición inicial.",
+        "Flexiona los brazos llevando las asas hacia ti hasta que queden junto a tus orejas. Asegúrate de contraer los bíceps y exhalar mientras lo haces. La parte superior de los brazos debe permanecer inmóvil y solo deben moverse los antebrazos. Mantén un segundo en la posición contraída mientras aprietas los bíceps.",
+        "Regresa lentamente los brazos a la posición inicial.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

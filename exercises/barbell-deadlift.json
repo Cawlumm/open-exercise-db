@@ -1,0 +1,58 @@
+{
+  "id": "14269913-9929-4a2b-8a82-668510a5de34",
+  "slug": "barbell-deadlift",
+  "source_id": "Barbell_Deadlift",
+  "created_at": "2026-08-15T19:18:02.961918Z",
+  "updated_at": "2026-08-15T19:18:02.961918Z",
+  "muscle_group": "lower-back",
+  "secondary_muscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lats",
+    "middle-back",
+    "quadriceps",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "ecdb6556-35c2-4477-935c-8d61ecba6726",
+      "license": "Unlicense"
+    },
+    {
+      "id": "f1955736-93b4-481c-b273-32a482f41aee",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Barbell Deadlift",
+      "aliases": [],
+      "instructions": [
+        "Stand in front of a loaded barbell.",
+        "While keeping the back as straight as possible, bend your knees, bend forward and grasp the bar using a medium (shoulder width) overhand grip. This will be the starting position of the exercise. Tip: If it is difficult to hold on to the bar with this grip, alternate your grip or use wrist straps.",
+        "While holding the bar, start the lift by pushing with your legs while simultaneously getting your torso to the upright position as you breathe out. In the upright position, stick your chest out and contract the back by bringing the shoulder blades back. Think of how the soldiers in the military look when they are in standing in attention.",
+        "Go back to the starting position by bending at the knees while simultaneously leaning the torso forward at the waist while keeping the back straight. When the weights on the bar touch the floor you are back at the starting position and ready to perform another repetition.",
+        "Perform the amount of repetitions prescribed in the program."
+      ]
+    },
+    "es": {
+      "name": "Peso muerto con barra",
+      "instructions": [
+        "Párate frente a una barra cargada.",
+        "Manteniendo la espalda lo más recta posible, flexiona las rodillas, inclínate hacia adelante y sujeta la barra con un agarre prono medio (al ancho de los hombros). Esta será la posición inicial del ejercicio. Consejo: si te resulta difícil sostener la barra con este agarre, usa un agarre mixto o correas para las muñecas.",
+        "Sosteniendo la barra, inicia el levantamiento empujando con las piernas mientras llevas el torso a la posición erguida y exhalas. En la posición erguida, saca el pecho y contrae la espalda llevando los omóplatos hacia atrás. Piensa en cómo se ven los soldados cuando están en posición de firmes.",
+        "Regresa a la posición inicial flexionando las rodillas mientras inclinas el torso hacia adelante por la cintura, manteniendo la espalda recta. Cuando los discos de la barra toquen el suelo, habrás vuelto a la posición inicial y estarás listo para otra repetición.",
+        "Realiza el número de repeticiones indicado en el programa."
+      ]
+    }
+  }
+}

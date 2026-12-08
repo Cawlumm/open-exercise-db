@@ -1,0 +1,50 @@
+{
+  "id": "c1fd494c-fe26-488d-90d1-a54dd4e28e45",
+  "slug": "open-palm-kettlebell-clean",
+  "source_id": "Open_Palm_Kettlebell_Clean",
+  "created_at": "2026-08-15T19:31:20.461846Z",
+  "updated_at": "2026-08-15T19:31:20.461846Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "glutes",
+    "lower-back",
+    "quadriceps",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "expert",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "8bb5bff6-5dac-4745-9d33-2d37f193efb5",
+      "license": "Unlicense"
+    },
+    {
+      "id": "ee837b76-f7c4-42ce-84b4-69a4991bea86",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Open Palm Kettlebell Clean",
+      "aliases": [],
+      "instructions": [
+        "Place one kettlebell between your feet. Clean the kettlebell by extending through the legs and hips as you raise the kettlebell towards your shoulders.",
+        "Release the kettlebell as it comes up, and let it flip so that the ball of the kettlebell lands in the palms of your hands.",
+        "Release the kettlebell out in front of you and catch the handle with both hands. Lower the kettlebell to the starting position and repeat."
+      ]
+    },
+    "es": {
+      "name": "Clean con kettlebell a palma abierta",
+      "instructions": [
+        "Coloca una kettlebell entre tus pies. Haz el clean extendiendo las piernas y las caderas mientras subes la kettlebell hacia los hombros.",
+        "Suelta la kettlebell mientras sube y deja que gire para que la bola de la kettlebell caiga sobre las palmas de tus manos.",
+        "Lanza la kettlebell hacia el frente y atrapa el asa con ambas manos. Baja la kettlebell a la posición inicial y repite."
+      ]
+    }
+  }
+}

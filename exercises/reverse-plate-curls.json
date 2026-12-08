@@ -1,0 +1,51 @@
+{
+  "id": "49a510af-e34d-4e2a-bacb-3d042974f582",
+  "slug": "reverse-plate-curls",
+  "source_id": "Reverse_Plate_Curls",
+  "created_at": "2026-08-15T19:33:10.132956Z",
+  "updated_at": "2026-08-15T19:33:10.132956Z",
+  "muscle_group": "biceps",
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "category": "strength",
+  "equipment": "other",
+  "mechanic": "isolation",
+  "force": "pull",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "7a7dd18d-cf02-499c-a2d5-d1e69ce476a9",
+      "license": "Unlicense"
+    },
+    {
+      "id": "cef6346c-c432-4a98-b88d-b458e029a245",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Reverse Plate Curls",
+      "aliases": [],
+      "instructions": [
+        "Start by standing straight with a weighted plate held by both hands and arms fully extended. Use a pronated grip (palms facing down) and make sure your fingers grab the rough side of the plate while your thumb grabs the smooth side. Note: For the best results, grab the weighted plate at an 11:00 and 1:00 o'clock position.",
+        "Your feet should be shoulder width apart from each other and the weighted plate should be near the groin area. This is the starting position.",
+        "Slowly lift the plate up while keeping the elbows in and the upper arms stationary until your biceps and forearms touch while exhaling. The plate should be evenly aligned with your torso at this point.",
+        "Feel the contraction for a second and begin to lower the weight back down to the starting position while inhaling",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Curl inverso con disco",
+      "instructions": [
+        "Comienza de pie, con el cuerpo recto, sosteniendo un disco con ambas manos y los brazos completamente extendidos. Usa un agarre prono (palmas hacia abajo) y asegúrate de que los dedos sujeten el lado rugoso del disco mientras el pulgar sujeta el lado liso. Nota: para obtener los mejores resultados, sujeta el disco en las posiciones de las 11:00 y la 1:00 de un reloj.",
+        "Los pies deben estar separados a la anchura de los hombros y el disco debe quedar cerca de la zona de la ingle. Esta es la posición inicial.",
+        "Levanta lentamente el disco manteniendo los codos pegados y la parte superior de los brazos quieta, hasta que los bíceps y los antebrazos se toquen, mientras exhalas. En este punto, el disco debe quedar alineado con tu torso.",
+        "Siente la contracción durante un segundo y comienza a bajar el peso a la posición inicial mientras inhalas.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

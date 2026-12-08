@@ -1,0 +1,51 @@
+{
+  "id": "13a9a322-1743-4e3d-8d9e-69db9c91efd6",
+  "slug": "dumbbell-incline-shoulder-raise",
+  "source_id": "Dumbbell_Incline_Shoulder_Raise",
+  "created_at": "2026-08-15T19:24:07.500389Z",
+  "updated_at": "2026-08-15T19:24:07.500389Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "2f621a22-484f-4c3e-a0f5-358461cc4ac0",
+      "license": "Unlicense"
+    },
+    {
+      "id": "0c743a6a-bfbd-4e8d-91a7-f7b8dc4996a9",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Dumbbell Incline Shoulder Raise",
+      "aliases": [],
+      "instructions": [
+        "Sit on an Incline Bench while holding a dumbbell on each hand on top of your thighs.",
+        "Lift your legs up to kick the weights to your shoulders and lean back. Position the dumbbells above your shoulders with your arms extended. The arms should be perpendicular to the floor with your palms facing forward and knuckles pointing towards the ceiling. This will be your starting position.",
+        "While keeping the arms straight and locked, lift the dumbbells by raising the shoulders from the bench as you breathe out.",
+        "Bring back the dumbbells to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Elevación de hombros en banco inclinado con mancuernas",
+      "instructions": [
+        "Siéntate en un banco inclinado sosteniendo una mancuerna en cada mano sobre los muslos.",
+        "Levanta las piernas para impulsar las pesas hacia los hombros y recuéstate hacia atrás. Coloca las mancuernas sobre los hombros con los brazos extendidos. Los brazos deben quedar perpendiculares al suelo, con las palmas mirando al frente y los nudillos apuntando al techo. Esta será tu posición inicial.",
+        "Manteniendo los brazos rectos y bloqueados, sube las mancuernas elevando los hombros del banco mientras exhalas.",
+        "Regresa las mancuernas a la posición inicial mientras inhalas.",
+        "Repite el número de repeticiones recomendado."
+      ]
+    }
+  }
+}

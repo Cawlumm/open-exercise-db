@@ -1,0 +1,46 @@
+{
+  "id": "5cef3f3f-b397-4716-a892-0858d5174ed1",
+  "slug": "bottoms-up-clean-from-the-hang-position",
+  "source_id": "Bottoms-Up_Clean_From_The_Hang_Position",
+  "created_at": "2026-08-15T19:19:44.96877Z",
+  "updated_at": "2026-08-15T19:19:44.96877Z",
+  "muscle_group": "forearms",
+  "secondary_muscles": [
+    "biceps",
+    "shoulders"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "009d36aa-08b1-4e1c-aa65-2c8fa1c2db33",
+      "license": "Unlicense"
+    },
+    {
+      "id": "5ca82095-c6a6-498c-b836-82a94b05a8da",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Bottoms-Up Clean From The Hang Position",
+      "aliases": [],
+      "instructions": [
+        "Initiate the exercise by standing upright with a kettlebell in one hand.",
+        "Swing the kettlebell back forcefully and then reverse the motion forcefully. Crush the kettlebell handle as hard as possible and raise the kettlebell to your shoulder."
+      ]
+    },
+    "es": {
+      "name": "Cargada con kettlebell invertida desde posición colgante",
+      "instructions": [
+        "Comienza de pie, erguido, con una kettlebell en una mano.",
+        "Balancea la kettlebell hacia atrás con fuerza y luego invierte el movimiento con la misma fuerza. Aprieta el asa de la kettlebell lo más fuerte que puedas y llévala hasta el hombro."
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "80384426-d18e-47e5-afe6-d21a9661b866",
+  "slug": "russian-twist",
+  "source_id": "Russian_Twist",
+  "created_at": "2026-08-15T19:33:34.882639Z",
+  "updated_at": "2026-08-15T19:33:34.882639Z",
+  "muscle_group": "abdominals",
+  "secondary_muscles": [
+    "lower-back"
+  ],
+  "category": "strength",
+  "equipment": "body-only",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "e51de217-a916-4fd7-a2a4-f78a86fa363d",
+      "license": "Unlicense"
+    },
+    {
+      "id": "928fce8a-ac0c-44e1-bc9d-b9e021603a2f",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Russian Twist",
+      "aliases": [],
+      "instructions": [
+        "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+        "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Your arms should be fully extended in front of you perpendicular to your torso and with the hands clasped. This is the starting position.",
+        "Twist your torso to the right side until your arms are parallel with the floor while breathing out.",
+        "Hold the contraction for a second and move back to the starting position while breathing out. Now move to the opposite side performing the same techniques you applied to the right side.",
+        "Repeat for the recommended amount of repetitions."
+      ]
+    },
+    "es": {
+      "name": "Giro ruso",
+      "instructions": [
+        "Acuéstate en el suelo colocando los pies debajo de algo que no se mueva o pidiendo a un compañero que los sujete. Las piernas deben estar flexionadas a la altura de las rodillas.",
+        "Eleva la parte superior del cuerpo de modo que forme una V imaginaria con los muslos. Los brazos deben estar completamente extendidos frente a ti, perpendiculares al torso, con las manos entrelazadas. Esta es la posición inicial.",
+        "Gira el torso hacia la derecha hasta que los brazos queden paralelos al suelo mientras exhalas.",
+        "Mantén la contracción durante un segundo y regresa a la posición inicial mientras exhalas. Ahora gira hacia el lado opuesto aplicando la misma técnica que usaste hacia la derecha.",
+        "Repite el número recomendado de repeticiones."
+      ]
+    }
+  }
+}

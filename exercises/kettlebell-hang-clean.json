@@ -1,0 +1,51 @@
+{
+  "id": "6d466278-fd49-40ff-9a37-4005a4360ad8",
+  "slug": "kettlebell-hang-clean",
+  "source_id": "Kettlebell_Hang_Clean",
+  "created_at": "2026-08-15T19:28:06.75399Z",
+  "updated_at": "2026-08-15T19:28:06.75399Z",
+  "muscle_group": "hamstrings",
+  "secondary_muscles": [
+    "calves",
+    "glutes",
+    "lower-back",
+    "shoulders",
+    "traps"
+  ],
+  "category": "strength",
+  "equipment": "kettlebells",
+  "mechanic": "compound",
+  "force": "pull",
+  "level": "intermediate",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "21caa72b-8c55-48af-beab-556ca52a2b1b",
+      "license": "Unlicense"
+    },
+    {
+      "id": "532deb9d-8190-4905-9d47-3ccd7be252bc",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Kettlebell Hang Clean",
+      "aliases": [],
+      "instructions": [
+        "Place kettlebell between your feet. To get in the starting position, push your butt back and look straight ahead.",
+        "Clean kettlebell to your shoulder. Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so.",
+        "Lower kettlebell to a hanging position between your legs while keeping the hamstrings loaded. Keep your head up at all times."
+      ]
+    },
+    "es": {
+      "name": "Cargada colgante con kettlebell",
+      "instructions": [
+        "Coloca la kettlebell entre tus pies. Para adoptar la posición inicial, lleva los glúteos hacia atrás y mira al frente.",
+        "Haz una cargada de la kettlebell hasta el hombro. Lleva la kettlebell a los hombros extendiendo las piernas y la cadera mientras la subes hacia el hombro. La muñeca debe rotar mientras lo haces.",
+        "Baja la kettlebell hasta una posición colgante entre las piernas manteniendo los isquiotibiales cargados. Mantén la cabeza arriba en todo momento."
+      ]
+    }
+  }
+}

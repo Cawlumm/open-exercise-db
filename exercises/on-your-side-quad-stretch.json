@@ -1,0 +1,43 @@
+{
+  "id": "00df7383-2146-47cd-b080-b7bc738b3e6a",
+  "slug": "on-your-side-quad-stretch",
+  "source_id": "On_Your_Side_Quad_Stretch",
+  "created_at": "2026-08-15T19:30:28.564429Z",
+  "updated_at": "2026-08-15T19:30:28.564429Z",
+  "muscle_group": "quadriceps",
+  "secondary_muscles": [],
+  "category": "stretching",
+  "equipment": "none",
+  "mechanic": "isolation",
+  "force": "static",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "5afa39b6-48e4-4591-acb2-f497bee91d62",
+      "license": "Unlicense"
+    },
+    {
+      "id": "273ac708-9ea6-4a9f-a64b-1dbc35f87db4",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "On Your Side Quad Stretch",
+      "aliases": [],
+      "instructions": [
+        "Start off by lying on your right side, with your right knee bent at a 90-degree angle resting on the floor in front of you (this stabilizes the torso).",
+        "Bend your left knee behind you and hold your left foot with your left hand. To stretch your hip flexor, press your left hip forward as you push your left foot back into your hand. Switch sides."
+      ]
+    },
+    "es": {
+      "name": "Estiramiento de cuádriceps de lado",
+      "instructions": [
+        "Comienza acostándote sobre el lado derecho, con la rodilla derecha doblada en un ángulo de 90 grados apoyada en el suelo frente a ti (esto estabiliza el torso).",
+        "Dobla la rodilla izquierda hacia atrás y sujeta el pie izquierdo con la mano izquierda. Para estirar el flexor de la cadera, lleva la cadera izquierda hacia adelante mientras empujas el pie izquierdo hacia atrás contra tu mano. Cambia de lado."
+      ]
+    }
+  }
+}

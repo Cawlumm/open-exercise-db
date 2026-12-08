@@ -1,0 +1,47 @@
+{
+  "id": "d2cda624-2b0a-483a-9a5c-81b7ab8fe653",
+  "slug": "shoulder-press-with-bands",
+  "source_id": "Shoulder_Press_-_With_Bands",
+  "created_at": "2026-08-15T19:34:33.552311Z",
+  "updated_at": "2026-08-15T19:34:33.552311Z",
+  "muscle_group": "shoulders",
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "category": "strength",
+  "equipment": "bands",
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "license": "Unlicense",
+  "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "images": [
+    {
+      "id": "f8e4e631-3895-4531-8fe9-250a21ecc055",
+      "license": "Unlicense"
+    },
+    {
+      "id": "c7eb6808-43a9-4ba0-85eb-36b30ecd6973",
+      "license": "Unlicense"
+    }
+  ],
+  "translations": {
+    "en": {
+      "name": "Shoulder Press - With Bands",
+      "aliases": [],
+      "instructions": [
+        "To begin, stand on an exercise band so that tension begins at arm's length. Grasp the handles and lift them so that the hands are at shoulder height at each side.",
+        "Rotate the wrists so that the palms of your hands are facing forward. Your elbows should be bent, with the upper arms and forearms in line to the torso. This is your starting position.",
+        "As you exhale, lift the handles up until your arms are fully extended overhead."
+      ]
+    },
+    "es": {
+      "name": "Press de hombros con bandas elásticas",
+      "instructions": [
+        "Para comenzar, párate sobre una banda elástica de modo que la tensión comience con los brazos extendidos. Toma las asas y súbelas de modo que las manos queden a la altura de los hombros a cada lado.",
+        "Gira las muñecas para que las palmas de las manos miren hacia adelante. Los codos deben estar flexionados, con la parte superior de los brazos y los antebrazos alineados con el torso. Esta es tu posición inicial.",
+        "Al exhalar, sube las asas hasta que los brazos queden completamente extendidos por encima de la cabeza."
+      ]
+    }
+  }
+}
