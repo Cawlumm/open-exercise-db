@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T15:00:32Z",
-  "published_at": "2026-12-23T10:06:21Z",
+  "generated_at": "2026-12-23T17:25:50Z",
+  "published_at": "2026-12-23T17:25:50Z",
   "source": "https://github.com/Cawlumm/open-exercise-db",
   "locales": [
     {
       "code": "en",
-      "file": "exercises.en.99419dbfba020e5b.json",
+      "file": "exercises.en.be61120d332be01f.json",
       "total": 873,
-      "sha256": "99419dbfba020e5b49167625dc7ef7caf238ce2b09b6f17a882b77da18fddbb9"
+      "sha256": "be61120d332be01fe7a6f7c4c07c54849242a23c4a20f01b6a9895d8e881144d"
     },
     {
       "code": "es",
-      "file": "exercises.es.6ffd1dea8d5950ee.json",
+      "file": "exercises.es.536635d04001b4dc.json",
       "total": 873,
-      "sha256": "6ffd1dea8d5950eec751bf43dc6be278f9a5feee16f8923db65e5cdbeacd9bb5"
+      "sha256": "536635d04001b4dc757729c0d2c3371c8a2aeec99b94a2716f879f006f785378"
     }
   ]
 }
