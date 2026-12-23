@@ -3,7 +3,7 @@
   "slug": "barbell-hack-squat",
   "source_id": "Barbell_Hack_Squat",
   "created_at": "2026-08-15T19:18:10.87882Z",
-  "updated_at": "2026-08-15T19:18:10.87882Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6d970b63-6ea0-449b-a782-77817d78f79e",
-      "license": "Unlicense"
+      "id": "6d970b63-6ea0-449b-a782-77817d78f79e"
     },
     {
-      "id": "33f5ec83-faea-45c3-879f-59d8531cd9d7",
-      "license": "Unlicense"
+      "id": "33f5ec83-faea-45c3-879f-59d8531cd9d7"
     }
   ],
   "translations": {

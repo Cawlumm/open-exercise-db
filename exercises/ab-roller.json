@@ -3,7 +3,7 @@
   "slug": "ab-roller",
   "source_id": "Ab_Roller",
   "created_at": "2026-08-15T19:16:13.08287Z",
-  "updated_at": "2026-08-15T19:16:13.08287Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "16de5b05-c54f-4c62-a8d6-a590ae1dc5a5",
-      "license": "Unlicense"
+      "id": "16de5b05-c54f-4c62-a8d6-a590ae1dc5a5"
     },
     {
-      "id": "b9381fda-dd1d-4b3b-a831-2568f7290ff8",
-      "license": "Unlicense"
+      "id": "b9381fda-dd1d-4b3b-a831-2568f7290ff8"
     }
   ],
   "translations": {

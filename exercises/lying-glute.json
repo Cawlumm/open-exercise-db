@@ -3,7 +3,7 @@
   "slug": "lying-glute",
   "source_id": "Lying_Glute",
   "created_at": "2026-08-15T19:29:38.973429Z",
-  "updated_at": "2026-08-15T19:29:38.973429Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "abductors"
@@ -12,16 +12,13 @@
   "equipment": "body-only",
   "force": "static",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ac5241b7-1d9b-4892-a7b4-f62730044522",
-      "license": "Unlicense"
+      "id": "ac5241b7-1d9b-4892-a7b4-f62730044522"
     },
     {
-      "id": "66c3d249-3f38-4df4-bcb1-b2a7575a7662",
-      "license": "Unlicense"
+      "id": "66c3d249-3f38-4df4-bcb1-b2a7575a7662"
     }
   ],
   "translations": {

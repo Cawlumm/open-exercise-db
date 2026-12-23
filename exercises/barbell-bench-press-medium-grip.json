@@ -3,7 +3,7 @@
   "slug": "barbell-bench-press-medium-grip",
   "source_id": "Barbell_Bench_Press_-_Medium_Grip",
   "created_at": "2026-08-15T19:17:57.222756Z",
-  "updated_at": "2026-08-15T19:17:57.222756Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2fd1067c-fc02-4cdd-a892-2baed463e65c",
-      "license": "Unlicense"
+      "id": "2fd1067c-fc02-4cdd-a892-2baed463e65c"
     },
     {
-      "id": "d794c5be-f37a-420b-86a3-14c7d3e374f8",
-      "license": "Unlicense"
+      "id": "d794c5be-f37a-420b-86a3-14c7d3e374f8"
     }
   ],
   "translations": {

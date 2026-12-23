@@ -3,7 +3,7 @@
   "slug": "concentration-curls",
   "source_id": "Concentration_Curls",
   "created_at": "2026-08-15T19:22:33.396109Z",
-  "updated_at": "2026-08-15T19:22:33.396109Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f370ccc8-d78e-4b91-92c3-a40497e49ac2",
-      "license": "Unlicense"
+      "id": "f370ccc8-d78e-4b91-92c3-a40497e49ac2"
     },
     {
-      "id": "a828dfd7-8e59-4013-ae88-9f940acf2e97",
-      "license": "Unlicense"
+      "id": "a828dfd7-8e59-4013-ae88-9f940acf2e97"
     }
   ],
   "translations": {

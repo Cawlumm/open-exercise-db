@@ -3,22 +3,19 @@
   "slug": "lying-prone-quadriceps",
   "source_id": "Lying_Prone_Quadriceps",
   "created_at": "2026-08-15T19:29:47.025785Z",
-  "updated_at": "2026-08-15T19:29:47.025785Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "body-only",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7a13902b-bedd-4527-962e-fb76c7c8ebcb",
-      "license": "Unlicense"
+      "id": "7a13902b-bedd-4527-962e-fb76c7c8ebcb"
     },
     {
-      "id": "079f415a-e05c-4f68-84d4-3952c2a92323",
-      "license": "Unlicense"
+      "id": "079f415a-e05c-4f68-84d4-3952c2a92323"
     }
   ],
   "translations": {

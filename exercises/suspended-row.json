@@ -3,7 +3,7 @@
   "slug": "suspended-row",
   "source_id": "Suspended_Row",
   "created_at": "2026-08-15T19:37:57.144733Z",
-  "updated_at": "2026-08-15T19:37:57.144733Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "141dfb22-b9f2-4063-9f6a-69dcb4e133f5",
-      "license": "Unlicense"
+      "id": "141dfb22-b9f2-4063-9f6a-69dcb4e133f5"
     },
     {
-      "id": "d476a5cb-d122-4af2-b255-ea3d5810d3f7",
-      "license": "Unlicense"
+      "id": "d476a5cb-d122-4af2-b255-ea3d5810d3f7"
     }
   ],
   "translations": {

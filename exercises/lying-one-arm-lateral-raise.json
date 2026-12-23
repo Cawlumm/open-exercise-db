@@ -3,7 +3,7 @@
   "slug": "lying-one-arm-lateral-raise",
   "source_id": "Lying_One-Arm_Lateral_Raise",
   "created_at": "2026-08-15T19:29:45.736682Z",
-  "updated_at": "2026-08-15T19:29:45.736682Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fe7073b2-e401-481b-aab8-5afbb675f733",
-      "license": "Unlicense"
+      "id": "fe7073b2-e401-481b-aab8-5afbb675f733"
     },
     {
-      "id": "4d18887b-9e16-41da-bb5a-9f2c49e381c3",
-      "license": "Unlicense"
+      "id": "4d18887b-9e16-41da-bb5a-9f2c49e381c3"
     }
   ],
   "translations": {

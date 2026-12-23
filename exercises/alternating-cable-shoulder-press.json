@@ -3,7 +3,7 @@
   "slug": "alternating-cable-shoulder-press",
   "source_id": "Alternating_Cable_Shoulder_Press",
   "created_at": "2026-08-15T19:16:56.288553Z",
-  "updated_at": "2026-08-15T19:16:56.288553Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0a0877db-ddd6-4fc3-bae8-449c5d9486a6",
-      "license": "Unlicense"
+      "id": "0a0877db-ddd6-4fc3-bae8-449c5d9486a6"
     },
     {
-      "id": "6c5bd749-2073-4b16-b4d5-b558f719466b",
-      "license": "Unlicense"
+      "id": "6c5bd749-2073-4b16-b4d5-b558f719466b"
     }
   ],
   "translations": {

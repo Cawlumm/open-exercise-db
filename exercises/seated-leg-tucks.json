@@ -3,7 +3,7 @@
   "slug": "seated-leg-tucks",
   "source_id": "Seated_Leg_Tucks",
   "created_at": "2026-08-15T19:34:16.536557Z",
-  "updated_at": "2026-08-15T19:34:16.536557Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8393b493-6b2f-441c-b90a-466e0b58c84b",
-      "license": "Unlicense"
+      "id": "8393b493-6b2f-441c-b90a-466e0b58c84b"
     },
     {
-      "id": "d232a5c5-be13-4cd1-81b0-7c9f2a3a26fd",
-      "license": "Unlicense"
+      "id": "d232a5c5-be13-4cd1-81b0-7c9f2a3a26fd"
     }
   ],
   "translations": {

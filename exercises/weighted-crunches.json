@@ -3,7 +3,7 @@
   "slug": "weighted-crunches",
   "source_id": "Weighted_Crunches",
   "created_at": "2026-08-15T19:38:51.73496Z",
-  "updated_at": "2026-08-15T19:38:51.73496Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "94b02fe5-46f0-4ef4-b8f1-8b5cba7410b8",
-      "license": "Unlicense"
+      "id": "94b02fe5-46f0-4ef4-b8f1-8b5cba7410b8"
     },
     {
-      "id": "b24d684c-c01f-496a-80e2-9dfb16410906",
-      "license": "Unlicense"
+      "id": "b24d684c-c01f-496a-80e2-9dfb16410906"
     }
   ],
   "translations": {

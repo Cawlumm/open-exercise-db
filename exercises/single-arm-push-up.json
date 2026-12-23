@@ -3,7 +3,7 @@
   "slug": "single-arm-push-up",
   "source_id": "Single-Arm_Push-Up",
   "created_at": "2026-08-15T19:34:56.782514Z",
-  "updated_at": "2026-08-15T19:34:56.782514Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "41d7ea80-92e0-4578-b51d-abb238f6959b",
-      "license": "Unlicense"
+      "id": "41d7ea80-92e0-4578-b51d-abb238f6959b"
     },
     {
-      "id": "34cf4012-cc20-4950-b7ea-e0fc37e044a6",
-      "license": "Unlicense"
+      "id": "34cf4012-cc20-4950-b7ea-e0fc37e044a6"
     }
   ],
   "translations": {

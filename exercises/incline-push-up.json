@@ -3,7 +3,7 @@
   "slug": "incline-push-up",
   "source_id": "Incline_Push-Up",
   "created_at": "2026-08-15T19:27:30.443669Z",
-  "updated_at": "2026-08-15T19:27:30.443669Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1f64bef6-a852-40a3-b2fa-52e2be8ae149",
-      "license": "Unlicense"
+      "id": "1f64bef6-a852-40a3-b2fa-52e2be8ae149"
     },
     {
-      "id": "643432ba-f354-401f-bb42-a497294e2c4f",
-      "license": "Unlicense"
+      "id": "643432ba-f354-401f-bb42-a497294e2c4f"
     }
   ],
   "translations": {

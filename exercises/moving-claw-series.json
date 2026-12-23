@@ -3,7 +3,7 @@
   "slug": "moving-claw-series",
   "source_id": "Moving_Claw_Series",
   "created_at": "2026-08-15T19:30:11.093022Z",
-  "updated_at": "2026-08-15T19:30:11.093022Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "mechanic": "compound",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c3b956ae-c129-431f-b122-dd0f39bdae16",
-      "license": "Unlicense"
+      "id": "c3b956ae-c129-431f-b122-dd0f39bdae16"
     },
     {
-      "id": "9b962edb-28b3-4784-8239-70cebfe78307",
-      "license": "Unlicense"
+      "id": "9b962edb-28b3-4784-8239-70cebfe78307"
     }
   ],
   "translations": {

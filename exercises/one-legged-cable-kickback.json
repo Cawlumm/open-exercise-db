@@ -3,7 +3,7 @@
   "slug": "one-legged-cable-kickback",
   "source_id": "One-Legged_Cable_Kickback",
   "created_at": "2026-08-15T19:30:59.299471Z",
-  "updated_at": "2026-08-15T19:30:59.299471Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "02b64f04-d963-4150-b655-c714e4fff4b3",
-      "license": "Unlicense"
+      "id": "02b64f04-d963-4150-b655-c714e4fff4b3"
     },
     {
-      "id": "61d73e18-2c10-461e-b4cd-b89877f42c76",
-      "license": "Unlicense"
+      "id": "61d73e18-2c10-461e-b4cd-b89877f42c76"
     }
   ],
   "translations": {

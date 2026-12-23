@@ -3,7 +3,7 @@
   "slug": "leverage-shoulder-press",
   "source_id": "Leverage_Shoulder_Press",
   "created_at": "2026-08-15T19:29:05.881384Z",
-  "updated_at": "2026-08-15T19:29:05.881384Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a7611bf9-79e9-478b-b879-fdf2979e308f",
-      "license": "Unlicense"
+      "id": "a7611bf9-79e9-478b-b879-fdf2979e308f"
     },
     {
-      "id": "6f04d0e5-6602-4515-bd38-da767c1f9d48",
-      "license": "Unlicense"
+      "id": "6f04d0e5-6602-4515-bd38-da767c1f9d48"
     }
   ],
   "translations": {

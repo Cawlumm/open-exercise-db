@@ -3,7 +3,7 @@
   "slug": "cable-iron-cross",
   "source_id": "Cable_Iron_Cross",
   "created_at": "2026-08-15T19:20:26.525395Z",
-  "updated_at": "2026-08-15T19:20:26.525395Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2ce175da-0910-40fc-b112-b4e261cfa66a",
-      "license": "Unlicense"
+      "id": "2ce175da-0910-40fc-b112-b4e261cfa66a"
     },
     {
-      "id": "1ba60b02-407c-4be0-a18c-e24f373e72a7",
-      "license": "Unlicense"
+      "id": "1ba60b02-407c-4be0-a18c-e24f373e72a7"
     }
   ],
   "translations": {

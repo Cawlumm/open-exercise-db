@@ -3,7 +3,7 @@
   "slug": "seated-good-mornings",
   "source_id": "Seated_Good_Mornings",
   "created_at": "2026-08-15T19:34:09.580914Z",
-  "updated_at": "2026-08-15T19:34:09.580914Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "glutes"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "49140309-1a62-45a7-936f-57f42723fd7d",
-      "license": "Unlicense"
+      "id": "49140309-1a62-45a7-936f-57f42723fd7d"
     },
     {
-      "id": "1d5d7418-41f4-4488-a74c-4b57c5afe51c",
-      "license": "Unlicense"
+      "id": "1d5d7418-41f4-4488-a74c-4b57c5afe51c"
     }
   ],
   "translations": {

@@ -3,23 +3,20 @@
   "slug": "lying-crossover",
   "source_id": "Lying_Crossover",
   "created_at": "2026-08-15T19:29:33.640466Z",
-  "updated_at": "2026-08-15T19:29:33.640466Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "body-only",
   "force": "static",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "50c1395b-f51b-497c-8b05-6f466c645ba0",
-      "license": "Unlicense"
+      "id": "50c1395b-f51b-497c-8b05-6f466c645ba0"
     },
     {
-      "id": "5b32e7a6-f653-426f-a1ff-9ce41570bbb7",
-      "license": "Unlicense"
+      "id": "5b32e7a6-f653-426f-a1ff-9ce41570bbb7"
     }
   ],
   "translations": {

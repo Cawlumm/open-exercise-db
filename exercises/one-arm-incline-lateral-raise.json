@@ -3,7 +3,7 @@
   "slug": "one-arm-incline-lateral-raise",
   "source_id": "One-Arm_Incline_Lateral_Raise",
   "created_at": "2026-08-15T19:30:34.079092Z",
-  "updated_at": "2026-08-15T19:30:34.079092Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5ede4e6b-1207-4001-bcc6-6e222fbddee3",
-      "license": "Unlicense"
+      "id": "5ede4e6b-1207-4001-bcc6-6e222fbddee3"
     },
     {
-      "id": "65341b05-24e2-4d12-9ec4-d8af6982f634",
-      "license": "Unlicense"
+      "id": "65341b05-24e2-4d12-9ec4-d8af6982f634"
     }
   ],
   "translations": {

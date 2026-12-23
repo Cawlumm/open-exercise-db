@@ -3,7 +3,7 @@
   "slug": "straight-arm-dumbbell-pullover",
   "source_id": "Straight-Arm_Dumbbell_Pullover",
   "created_at": "2026-08-15T19:37:36.461908Z",
-  "updated_at": "2026-08-15T19:37:36.461908Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "lats",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "202ebe15-cc1e-4cfa-81a4-8253b5fa0bd9",
-      "license": "Unlicense"
+      "id": "202ebe15-cc1e-4cfa-81a4-8253b5fa0bd9"
     },
     {
-      "id": "fb08661a-dcd6-4abb-9334-5409f65f148e",
-      "license": "Unlicense"
+      "id": "fb08661a-dcd6-4abb-9334-5409f65f148e"
     }
   ],
   "translations": {

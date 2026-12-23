@@ -3,7 +3,7 @@
   "slug": "circus-bell",
   "source_id": "Circus_Bell",
   "created_at": "2026-08-15T19:21:57.058257Z",
-  "updated_at": "2026-08-15T19:21:57.058257Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "forearms",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7ee1825c-aed6-4190-a99c-1598905f9685",
-      "license": "Unlicense"
+      "id": "7ee1825c-aed6-4190-a99c-1598905f9685"
     },
     {
-      "id": "fe4973b3-42e9-46cf-9a99-6574e08f8af0",
-      "license": "Unlicense"
+      "id": "fe4973b3-42e9-46cf-9a99-6574e08f8af0"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "upright-cable-row",
   "source_id": "Upright_Cable_Row",
   "created_at": "2026-08-15T19:38:38.231981Z",
-  "updated_at": "2026-08-15T19:38:38.231981Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "64fa77fd-3b60-4e4d-869a-7bc5dc28339e",
-      "license": "Unlicense"
+      "id": "64fa77fd-3b60-4e4d-869a-7bc5dc28339e"
     },
     {
-      "id": "fc0913dd-5358-4366-b264-dba06d8200af",
-      "license": "Unlicense"
+      "id": "fc0913dd-5358-4366-b264-dba06d8200af"
     }
   ],
   "translations": {

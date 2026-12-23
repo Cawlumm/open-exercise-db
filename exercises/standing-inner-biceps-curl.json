@@ -3,7 +3,7 @@
   "slug": "standing-inner-biceps-curl",
   "source_id": "Standing_Inner-Biceps_Curl",
   "created_at": "2026-08-15T19:36:57.251927Z",
-  "updated_at": "2026-08-15T19:36:57.251927Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fb236f6d-19c8-41c0-8c0c-c6b1539d48ca",
-      "license": "Unlicense"
+      "id": "fb236f6d-19c8-41c0-8c0c-c6b1539d48ca"
     },
     {
-      "id": "05325bfa-fa4b-41ef-8737-f51aa7b8378b",
-      "license": "Unlicense"
+      "id": "05325bfa-fa4b-41ef-8737-f51aa7b8378b"
     }
   ],
   "translations": {

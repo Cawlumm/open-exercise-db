@@ -3,7 +3,7 @@
   "slug": "band-good-morning-pull-through",
   "source_id": "Band_Good_Morning_Pull_Through",
   "created_at": "2026-08-15T19:17:45.331079Z",
-  "updated_at": "2026-08-15T19:17:45.331079Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "157a8c40-3410-4d7c-90b9-55dac5fb5a11",
-      "license": "Unlicense"
+      "id": "157a8c40-3410-4d7c-90b9-55dac5fb5a11"
     },
     {
-      "id": "8d513c7b-501d-4a80-a204-6e0d1528f531",
-      "license": "Unlicense"
+      "id": "8d513c7b-501d-4a80-a204-6e0d1528f531"
     }
   ],
   "translations": {

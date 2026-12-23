@@ -3,7 +3,7 @@
   "slug": "clean-from-blocks",
   "source_id": "Clean_from_Blocks",
   "created_at": "2026-08-15T19:22:10.465602Z",
-  "updated_at": "2026-08-15T19:22:10.465602Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "37672e5c-5672-41f8-9cdb-5b6cb7174c63",
-      "license": "Unlicense"
+      "id": "37672e5c-5672-41f8-9cdb-5b6cb7174c63"
     },
     {
-      "id": "e676cfd9-9c1c-42ce-8911-c05263c2e7e8",
-      "license": "Unlicense"
+      "id": "e676cfd9-9c1c-42ce-8911-c05263c2e7e8"
     }
   ],
   "translations": {

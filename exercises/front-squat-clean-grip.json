@@ -3,7 +3,7 @@
   "slug": "front-squat-clean-grip",
   "source_id": "Front_Squat_Clean_Grip",
   "created_at": "2026-08-15T19:26:19.611239Z",
-  "updated_at": "2026-08-15T19:26:19.611239Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c2b8c93c-1aab-4016-9afc-662689f53a4a",
-      "license": "Unlicense"
+      "id": "c2b8c93c-1aab-4016-9afc-662689f53a4a"
     },
     {
-      "id": "9769d123-f598-4280-939c-80f535c6a988",
-      "license": "Unlicense"
+      "id": "9769d123-f598-4280-939c-80f535c6a988"
     }
   ],
   "translations": {

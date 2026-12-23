@@ -3,7 +3,7 @@
   "slug": "mixed-grip-chin",
   "source_id": "Mixed_Grip_Chin",
   "created_at": "2026-08-15T19:30:07.292161Z",
-  "updated_at": "2026-08-15T19:30:07.292161Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f4e44b99-9830-401d-9c48-57bca5be667c",
-      "license": "Unlicense"
+      "id": "f4e44b99-9830-401d-9c48-57bca5be667c"
     },
     {
-      "id": "20904010-9d54-4aa6-a7d3-b6417cdf4a52",
-      "license": "Unlicense"
+      "id": "20904010-9d54-4aa6-a7d3-b6417cdf4a52"
     }
   ],
   "translations": {

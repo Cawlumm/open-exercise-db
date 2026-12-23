@@ -3,7 +3,7 @@
   "slug": "side-neck-stretch",
   "source_id": "Side_Neck_Stretch",
   "created_at": "2026-08-15T19:34:47.82118Z",
-  "updated_at": "2026-08-15T19:34:47.82118Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "neck",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "52ac8d57-b36f-4ccb-ad47-e37e4180ecb6",
-      "license": "Unlicense"
+      "id": "52ac8d57-b36f-4ccb-ad47-e37e4180ecb6"
     },
     {
-      "id": "ffbddbc4-afb3-4098-aaa0-797e8683d45d",
-      "license": "Unlicense"
+      "id": "ffbddbc4-afb3-4098-aaa0-797e8683d45d"
     }
   ],
   "translations": {

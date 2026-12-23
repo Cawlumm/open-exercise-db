@@ -3,7 +3,7 @@
   "slug": "battling-ropes",
   "source_id": "Battling_Ropes",
   "created_at": "2026-08-15T19:18:45.649739Z",
-  "updated_at": "2026-08-15T19:18:45.649739Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "459f6223-4643-4f76-b5f2-a2cc437190d7",
-      "license": "Unlicense"
+      "id": "459f6223-4643-4f76-b5f2-a2cc437190d7"
     },
     {
-      "id": "b5cd496e-93b9-428c-9306-c448397f7070",
-      "license": "Unlicense"
+      "id": "b5cd496e-93b9-428c-9306-c448397f7070"
     }
   ],
   "translations": {

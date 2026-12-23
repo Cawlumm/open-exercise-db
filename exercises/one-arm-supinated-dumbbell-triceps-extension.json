@@ -3,7 +3,7 @@
   "slug": "one-arm-supinated-dumbbell-triceps-extension",
   "source_id": "One_Arm_Supinated_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:31:09.843364Z",
-  "updated_at": "2026-08-15T19:31:09.843364Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c055e967-07a9-4f18-9574-c6ff3a5c7845",
-      "license": "Unlicense"
+      "id": "c055e967-07a9-4f18-9574-c6ff3a5c7845"
     },
     {
-      "id": "eae95c1a-bc29-474f-a6eb-92dfa92b510f",
-      "license": "Unlicense"
+      "id": "eae95c1a-bc29-474f-a6eb-92dfa92b510f"
     }
   ],
   "translations": {

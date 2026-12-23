@@ -3,7 +3,7 @@
   "slug": "close-grip-barbell-bench-press",
   "source_id": "Close-Grip_Barbell_Bench_Press",
   "created_at": "2026-08-15T19:22:14.477292Z",
-  "updated_at": "2026-08-15T19:22:14.477292Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "085e4f6b-343b-4eca-80d8-3343e8811e70",
-      "license": "Unlicense"
+      "id": "085e4f6b-343b-4eca-80d8-3343e8811e70"
     },
     {
-      "id": "c8a80d36-a830-4242-98da-61f652ba2bec",
-      "license": "Unlicense"
+      "id": "c8a80d36-a830-4242-98da-61f652ba2bec"
     }
   ],
   "translations": {

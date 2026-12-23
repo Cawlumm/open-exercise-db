@@ -3,7 +3,7 @@
   "slug": "spinal-stretch",
   "source_id": "Spinal_Stretch",
   "created_at": "2026-08-15T19:36:07.072761Z",
-  "updated_at": "2026-08-15T19:36:07.072761Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "lats",
@@ -16,16 +16,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e7c67589-8b0f-4d35-90db-50081d7f4b5b",
-      "license": "Unlicense"
+      "id": "e7c67589-8b0f-4d35-90db-50081d7f4b5b"
     },
     {
-      "id": "56b2b953-5da2-4a97-8693-507376ed6fc2",
-      "license": "Unlicense"
+      "id": "56b2b953-5da2-4a97-8693-507376ed6fc2"
     }
   ],
   "translations": {

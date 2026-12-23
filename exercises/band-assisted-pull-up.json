@@ -3,7 +3,7 @@
   "slug": "band-assisted-pull-up",
   "source_id": "Band_Assisted_Pull-Up",
   "created_at": "2026-08-15T19:17:41.535745Z",
-  "updated_at": "2026-08-15T19:17:41.535745Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "abdominals",
@@ -14,16 +14,13 @@
   "equipment": "other",
   "mechanic": "compound",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "27096268-2c88-40a4-9a04-58db63ceb40a",
-      "license": "Unlicense"
+      "id": "27096268-2c88-40a4-9a04-58db63ceb40a"
     },
     {
-      "id": "38370538-e144-47ed-87ef-93af576d00c1",
-      "license": "Unlicense"
+      "id": "38370538-e144-47ed-87ef-93af576d00c1"
     }
   ],
   "translations": {

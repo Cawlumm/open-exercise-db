@@ -3,7 +3,7 @@
   "slug": "standing-low-pulley-deltoid-raise",
   "source_id": "Standing_Low-Pulley_Deltoid_Raise",
   "created_at": "2026-08-15T19:37:02.401218Z",
-  "updated_at": "2026-08-15T19:37:02.401218Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8fdcff1b-28b2-47f3-bec3-ebddb846145f",
-      "license": "Unlicense"
+      "id": "8fdcff1b-28b2-47f3-bec3-ebddb846145f"
     },
     {
-      "id": "05e62130-e525-4825-9c8c-ff94962c9287",
-      "license": "Unlicense"
+      "id": "05e62130-e525-4825-9c8c-ff94962c9287"
     }
   ],
   "translations": {

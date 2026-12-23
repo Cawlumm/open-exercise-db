@@ -3,7 +3,7 @@
   "slug": "stairmaster",
   "source_id": "Stairmaster",
   "created_at": "2026-08-15T19:36:22.785714Z",
-  "updated_at": "2026-08-15T19:36:22.785714Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3deefd2b-b74a-42ce-8b1e-f514a0e6382e",
-      "license": "Unlicense"
+      "id": "3deefd2b-b74a-42ce-8b1e-f514a0e6382e"
     },
     {
-      "id": "7fe8bdf8-c8d2-4823-9a39-a756a8b84736",
-      "license": "Unlicense"
+      "id": "7fe8bdf8-c8d2-4823-9a39-a756a8b84736"
     }
   ],
   "translations": {

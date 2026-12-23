@@ -3,7 +3,7 @@
   "slug": "one-arm-kettlebell-para-press",
   "source_id": "One-Arm_Kettlebell_Para_Press",
   "created_at": "2026-08-15T19:30:41.775135Z",
-  "updated_at": "2026-08-15T19:30:41.775135Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "197c3481-bbc4-4acc-83d4-a8926afcd055",
-      "license": "Unlicense"
+      "id": "197c3481-bbc4-4acc-83d4-a8926afcd055"
     },
     {
-      "id": "5d81d56b-ab90-406b-89e6-772f666be49b",
-      "license": "Unlicense"
+      "id": "5d81d56b-ab90-406b-89e6-772f666be49b"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "reverse-machine-flyes",
   "source_id": "Reverse_Machine_Flyes",
   "created_at": "2026-08-15T19:33:08.795021Z",
-  "updated_at": "2026-08-15T19:33:08.795021Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0602a184-de34-4aa1-a7e0-161b5e99f29b",
-      "license": "Unlicense"
+      "id": "0602a184-de34-4aa1-a7e0-161b5e99f29b"
     },
     {
-      "id": "d54f9b30-54b4-43cb-a7e5-a645f7a7e76b",
-      "license": "Unlicense"
+      "id": "d54f9b30-54b4-43cb-a7e5-a645f7a7e76b"
     }
   ],
   "translations": {

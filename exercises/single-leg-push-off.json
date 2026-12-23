@@ -3,7 +3,7 @@
   "slug": "single-leg-push-off",
   "source_id": "Single_Leg_Push-off",
   "created_at": "2026-08-15T19:35:10.219036Z",
-  "updated_at": "2026-08-15T19:35:10.219036Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e564f046-8122-4617-8330-0dd025b39907",
-      "license": "Unlicense"
+      "id": "e564f046-8122-4617-8330-0dd025b39907"
     },
     {
-      "id": "6552fecb-3be1-4e00-be26-eb8d5cafbb76",
-      "license": "Unlicense"
+      "id": "6552fecb-3be1-4e00-be26-eb8d5cafbb76"
     }
   ],
   "translations": {

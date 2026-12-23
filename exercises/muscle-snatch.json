@@ -3,7 +3,7 @@
   "slug": "muscle-snatch",
   "source_id": "Muscle_Snatch",
   "created_at": "2026-08-15T19:30:12.466751Z",
-  "updated_at": "2026-08-15T19:30:12.466751Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "glutes",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ac6d7d30-2b1c-4563-8f39-2dcc5ba533ac",
-      "license": "Unlicense"
+      "id": "ac6d7d30-2b1c-4563-8f39-2dcc5ba533ac"
     },
     {
-      "id": "294f5a4a-7b25-4b64-a235-284dc3a780d9",
-      "license": "Unlicense"
+      "id": "294f5a4a-7b25-4b64-a235-284dc3a780d9"
     }
   ],
   "translations": {

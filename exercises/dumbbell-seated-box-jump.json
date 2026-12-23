@@ -3,7 +3,7 @@
   "slug": "dumbbell-seated-box-jump",
   "source_id": "Dumbbell_Seated_Box_Jump",
   "created_at": "2026-08-15T19:24:33.453394Z",
-  "updated_at": "2026-08-15T19:24:33.453394Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "591a00b1-c189-4df9-baad-585344111786",
-      "license": "Unlicense"
+      "id": "591a00b1-c189-4df9-baad-585344111786"
     },
     {
-      "id": "7c05adda-d7a4-4c5f-a150-8b54f75527d8",
-      "license": "Unlicense"
+      "id": "7c05adda-d7a4-4c5f-a150-8b54f75527d8"
     }
   ],
   "translations": {

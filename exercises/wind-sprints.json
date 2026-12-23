@@ -3,7 +3,7 @@
   "slug": "wind-sprints",
   "source_id": "Wind_Sprints",
   "created_at": "2026-08-15T19:39:11.715677Z",
-  "updated_at": "2026-08-15T19:39:11.715677Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1da6631f-24a5-4580-81d8-bb98803cb95c",
-      "license": "Unlicense"
+      "id": "1da6631f-24a5-4580-81d8-bb98803cb95c"
     },
     {
-      "id": "1c0df087-599c-4ec5-b4ec-5173e5fbb2b7",
-      "license": "Unlicense"
+      "id": "1c0df087-599c-4ec5-b4ec-5173e5fbb2b7"
     }
   ],
   "translations": {

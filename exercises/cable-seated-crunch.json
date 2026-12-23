@@ -3,7 +3,7 @@
   "slug": "cable-seated-crunch",
   "source_id": "Cable_Seated_Crunch",
   "created_at": "2026-08-15T19:20:51.977596Z",
-  "updated_at": "2026-08-15T19:20:51.977596Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "779233a0-8456-4bb5-853c-3b4f2e0d10f8",
-      "license": "Unlicense"
+      "id": "779233a0-8456-4bb5-853c-3b4f2e0d10f8"
     },
     {
-      "id": "507191bf-7e40-40e5-94dd-4364d4876560",
-      "license": "Unlicense"
+      "id": "507191bf-7e40-40e5-94dd-4364d4876560"
     }
   ],
   "translations": {

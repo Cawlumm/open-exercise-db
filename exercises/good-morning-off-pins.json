@@ -3,7 +3,7 @@
   "slug": "good-morning-off-pins",
   "source_id": "Good_Morning_off_Pins",
   "created_at": "2026-08-15T19:26:31.495443Z",
-  "updated_at": "2026-08-15T19:26:31.495443Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a06ee28f-b740-40a5-ab64-75b9a6ef9477",
-      "license": "Unlicense"
+      "id": "a06ee28f-b740-40a5-ab64-75b9a6ef9477"
     },
     {
-      "id": "f61e7bc2-dcbb-4cec-bcdc-f28b7e34963b",
-      "license": "Unlicense"
+      "id": "f61e7bc2-dcbb-4cec-bcdc-f28b7e34963b"
     }
   ],
   "translations": {

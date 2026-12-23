@@ -3,7 +3,7 @@
   "slug": "extended-range-one-arm-kettlebell-floor-press",
   "source_id": "Extended_Range_One-Arm_Kettlebell_Floor_Press",
   "created_at": "2026-08-15T19:25:15.565953Z",
-  "updated_at": "2026-08-15T19:25:15.565953Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "400c52e5-378a-4c49-91ba-efd3e2309128",
-      "license": "Unlicense"
+      "id": "400c52e5-378a-4c49-91ba-efd3e2309128"
     },
     {
-      "id": "c96e8fce-031f-438d-86de-662e2355b4f4",
-      "license": "Unlicense"
+      "id": "c96e8fce-031f-438d-86de-662e2355b4f4"
     }
   ],
   "translations": {

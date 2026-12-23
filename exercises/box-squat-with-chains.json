@@ -3,7 +3,7 @@
   "slug": "box-squat-with-chains",
   "source_id": "Box_Squat_with_Chains",
   "created_at": "2026-08-15T19:19:56.489108Z",
-  "updated_at": "2026-08-15T19:19:56.489108Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6e9f127b-d52b-4190-bc58-7b011c573f00",
-      "license": "Unlicense"
+      "id": "6e9f127b-d52b-4190-bc58-7b011c573f00"
     },
     {
-      "id": "802bf795-f30b-442c-93bd-c9a2f6d7c6ea",
-      "license": "Unlicense"
+      "id": "802bf795-f30b-442c-93bd-c9a2f6d7c6ea"
     }
   ],
   "translations": {

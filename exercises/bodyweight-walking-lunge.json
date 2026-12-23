@@ -3,7 +3,7 @@
   "slug": "bodyweight-walking-lunge",
   "source_id": "Bodyweight_Walking_Lunge",
   "created_at": "2026-08-15T19:19:40.654291Z",
-  "updated_at": "2026-08-15T19:19:40.654291Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ce22c0fe-64ec-426a-8bcf-cc60ceb904b3",
-      "license": "Unlicense"
+      "id": "ce22c0fe-64ec-426a-8bcf-cc60ceb904b3"
     },
     {
-      "id": "113be322-b58b-4ecc-8c1a-d868aaa0f9e2",
-      "license": "Unlicense"
+      "id": "113be322-b58b-4ecc-8c1a-d868aaa0f9e2"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "standing-dumbbell-triceps-extension",
   "source_id": "Standing_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:36:46.866695Z",
-  "updated_at": "2026-08-15T19:36:46.866695Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a1e26311-ef15-4776-b8a8-7e0d0a21e72d",
-      "license": "Unlicense"
+      "id": "a1e26311-ef15-4776-b8a8-7e0d0a21e72d"
     },
     {
-      "id": "35472e36-175e-4777-b2ee-392632509ae5",
-      "license": "Unlicense"
+      "id": "35472e36-175e-4777-b2ee-392632509ae5"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "seated-palms-down-barbell-wrist-curl",
   "source_id": "Seated_Palms-Down_Barbell_Wrist_Curl",
   "created_at": "2026-08-15T19:34:24.414048Z",
-  "updated_at": "2026-08-15T19:34:24.414048Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "415a9017-7452-4e21-8355-4a92eb3d65e7",
-      "license": "Unlicense"
+      "id": "415a9017-7452-4e21-8355-4a92eb3d65e7"
     },
     {
-      "id": "1af5cb8e-263a-46cb-be89-54d6130d4e64",
-      "license": "Unlicense"
+      "id": "1af5cb8e-263a-46cb-be89-54d6130d4e64"
     }
   ],
   "translations": {

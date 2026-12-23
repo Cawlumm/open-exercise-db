@@ -3,7 +3,7 @@
   "slug": "incline-barbell-triceps-extension",
   "source_id": "Incline_Barbell_Triceps_Extension",
   "created_at": "2026-08-15T19:27:15.946785Z",
-  "updated_at": "2026-08-15T19:27:15.946785Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a159eb7d-d8b4-4399-948d-61985c1cb825",
-      "license": "Unlicense"
+      "id": "a159eb7d-d8b4-4399-948d-61985c1cb825"
     },
     {
-      "id": "a1d99a73-fd2b-47c7-bdf9-eece5a07fe2c",
-      "license": "Unlicense"
+      "id": "a1d99a73-fd2b-47c7-bdf9-eece5a07fe2c"
     }
   ],
   "translations": {

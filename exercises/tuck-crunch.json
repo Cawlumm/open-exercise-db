@@ -3,7 +3,7 @@
   "slug": "tuck-crunch",
   "source_id": "Tuck_Crunch",
   "created_at": "2026-08-15T19:38:24.985756Z",
-  "updated_at": "2026-08-15T19:38:24.985756Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8c4d8259-3eee-48a5-9aff-56ae11e4df0d",
-      "license": "Unlicense"
+      "id": "8c4d8259-3eee-48a5-9aff-56ae11e4df0d"
     },
     {
-      "id": "d797fc8b-33c8-4e14-bded-72d49951d8ce",
-      "license": "Unlicense"
+      "id": "d797fc8b-33c8-4e14-bded-72d49951d8ce"
     }
   ],
   "translations": {

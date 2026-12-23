@@ -3,7 +3,7 @@
   "slug": "leverage-high-row",
   "source_id": "Leverage_High_Row",
   "created_at": "2026-08-15T19:29:01.891034Z",
-  "updated_at": "2026-08-15T19:29:01.891034Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "lats"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5d07b151-75c3-4e25-853a-7ffe231c4dae",
-      "license": "Unlicense"
+      "id": "5d07b151-75c3-4e25-853a-7ffe231c4dae"
     },
     {
-      "id": "2900c7be-e621-4b5e-95e2-f6876470f974",
-      "license": "Unlicense"
+      "id": "2900c7be-e621-4b5e-95e2-f6876470f974"
     }
   ],
   "translations": {

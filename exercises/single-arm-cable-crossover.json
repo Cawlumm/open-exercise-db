@@ -3,7 +3,7 @@
   "slug": "single-arm-cable-crossover",
   "source_id": "Single-Arm_Cable_Crossover",
   "created_at": "2026-08-15T19:34:54.36828Z",
-  "updated_at": "2026-08-15T19:34:54.36828Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b99473a5-14f6-49b8-8370-246dd308afec",
-      "license": "Unlicense"
+      "id": "b99473a5-14f6-49b8-8370-246dd308afec"
     },
     {
-      "id": "6285894e-152b-4ece-afd9-73097cc9f45f",
-      "license": "Unlicense"
+      "id": "6285894e-152b-4ece-afd9-73097cc9f45f"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "elliptical-trainer",
   "source_id": "Elliptical_Trainer",
   "created_at": "2026-08-15T19:25:08.997016Z",
-  "updated_at": "2026-08-15T19:25:08.997016Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6b20d632-3f7c-4a82-87e8-3733bb493a2d",
-      "license": "Unlicense"
+      "id": "6b20d632-3f7c-4a82-87e8-3733bb493a2d"
     },
     {
-      "id": "62257a30-de91-43c9-a596-c6da732cd017",
-      "license": "Unlicense"
+      "id": "62257a30-de91-43c9-a596-c6da732cd017"
     }
   ],
   "translations": {

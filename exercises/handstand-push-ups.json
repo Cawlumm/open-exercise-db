@@ -3,7 +3,7 @@
   "slug": "handstand-push-ups",
   "source_id": "Handstand_Push-Ups",
   "created_at": "2026-08-15T19:26:43.868502Z",
-  "updated_at": "2026-08-15T19:26:43.868502Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c6510638-32a3-405a-9eb3-397939768649",
-      "license": "Unlicense"
+      "id": "c6510638-32a3-405a-9eb3-397939768649"
     },
     {
-      "id": "4065ba5a-29d3-42ec-8703-1ac1e9c18567",
-      "license": "Unlicense"
+      "id": "4065ba5a-29d3-42ec-8703-1ac1e9c18567"
     }
   ],
   "translations": {

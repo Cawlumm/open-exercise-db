@@ -3,7 +3,7 @@
   "slug": "crossover-reverse-lunge",
   "source_id": "Crossover_Reverse_Lunge",
   "created_at": "2026-08-15T19:22:41.289956Z",
-  "updated_at": "2026-08-15T19:22:41.289956Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "abdominals",
@@ -16,16 +16,13 @@
   "equipment": "none",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "62ff0f46-4ea3-4ec9-b948-8d3963ea4cae",
-      "license": "Unlicense"
+      "id": "62ff0f46-4ea3-4ec9-b948-8d3963ea4cae"
     },
     {
-      "id": "3e0e74bc-00e6-4115-8f04-52904fd37b41",
-      "license": "Unlicense"
+      "id": "3e0e74bc-00e6-4115-8f04-52904fd37b41"
     }
   ],
   "translations": {

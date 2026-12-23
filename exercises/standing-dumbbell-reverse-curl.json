@@ -3,7 +3,7 @@
   "slug": "standing-dumbbell-reverse-curl",
   "source_id": "Standing_Dumbbell_Reverse_Curl",
   "created_at": "2026-08-15T19:36:44.284719Z",
-  "updated_at": "2026-08-15T19:36:44.284719Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "74524413-bccb-4c47-9be0-29bf7e882749",
-      "license": "Unlicense"
+      "id": "74524413-bccb-4c47-9be0-29bf7e882749"
     },
     {
-      "id": "684b3a6f-e9eb-459e-95a4-864671026b63",
-      "license": "Unlicense"
+      "id": "684b3a6f-e9eb-459e-95a4-864671026b63"
     }
   ],
   "translations": {

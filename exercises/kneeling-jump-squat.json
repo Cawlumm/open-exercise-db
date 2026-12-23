@@ -3,7 +3,7 @@
   "slug": "kneeling-jump-squat",
   "source_id": "Kneeling_Jump_Squat",
   "created_at": "2026-08-15T19:28:36.816455Z",
-  "updated_at": "2026-08-15T19:28:36.816455Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a09fb9d5-0173-4542-a1d9-f4b8d3ba3830",
-      "license": "Unlicense"
+      "id": "a09fb9d5-0173-4542-a1d9-f4b8d3ba3830"
     },
     {
-      "id": "1af2a002-771c-44b2-9582-8dfa8d9ad5fb",
-      "license": "Unlicense"
+      "id": "1af2a002-771c-44b2-9582-8dfa8d9ad5fb"
     }
   ],
   "translations": {

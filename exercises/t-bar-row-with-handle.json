@@ -3,7 +3,7 @@
   "slug": "t-bar-row-with-handle",
   "source_id": "T-Bar_Row_with_Handle",
   "created_at": "2026-08-15T19:38:01.183633Z",
-  "updated_at": "2026-08-15T19:38:01.183633Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "948497d0-1323-40ba-b4de-c1415e12dfb0",
-      "license": "Unlicense"
+      "id": "948497d0-1323-40ba-b4de-c1415e12dfb0"
     },
     {
-      "id": "deabfeec-c4c0-427f-9f14-4e03244f5148",
-      "license": "Unlicense"
+      "id": "deabfeec-c4c0-427f-9f14-4e03244f5148"
     }
   ],
   "translations": {

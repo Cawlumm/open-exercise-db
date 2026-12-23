@@ -3,7 +3,7 @@
   "slug": "bradford-rocky-presses",
   "source_id": "Bradford_Rocky_Presses",
   "created_at": "2026-08-15T19:20:00.408464Z",
-  "updated_at": "2026-08-15T19:20:00.408464Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ace013b3-7548-41d2-8315-026c3f9a5ff9",
-      "license": "Unlicense"
+      "id": "ace013b3-7548-41d2-8315-026c3f9a5ff9"
     },
     {
-      "id": "28202d4f-7cdb-4996-ad88-6cdbd17901c1",
-      "license": "Unlicense"
+      "id": "28202d4f-7cdb-4996-ad88-6cdbd17901c1"
     }
   ],
   "translations": {

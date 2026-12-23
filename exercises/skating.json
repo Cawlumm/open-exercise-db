@@ -3,7 +3,7 @@
   "slug": "skating",
   "source_id": "Skating",
   "created_at": "2026-08-15T19:35:14.188953Z",
-  "updated_at": "2026-08-15T19:35:14.188953Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -15,16 +15,13 @@
   "category": "cardio",
   "equipment": "other",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "493e1717-6b56-4e48-a5b9-14bd7dc6b133",
-      "license": "Unlicense"
+      "id": "493e1717-6b56-4e48-a5b9-14bd7dc6b133"
     },
     {
-      "id": "489b8810-7a86-4f4d-863f-b031e278464e",
-      "license": "Unlicense"
+      "id": "489b8810-7a86-4f4d-863f-b031e278464e"
     }
   ],
   "translations": {

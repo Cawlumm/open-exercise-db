@@ -3,7 +3,7 @@
   "slug": "supine-one-arm-overhead-throw",
   "source_id": "Supine_One-Arm_Overhead_Throw",
   "created_at": "2026-08-15T19:37:50.001346Z",
-  "updated_at": "2026-08-15T19:37:50.001346Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d377a8d6-25f7-4dac-8ca2-69a0b48274ae",
-      "license": "Unlicense"
+      "id": "d377a8d6-25f7-4dac-8ca2-69a0b48274ae"
     },
     {
-      "id": "fd899569-4ecf-4d1a-a8fd-c9f13fcca1d0",
-      "license": "Unlicense"
+      "id": "fd899569-4ecf-4d1a-a8fd-c9f13fcca1d0"
     }
   ],
   "translations": {

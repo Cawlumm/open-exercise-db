@@ -3,7 +3,7 @@
   "slug": "cross-body-crunch",
   "source_id": "Cross-Body_Crunch",
   "created_at": "2026-08-15T19:22:35.586096Z",
-  "updated_at": "2026-08-15T19:22:35.586096Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "99a01581-bfb6-474c-be36-e98578f03af5",
-      "license": "Unlicense"
+      "id": "99a01581-bfb6-474c-be36-e98578f03af5"
     },
     {
-      "id": "0fb6c936-7fcd-4730-853f-b44f9f074e7b",
-      "license": "Unlicense"
+      "id": "0fb6c936-7fcd-4730-853f-b44f9f074e7b"
     }
   ],
   "translations": {

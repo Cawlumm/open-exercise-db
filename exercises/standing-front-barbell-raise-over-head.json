@@ -3,7 +3,7 @@
   "slug": "standing-front-barbell-raise-over-head",
   "source_id": "Standing_Front_Barbell_Raise_Over_Head",
   "created_at": "2026-08-15T19:36:50.805373Z",
-  "updated_at": "2026-08-15T19:36:50.805373Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "023ba377-619e-4d01-ad6c-11e86a004659",
-      "license": "Unlicense"
+      "id": "023ba377-619e-4d01-ad6c-11e86a004659"
     },
     {
-      "id": "8367aa03-ccbf-4418-a745-12040b059dce",
-      "license": "Unlicense"
+      "id": "8367aa03-ccbf-4418-a745-12040b059dce"
     }
   ],
   "translations": {

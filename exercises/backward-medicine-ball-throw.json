@@ -3,7 +3,7 @@
   "slug": "backward-medicine-ball-throw",
   "source_id": "Backward_Medicine_Ball_Throw",
   "created_at": "2026-08-15T19:17:35.590429Z",
-  "updated_at": "2026-08-15T19:17:35.590429Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "plyometrics",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1b82e2e6-037b-46b9-be24-d350da8c395f",
-      "license": "Unlicense"
+      "id": "1b82e2e6-037b-46b9-be24-d350da8c395f"
     },
     {
-      "id": "061ce241-7a12-490d-9bff-c2289f5a3324",
-      "license": "Unlicense"
+      "id": "061ce241-7a12-490d-9bff-c2289f5a3324"
     }
   ],
   "translations": {

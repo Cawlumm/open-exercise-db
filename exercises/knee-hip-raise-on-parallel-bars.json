@@ -3,7 +3,7 @@
   "slug": "knee-hip-raise-on-parallel-bars",
   "source_id": "Knee_Hip_Raise_On_Parallel_Bars",
   "created_at": "2026-08-15T19:28:26.393952Z",
-  "updated_at": "2026-08-15T19:28:26.393952Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d94d94f7-a65d-46f6-805e-080609c659d3",
-      "license": "Unlicense"
+      "id": "d94d94f7-a65d-46f6-805e-080609c659d3"
     },
     {
-      "id": "39a5677f-e661-466e-af62-bb6c490b7470",
-      "license": "Unlicense"
+      "id": "39a5677f-e661-466e-af62-bb6c490b7470"
     }
   ],
   "translations": {

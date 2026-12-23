@@ -3,7 +3,7 @@
   "slug": "reverse-band-power-squat",
   "source_id": "Reverse_Band_Power_Squat",
   "created_at": "2026-08-15T19:32:53.509592Z",
-  "updated_at": "2026-08-15T19:32:53.509592Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "adductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0cacc753-048c-4815-ad2c-171068c97ca3",
-      "license": "Unlicense"
+      "id": "0cacc753-048c-4815-ad2c-171068c97ca3"
     },
     {
-      "id": "a270072a-adb5-4911-be92-32d1a24cbed5",
-      "license": "Unlicense"
+      "id": "a270072a-adb5-4911-be92-32d1a24cbed5"
     }
   ],
   "translations": {

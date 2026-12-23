@@ -3,7 +3,7 @@
   "slug": "reverse-band-bench-press",
   "source_id": "Reverse_Band_Bench_Press",
   "created_at": "2026-08-15T19:32:48.213332Z",
-  "updated_at": "2026-08-15T19:32:48.213332Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "499e9603-c191-4b46-bc6b-ac80379d3f39",
-      "license": "Unlicense"
+      "id": "499e9603-c191-4b46-bc6b-ac80379d3f39"
     },
     {
-      "id": "821e7090-f31c-4206-9e8c-d34d63dcca3d",
-      "license": "Unlicense"
+      "id": "821e7090-f31c-4206-9e8c-d34d63dcca3d"
     }
   ],
   "translations": {

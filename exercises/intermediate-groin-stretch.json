@@ -3,7 +3,7 @@
   "slug": "intermediate-groin-stretch",
   "source_id": "Intermediate_Groin_Stretch",
   "created_at": "2026-08-15T19:27:38.128256Z",
-  "updated_at": "2026-08-15T19:27:38.128256Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ab376f92-b01a-4ca5-9ef4-8cfb5b75d25d",
-      "license": "Unlicense"
+      "id": "ab376f92-b01a-4ca5-9ef4-8cfb5b75d25d"
     },
     {
-      "id": "49fb04d6-a67d-4f0a-a0b0-b4982ceb339f",
-      "license": "Unlicense"
+      "id": "49fb04d6-a67d-4f0a-a0b0-b4982ceb339f"
     }
   ],
   "translations": {

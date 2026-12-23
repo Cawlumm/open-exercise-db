@@ -3,7 +3,7 @@
   "slug": "lying-leg-curls",
   "source_id": "Lying_Leg_Curls",
   "created_at": "2026-08-15T19:29:42.976076Z",
-  "updated_at": "2026-08-15T19:29:42.976076Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d7fdd093-1ee2-4d19-a509-0880718eafe2",
-      "license": "Unlicense"
+      "id": "d7fdd093-1ee2-4d19-a509-0880718eafe2"
     },
     {
-      "id": "01bb672c-b348-4a00-8413-f3cd67df48dd",
-      "license": "Unlicense"
+      "id": "01bb672c-b348-4a00-8413-f3cd67df48dd"
     }
   ],
   "translations": {

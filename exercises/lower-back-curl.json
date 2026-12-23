@@ -3,23 +3,20 @@
   "slug": "lower-back-curl",
   "source_id": "Lower_Back_Curl",
   "created_at": "2026-08-15T19:29:21.900107Z",
-  "updated_at": "2026-08-15T19:29:21.900107Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "body-only",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6d46fdc2-ebda-41d6-86f2-5199d4cd9d57",
-      "license": "Unlicense"
+      "id": "6d46fdc2-ebda-41d6-86f2-5199d4cd9d57"
     },
     {
-      "id": "41b24edc-f186-4a29-9422-74fb3fde8ff9",
-      "license": "Unlicense"
+      "id": "41b24edc-f186-4a29-9422-74fb3fde8ff9"
     }
   ],
   "translations": {

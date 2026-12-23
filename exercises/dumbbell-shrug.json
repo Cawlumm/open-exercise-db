@@ -3,7 +3,7 @@
   "slug": "dumbbell-shrug",
   "source_id": "Dumbbell_Shrug",
   "created_at": "2026-08-15T19:24:39.146269Z",
-  "updated_at": "2026-08-15T19:24:39.146269Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "60a2b52e-298e-4c75-b575-69c5964d0aed",
-      "license": "Unlicense"
+      "id": "60a2b52e-298e-4c75-b575-69c5964d0aed"
     },
     {
-      "id": "b0dbc42f-7576-4127-b35d-51f38afa65b2",
-      "license": "Unlicense"
+      "id": "b0dbc42f-7576-4127-b35d-51f38afa65b2"
     }
   ],
   "translations": {

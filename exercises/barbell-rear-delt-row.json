@@ -3,7 +3,7 @@
   "slug": "barbell-rear-delt-row",
   "source_id": "Barbell_Rear_Delt_Row",
   "created_at": "2026-08-15T19:18:21.580716Z",
-  "updated_at": "2026-08-15T19:18:21.580716Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "982cf1cd-86b6-4bee-b17b-d491425b166e",
-      "license": "Unlicense"
+      "id": "982cf1cd-86b6-4bee-b17b-d491425b166e"
     },
     {
-      "id": "15993fbc-ba1e-4b24-af51-c0b09d97ad98",
-      "license": "Unlicense"
+      "id": "15993fbc-ba1e-4b24-af51-c0b09d97ad98"
     }
   ],
   "translations": {

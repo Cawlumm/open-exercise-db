@@ -3,7 +3,7 @@
   "slug": "dips-triceps-version",
   "source_id": "Dips_-_Triceps_Version",
   "created_at": "2026-08-15T19:23:31.046583Z",
-  "updated_at": "2026-08-15T19:23:31.046583Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0e43c091-5ae0-4e4b-b43c-783cbf806c08",
-      "license": "Unlicense"
+      "id": "0e43c091-5ae0-4e4b-b43c-783cbf806c08"
     },
     {
-      "id": "1469e974-2214-4872-b68b-aafc2d84c093",
-      "license": "Unlicense"
+      "id": "1469e974-2214-4872-b68b-aafc2d84c093"
     }
   ],
   "translations": {

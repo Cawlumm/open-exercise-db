@@ -3,7 +3,7 @@
   "slug": "barbell-shrug-behind-the-back",
   "source_id": "Barbell_Shrug_Behind_The_Back",
   "created_at": "2026-08-15T19:18:31.219858Z",
-  "updated_at": "2026-08-15T19:18:31.219858Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "forearms",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f40c3fd0-9fcf-4372-bc00-f670120194df",
-      "license": "Unlicense"
+      "id": "f40c3fd0-9fcf-4372-bc00-f670120194df"
     },
     {
-      "id": "4186bec3-c841-4440-b97f-15fd71fe5be4",
-      "license": "Unlicense"
+      "id": "4186bec3-c841-4440-b97f-15fd71fe5be4"
     }
   ],
   "translations": {

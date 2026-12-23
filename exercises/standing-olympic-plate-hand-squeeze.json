@@ -3,7 +3,7 @@
   "slug": "standing-olympic-plate-hand-squeeze",
   "source_id": "Standing_Olympic_Plate_Hand_Squeeze",
   "created_at": "2026-08-15T19:37:06.580715Z",
-  "updated_at": "2026-08-15T19:37:06.580715Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [
     "biceps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f6ef98f7-0fb8-41b8-a875-a3293a59139e",
-      "license": "Unlicense"
+      "id": "f6ef98f7-0fb8-41b8-a875-a3293a59139e"
     },
     {
-      "id": "7ec27594-1bb9-40bb-9ca3-171357acde68",
-      "license": "Unlicense"
+      "id": "7ec27594-1bb9-40bb-9ca3-171357acde68"
     }
   ],
   "translations": {

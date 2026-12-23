@@ -3,7 +3,7 @@
   "slug": "dumbbell-step-ups",
   "source_id": "Dumbbell_Step_Ups",
   "created_at": "2026-08-15T19:24:47.216396Z",
-  "updated_at": "2026-08-15T19:24:47.216396Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6ed81364-2c4b-4305-a373-320db8a5a91d",
-      "license": "Unlicense"
+      "id": "6ed81364-2c4b-4305-a373-320db8a5a91d"
     },
     {
-      "id": "bd3acf09-98a0-4c37-ba05-b5e348f4af9d",
-      "license": "Unlicense"
+      "id": "bd3acf09-98a0-4c37-ba05-b5e348f4af9d"
     }
   ],
   "translations": {

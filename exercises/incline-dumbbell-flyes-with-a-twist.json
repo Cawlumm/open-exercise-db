@@ -3,7 +3,7 @@
   "slug": "incline-dumbbell-flyes-with-a-twist",
   "source_id": "Incline_Dumbbell_Flyes_-_With_A_Twist",
   "created_at": "2026-08-15T19:27:25.292858Z",
-  "updated_at": "2026-08-15T19:27:25.292858Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "256db7a2-0387-493c-8d1a-4e4468af4490",
-      "license": "Unlicense"
+      "id": "256db7a2-0387-493c-8d1a-4e4468af4490"
     },
     {
-      "id": "c9beefe5-6af9-40a3-b466-508e8c522ea4",
-      "license": "Unlicense"
+      "id": "c9beefe5-6af9-40a3-b466-508e8c522ea4"
     }
   ],
   "translations": {

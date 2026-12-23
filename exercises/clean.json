@@ -3,7 +3,7 @@
   "slug": "clean",
   "source_id": "Clean",
   "created_at": "2026-08-15T19:21:58.887746Z",
-  "updated_at": "2026-08-15T19:21:58.887746Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "87ceb8c7-5864-41f0-9485-54559aef0258",
-      "license": "Unlicense"
+      "id": "87ceb8c7-5864-41f0-9485-54559aef0258"
     },
     {
-      "id": "2fc791dc-94af-467c-b785-ee70e46d2776",
-      "license": "Unlicense"
+      "id": "2fc791dc-94af-467c-b785-ee70e46d2776"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "front-incline-dumbbell-raise",
   "source_id": "Front_Incline_Dumbbell_Raise",
   "created_at": "2026-08-15T19:26:13.157716Z",
-  "updated_at": "2026-08-15T19:26:13.157716Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ef62fecd-8a81-47f2-8473-c3e444329d9a",
-      "license": "Unlicense"
+      "id": "ef62fecd-8a81-47f2-8473-c3e444329d9a"
     },
     {
-      "id": "9e4d58d2-fb56-4dbd-b9c1-b009dfb9820a",
-      "license": "Unlicense"
+      "id": "9e4d58d2-fb56-4dbd-b9c1-b009dfb9820a"
     }
   ],
   "translations": {

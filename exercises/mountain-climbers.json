@@ -3,7 +3,7 @@
   "slug": "mountain-climbers",
   "source_id": "Mountain_Climbers",
   "created_at": "2026-08-15T19:30:09.806012Z",
-  "updated_at": "2026-08-15T19:30:09.806012Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "031cac34-a5ef-4afe-9cb5-a9bdef1f6a93",
-      "license": "Unlicense"
+      "id": "031cac34-a5ef-4afe-9cb5-a9bdef1f6a93"
     },
     {
-      "id": "f420f39f-8fd4-4c31-93e3-8c58c47f61fa",
-      "license": "Unlicense"
+      "id": "f420f39f-8fd4-4c31-93e3-8c58c47f61fa"
     }
   ],
   "translations": {

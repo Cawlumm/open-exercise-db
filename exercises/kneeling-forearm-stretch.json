@@ -3,7 +3,7 @@
   "slug": "kneeling-forearm-stretch",
   "source_id": "Kneeling_Forearm_Stretch",
   "created_at": "2026-08-15T19:28:33.190876Z",
-  "updated_at": "2026-08-15T19:28:33.190876Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7d358dce-551a-4c33-b183-09cd6eec0135",
-      "license": "Unlicense"
+      "id": "7d358dce-551a-4c33-b183-09cd6eec0135"
     },
     {
-      "id": "4128afb2-e9a1-4096-b8ae-4a45a919c891",
-      "license": "Unlicense"
+      "id": "4128afb2-e9a1-4096-b8ae-4a45a919c891"
     }
   ],
   "translations": {

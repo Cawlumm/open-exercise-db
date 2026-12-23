@@ -3,7 +3,7 @@
   "slug": "gironda-sternum-chins",
   "source_id": "Gironda_Sternum_Chins",
   "created_at": "2026-08-15T19:26:24.834778Z",
-  "updated_at": "2026-08-15T19:26:24.834778Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "618910dc-280d-46fe-9a3d-220c4c9f91ca",
-      "license": "Unlicense"
+      "id": "618910dc-280d-46fe-9a3d-220c4c9f91ca"
     },
     {
-      "id": "69254e05-9731-4207-b379-5a2afae648de",
-      "license": "Unlicense"
+      "id": "69254e05-9731-4207-b379-5a2afae648de"
     }
   ],
   "translations": {

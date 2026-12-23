@@ -3,7 +3,7 @@
   "slug": "kneeling-arm-drill",
   "source_id": "Kneeling_Arm_Drill",
   "created_at": "2026-08-15T19:28:29.138711Z",
-  "updated_at": "2026-08-15T19:28:29.138711Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "04ed2245-4c45-4b44-b691-13c9b9ff28f7",
-      "license": "Unlicense"
+      "id": "04ed2245-4c45-4b44-b691-13c9b9ff28f7"
     },
     {
-      "id": "19e1b0a2-17e1-4a0d-b5e5-02abbdbc788c",
-      "license": "Unlicense"
+      "id": "19e1b0a2-17e1-4a0d-b5e5-02abbdbc788c"
     }
   ],
   "translations": {

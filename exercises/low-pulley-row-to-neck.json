@@ -3,7 +3,7 @@
   "slug": "low-pulley-row-to-neck",
   "source_id": "Low_Pulley_Row_To_Neck",
   "created_at": "2026-08-15T19:29:19.503546Z",
-  "updated_at": "2026-08-15T19:29:19.503546Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f98c927b-a78a-446e-ac20-7a6c3e0cd756",
-      "license": "Unlicense"
+      "id": "f98c927b-a78a-446e-ac20-7a6c3e0cd756"
     },
     {
-      "id": "6c3ec5bd-d897-465d-9160-6d1cbe6b20d6",
-      "license": "Unlicense"
+      "id": "6c3ec5bd-d897-465d-9160-6d1cbe6b20d6"
     }
   ],
   "translations": {

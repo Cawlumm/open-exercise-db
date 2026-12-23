@@ -3,7 +3,7 @@
   "slug": "barbell-shoulder-press",
   "source_id": "Barbell_Shoulder_Press",
   "created_at": "2026-08-15T19:18:27.419115Z",
-  "updated_at": "2026-08-15T19:18:27.419115Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d07ca870-3669-4d6b-8f07-31c0106a093a",
-      "license": "Unlicense"
+      "id": "d07ca870-3669-4d6b-8f07-31c0106a093a"
     },
     {
-      "id": "4e98c2b7-987e-4b72-ba48-5618ab1e7364",
-      "license": "Unlicense"
+      "id": "4e98c2b7-987e-4b72-ba48-5618ab1e7364"
     }
   ],
   "translations": {

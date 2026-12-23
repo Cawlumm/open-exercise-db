@@ -3,7 +3,7 @@
   "slug": "isometric-neck-exercise-front-and-back",
   "source_id": "Isometric_Neck_Exercise_-_Front_And_Back",
   "created_at": "2026-08-15T19:27:48.698369Z",
-  "updated_at": "2026-08-15T19:27:48.698369Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "neck",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d3db8ffc-b55b-495d-99e8-bde3635e984c",
-      "license": "Unlicense"
+      "id": "d3db8ffc-b55b-495d-99e8-bde3635e984c"
     },
     {
-      "id": "7dbf39ce-615d-4e62-be94-b98dde0cfa19",
-      "license": "Unlicense"
+      "id": "7dbf39ce-615d-4e62-be94-b98dde0cfa19"
     }
   ],
   "translations": {

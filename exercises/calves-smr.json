@@ -3,23 +3,20 @@
   "slug": "calves-smr",
   "source_id": "Calves-SMR",
   "created_at": "2026-08-15T19:21:16.085402Z",
-  "updated_at": "2026-08-15T19:21:16.085402Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "foam-roll",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fefe7c4b-8071-4cdf-8bc3-017aa046aa86",
-      "license": "Unlicense"
+      "id": "fefe7c4b-8071-4cdf-8bc3-017aa046aa86"
     },
     {
-      "id": "6518c805-bdf2-42aa-9652-4086a7f272fb",
-      "license": "Unlicense"
+      "id": "6518c805-bdf2-42aa-9652-4086a7f272fb"
     }
   ],
   "translations": {

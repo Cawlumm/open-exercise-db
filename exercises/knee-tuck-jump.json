@@ -3,7 +3,7 @@
   "slug": "knee-tuck-jump",
   "source_id": "Knee_Tuck_Jump",
   "created_at": "2026-08-15T19:28:27.616428Z",
-  "updated_at": "2026-08-15T19:28:27.616428Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bab82e5d-7075-4acc-afd8-7f42122e5042",
-      "license": "Unlicense"
+      "id": "bab82e5d-7075-4acc-afd8-7f42122e5042"
     },
     {
-      "id": "94a01f13-50a8-4707-bc6a-79644390ce94",
-      "license": "Unlicense"
+      "id": "94a01f13-50a8-4707-bc6a-79644390ce94"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "standing-military-press",
   "source_id": "Standing_Military_Press",
   "created_at": "2026-08-15T19:37:05.274048Z",
-  "updated_at": "2026-08-15T19:37:05.274048Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3cb2ac3f-d65a-4c76-997c-360cad04cb4c",
-      "license": "Unlicense"
+      "id": "3cb2ac3f-d65a-4c76-997c-360cad04cb4c"
     },
     {
-      "id": "35d6a65f-2b14-4c30-8d4e-e4c95e747733",
-      "license": "Unlicense"
+      "id": "35d6a65f-2b14-4c30-8d4e-e4c95e747733"
     }
   ],
   "translations": {

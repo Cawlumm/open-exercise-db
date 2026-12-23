@@ -3,7 +3,7 @@
   "slug": "decline-barbell-bench-press",
   "source_id": "Decline_Barbell_Bench_Press",
   "created_at": "2026-08-15T19:23:00.78022Z",
-  "updated_at": "2026-08-15T19:23:00.78022Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "dea57eb9-f2be-4efa-9d57-45dd9a36a46f",
-      "license": "Unlicense"
+      "id": "dea57eb9-f2be-4efa-9d57-45dd9a36a46f"
     },
     {
-      "id": "de4830c1-879e-40aa-9a20-0309e57cbd21",
-      "license": "Unlicense"
+      "id": "de4830c1-879e-40aa-9a20-0309e57cbd21"
     }
   ],
   "translations": {

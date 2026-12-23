@@ -3,7 +3,7 @@
   "slug": "kneeling-single-arm-high-pulley-row",
   "source_id": "Kneeling_Single-Arm_High_Pulley_Row",
   "created_at": "2026-08-15T19:28:38.051543Z",
-  "updated_at": "2026-08-15T19:28:38.051543Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6f6c5a3b-f9d2-4c7d-9960-f15d6331bd0e",
-      "license": "Unlicense"
+      "id": "6f6c5a3b-f9d2-4c7d-9960-f15d6331bd0e"
     },
     {
-      "id": "a71644b7-ac7c-4e38-9108-c0f3c3aa6854",
-      "license": "Unlicense"
+      "id": "a71644b7-ac7c-4e38-9108-c0f3c3aa6854"
     }
   ],
   "translations": {

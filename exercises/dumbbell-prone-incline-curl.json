@@ -3,7 +3,7 @@
   "slug": "dumbbell-prone-incline-curl",
   "source_id": "Dumbbell_Prone_Incline_Curl",
   "created_at": "2026-08-15T19:24:25.505862Z",
-  "updated_at": "2026-08-15T19:24:25.505862Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "cf95c6dd-57a7-49a6-b179-f76fb2f3a69e",
-      "license": "Unlicense"
+      "id": "cf95c6dd-57a7-49a6-b179-f76fb2f3a69e"
     },
     {
-      "id": "eaa7d3c1-1624-404e-84c6-e226f8a96499",
-      "license": "Unlicense"
+      "id": "eaa7d3c1-1624-404e-84c6-e226f8a96499"
     }
   ],
   "translations": {

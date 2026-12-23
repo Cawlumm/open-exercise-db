@@ -3,7 +3,7 @@
   "slug": "backward-drag",
   "source_id": "Backward_Drag",
   "created_at": "2026-08-15T19:17:33.37115Z",
-  "updated_at": "2026-08-15T19:17:33.37115Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "22b750b4-d70a-4bab-950d-f2d89d0f7112",
-      "license": "Unlicense"
+      "id": "22b750b4-d70a-4bab-950d-f2d89d0f7112"
     },
     {
-      "id": "70ecf31a-761d-4935-8cb6-d33c78e6fc84",
-      "license": "Unlicense"
+      "id": "70ecf31a-761d-4935-8cb6-d33c78e6fc84"
     }
   ],
   "translations": {

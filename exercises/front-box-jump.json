@@ -3,7 +3,7 @@
   "slug": "front-box-jump",
   "source_id": "Front_Box_Jump",
   "created_at": "2026-08-15T19:26:05.267592Z",
-  "updated_at": "2026-08-15T19:26:05.267592Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e642559f-3da6-4cb6-88a3-a94c0ab9cc59",
-      "license": "Unlicense"
+      "id": "e642559f-3da6-4cb6-88a3-a94c0ab9cc59"
     },
     {
-      "id": "8de4eebd-9992-4889-b486-930f5ebc1b0a",
-      "license": "Unlicense"
+      "id": "8de4eebd-9992-4889-b486-930f5ebc1b0a"
     }
   ],
   "translations": {

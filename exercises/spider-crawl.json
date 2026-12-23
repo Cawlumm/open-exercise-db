@@ -3,7 +3,7 @@
   "slug": "spider-crawl",
   "source_id": "Spider_Crawl",
   "created_at": "2026-08-15T19:36:04.403661Z",
-  "updated_at": "2026-08-15T19:36:04.403661Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f9120434-979c-4a97-a201-44d18afb3c64",
-      "license": "Unlicense"
+      "id": "f9120434-979c-4a97-a201-44d18afb3c64"
     },
     {
-      "id": "a53d571f-617f-486c-9e27-1864ee5afe94",
-      "license": "Unlicense"
+      "id": "a53d571f-617f-486c-9e27-1864ee5afe94"
     }
   ],
   "translations": {

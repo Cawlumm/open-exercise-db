@@ -3,23 +3,20 @@
   "slug": "side-leg-raises",
   "source_id": "Side_Leg_Raises",
   "created_at": "2026-08-15T19:34:45.260261Z",
-  "updated_at": "2026-08-15T19:34:45.260261Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "body-only",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "34918607-fae7-4f3e-9b97-1fae75665279",
-      "license": "Unlicense"
+      "id": "34918607-fae7-4f3e-9b97-1fae75665279"
     },
     {
-      "id": "da9ecc59-fdab-43b8-a85d-97101753e8a4",
-      "license": "Unlicense"
+      "id": "da9ecc59-fdab-43b8-a85d-97101753e8a4"
     }
   ],
   "translations": {

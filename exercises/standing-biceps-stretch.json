@@ -3,7 +3,7 @@
   "slug": "standing-biceps-stretch",
   "source_id": "Standing_Biceps_Stretch",
   "created_at": "2026-08-15T19:36:32.042718Z",
-  "updated_at": "2026-08-15T19:36:32.042718Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9d3fa125-980f-4679-9bb1-0fc4b0a9d27c",
-      "license": "Unlicense"
+      "id": "9d3fa125-980f-4679-9bb1-0fc4b0a9d27c"
     },
     {
-      "id": "7eb81fa1-cf56-452f-ad35-a2495884ae1a",
-      "license": "Unlicense"
+      "id": "7eb81fa1-cf56-452f-ad35-a2495884ae1a"
     }
   ],
   "translations": {

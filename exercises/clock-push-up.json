@@ -3,7 +3,7 @@
   "slug": "clock-push-up",
   "source_id": "Clock_Push-Up",
   "created_at": "2026-08-15T19:22:12.297691Z",
-  "updated_at": "2026-08-15T19:22:12.297691Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8f47a401-7a40-4a18-8896-4546a752d057",
-      "license": "Unlicense"
+      "id": "8f47a401-7a40-4a18-8896-4546a752d057"
     },
     {
-      "id": "4ec12bee-92ab-45d4-9bde-041e8464d392",
-      "license": "Unlicense"
+      "id": "4ec12bee-92ab-45d4-9bde-041e8464d392"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "plank",
   "source_id": "Plank",
   "created_at": "2026-08-15T19:31:49.322086Z",
-  "updated_at": "2026-08-15T19:31:49.322086Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4516e6eb-5028-4b73-b689-b676d37896e8",
-      "license": "Unlicense"
+      "id": "4516e6eb-5028-4b73-b689-b676d37896e8"
     },
     {
-      "id": "737c41c0-59ab-43f8-8519-a0ff5cc0657b",
-      "license": "Unlicense"
+      "id": "737c41c0-59ab-43f8-8519-a0ff5cc0657b"
     }
   ],
   "translations": {

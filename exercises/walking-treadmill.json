@@ -3,7 +3,7 @@
   "slug": "walking-treadmill",
   "source_id": "Walking_Treadmill",
   "created_at": "2026-08-15T19:38:46.23611Z",
-  "updated_at": "2026-08-15T19:38:46.23611Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7c7dcd0c-e075-424e-a40d-404896a8cf2e",
-      "license": "Unlicense"
+      "id": "7c7dcd0c-e075-424e-a40d-404896a8cf2e"
     },
     {
-      "id": "b7ca43ca-b676-4f6c-9f0f-b61037ca0d38",
-      "license": "Unlicense"
+      "id": "b7ca43ca-b676-4f6c-9f0f-b61037ca0d38"
     }
   ],
   "translations": {

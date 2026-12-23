@@ -3,7 +3,7 @@
   "slug": "smith-machine-hang-power-clean",
   "source_id": "Smith_Machine_Hang_Power_Clean",
   "created_at": "2026-08-15T19:35:34.129141Z",
-  "updated_at": "2026-08-15T19:35:34.129141Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "glutes",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6e7c9872-fbee-4054-9970-7466ce22a499",
-      "license": "Unlicense"
+      "id": "6e7c9872-fbee-4054-9970-7466ce22a499"
     },
     {
-      "id": "d5286d05-6b3f-4dfe-a51a-2b98030596cd",
-      "license": "Unlicense"
+      "id": "d5286d05-6b3f-4dfe-a51a-2b98030596cd"
     }
   ],
   "translations": {

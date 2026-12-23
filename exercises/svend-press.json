@@ -3,7 +3,7 @@
   "slug": "svend-press",
   "source_id": "Svend_Press",
   "created_at": "2026-08-15T19:37:59.926006Z",
-  "updated_at": "2026-08-15T19:37:59.926006Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "forearms",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "dd1c9cb4-ee7d-40fa-8710-dc0802bf3f53",
-      "license": "Unlicense"
+      "id": "dd1c9cb4-ee7d-40fa-8710-dc0802bf3f53"
     },
     {
-      "id": "e8542561-531f-4d04-8a5d-8eb630054ba1",
-      "license": "Unlicense"
+      "id": "e8542561-531f-4d04-8a5d-8eb630054ba1"
     }
   ],
   "translations": {

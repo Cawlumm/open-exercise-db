@@ -3,7 +3,7 @@
   "slug": "dumbbell-bicep-curl",
   "source_id": "Dumbbell_Bicep_Curl",
   "created_at": "2026-08-15T19:23:57.987525Z",
-  "updated_at": "2026-08-15T19:23:57.987525Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9a122260-4f4f-48ba-b42d-6809ce93906c",
-      "license": "Unlicense"
+      "id": "9a122260-4f4f-48ba-b42d-6809ce93906c"
     },
     {
-      "id": "3aa20f1f-5704-472b-bb0b-676f7ec665c0",
-      "license": "Unlicense"
+      "id": "3aa20f1f-5704-472b-bb0b-676f7ec665c0"
     }
   ],
   "translations": {

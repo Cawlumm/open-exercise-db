@@ -3,7 +3,7 @@
   "slug": "russian-twist",
   "source_id": "Russian_Twist",
   "created_at": "2026-08-15T19:33:34.882639Z",
-  "updated_at": "2026-08-15T19:33:34.882639Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "lower-back"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e51de217-a916-4fd7-a2a4-f78a86fa363d",
-      "license": "Unlicense"
+      "id": "e51de217-a916-4fd7-a2a4-f78a86fa363d"
     },
     {
-      "id": "928fce8a-ac0c-44e1-bc9d-b9e021603a2f",
-      "license": "Unlicense"
+      "id": "928fce8a-ac0c-44e1-bc9d-b9e021603a2f"
     }
   ],
   "translations": {

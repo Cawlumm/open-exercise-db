@@ -3,7 +3,7 @@
   "slug": "isometric-neck-exercise-sides",
   "source_id": "Isometric_Neck_Exercise_-_Sides",
   "created_at": "2026-08-15T19:27:50.002825Z",
-  "updated_at": "2026-08-15T19:27:50.002825Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "neck",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5fd19d5e-1a1a-487a-a74d-6cf16e456de9",
-      "license": "Unlicense"
+      "id": "5fd19d5e-1a1a-487a-a74d-6cf16e456de9"
     },
     {
-      "id": "10a82c5a-4eb6-44b5-b10a-6c30ea44edd4",
-      "license": "Unlicense"
+      "id": "10a82c5a-4eb6-44b5-b10a-6c30ea44edd4"
     }
   ],
   "translations": {

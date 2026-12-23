@@ -3,7 +3,7 @@
   "slug": "kettlebell-seated-press",
   "source_id": "Kettlebell_Seated_Press",
   "created_at": "2026-08-15T19:28:13.429573Z",
-  "updated_at": "2026-08-15T19:28:13.429573Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d6a8c67f-bf87-40b8-8aa5-901c187f49cf",
-      "license": "Unlicense"
+      "id": "d6a8c67f-bf87-40b8-8aa5-901c187f49cf"
     },
     {
-      "id": "de931881-1400-49b2-98fc-fde1479d8794",
-      "license": "Unlicense"
+      "id": "de931881-1400-49b2-98fc-fde1479d8794"
     }
   ],
   "translations": {

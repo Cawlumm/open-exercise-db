@@ -3,7 +3,7 @@
   "slug": "clean-shrug",
   "source_id": "Clean_Shrug",
   "created_at": "2026-08-15T19:22:04.622293Z",
-  "updated_at": "2026-08-15T19:22:04.622293Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "forearms",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8665e869-78c7-4b82-b542-a52f578691aa",
-      "license": "Unlicense"
+      "id": "8665e869-78c7-4b82-b542-a52f578691aa"
     },
     {
-      "id": "470a7f17-040a-42fa-9937-fcee41bd5e80",
-      "license": "Unlicense"
+      "id": "470a7f17-040a-42fa-9937-fcee41bd5e80"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "stiff-legged-dumbbell-deadlift",
   "source_id": "Stiff-Legged_Dumbbell_Deadlift",
   "created_at": "2026-08-15T19:37:32.206444Z",
-  "updated_at": "2026-08-15T19:37:32.206444Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7dce2942-4158-43ef-8fe1-d2fdc6f64aac",
-      "license": "Unlicense"
+      "id": "7dce2942-4158-43ef-8fe1-d2fdc6f64aac"
     },
     {
-      "id": "24788589-e266-462f-a2ef-7dd60f4b2953",
-      "license": "Unlicense"
+      "id": "24788589-e266-462f-a2ef-7dd60f4b2953"
     }
   ],
   "translations": {

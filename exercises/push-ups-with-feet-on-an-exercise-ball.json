@@ -3,7 +3,7 @@
   "slug": "push-ups-with-feet-on-an-exercise-ball",
   "source_id": "Push-Ups_With_Feet_On_An_Exercise_Ball",
   "created_at": "2026-08-15T19:32:24.10042Z",
-  "updated_at": "2026-08-15T19:32:24.10042Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "16028099-06d8-4d89-9e4c-e79208523b0a",
-      "license": "Unlicense"
+      "id": "16028099-06d8-4d89-9e4c-e79208523b0a"
     },
     {
-      "id": "499082e0-20e9-46fa-b7f2-63ebb675d688",
-      "license": "Unlicense"
+      "id": "499082e0-20e9-46fa-b7f2-63ebb675d688"
     }
   ],
   "translations": {

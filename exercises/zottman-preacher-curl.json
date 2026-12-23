@@ -3,7 +3,7 @@
   "slug": "zottman-preacher-curl",
   "source_id": "Zottman_Preacher_Curl",
   "created_at": "2026-08-15T19:39:23.535702Z",
-  "updated_at": "2026-08-15T19:39:23.535702Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fd518b5e-f49f-4a2a-bb03-af1453b9d12b",
-      "license": "Unlicense"
+      "id": "fd518b5e-f49f-4a2a-bb03-af1453b9d12b"
     },
     {
-      "id": "91d48d16-c09b-4913-8644-a29f344279b9",
-      "license": "Unlicense"
+      "id": "91d48d16-c09b-4913-8644-a29f344279b9"
     }
   ],
   "translations": {

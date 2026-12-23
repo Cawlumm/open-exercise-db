@@ -3,7 +3,7 @@
   "slug": "standing-bradford-press",
   "source_id": "Standing_Bradford_Press",
   "created_at": "2026-08-15T19:36:33.244027Z",
-  "updated_at": "2026-08-15T19:36:33.244027Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e6f79d8b-c42b-4246-9715-e2563bc5427a",
-      "license": "Unlicense"
+      "id": "e6f79d8b-c42b-4246-9715-e2563bc5427a"
     },
     {
-      "id": "d6fae648-99e3-44d9-9b9e-75986a58816b",
-      "license": "Unlicense"
+      "id": "d6fae648-99e3-44d9-9b9e-75986a58816b"
     }
   ],
   "translations": {

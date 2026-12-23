@@ -3,23 +3,20 @@
   "slug": "ankle-on-the-knee",
   "source_id": "Ankle_On_The_Knee",
   "created_at": "2026-08-15T19:17:13.64912Z",
-  "updated_at": "2026-08-15T19:17:13.64912Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "93e7aee5-5e7a-46a1-8e96-bb7c93f7b221",
-      "license": "Unlicense"
+      "id": "93e7aee5-5e7a-46a1-8e96-bb7c93f7b221"
     },
     {
-      "id": "6f7ad4bd-3154-4565-98f6-46556dee1713",
-      "license": "Unlicense"
+      "id": "6f7ad4bd-3154-4565-98f6-46556dee1713"
     }
   ],
   "translations": {

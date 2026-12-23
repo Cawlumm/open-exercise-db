@@ -3,7 +3,7 @@
   "slug": "jerk-dip-squat",
   "source_id": "Jerk_Dip_Squat",
   "created_at": "2026-08-15T19:27:58.941873Z",
-  "updated_at": "2026-08-15T19:27:58.941873Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d39b3e51-7cd3-402a-a2bb-cd9880becde2",
-      "license": "Unlicense"
+      "id": "d39b3e51-7cd3-402a-a2bb-cd9880becde2"
     },
     {
-      "id": "00c4a234-741f-4c9b-aa99-3842270c0790",
-      "license": "Unlicense"
+      "id": "00c4a234-741f-4c9b-aa99-3842270c0790"
     }
   ],
   "translations": {

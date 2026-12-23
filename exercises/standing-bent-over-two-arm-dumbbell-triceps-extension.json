@@ -3,7 +3,7 @@
   "slug": "standing-bent-over-two-arm-dumbbell-triceps-extension",
   "source_id": "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:36:29.463649Z",
-  "updated_at": "2026-08-15T19:36:29.463649Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2641f8e4-51f2-401a-b102-d9318a6f6115",
-      "license": "Unlicense"
+      "id": "2641f8e4-51f2-401a-b102-d9318a6f6115"
     },
     {
-      "id": "853ed156-810b-4f75-925e-9f4f2f3d5d0b",
-      "license": "Unlicense"
+      "id": "853ed156-810b-4f75-925e-9f4f2f3d5d0b"
     }
   ],
   "translations": {

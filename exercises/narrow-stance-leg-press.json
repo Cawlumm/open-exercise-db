@@ -3,7 +3,7 @@
   "slug": "narrow-stance-leg-press",
   "source_id": "Narrow_Stance_Leg_Press",
   "created_at": "2026-08-15T19:30:16.348418Z",
-  "updated_at": "2026-08-15T19:30:16.348418Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1a1c1ee0-29b8-42c9-913c-d7a434532382",
-      "license": "Unlicense"
+      "id": "1a1c1ee0-29b8-42c9-913c-d7a434532382"
     },
     {
-      "id": "d3377a91-6747-4619-aac0-d41dc7872961",
-      "license": "Unlicense"
+      "id": "d3377a91-6747-4619-aac0-d41dc7872961"
     }
   ],
   "translations": {

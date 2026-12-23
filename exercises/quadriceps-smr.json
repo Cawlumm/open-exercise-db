@@ -3,7 +3,7 @@
   "slug": "quadriceps-smr",
   "source_id": "Quadriceps-SMR",
   "created_at": "2026-08-15T19:32:35.561078Z",
-  "updated_at": "2026-08-15T19:32:35.561078Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "08f79b8f-d635-4c05-8552-fc301900fc99",
-      "license": "Unlicense"
+      "id": "08f79b8f-d635-4c05-8552-fc301900fc99"
     },
     {
-      "id": "ae67a1a5-cfc6-43d5-b306-7ea64c6dc0f6",
-      "license": "Unlicense"
+      "id": "ae67a1a5-cfc6-43d5-b306-7ea64c6dc0f6"
     }
   ],
   "translations": {

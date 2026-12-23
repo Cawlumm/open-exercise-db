@@ -3,7 +3,7 @@
   "slug": "donkey-calf-raises",
   "source_id": "Donkey_Calf_Raises",
   "created_at": "2026-08-15T19:23:33.177748Z",
-  "updated_at": "2026-08-15T19:23:33.177748Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9f87e38f-6da6-480f-8512-d81ff24e541d",
-      "license": "Unlicense"
+      "id": "9f87e38f-6da6-480f-8512-d81ff24e541d"
     },
     {
-      "id": "d60f19f2-5e4f-49e6-aba5-f0c2a5079c7d",
-      "license": "Unlicense"
+      "id": "d60f19f2-5e4f-49e6-aba5-f0c2a5079c7d"
     }
   ],
   "translations": {

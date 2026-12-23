@@ -3,7 +3,7 @@
   "slug": "smith-machine-stiff-legged-deadlift",
   "source_id": "Smith_Machine_Stiff-Legged_Deadlift",
   "created_at": "2026-08-15T19:35:46.537269Z",
-  "updated_at": "2026-08-15T19:35:46.537269Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9b06bb4f-bf67-4424-9e91-59ecd6260590",
-      "license": "Unlicense"
+      "id": "9b06bb4f-bf67-4424-9e91-59ecd6260590"
     },
     {
-      "id": "19e915d8-6f69-44a4-976c-b3766969084c",
-      "license": "Unlicense"
+      "id": "19e915d8-6f69-44a4-976c-b3766969084c"
     }
   ],
   "translations": {

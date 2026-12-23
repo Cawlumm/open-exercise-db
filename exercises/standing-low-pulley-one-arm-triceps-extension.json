@@ -3,7 +3,7 @@
   "slug": "standing-low-pulley-one-arm-triceps-extension",
   "source_id": "Standing_Low-Pulley_One-Arm_Triceps_Extension",
   "created_at": "2026-08-15T19:37:03.71898Z",
-  "updated_at": "2026-08-15T19:37:03.71898Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ea0b7f0a-aaa5-41a4-895d-8bf9faf35471",
-      "license": "Unlicense"
+      "id": "ea0b7f0a-aaa5-41a4-895d-8bf9faf35471"
     },
     {
-      "id": "eebefbf6-d770-44f8-bda0-40f6f00001e2",
-      "license": "Unlicense"
+      "id": "eebefbf6-d770-44f8-bda0-40f6f00001e2"
     }
   ],
   "translations": {

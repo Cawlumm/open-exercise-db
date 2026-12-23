@@ -3,7 +3,7 @@
   "slug": "leverage-deadlift",
   "source_id": "Leverage_Deadlift",
   "created_at": "2026-08-15T19:28:59.14527Z",
-  "updated_at": "2026-08-15T19:28:59.14527Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "dcd2de3c-662e-4595-99f7-b5ec91177633",
-      "license": "Unlicense"
+      "id": "dcd2de3c-662e-4595-99f7-b5ec91177633"
     },
     {
-      "id": "53bbf1de-58c4-403a-b255-6ca57d046f3a",
-      "license": "Unlicense"
+      "id": "53bbf1de-58c4-403a-b255-6ca57d046f3a"
     }
   ],
   "translations": {

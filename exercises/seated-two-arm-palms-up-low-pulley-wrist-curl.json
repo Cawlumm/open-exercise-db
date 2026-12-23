@@ -3,7 +3,7 @@
   "slug": "seated-two-arm-palms-up-low-pulley-wrist-curl",
   "source_id": "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl",
   "created_at": "2026-08-15T19:34:28.366621Z",
-  "updated_at": "2026-08-15T19:34:28.366621Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e774dc9e-9954-4907-af6d-e87ffad3f241",
-      "license": "Unlicense"
+      "id": "e774dc9e-9954-4907-af6d-e87ffad3f241"
     },
     {
-      "id": "8666400c-4e7a-4b7d-a608-e55007ebebba",
-      "license": "Unlicense"
+      "id": "8666400c-4e7a-4b7d-a608-e55007ebebba"
     }
   ],
   "translations": {

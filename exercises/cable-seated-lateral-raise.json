@@ -3,7 +3,7 @@
   "slug": "cable-seated-lateral-raise",
   "source_id": "Cable_Seated_Lateral_Raise",
   "created_at": "2026-08-15T19:20:54.063315Z",
-  "updated_at": "2026-08-15T19:20:54.063315Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "middle-back",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "21cbde2e-8c43-445a-9c6c-c742bcc64532",
-      "license": "Unlicense"
+      "id": "21cbde2e-8c43-445a-9c6c-c742bcc64532"
     },
     {
-      "id": "718ae2f2-8638-4b25-ae95-111f903bd6b9",
-      "license": "Unlicense"
+      "id": "718ae2f2-8638-4b25-ae95-111f903bd6b9"
     }
   ],
   "translations": {

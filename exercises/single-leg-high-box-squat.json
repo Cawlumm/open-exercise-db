@@ -3,7 +3,7 @@
   "slug": "single-leg-high-box-squat",
   "source_id": "Single-Leg_High_Box_Squat",
   "created_at": "2026-08-15T19:34:59.492506Z",
-  "updated_at": "2026-08-15T19:34:59.492506Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "18126847-b369-446b-958c-324d13d9ee11",
-      "license": "Unlicense"
+      "id": "18126847-b369-446b-958c-324d13d9ee11"
     },
     {
-      "id": "99498dff-fdde-41e5-a2da-5347966a78d5",
-      "license": "Unlicense"
+      "id": "99498dff-fdde-41e5-a2da-5347966a78d5"
     }
   ],
   "translations": {

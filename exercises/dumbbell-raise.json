@@ -3,7 +3,7 @@
   "slug": "dumbbell-raise",
   "source_id": "Dumbbell_Raise",
   "created_at": "2026-08-15T19:24:27.548839Z",
-  "updated_at": "2026-08-15T19:24:27.548839Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "biceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "94ff404c-4672-4612-8948-7a5d8cbed96e",
-      "license": "Unlicense"
+      "id": "94ff404c-4672-4612-8948-7a5d8cbed96e"
     },
     {
-      "id": "85c70777-0b73-4c65-a22c-26acf9d3a089",
-      "license": "Unlicense"
+      "id": "85c70777-0b73-4c65-a22c-26acf9d3a089"
     }
   ],
   "translations": {

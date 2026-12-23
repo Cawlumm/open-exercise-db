@@ -3,7 +3,7 @@
   "slug": "conan-s-wheel",
   "source_id": "Conans_Wheel",
   "created_at": "2026-08-15T19:22:31.215173Z",
-  "updated_at": "2026-08-15T19:22:31.215173Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -18,16 +18,13 @@
   "equipment": "other",
   "mechanic": "compound",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d1cc98b2-b630-4052-86e6-a101c2e32c4c",
-      "license": "Unlicense"
+      "id": "d1cc98b2-b630-4052-86e6-a101c2e32c4c"
     },
     {
-      "id": "82c506be-1c52-474a-acf5-ae9d825857c8",
-      "license": "Unlicense"
+      "id": "82c506be-1c52-474a-acf5-ae9d825857c8"
     }
   ],
   "translations": {

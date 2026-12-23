@@ -3,7 +3,7 @@
   "slug": "narrow-stance-hack-squats",
   "source_id": "Narrow_Stance_Hack_Squats",
   "created_at": "2026-08-15T19:30:15.040929Z",
-  "updated_at": "2026-08-15T19:30:15.040929Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2e029660-62f6-4ece-a9de-b90778c8ea45",
-      "license": "Unlicense"
+      "id": "2e029660-62f6-4ece-a9de-b90778c8ea45"
     },
     {
-      "id": "220c26e6-29a4-44d6-a0f9-b51dcc513d9c",
-      "license": "Unlicense"
+      "id": "220c26e6-29a4-44d6-a0f9-b51dcc513d9c"
     }
   ],
   "translations": {

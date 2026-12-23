@@ -3,23 +3,20 @@
   "slug": "lower-back-smr",
   "source_id": "Lower_Back-SMR",
   "created_at": "2026-08-15T19:29:20.686314Z",
-  "updated_at": "2026-08-15T19:29:20.686314Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "foam-roll",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6c998d5e-13c7-4ea4-b421-ffe4e74a5e19",
-      "license": "Unlicense"
+      "id": "6c998d5e-13c7-4ea4-b421-ffe4e74a5e19"
     },
     {
-      "id": "e473192d-989b-4365-badc-a42d030d059e",
-      "license": "Unlicense"
+      "id": "e473192d-989b-4365-badc-a42d030d059e"
     }
   ],
   "translations": {

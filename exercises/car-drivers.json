@@ -3,7 +3,7 @@
   "slug": "car-drivers",
   "source_id": "Car_Drivers",
   "created_at": "2026-08-15T19:21:19.866904Z",
-  "updated_at": "2026-08-15T19:21:19.866904Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c3f94724-5f31-4845-832d-cdca49d24b1f",
-      "license": "Unlicense"
+      "id": "c3f94724-5f31-4845-832d-cdca49d24b1f"
     },
     {
-      "id": "3a3d2081-53f9-45cc-be34-41c736401c90",
-      "license": "Unlicense"
+      "id": "3a3d2081-53f9-45cc-be34-41c736401c90"
     }
   ],
   "translations": {

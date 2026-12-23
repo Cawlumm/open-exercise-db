@@ -3,7 +3,7 @@
   "slug": "plate-twist",
   "source_id": "Plate_Twist",
   "created_at": "2026-08-15T19:31:52.548453Z",
-  "updated_at": "2026-08-15T19:31:52.548453Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "efa32e1a-e952-4078-b9a3-43ee8d34c8b5",
-      "license": "Unlicense"
+      "id": "efa32e1a-e952-4078-b9a3-43ee8d34c8b5"
     },
     {
-      "id": "ad6d6cd3-ca0e-4369-8987-aafede5bb59a",
-      "license": "Unlicense"
+      "id": "ad6d6cd3-ca0e-4369-8987-aafede5bb59a"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "power-snatch-from-blocks",
   "source_id": "Power_Snatch_from_Blocks",
   "created_at": "2026-08-15T19:32:07.48554Z",
-  "updated_at": "2026-08-15T19:32:07.48554Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -20,16 +20,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8df520ae-ded4-4b80-a433-d42296ba7c70",
-      "license": "Unlicense"
+      "id": "8df520ae-ded4-4b80-a433-d42296ba7c70"
     },
     {
-      "id": "79af99cf-346d-4673-b2c6-6c1390cf3f78",
-      "license": "Unlicense"
+      "id": "79af99cf-346d-4673-b2c6-6c1390cf3f78"
     }
   ],
   "translations": {

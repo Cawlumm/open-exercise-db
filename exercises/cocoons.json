@@ -3,7 +3,7 @@
   "slug": "cocoons",
   "source_id": "Cocoons",
   "created_at": "2026-08-15T19:22:29.206438Z",
-  "updated_at": "2026-08-15T19:22:29.206438Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "59f01b97-cace-4c96-8481-325e241fe52c",
-      "license": "Unlicense"
+      "id": "59f01b97-cace-4c96-8481-325e241fe52c"
     },
     {
-      "id": "29a32f1d-0255-4da6-a289-10b0935eabad",
-      "license": "Unlicense"
+      "id": "29a32f1d-0255-4da6-a289-10b0935eabad"
     }
   ],
   "translations": {

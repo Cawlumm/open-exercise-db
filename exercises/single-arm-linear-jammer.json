@@ -3,7 +3,7 @@
   "slug": "single-arm-linear-jammer",
   "source_id": "Single-Arm_Linear_Jammer",
   "created_at": "2026-08-15T19:34:55.506226Z",
-  "updated_at": "2026-08-15T19:34:55.506226Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "38addd03-04db-4d0f-bc91-3e82008f64e2",
-      "license": "Unlicense"
+      "id": "38addd03-04db-4d0f-bc91-3e82008f64e2"
     },
     {
-      "id": "8a620aa0-8609-456c-8853-8aca666b4fb4",
-      "license": "Unlicense"
+      "id": "8a620aa0-8609-456c-8853-8aca666b4fb4"
     }
   ],
   "translations": {

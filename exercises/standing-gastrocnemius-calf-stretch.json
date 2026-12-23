@@ -3,7 +3,7 @@
   "slug": "standing-gastrocnemius-calf-stretch",
   "source_id": "Standing_Gastrocnemius_Calf_Stretch",
   "created_at": "2026-08-15T19:36:52.006167Z",
-  "updated_at": "2026-08-15T19:36:52.006167Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [
     "hamstrings"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0ad2a956-07c2-4276-9501-022e2a559ac7",
-      "license": "Unlicense"
+      "id": "0ad2a956-07c2-4276-9501-022e2a559ac7"
     },
     {
-      "id": "8159e75a-fbd7-4548-93e8-cef1fdcaeeab",
-      "license": "Unlicense"
+      "id": "8159e75a-fbd7-4548-93e8-cef1fdcaeeab"
     }
   ],
   "translations": {

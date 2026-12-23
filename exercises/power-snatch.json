@@ -3,7 +3,7 @@
   "slug": "power-snatch",
   "source_id": "Power_Snatch",
   "created_at": "2026-08-15T19:32:06.073489Z",
-  "updated_at": "2026-08-15T19:32:06.073489Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e5944d3b-2ac7-41db-a3f7-9402177d2452",
-      "license": "Unlicense"
+      "id": "e5944d3b-2ac7-41db-a3f7-9402177d2452"
     },
     {
-      "id": "a5416d88-ed96-4735-b854-893ba16fbe11",
-      "license": "Unlicense"
+      "id": "a5416d88-ed96-4735-b854-893ba16fbe11"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "seated-flat-bench-leg-pull-in",
   "source_id": "Seated_Flat_Bench_Leg_Pull-In",
   "created_at": "2026-08-15T19:34:04.501861Z",
-  "updated_at": "2026-08-15T19:34:04.501861Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "de21c6df-b9c2-47d1-a281-bded2a549494",
-      "license": "Unlicense"
+      "id": "de21c6df-b9c2-47d1-a281-bded2a549494"
     },
     {
-      "id": "1142931c-591d-4393-bc6c-24127722eb97",
-      "license": "Unlicense"
+      "id": "1142931c-591d-4393-bc6c-24127722eb97"
     }
   ],
   "translations": {

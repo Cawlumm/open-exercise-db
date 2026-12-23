@@ -3,7 +3,7 @@
   "slug": "side-lying-groin-stretch",
   "source_id": "Side_Lying_Groin_Stretch",
   "created_at": "2026-08-15T19:34:46.523135Z",
-  "updated_at": "2026-08-15T19:34:46.523135Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c5bb4454-b536-4e5c-a474-e15476777215",
-      "license": "Unlicense"
+      "id": "c5bb4454-b536-4e5c-a474-e15476777215"
     },
     {
-      "id": "fadad243-938e-4d8f-a9f0-3e1756e19d89",
-      "license": "Unlicense"
+      "id": "fadad243-938e-4d8f-a9f0-3e1756e19d89"
     }
   ],
   "translations": {

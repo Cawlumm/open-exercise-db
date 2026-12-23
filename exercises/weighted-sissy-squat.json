@@ -3,7 +3,7 @@
   "slug": "weighted-sissy-squat",
   "source_id": "Weighted_Sissy_Squat",
   "created_at": "2026-08-15T19:38:56.047864Z",
-  "updated_at": "2026-08-15T19:38:56.047864Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e26eb9c7-d091-4293-b6c1-a1e15ce93d58",
-      "license": "Unlicense"
+      "id": "e26eb9c7-d091-4293-b6c1-a1e15ce93d58"
     },
     {
-      "id": "2fc3dd83-2c86-4292-a7c8-f6eb460fd881",
-      "license": "Unlicense"
+      "id": "2fc3dd83-2c86-4292-a7c8-f6eb460fd881"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "shoulder-press-with-bands",
   "source_id": "Shoulder_Press_-_With_Bands",
   "created_at": "2026-08-15T19:34:33.552311Z",
-  "updated_at": "2026-08-15T19:34:33.552311Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f8e4e631-3895-4531-8fe9-250a21ecc055",
-      "license": "Unlicense"
+      "id": "f8e4e631-3895-4531-8fe9-250a21ecc055"
     },
     {
-      "id": "c7eb6808-43a9-4ba0-85eb-36b30ecd6973",
-      "license": "Unlicense"
+      "id": "c7eb6808-43a9-4ba0-85eb-36b30ecd6973"
     }
   ],
   "translations": {

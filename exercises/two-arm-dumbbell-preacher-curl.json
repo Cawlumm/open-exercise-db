@@ -3,7 +3,7 @@
   "slug": "two-arm-dumbbell-preacher-curl",
   "source_id": "Two-Arm_Dumbbell_Preacher_Curl",
   "created_at": "2026-08-15T19:38:26.275892Z",
-  "updated_at": "2026-08-15T19:38:26.275892Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7e80fd3d-388e-4f73-88a6-f0b09b082aad",
-      "license": "Unlicense"
+      "id": "7e80fd3d-388e-4f73-88a6-f0b09b082aad"
     },
     {
-      "id": "4d7fd6a7-4c6a-42da-b076-97273a3becaa",
-      "license": "Unlicense"
+      "id": "4d7fd6a7-4c6a-42da-b076-97273a3becaa"
     }
   ],
   "translations": {

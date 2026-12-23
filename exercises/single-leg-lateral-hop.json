@@ -3,7 +3,7 @@
   "slug": "single-leg-lateral-hop",
   "source_id": "Single-Leg_Lateral_Hop",
   "created_at": "2026-08-15T19:35:02.220567Z",
-  "updated_at": "2026-08-15T19:35:02.220567Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b958a7da-f02c-48c5-8bb2-1b340b7e8fbd",
-      "license": "Unlicense"
+      "id": "b958a7da-f02c-48c5-8bb2-1b340b7e8fbd"
     },
     {
-      "id": "1ff6aafa-95cf-4943-8193-716e8975450d",
-      "license": "Unlicense"
+      "id": "1ff6aafa-95cf-4943-8193-716e8975450d"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "elevated-back-lunge",
   "source_id": "Elevated_Back_Lunge",
   "created_at": "2026-08-15T19:25:04.875866Z",
-  "updated_at": "2026-08-15T19:25:04.875866Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2531b166-eb11-4d25-870a-1c295577c55d",
-      "license": "Unlicense"
+      "id": "2531b166-eb11-4d25-870a-1c295577c55d"
     },
     {
-      "id": "80ba3e65-f829-4ca8-8db0-7a0d6db12f09",
-      "license": "Unlicense"
+      "id": "80ba3e65-f829-4ca8-8db0-7a0d6db12f09"
     }
   ],
   "translations": {

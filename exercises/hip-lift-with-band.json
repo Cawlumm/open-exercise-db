@@ -3,7 +3,7 @@
   "slug": "hip-lift-with-band",
   "source_id": "Hip_Lift_with_Band",
   "created_at": "2026-08-15T19:27:02.371996Z",
-  "updated_at": "2026-08-15T19:27:02.371996Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4a13e11d-90bb-45b4-8980-0447ecf0e7a1",
-      "license": "Unlicense"
+      "id": "4a13e11d-90bb-45b4-8980-0447ecf0e7a1"
     },
     {
-      "id": "8ae5a3f5-1cb1-4050-9f94-79b02209358e",
-      "license": "Unlicense"
+      "id": "8ae5a3f5-1cb1-4050-9f94-79b02209358e"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "arm-circles",
   "source_id": "Arm_Circles",
   "created_at": "2026-08-15T19:17:19.641534Z",
-  "updated_at": "2026-08-15T19:17:19.641534Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "traps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "518dc124-af61-4b31-b5fc-a7b73a15cd49",
-      "license": "Unlicense"
+      "id": "518dc124-af61-4b31-b5fc-a7b73a15cd49"
     },
     {
-      "id": "e8ab04d7-d7a5-47a6-80b1-cbe1cdfb200d",
-      "license": "Unlicense"
+      "id": "e8ab04d7-d7a5-47a6-80b1-cbe1cdfb200d"
     }
   ],
   "translations": {

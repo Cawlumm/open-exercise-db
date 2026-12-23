@@ -3,7 +3,7 @@
   "slug": "intermediate-hip-flexor-and-quad-stretch",
   "source_id": "Intermediate_Hip_Flexor_and_Quad_Stretch",
   "created_at": "2026-08-15T19:27:39.391309Z",
-  "updated_at": "2026-08-15T19:27:39.391309Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "88e596ab-52d1-452b-91b1-e4ee91be4ac3",
-      "license": "Unlicense"
+      "id": "88e596ab-52d1-452b-91b1-e4ee91be4ac3"
     },
     {
-      "id": "ae92e64f-fcf6-46ab-b389-8a1222bb6148",
-      "license": "Unlicense"
+      "id": "ae92e64f-fcf6-46ab-b389-8a1222bb6148"
     }
   ],
   "translations": {

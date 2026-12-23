@@ -3,7 +3,7 @@
   "slug": "good-morning",
   "source_id": "Good_Morning",
   "created_at": "2026-08-15T19:26:30.176699Z",
-  "updated_at": "2026-08-15T19:26:30.176699Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bca85b06-0478-47c9-9ba7-dcbd467ca5be",
-      "license": "Unlicense"
+      "id": "bca85b06-0478-47c9-9ba7-dcbd467ca5be"
     },
     {
-      "id": "99efb7e2-8a3d-4f7f-a75c-d20ace4274dc",
-      "license": "Unlicense"
+      "id": "99efb7e2-8a3d-4f7f-a75c-d20ace4274dc"
     }
   ],
   "translations": {

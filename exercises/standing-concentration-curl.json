@@ -3,7 +3,7 @@
   "slug": "standing-concentration-curl",
   "source_id": "Standing_Concentration_Curl",
   "created_at": "2026-08-15T19:36:40.326238Z",
-  "updated_at": "2026-08-15T19:36:40.326238Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "84ae9f5a-92f6-481b-a9c8-da64c6e0ca41",
-      "license": "Unlicense"
+      "id": "84ae9f5a-92f6-481b-a9c8-da64c6e0ca41"
     },
     {
-      "id": "ac6071f8-0e74-4fba-8cf0-6ed0b56f0499",
-      "license": "Unlicense"
+      "id": "ac6071f8-0e74-4fba-8cf0-6ed0b56f0499"
     }
   ],
   "translations": {

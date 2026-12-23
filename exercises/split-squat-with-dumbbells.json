@@ -3,7 +3,7 @@
   "slug": "split-squat-with-dumbbells",
   "source_id": "Split_Squat_with_Dumbbells",
   "created_at": "2026-08-15T19:36:13.634384Z",
-  "updated_at": "2026-08-15T19:36:13.634384Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0e7ff4be-4297-4c92-b22e-70722663a997",
-      "license": "Unlicense"
+      "id": "0e7ff4be-4297-4c92-b22e-70722663a997"
     },
     {
-      "id": "df03ed98-8f59-4654-a7d7-1a5b738cd76d",
-      "license": "Unlicense"
+      "id": "df03ed98-8f59-4654-a7d7-1a5b738cd76d"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "one-arm-medicine-ball-slam",
   "source_id": "One-Arm_Medicine_Ball_Slam",
   "created_at": "2026-08-15T19:30:52.195612Z",
-  "updated_at": "2026-08-15T19:30:52.195612Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "lats",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e2371925-fb78-4628-9ec7-5480a721687a",
-      "license": "Unlicense"
+      "id": "e2371925-fb78-4628-9ec7-5480a721687a"
     },
     {
-      "id": "82372948-24b5-4000-b914-3405bc921d18",
-      "license": "Unlicense"
+      "id": "82372948-24b5-4000-b914-3405bc921d18"
     }
   ],
   "translations": {

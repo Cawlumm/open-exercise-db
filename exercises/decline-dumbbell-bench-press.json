@@ -3,7 +3,7 @@
   "slug": "decline-dumbbell-bench-press",
   "source_id": "Decline_Dumbbell_Bench_Press",
   "created_at": "2026-08-15T19:23:06.614597Z",
-  "updated_at": "2026-08-15T19:23:06.614597Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "94436952-662a-4e44-b0a8-e5691d8bf37c",
-      "license": "Unlicense"
+      "id": "94436952-662a-4e44-b0a8-e5691d8bf37c"
     },
     {
-      "id": "1c6c8c9d-9e4b-4eef-9527-ea021f0cc759",
-      "license": "Unlicense"
+      "id": "1c6c8c9d-9e4b-4eef-9527-ea021f0cc759"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "hip-flexion-with-band",
   "source_id": "Hip_Flexion_with_Band",
   "created_at": "2026-08-15T19:27:00.796679Z",
-  "updated_at": "2026-08-15T19:27:00.796679Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ffc611e2-62e6-41c9-a32c-8e2d930150ca",
-      "license": "Unlicense"
+      "id": "ffc611e2-62e6-41c9-a32c-8e2d930150ca"
     },
     {
-      "id": "e944023a-5d43-4e01-a758-9a12ae66685f",
-      "license": "Unlicense"
+      "id": "e944023a-5d43-4e01-a758-9a12ae66685f"
     }
   ],
   "translations": {

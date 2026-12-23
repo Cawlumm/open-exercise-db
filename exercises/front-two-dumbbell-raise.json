@@ -3,7 +3,7 @@
   "slug": "front-two-dumbbell-raise",
   "source_id": "Front_Two-Dumbbell_Raise",
   "created_at": "2026-08-15T19:26:22.263652Z",
-  "updated_at": "2026-08-15T19:26:22.263652Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d98f1726-574b-45f6-b7d5-ca1b8389849d",
-      "license": "Unlicense"
+      "id": "d98f1726-574b-45f6-b7d5-ca1b8389849d"
     },
     {
-      "id": "6c9c2277-ee7d-4868-a9db-60be1822a12a",
-      "license": "Unlicense"
+      "id": "6c9c2277-ee7d-4868-a9db-60be1822a12a"
     }
   ],
   "translations": {

@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/Cawlumm/open-exercise-db/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/Cawlumm/open-exercise-db"></a>
   <img alt="code license" src="https://img.shields.io/badge/code%20license-MIT-blue">
-  <img alt="data license" src="https://img.shields.io/badge/data%20license-CC0%201.0-lightgrey">
+  <img alt="data license: see the note under License" src="https://img.shields.io/badge/data%20license-see%20note-lightgrey">
 </p>
 
 ---
@@ -20,8 +20,10 @@
 ## What is open-exercise-db?
 
 Exercises with their muscles, equipment, step-by-step instructions, images and translations:
-about 870 to start with, in English and Spanish. The data is public domain
-([CC0](DATA_LICENSE)), so any app can use it for anything, and the code is [MIT](LICENSE).
+about 870 to start with, in English and Spanish. The code is [MIT](LICENSE).
+
+> **The photos and the instruction texts are not known to be free to use.** Earlier versions of
+> this page called them public domain. That was wrong: see [License](#license) before you use them.
 
 **This repository is the database.** Every exercise is one JSON file in
 [`exercises/`](exercises), its images are in [`images/`](images), and the allowed muscle
@@ -59,9 +61,10 @@ This is a one-person side project, so reviews are best-effort.
 
 open-exercise-db stands on other people's open work. Go check these out:
 
-- **[yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db)** (Unlicense):
+- **[yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db)** :
   the day-one seed. Its ~870 exercises and their images were imported as-is, and every
-  imported exercise keeps its `license` and `source_url`.
+  imported exercise keeps its `source_url`. That project is published under the Unlicense, but
+  we could not confirm that this covers the photos and the instruction texts.
 - **[wrkout/exercises.json](https://github.com/wrkout/exercises.json)** by Ollie Jennings:
   the original dataset free-exercise-db restructured.
 - **[wger](https://github.com/wger-project/wger)**: a full self-hosted fitness tracker with a
@@ -83,4 +86,14 @@ open an issue.
 
 ## License
 
-Code: [MIT](LICENSE). Data: [CC0 1.0](DATA_LICENSE), public domain, no attribution required.
+**Code:** [MIT](LICENSE).
+
+**Photos and instruction texts of the imported exercises, and the translations of those texts:
+no license is given.** They came with the dataset this project started from. We said they were
+public domain (CC0, and "Unlicense" on every entry) without checking where they first came
+from. We have since found signs that many of them were published elsewhere before that dataset
+existed, and we cannot show that their owners allowed this use. Please do not rely on our earlier
+statement, and get your own permission or use your own material. We plan to replace them.
+
+**What contributors make for this project** is dedicated to the public domain under
+[CC0 1.0](DATA_LICENSE), as is any right this project itself has in how the data is organized.

@@ -3,7 +3,7 @@
   "slug": "push-ups-with-feet-elevated",
   "source_id": "Push-Ups_With_Feet_Elevated",
   "created_at": "2026-08-15T19:32:22.724707Z",
-  "updated_at": "2026-08-15T19:32:22.724707Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2cdca348-377a-4f43-9f07-689bd10e84cc",
-      "license": "Unlicense"
+      "id": "2cdca348-377a-4f43-9f07-689bd10e84cc"
     },
     {
-      "id": "6628b475-fa63-44b4-b038-70dc4fade59e",
-      "license": "Unlicense"
+      "id": "6628b475-fa63-44b4-b038-70dc4fade59e"
     }
   ],
   "translations": {

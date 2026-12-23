@@ -3,7 +3,7 @@
   "slug": "kettlebell-pass-between-the-legs",
   "source_id": "Kettlebell_Pass_Between_The_Legs",
   "created_at": "2026-08-15T19:28:09.377436Z",
-  "updated_at": "2026-08-15T19:28:09.377436Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "glutes",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "cc77d000-ba98-4a3b-bd55-d28451b4aaff",
-      "license": "Unlicense"
+      "id": "cc77d000-ba98-4a3b-bd55-d28451b4aaff"
     },
     {
-      "id": "bd414d38-01ab-4ea0-a09d-aee59ad72f60",
-      "license": "Unlicense"
+      "id": "bd414d38-01ab-4ea0-a09d-aee59ad72f60"
     }
   ],
   "translations": {

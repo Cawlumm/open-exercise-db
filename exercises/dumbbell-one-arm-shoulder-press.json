@@ -3,7 +3,7 @@
   "slug": "dumbbell-one-arm-shoulder-press",
   "source_id": "Dumbbell_One-Arm_Shoulder_Press",
   "created_at": "2026-08-15T19:24:19.600269Z",
-  "updated_at": "2026-08-15T19:24:19.600269Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b39aac28-3545-44b0-9fa7-81f9b84d3901",
-      "license": "Unlicense"
+      "id": "b39aac28-3545-44b0-9fa7-81f9b84d3901"
     },
     {
-      "id": "6e0b3a7a-08a5-49fa-8379-926b177bcc46",
-      "license": "Unlicense"
+      "id": "6e0b3a7a-08a5-49fa-8379-926b177bcc46"
     }
   ],
   "translations": {

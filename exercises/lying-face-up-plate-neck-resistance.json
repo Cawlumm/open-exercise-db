@@ -3,7 +3,7 @@
   "slug": "lying-face-up-plate-neck-resistance",
   "source_id": "Lying_Face_Up_Plate_Neck_Resistance",
   "created_at": "2026-08-15T19:29:37.642704Z",
-  "updated_at": "2026-08-15T19:29:37.642704Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "neck",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9753e910-6a80-493f-9089-8e5477c4706a",
-      "license": "Unlicense"
+      "id": "9753e910-6a80-493f-9089-8e5477c4706a"
     },
     {
-      "id": "6ffc4473-d90f-42e6-bf7a-bc9d81326f51",
-      "license": "Unlicense"
+      "id": "6ffc4473-d90f-42e6-bf7a-bc9d81326f51"
     }
   ],
   "translations": {

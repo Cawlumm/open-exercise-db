@@ -3,7 +3,7 @@
   "slug": "incline-push-up-close-grip",
   "source_id": "Incline_Push-Up_Close-Grip",
   "created_at": "2026-08-15T19:27:31.697378Z",
-  "updated_at": "2026-08-15T19:27:31.697378Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6bb74ca7-ba06-432b-bd97-0963bd0a7f85",
-      "license": "Unlicense"
+      "id": "6bb74ca7-ba06-432b-bd97-0963bd0a7f85"
     },
     {
-      "id": "3286af2a-5aee-4abc-ae89-5c55a231fe4f",
-      "license": "Unlicense"
+      "id": "3286af2a-5aee-4abc-ae89-5c55a231fe4f"
     }
   ],
   "translations": {

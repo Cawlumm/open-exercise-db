@@ -3,7 +3,7 @@
   "slug": "elbow-to-knee",
   "source_id": "Elbow_to_Knee",
   "created_at": "2026-08-15T19:25:00.690977Z",
-  "updated_at": "2026-08-15T19:25:00.690977Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "774e2eb6-c72b-493f-86aa-ce1c38922886",
-      "license": "Unlicense"
+      "id": "774e2eb6-c72b-493f-86aa-ce1c38922886"
     },
     {
-      "id": "38750ee4-4f23-423c-8597-d1d9d8fb9866",
-      "license": "Unlicense"
+      "id": "38750ee4-4f23-423c-8597-d1d9d8fb9866"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "running-treadmill",
   "source_id": "Running_Treadmill",
   "created_at": "2026-08-15T19:33:33.541257Z",
-  "updated_at": "2026-08-15T19:33:33.541257Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "792979e7-5065-4a92-b389-0f4abe7301f7",
-      "license": "Unlicense"
+      "id": "792979e7-5065-4a92-b389-0f4abe7301f7"
     },
     {
-      "id": "9e22ea70-5b2c-4497-a9c0-9360c89507ab",
-      "license": "Unlicense"
+      "id": "9e22ea70-5b2c-4497-a9c0-9360c89507ab"
     }
   ],
   "translations": {

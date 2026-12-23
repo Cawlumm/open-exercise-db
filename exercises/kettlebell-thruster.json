@@ -3,7 +3,7 @@
   "slug": "kettlebell-thruster",
   "source_id": "Kettlebell_Thruster",
   "created_at": "2026-08-15T19:28:17.3646Z",
-  "updated_at": "2026-08-15T19:28:17.3646Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "quadriceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "631512c9-40e4-40db-ac4a-739dad6e31f0",
-      "license": "Unlicense"
+      "id": "631512c9-40e4-40db-ac4a-739dad6e31f0"
     },
     {
-      "id": "8aa6541c-907b-4e91-929e-ca64e2fd4360",
-      "license": "Unlicense"
+      "id": "8aa6541c-907b-4e91-929e-ca64e2fd4360"
     }
   ],
   "translations": {

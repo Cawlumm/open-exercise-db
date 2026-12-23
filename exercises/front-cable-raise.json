@@ -3,7 +3,7 @@
   "slug": "front-cable-raise",
   "source_id": "Front_Cable_Raise",
   "created_at": "2026-08-15T19:26:07.348243Z",
-  "updated_at": "2026-08-15T19:26:07.348243Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6eae2c4b-e1ed-4349-ba42-738f23f3e99d",
-      "license": "Unlicense"
+      "id": "6eae2c4b-e1ed-4349-ba42-738f23f3e99d"
     },
     {
-      "id": "c98bda9f-aa79-4183-a609-4d64bc3f6ae1",
-      "license": "Unlicense"
+      "id": "c98bda9f-aa79-4183-a609-4d64bc3f6ae1"
     }
   ],
   "translations": {

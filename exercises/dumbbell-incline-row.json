@@ -3,7 +3,7 @@
   "slug": "dumbbell-incline-row",
   "source_id": "Dumbbell_Incline_Row",
   "created_at": "2026-08-15T19:24:05.702374Z",
-  "updated_at": "2026-08-15T19:24:05.702374Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9f86e766-7619-4aed-b203-4909fc1ba4ae",
-      "license": "Unlicense"
+      "id": "9f86e766-7619-4aed-b203-4909fc1ba4ae"
     },
     {
-      "id": "320bb2b6-fdd0-4320-80ec-33896590a9ec",
-      "license": "Unlicense"
+      "id": "320bb2b6-fdd0-4320-80ec-33896590a9ec"
     }
   ],
   "translations": {

@@ -30,9 +30,8 @@ An exercise file:
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
-  "images": [{ "id": "347372d9-e7eb-49b0-a6ba-5fc5da7a3610", "license": "Unlicense" }],
+  "images": [{ "id": "347372d9-e7eb-49b0-a6ba-5fc5da7a3610" }],
   "translations": {
     "en": { "name": "3/4 Sit-Up", "aliases": [], "instructions": ["Lie down on the floor…", "…"] },
     "es": { "name": "Abdominales 3/4", "instructions": ["Acuéstate en el suelo…", "…"] }
@@ -48,7 +47,8 @@ An exercise file:
   language in `taxonomy.json` holds only the fields really translated; a missing field falls
   back to English. Mark a machine translation nobody has checked with
   `"name_machine_origin": true` (or `aliases_…`, `instructions_…`).
-- Optional: `attribution_text`, `video_ids`, and `attribution_text` on an image.
+- Optional: `attribution_text`, `video_ids`, `license`, and `attribution_text` and `license` on an
+  image. Set `license` only when you know it is true for that text or photo.
 - Bump `updated_at` (RFC 3339, UTC) when you change an exercise.
 
 **Images are immutable.** A published image URL must always return the same bytes, because

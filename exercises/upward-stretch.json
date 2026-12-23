@@ -3,7 +3,7 @@
   "slug": "upward-stretch",
   "source_id": "Upward_Stretch",
   "created_at": "2026-08-15T19:38:40.902526Z",
-  "updated_at": "2026-08-15T19:38:40.902526Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "28945a24-43e3-436d-98d8-3a524a7e5b5b",
-      "license": "Unlicense"
+      "id": "28945a24-43e3-436d-98d8-3a524a7e5b5b"
     },
     {
-      "id": "c225169f-5ad3-4ee9-864e-ad02b55d9baa",
-      "license": "Unlicense"
+      "id": "c225169f-5ad3-4ee9-864e-ad02b55d9baa"
     }
   ],
   "translations": {

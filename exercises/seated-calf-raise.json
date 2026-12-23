@@ -3,7 +3,7 @@
   "slug": "seated-calf-raise",
   "source_id": "Seated_Calf_Raise",
   "created_at": "2026-08-15T19:33:53.866345Z",
-  "updated_at": "2026-08-15T19:33:53.866345Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5f22c5e3-c261-40ec-b101-da37ef0585bb",
-      "license": "Unlicense"
+      "id": "5f22c5e3-c261-40ec-b101-da37ef0585bb"
     },
     {
-      "id": "e1270f8c-8ecf-429f-9ca2-6ef88a6595df",
-      "license": "Unlicense"
+      "id": "e1270f8c-8ecf-429f-9ca2-6ef88a6595df"
     }
   ],
   "translations": {

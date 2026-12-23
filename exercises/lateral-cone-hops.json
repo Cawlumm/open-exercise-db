@@ -3,7 +3,7 @@
   "slug": "lateral-cone-hops",
   "source_id": "Lateral_Cone_Hops",
   "created_at": "2026-08-15T19:28:46.046824Z",
-  "updated_at": "2026-08-15T19:28:46.046824Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "54ed6709-27a3-4865-a63b-93fafc981e9c",
-      "license": "Unlicense"
+      "id": "54ed6709-27a3-4865-a63b-93fafc981e9c"
     },
     {
-      "id": "4e6ce4cf-a289-49c6-aa9b-eb2b95959cf1",
-      "license": "Unlicense"
+      "id": "4e6ce4cf-a289-49c6-aa9b-eb2b95959cf1"
     }
   ],
   "translations": {

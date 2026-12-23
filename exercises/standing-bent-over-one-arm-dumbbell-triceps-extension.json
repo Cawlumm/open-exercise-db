@@ -3,7 +3,7 @@
   "slug": "standing-bent-over-one-arm-dumbbell-triceps-extension",
   "source_id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:36:28.070282Z",
-  "updated_at": "2026-08-15T19:36:28.070282Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "edcc36be-fb63-4e8b-b3d5-156794cdcb6d",
-      "license": "Unlicense"
+      "id": "edcc36be-fb63-4e8b-b3d5-156794cdcb6d"
     },
     {
-      "id": "54486329-87a4-4eb3-9c22-c20d1430e86e",
-      "license": "Unlicense"
+      "id": "54486329-87a4-4eb3-9c22-c20d1430e86e"
     }
   ],
   "translations": {

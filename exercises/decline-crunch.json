@@ -3,7 +3,7 @@
   "slug": "decline-crunch",
   "source_id": "Decline_Crunch",
   "created_at": "2026-08-15T19:23:04.57544Z",
-  "updated_at": "2026-08-15T19:23:04.57544Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8b06a689-54ce-479e-bf03-70550ecc5be8",
-      "license": "Unlicense"
+      "id": "8b06a689-54ce-479e-bf03-70550ecc5be8"
     },
     {
-      "id": "d1b9cc7e-e5bc-4c05-9a3a-98072dca617f",
-      "license": "Unlicense"
+      "id": "d1b9cc7e-e5bc-4c05-9a3a-98072dca617f"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "drag-curl",
   "source_id": "Drag_Curl",
   "created_at": "2026-08-15T19:23:48.344354Z",
-  "updated_at": "2026-08-15T19:23:48.344354Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6fbdec7a-7485-4ff0-ba37-662ad973a82b",
-      "license": "Unlicense"
+      "id": "6fbdec7a-7485-4ff0-ba37-662ad973a82b"
     },
     {
-      "id": "21c679b9-317f-44ba-8702-a34bda2810a7",
-      "license": "Unlicense"
+      "id": "21c679b9-317f-44ba-8702-a34bda2810a7"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "weighted-bench-dip",
   "source_id": "Weighted_Bench_Dip",
   "created_at": "2026-08-15T19:38:50.327703Z",
-  "updated_at": "2026-08-15T19:38:50.327703Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a9b36ffe-0b6d-43fb-95cf-566728435ef5",
-      "license": "Unlicense"
+      "id": "a9b36ffe-0b6d-43fb-95cf-566728435ef5"
     },
     {
-      "id": "310a9881-c07b-4397-a0c9-7598bfb99f6d",
-      "license": "Unlicense"
+      "id": "310a9881-c07b-4397-a0c9-7598bfb99f6d"
     }
   ],
   "translations": {

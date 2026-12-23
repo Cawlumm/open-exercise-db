@@ -3,7 +3,7 @@
   "slug": "alternating-hang-clean",
   "source_id": "Alternating_Hang_Clean",
   "created_at": "2026-08-15T19:17:02.541715Z",
-  "updated_at": "2026-08-15T19:17:02.541715Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "biceps",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "cfba2eef-391b-4704-8ef4-e4bc78241ccd",
-      "license": "Unlicense"
+      "id": "cfba2eef-391b-4704-8ef4-e4bc78241ccd"
     },
     {
-      "id": "01780195-8af0-464d-bdb8-c8a3e3562b23",
-      "license": "Unlicense"
+      "id": "01780195-8af0-464d-bdb8-c8a3e3562b23"
     }
   ],
   "translations": {

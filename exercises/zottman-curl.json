@@ -3,7 +3,7 @@
   "slug": "zottman-curl",
   "source_id": "Zottman_Curl",
   "created_at": "2026-08-15T19:39:22.269338Z",
-  "updated_at": "2026-08-15T19:39:22.269338Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "41a26a3a-0121-42e5-ba3a-75e13ec034b1",
-      "license": "Unlicense"
+      "id": "41a26a3a-0121-42e5-ba3a-75e13ec034b1"
     },
     {
-      "id": "445e2311-01fe-49e0-b393-513dc4d78cfa",
-      "license": "Unlicense"
+      "id": "445e2311-01fe-49e0-b393-513dc4d78cfa"
     }
   ],
   "translations": {

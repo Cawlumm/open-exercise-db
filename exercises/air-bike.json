@@ -3,7 +3,7 @@
   "slug": "air-bike",
   "source_id": "Air_Bike",
   "created_at": "2026-08-15T19:16:44.693483Z",
-  "updated_at": "2026-08-15T19:16:44.693483Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a54564f9-579c-4088-8cee-83e912f2e751",
-      "license": "Unlicense"
+      "id": "a54564f9-579c-4088-8cee-83e912f2e751"
     },
     {
-      "id": "abb56417-8f32-446d-b619-2e58263624c9",
-      "license": "Unlicense"
+      "id": "abb56417-8f32-446d-b619-2e58263624c9"
     }
   ],
   "translations": {

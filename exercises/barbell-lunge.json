@@ -3,7 +3,7 @@
   "slug": "barbell-lunge",
   "source_id": "Barbell_Lunge",
   "created_at": "2026-08-15T19:18:19.445894Z",
-  "updated_at": "2026-08-15T19:18:19.445894Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1ed8942e-fc45-4208-8a73-c0d92b5d526f",
-      "license": "Unlicense"
+      "id": "1ed8942e-fc45-4208-8a73-c0d92b5d526f"
     },
     {
-      "id": "0a8ab87a-d20a-45a2-8196-f99fab54a96b",
-      "license": "Unlicense"
+      "id": "0a8ab87a-d20a-45a2-8196-f99fab54a96b"
     }
   ],
   "translations": {

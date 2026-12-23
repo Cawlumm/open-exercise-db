@@ -3,7 +3,7 @@
   "slug": "push-ups-close-triceps-position",
   "source_id": "Push-Ups_-_Close_Triceps_Position",
   "created_at": "2026-08-15T19:32:21.153863Z",
-  "updated_at": "2026-08-15T19:32:21.153863Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "02996a1c-54d3-4f47-af02-2817526c7fb7",
-      "license": "Unlicense"
+      "id": "02996a1c-54d3-4f47-af02-2817526c7fb7"
     },
     {
-      "id": "f3d105c0-4dfe-4a3c-8427-3a9239766678",
-      "license": "Unlicense"
+      "id": "f3d105c0-4dfe-4a3c-8427-3a9239766678"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "smith-machine-leg-press",
   "source_id": "Smith_Machine_Leg_Press",
   "created_at": "2026-08-15T19:35:38.338393Z",
-  "updated_at": "2026-08-15T19:35:38.338393Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b08fadcd-8bc8-476f-a520-e6594cab8ffc",
-      "license": "Unlicense"
+      "id": "b08fadcd-8bc8-476f-a520-e6594cab8ffc"
     },
     {
-      "id": "bdb7af4b-72e7-4fc5-84ef-33181afe0399",
-      "license": "Unlicense"
+      "id": "bdb7af4b-72e7-4fc5-84ef-33181afe0399"
     }
   ],
   "translations": {

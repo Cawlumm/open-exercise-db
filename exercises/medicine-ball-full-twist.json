@@ -3,7 +3,7 @@
   "slug": "medicine-ball-full-twist",
   "source_id": "Medicine_Ball_Full_Twist",
   "created_at": "2026-08-15T19:30:01.763969Z",
-  "updated_at": "2026-08-15T19:30:01.763969Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2cf7a703-3b73-4528-96d3-07fdd1af75a3",
-      "license": "Unlicense"
+      "id": "2cf7a703-3b73-4528-96d3-07fdd1af75a3"
     },
     {
-      "id": "dfb61cf2-a4ce-4c17-b72f-333b086dd944",
-      "license": "Unlicense"
+      "id": "dfb61cf2-a4ce-4c17-b72f-333b086dd944"
     }
   ],
   "translations": {

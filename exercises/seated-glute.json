@@ -3,7 +3,7 @@
   "slug": "seated-glute",
   "source_id": "Seated_Glute",
   "created_at": "2026-08-15T19:34:08.166503Z",
-  "updated_at": "2026-08-15T19:34:08.166503Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "adductors"
@@ -12,16 +12,13 @@
   "equipment": "body-only",
   "force": "static",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d1075222-89b6-491c-89da-68934993ac31",
-      "license": "Unlicense"
+      "id": "d1075222-89b6-491c-89da-68934993ac31"
     },
     {
-      "id": "3d789ee9-d0d9-4fa5-b597-a62e65524102",
-      "license": "Unlicense"
+      "id": "3d789ee9-d0d9-4fa5-b597-a62e65524102"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "one-arm-kettlebell-row",
   "source_id": "One-Arm_Kettlebell_Row",
   "created_at": "2026-08-15T19:30:44.517205Z",
-  "updated_at": "2026-08-15T19:30:44.517205Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "87dc2d02-f5c9-4612-b958-28691904efde",
-      "license": "Unlicense"
+      "id": "87dc2d02-f5c9-4612-b958-28691904efde"
     },
     {
-      "id": "4a9de726-21f2-46a9-a2d0-c9693cbf1984",
-      "license": "Unlicense"
+      "id": "4a9de726-21f2-46a9-a2d0-c9693cbf1984"
     }
   ],
   "translations": {

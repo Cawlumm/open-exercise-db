@@ -3,7 +3,7 @@
   "slug": "dancer-s-stretch",
   "source_id": "Dancers_Stretch",
   "created_at": "2026-08-15T19:22:53.029129Z",
-  "updated_at": "2026-08-15T19:22:53.029129Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "abductors",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "53f72607-43cd-4155-accc-51742a5bfd4e",
-      "license": "Unlicense"
+      "id": "53f72607-43cd-4155-accc-51742a5bfd4e"
     },
     {
-      "id": "07a382f0-5ac4-4c7c-b35a-03570e9233e8",
-      "license": "Unlicense"
+      "id": "07a382f0-5ac4-4c7c-b35a-03570e9233e8"
     }
   ],
   "translations": {

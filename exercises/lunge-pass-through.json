@@ -3,7 +3,7 @@
   "slug": "lunge-pass-through",
   "source_id": "Lunge_Pass_Through",
   "created_at": "2026-08-15T19:29:23.250901Z",
-  "updated_at": "2026-08-15T19:29:23.250901Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c0f63fa7-df87-4b96-b4be-97d244a2b55e",
-      "license": "Unlicense"
+      "id": "c0f63fa7-df87-4b96-b4be-97d244a2b55e"
     },
     {
-      "id": "34bedce1-c2f7-47c5-95ea-84e16cf6fa52",
-      "license": "Unlicense"
+      "id": "34bedce1-c2f7-47c5-95ea-84e16cf6fa52"
     }
   ],
   "translations": {

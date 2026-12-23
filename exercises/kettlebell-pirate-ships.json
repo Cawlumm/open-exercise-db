@@ -3,7 +3,7 @@
   "slug": "kettlebell-pirate-ships",
   "source_id": "Kettlebell_Pirate_Ships",
   "created_at": "2026-08-15T19:28:10.711654Z",
-  "updated_at": "2026-08-15T19:28:10.711654Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "27014939-5c87-4bab-8af0-e393e6d42f9c",
-      "license": "Unlicense"
+      "id": "27014939-5c87-4bab-8af0-e393e6d42f9c"
     },
     {
-      "id": "c5d737b1-f17c-4c58-85e1-d9c8a3437628",
-      "license": "Unlicense"
+      "id": "c5d737b1-f17c-4c58-85e1-d9c8a3437628"
     }
   ],
   "translations": {

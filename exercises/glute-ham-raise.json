@@ -3,7 +3,7 @@
   "slug": "glute-ham-raise",
   "source_id": "Glute_Ham_Raise",
   "created_at": "2026-08-15T19:26:26.063744Z",
-  "updated_at": "2026-08-15T19:26:26.063744Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8764aa37-6fe3-4656-bfcf-4ef03a74e83b",
-      "license": "Unlicense"
+      "id": "8764aa37-6fe3-4656-bfcf-4ef03a74e83b"
     },
     {
-      "id": "838fe98e-db4a-45c8-bb45-aa40168f52aa",
-      "license": "Unlicense"
+      "id": "838fe98e-db4a-45c8-bb45-aa40168f52aa"
     }
   ],
   "translations": {

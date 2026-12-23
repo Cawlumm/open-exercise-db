@@ -3,7 +3,7 @@
   "slug": "groin-and-back-stretch",
   "source_id": "Groin_and_Back_Stretch",
   "created_at": "2026-08-15T19:26:34.394478Z",
-  "updated_at": "2026-08-15T19:26:34.394478Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "16b09f83-642f-406a-a7f1-b67948345006",
-      "license": "Unlicense"
+      "id": "16b09f83-642f-406a-a7f1-b67948345006"
     },
     {
-      "id": "e5c0d37d-cb33-4a94-9080-561ab7cc34eb",
-      "license": "Unlicense"
+      "id": "e5c0d37d-cb33-4a94-9080-561ab7cc34eb"
     }
   ],
   "translations": {

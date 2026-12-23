@@ -3,7 +3,7 @@
   "slug": "incline-cable-flye",
   "source_id": "Incline_Cable_Flye",
   "created_at": "2026-08-15T19:27:19.920387Z",
-  "updated_at": "2026-08-15T19:27:19.920387Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5bfce4d0-9717-4188-9cdd-0110ebbe3fbd",
-      "license": "Unlicense"
+      "id": "5bfce4d0-9717-4188-9cdd-0110ebbe3fbd"
     },
     {
-      "id": "f5faa6b8-7c7d-4932-84bf-9becdc4c05df",
-      "license": "Unlicense"
+      "id": "f5faa6b8-7c7d-4932-84bf-9becdc4c05df"
     }
   ],
   "translations": {

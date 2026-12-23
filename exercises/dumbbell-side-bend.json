@@ -3,7 +3,7 @@
   "slug": "dumbbell-side-bend",
   "source_id": "Dumbbell_Side_Bend",
   "created_at": "2026-08-15T19:24:41.271521Z",
-  "updated_at": "2026-08-15T19:24:41.271521Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "dbd52e60-4c26-4737-a464-1a9d1f09aec2",
-      "license": "Unlicense"
+      "id": "dbd52e60-4c26-4737-a464-1a9d1f09aec2"
     },
     {
-      "id": "d95467be-ef58-44f2-bdb6-24847ec02185",
-      "license": "Unlicense"
+      "id": "d95467be-ef58-44f2-bdb6-24847ec02185"
     }
   ],
   "translations": {

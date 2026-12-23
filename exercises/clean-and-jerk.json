@@ -3,7 +3,7 @@
   "slug": "clean-and-jerk",
   "source_id": "Clean_and_Jerk",
   "created_at": "2026-08-15T19:22:06.466399Z",
-  "updated_at": "2026-08-15T19:22:06.466399Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "869730a3-fc3f-47d8-81e9-a47828466758",
-      "license": "Unlicense"
+      "id": "869730a3-fc3f-47d8-81e9-a47828466758"
     },
     {
-      "id": "b7b22e1b-b6cf-495f-b094-16984a85d897",
-      "license": "Unlicense"
+      "id": "b7b22e1b-b6cf-495f-b094-16984a85d897"
     }
   ],
   "translations": {

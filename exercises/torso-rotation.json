@@ -3,23 +3,20 @@
   "slug": "torso-rotation",
   "source_id": "Torso_Rotation",
   "created_at": "2026-08-15T19:38:11.203131Z",
-  "updated_at": "2026-08-15T19:38:11.203131Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "exercise-ball",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f291ed3f-d03e-47d5-9875-ee53258e633f",
-      "license": "Unlicense"
+      "id": "f291ed3f-d03e-47d5-9875-ee53258e633f"
     },
     {
-      "id": "2e91aa94-51f4-4d7b-987c-3f26f6ab122f",
-      "license": "Unlicense"
+      "id": "2e91aa94-51f4-4d7b-987c-3f26f6ab122f"
     }
   ],
   "translations": {

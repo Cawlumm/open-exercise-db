@@ -3,7 +3,7 @@
   "slug": "one-arm-kettlebell-jerk",
   "source_id": "One-Arm_Kettlebell_Jerk",
   "created_at": "2026-08-15T19:30:39.042114Z",
-  "updated_at": "2026-08-15T19:30:39.042114Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fa9ce8de-a4d7-4bf0-b753-6a3f6581d795",
-      "license": "Unlicense"
+      "id": "fa9ce8de-a4d7-4bf0-b753-6a3f6581d795"
     },
     {
-      "id": "b135edc2-8681-4752-b69a-24400655ce75",
-      "license": "Unlicense"
+      "id": "b135edc2-8681-4752-b69a-24400655ce75"
     }
   ],
   "translations": {

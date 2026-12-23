@@ -3,7 +3,7 @@
   "slug": "kneeling-high-pulley-row",
   "source_id": "Kneeling_High_Pulley_Row",
   "created_at": "2026-08-15T19:28:34.308195Z",
-  "updated_at": "2026-08-15T19:28:34.308195Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "24a1cba7-18d9-4628-9234-461c0b203dbb",
-      "license": "Unlicense"
+      "id": "24a1cba7-18d9-4628-9234-461c0b203dbb"
     },
     {
-      "id": "483d672b-c00f-4ea1-ad06-643345b9fe4d",
-      "license": "Unlicense"
+      "id": "483d672b-c00f-4ea1-ad06-643345b9fe4d"
     }
   ],
   "translations": {

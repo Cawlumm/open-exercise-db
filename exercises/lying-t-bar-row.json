@@ -3,7 +3,7 @@
   "slug": "lying-t-bar-row",
   "source_id": "Lying_T-Bar_Row",
   "created_at": "2026-08-15T19:29:51.136231Z",
-  "updated_at": "2026-08-15T19:29:51.136231Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c3abd3b6-d5be-4622-bd20-25ca6a60e0ac",
-      "license": "Unlicense"
+      "id": "c3abd3b6-d5be-4622-bd20-25ca6a60e0ac"
     },
     {
-      "id": "4a73ffa1-8a74-4ab2-8a4b-ce59f112815f",
-      "license": "Unlicense"
+      "id": "4a73ffa1-8a74-4ab2-8a4b-ce59f112815f"
     }
   ],
   "translations": {

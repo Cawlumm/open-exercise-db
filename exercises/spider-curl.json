@@ -3,7 +3,7 @@
   "slug": "spider-curl",
   "source_id": "Spider_Curl",
   "created_at": "2026-08-15T19:36:05.713965Z",
-  "updated_at": "2026-08-15T19:36:05.713965Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "75d7fa09-2e5d-4ea2-86b4-2dda9b71bfbc",
-      "license": "Unlicense"
+      "id": "75d7fa09-2e5d-4ea2-86b4-2dda9b71bfbc"
     },
     {
-      "id": "51f75663-feb8-42dc-b6ca-ebcc1c5d59ae",
-      "license": "Unlicense"
+      "id": "51f75663-feb8-42dc-b6ca-ebcc1c5d59ae"
     }
   ],
   "translations": {

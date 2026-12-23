@@ -3,7 +3,7 @@
   "slug": "press-sit-up",
   "source_id": "Press_Sit-Up",
   "created_at": "2026-08-15T19:32:13.078657Z",
-  "updated_at": "2026-08-15T19:32:13.078657Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "afe5230b-c62f-4654-aa76-b095c322f4f5",
-      "license": "Unlicense"
+      "id": "afe5230b-c62f-4654-aa76-b095c322f4f5"
     },
     {
-      "id": "eae83f2f-ba5e-48c1-bfab-acc8e259b059",
-      "license": "Unlicense"
+      "id": "eae83f2f-ba5e-48c1-bfab-acc8e259b059"
     }
   ],
   "translations": {

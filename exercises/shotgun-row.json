@@ -3,7 +3,7 @@
   "slug": "shotgun-row",
   "source_id": "Shotgun_Row",
   "created_at": "2026-08-15T19:34:30.894694Z",
-  "updated_at": "2026-08-15T19:34:30.894694Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9844a6fe-a4b2-4a32-a719-b660834b6ce8",
-      "license": "Unlicense"
+      "id": "9844a6fe-a4b2-4a32-a719-b660834b6ce8"
     },
     {
-      "id": "4b981870-4cac-4268-ae58-9c8331515417",
-      "license": "Unlicense"
+      "id": "4b981870-4cac-4268-ae58-9c8331515417"
     }
   ],
   "translations": {

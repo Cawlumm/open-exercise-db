@@ -3,7 +3,7 @@
   "slug": "dumbbell-seated-one-leg-calf-raise",
   "source_id": "Dumbbell_Seated_One-Leg_Calf_Raise",
   "created_at": "2026-08-15T19:24:35.326428Z",
-  "updated_at": "2026-08-15T19:24:35.326428Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b0c0cd6e-f949-4c13-8a81-af07fdac2d6e",
-      "license": "Unlicense"
+      "id": "b0c0cd6e-f949-4c13-8a81-af07fdac2d6e"
     },
     {
-      "id": "352ebb8a-8c19-4f78-80fb-e03980d0aa47",
-      "license": "Unlicense"
+      "id": "352ebb8a-8c19-4f78-80fb-e03980d0aa47"
     }
   ],
   "translations": {

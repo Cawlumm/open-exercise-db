@@ -3,7 +3,7 @@
   "slug": "standing-hip-circles",
   "source_id": "Standing_Hip_Circles",
   "created_at": "2026-08-15T19:36:54.497421Z",
-  "updated_at": "2026-08-15T19:36:54.497421Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [
     "adductors"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "eb11e6a8-d79d-45fa-aee4-4e12f4ccefad",
-      "license": "Unlicense"
+      "id": "eb11e6a8-d79d-45fa-aee4-4e12f4ccefad"
     },
     {
-      "id": "1ba0127a-77e4-4d26-8742-cd5807097033",
-      "license": "Unlicense"
+      "id": "1ba0127a-77e4-4d26-8742-cd5807097033"
     }
   ],
   "translations": {

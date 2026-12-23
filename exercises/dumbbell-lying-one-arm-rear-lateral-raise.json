@@ -3,7 +3,7 @@
   "slug": "dumbbell-lying-one-arm-rear-lateral-raise",
   "source_id": "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise",
   "created_at": "2026-08-15T19:24:11.527208Z",
-  "updated_at": "2026-08-15T19:24:11.527208Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "middle-back"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "acea006f-7c0a-43d5-a557-649941385d16",
-      "license": "Unlicense"
+      "id": "acea006f-7c0a-43d5-a557-649941385d16"
     },
     {
-      "id": "5492776f-a635-4b8e-ad0d-d9beb14295a1",
-      "license": "Unlicense"
+      "id": "5492776f-a635-4b8e-ad0d-d9beb14295a1"
     }
   ],
   "translations": {

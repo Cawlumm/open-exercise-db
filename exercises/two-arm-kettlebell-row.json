@@ -3,7 +3,7 @@
   "slug": "two-arm-kettlebell-row",
   "source_id": "Two-Arm_Kettlebell_Row",
   "created_at": "2026-08-15T19:38:31.356977Z",
-  "updated_at": "2026-08-15T19:38:31.356977Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3b3b4cc1-01a7-4878-b23e-506e80354fd6",
-      "license": "Unlicense"
+      "id": "3b3b4cc1-01a7-4878-b23e-506e80354fd6"
     },
     {
-      "id": "b1b61e3f-ae9d-40d4-a5f9-8f22e4070c68",
-      "license": "Unlicense"
+      "id": "b1b61e3f-ae9d-40d4-a5f9-8f22e4070c68"
     }
   ],
   "translations": {

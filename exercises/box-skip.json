@@ -3,7 +3,7 @@
   "slug": "box-skip",
   "source_id": "Box_Skip",
   "created_at": "2026-08-15T19:19:50.785113Z",
-  "updated_at": "2026-08-15T19:19:50.785113Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f423137b-b919-44f6-b4d7-91f9b7395c7d",
-      "license": "Unlicense"
+      "id": "f423137b-b919-44f6-b4d7-91f9b7395c7d"
     },
     {
-      "id": "8eded0f1-54c1-4d53-9510-99ad68d1773d",
-      "license": "Unlicense"
+      "id": "8eded0f1-54c1-4d53-9510-99ad68d1773d"
     }
   ],
   "translations": {

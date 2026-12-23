@@ -3,7 +3,7 @@
   "slug": "pelvic-tilt-into-bridge",
   "source_id": "Pelvic_Tilt_Into_Bridge",
   "created_at": "2026-08-15T19:31:40.661481Z",
-  "updated_at": "2026-08-15T19:31:40.661481Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "93ad40e8-cdf5-4b57-8cf2-56ab01693fc7",
-      "license": "Unlicense"
+      "id": "93ad40e8-cdf5-4b57-8cf2-56ab01693fc7"
     },
     {
-      "id": "3b6bb23d-ed79-4c4f-887d-55badc1cee49",
-      "license": "Unlicense"
+      "id": "3b6bb23d-ed79-4c4f-887d-55badc1cee49"
     }
   ],
   "translations": {

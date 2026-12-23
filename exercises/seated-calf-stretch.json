@@ -3,7 +3,7 @@
   "slug": "seated-calf-stretch",
   "source_id": "Seated_Calf_Stretch",
   "created_at": "2026-08-15T19:33:55.181251Z",
-  "updated_at": "2026-08-15T19:33:55.181251Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [
     "hamstrings",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ef7eb71c-560b-477a-b2f0-3477b4241a00",
-      "license": "Unlicense"
+      "id": "ef7eb71c-560b-477a-b2f0-3477b4241a00"
     },
     {
-      "id": "e1fa90ab-a99b-44cd-86e3-3441467b1b46",
-      "license": "Unlicense"
+      "id": "e1fa90ab-a99b-44cd-86e3-3441467b1b46"
     }
   ],
   "translations": {

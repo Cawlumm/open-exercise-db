@@ -3,7 +3,7 @@
   "slug": "frankenstein-squat",
   "source_id": "Frankenstein_Squat",
   "created_at": "2026-08-15T19:25:52.889581Z",
-  "updated_at": "2026-08-15T19:25:52.889581Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6e52f008-6897-49aa-9aff-d7fab16db800",
-      "license": "Unlicense"
+      "id": "6e52f008-6897-49aa-9aff-d7fab16db800"
     },
     {
-      "id": "6db0d867-45ce-4a51-a094-c7e81ed6b401",
-      "license": "Unlicense"
+      "id": "6db0d867-45ce-4a51-a094-c7e81ed6b401"
     }
   ],
   "translations": {

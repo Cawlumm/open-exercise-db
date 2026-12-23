@@ -3,7 +3,7 @@
   "slug": "wide-grip-rear-pull-up",
   "source_id": "Wide-Grip_Rear_Pull-Up",
   "created_at": "2026-08-15T19:39:06.422439Z",
-  "updated_at": "2026-08-15T19:39:06.422439Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4c31fddd-1f54-4b91-8ece-810863a9d7bd",
-      "license": "Unlicense"
+      "id": "4c31fddd-1f54-4b91-8ece-810863a9d7bd"
     },
     {
-      "id": "5254f7ec-fcef-4faa-94da-4e838112b286",
-      "license": "Unlicense"
+      "id": "5254f7ec-fcef-4faa-94da-4e838112b286"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "dumbbell-lying-supination",
   "source_id": "Dumbbell_Lying_Supination",
   "created_at": "2026-08-15T19:24:17.654627Z",
-  "updated_at": "2026-08-15T19:24:17.654627Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5e65c646-e8a5-4719-92b7-29201a89e81f",
-      "license": "Unlicense"
+      "id": "5e65c646-e8a5-4719-92b7-29201a89e81f"
     },
     {
-      "id": "06e4287c-0bdc-454b-8d78-90676978a1ae",
-      "license": "Unlicense"
+      "id": "06e4287c-0bdc-454b-8d78-90676978a1ae"
     }
   ],
   "translations": {

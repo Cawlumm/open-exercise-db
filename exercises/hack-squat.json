@@ -3,7 +3,7 @@
   "slug": "hack-squat",
   "source_id": "Hack_Squat",
   "created_at": "2026-08-15T19:26:37.125029Z",
-  "updated_at": "2026-08-15T19:26:37.125029Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "45f2e14f-bce8-4583-b4ba-ed27e994288f",
-      "license": "Unlicense"
+      "id": "45f2e14f-bce8-4583-b4ba-ed27e994288f"
     },
     {
-      "id": "63c35db4-e89c-415a-86ba-fca1c61d31f0",
-      "license": "Unlicense"
+      "id": "63c35db4-e89c-415a-86ba-fca1c61d31f0"
     }
   ],
   "translations": {

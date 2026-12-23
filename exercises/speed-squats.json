@@ -3,7 +3,7 @@
   "slug": "speed-squats",
   "source_id": "Speed_Squats",
   "created_at": "2026-08-15T19:36:01.828194Z",
-  "updated_at": "2026-08-15T19:36:01.828194Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fc464ac6-f43e-462f-9f73-688b673c9eae",
-      "license": "Unlicense"
+      "id": "fc464ac6-f43e-462f-9f73-688b673c9eae"
     },
     {
-      "id": "dce1ea59-485b-430b-b96c-4648af6b5aed",
-      "license": "Unlicense"
+      "id": "dce1ea59-485b-430b-b96c-4648af6b5aed"
     }
   ],
   "translations": {

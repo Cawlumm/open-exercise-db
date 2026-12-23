@@ -3,7 +3,7 @@
   "slug": "alternate-incline-dumbbell-curl",
   "source_id": "Alternate_Incline_Dumbbell_Curl",
   "created_at": "2026-08-15T19:16:52.514483Z",
-  "updated_at": "2026-08-15T19:16:52.514483Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "869cc55b-2202-4176-8879-25b83bafb831",
-      "license": "Unlicense"
+      "id": "869cc55b-2202-4176-8879-25b83bafb831"
     },
     {
-      "id": "376b98f1-7f64-4e60-b889-3c3cf1fb8780",
-      "license": "Unlicense"
+      "id": "376b98f1-7f64-4e60-b889-3c3cf1fb8780"
     }
   ],
   "translations": {

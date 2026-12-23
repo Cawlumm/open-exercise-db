@@ -3,7 +3,7 @@
   "slug": "iliotibial-tract-smr",
   "source_id": "Iliotibial_Tract-SMR",
   "created_at": "2026-08-15T19:27:12.929906Z",
-  "updated_at": "2026-08-15T19:27:12.929906Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7465d8b8-6483-4270-938a-1602840db5ca",
-      "license": "Unlicense"
+      "id": "7465d8b8-6483-4270-938a-1602840db5ca"
     },
     {
-      "id": "5f3c33f3-f24a-4b96-9c08-9be0087f1f4e",
-      "license": "Unlicense"
+      "id": "5f3c33f3-f24a-4b96-9c08-9be0087f1f4e"
     }
   ],
   "translations": {

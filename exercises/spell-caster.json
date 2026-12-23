@@ -3,7 +3,7 @@
   "slug": "spell-caster",
   "source_id": "Spell_Caster",
   "created_at": "2026-08-15T19:36:03.080586Z",
-  "updated_at": "2026-08-15T19:36:03.080586Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3ea5d385-c83f-47bc-a620-7bbbb53b270b",
-      "license": "Unlicense"
+      "id": "3ea5d385-c83f-47bc-a620-7bbbb53b270b"
     },
     {
-      "id": "b1ef73ca-9009-470c-aa9c-ff22cc9ef5bb",
-      "license": "Unlicense"
+      "id": "b1ef73ca-9009-470c-aa9c-ff22cc9ef5bb"
     }
   ],
   "translations": {

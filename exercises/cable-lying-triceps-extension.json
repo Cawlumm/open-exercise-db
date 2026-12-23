@@ -3,7 +3,7 @@
   "slug": "cable-lying-triceps-extension",
   "source_id": "Cable_Lying_Triceps_Extension",
   "created_at": "2026-08-15T19:20:35.313607Z",
-  "updated_at": "2026-08-15T19:20:35.313607Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2eec1f36-dcf5-41b2-84f8-2bf396dc7eda",
-      "license": "Unlicense"
+      "id": "2eec1f36-dcf5-41b2-84f8-2bf396dc7eda"
     },
     {
-      "id": "01e76c2a-c27d-441e-96ba-4b9af8f87ad1",
-      "license": "Unlicense"
+      "id": "01e76c2a-c27d-441e-96ba-4b9af8f87ad1"
     }
   ],
   "translations": {

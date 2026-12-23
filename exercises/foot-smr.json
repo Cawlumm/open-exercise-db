@@ -3,23 +3,20 @@
   "slug": "foot-smr",
   "source_id": "Foot-SMR",
   "created_at": "2026-08-15T19:25:48.638481Z",
-  "updated_at": "2026-08-15T19:25:48.638481Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "other",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "630410d9-552f-45f0-a9a1-a449d3563b16",
-      "license": "Unlicense"
+      "id": "630410d9-552f-45f0-a9a1-a449d3563b16"
     },
     {
-      "id": "0286a4fe-b561-42aa-a6eb-4342f93b72e6",
-      "license": "Unlicense"
+      "id": "0286a4fe-b561-42aa-a6eb-4342f93b72e6"
     }
   ],
   "translations": {

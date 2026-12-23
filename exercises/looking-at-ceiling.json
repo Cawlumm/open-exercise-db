@@ -3,7 +3,7 @@
   "slug": "looking-at-ceiling",
   "source_id": "Looking_At_Ceiling",
   "created_at": "2026-08-15T19:29:15.711044Z",
-  "updated_at": "2026-08-15T19:29:15.711044Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "86cad63b-b965-4722-a3bf-8edca9184143",
-      "license": "Unlicense"
+      "id": "86cad63b-b965-4722-a3bf-8edca9184143"
     },
     {
-      "id": "eec3cd64-f888-4606-b315-4724ea76a312",
-      "license": "Unlicense"
+      "id": "eec3cd64-f888-4606-b315-4724ea76a312"
     }
   ],
   "translations": {

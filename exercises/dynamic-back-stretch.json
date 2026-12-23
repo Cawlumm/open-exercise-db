@@ -3,23 +3,20 @@
   "slug": "dynamic-back-stretch",
   "source_id": "Dynamic_Back_Stretch",
   "created_at": "2026-08-15T19:24:51.073784Z",
-  "updated_at": "2026-08-15T19:24:51.073784Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "none",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d0ccf550-ce61-4f08-9041-2781be27ae87",
-      "license": "Unlicense"
+      "id": "d0ccf550-ce61-4f08-9041-2781be27ae87"
     },
     {
-      "id": "09a32149-11cb-492e-84f6-735d6ef95fef",
-      "license": "Unlicense"
+      "id": "09a32149-11cb-492e-84f6-735d6ef95fef"
     }
   ],
   "translations": {

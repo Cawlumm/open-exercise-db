@@ -3,7 +3,7 @@
   "slug": "barbell-glute-bridge",
   "source_id": "Barbell_Glute_Bridge",
   "created_at": "2026-08-15T19:18:07.013586Z",
-  "updated_at": "2026-08-15T19:18:07.013586Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "674f86b4-3a06-48bc-ba75-2d89bb0c38eb",
-      "license": "Unlicense"
+      "id": "674f86b4-3a06-48bc-ba75-2d89bb0c38eb"
     },
     {
-      "id": "6cd8f65a-3ec4-43df-9941-0604e4facb5b",
-      "license": "Unlicense"
+      "id": "6cd8f65a-3ec4-43df-9941-0604e4facb5b"
     }
   ],
   "translations": {

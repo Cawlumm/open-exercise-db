@@ -3,7 +3,7 @@
   "slug": "monster-walk",
   "source_id": "Monster_Walk",
   "created_at": "2026-08-15T19:30:08.583904Z",
-  "updated_at": "2026-08-15T19:30:08.583904Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "af5a8fe8-6add-4dd5-85bf-54fce5069575",
-      "license": "Unlicense"
+      "id": "af5a8fe8-6add-4dd5-85bf-54fce5069575"
     },
     {
-      "id": "bf0af09f-85d4-4bdb-b53c-b4005b448636",
-      "license": "Unlicense"
+      "id": "bf0af09f-85d4-4bdb-b53c-b4005b448636"
     }
   ],
   "translations": {

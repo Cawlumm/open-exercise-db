@@ -3,7 +3,7 @@
   "slug": "standing-leg-curl",
   "source_id": "Standing_Leg_Curl",
   "created_at": "2026-08-15T19:36:59.772774Z",
-  "updated_at": "2026-08-15T19:36:59.772774Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "db871ea2-5787-4c17-b226-2e35b5463b28",
-      "license": "Unlicense"
+      "id": "db871ea2-5787-4c17-b226-2e35b5463b28"
     },
     {
-      "id": "242aa702-e0d1-47a2-afc1-3611739e909f",
-      "license": "Unlicense"
+      "id": "242aa702-e0d1-47a2-afc1-3611739e909f"
     }
   ],
   "translations": {

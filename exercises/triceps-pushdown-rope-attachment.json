@@ -3,7 +3,7 @@
   "slug": "triceps-pushdown-rope-attachment",
   "source_id": "Triceps_Pushdown_-_Rope_Attachment",
   "created_at": "2026-08-15T19:38:20.940252Z",
-  "updated_at": "2026-08-15T19:38:20.940252Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "805252d1-d3a0-4e62-8926-ce6be7e55eba",
-      "license": "Unlicense"
+      "id": "805252d1-d3a0-4e62-8926-ce6be7e55eba"
     },
     {
-      "id": "ad6d1952-12ab-48bf-a4c0-800666db7b86",
-      "license": "Unlicense"
+      "id": "ad6d1952-12ab-48bf-a4c0-800666db7b86"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "seated-hamstring",
   "source_id": "Seated_Hamstring",
   "created_at": "2026-08-15T19:34:10.958235Z",
-  "updated_at": "2026-08-15T19:34:10.958235Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "static",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "86471987-48b9-47f9-8334-5d6b956fb96d",
-      "license": "Unlicense"
+      "id": "86471987-48b9-47f9-8334-5d6b956fb96d"
     },
     {
-      "id": "542fdbd9-4b1d-467c-91a5-8c9c701eedb0",
-      "license": "Unlicense"
+      "id": "542fdbd9-4b1d-467c-91a5-8c9c701eedb0"
     }
   ],
   "translations": {

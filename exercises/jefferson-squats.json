@@ -3,7 +3,7 @@
   "slug": "jefferson-squats",
   "source_id": "Jefferson_Squats",
   "created_at": "2026-08-15T19:27:56.423681Z",
-  "updated_at": "2026-08-15T19:27:56.423681Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e1bfd3ab-159a-4f66-b669-909bb7ac1131",
-      "license": "Unlicense"
+      "id": "e1bfd3ab-159a-4f66-b669-909bb7ac1131"
     },
     {
-      "id": "868f3dbc-0826-4807-b12c-3aa1bc91c70d",
-      "license": "Unlicense"
+      "id": "868f3dbc-0826-4807-b12c-3aa1bc91c70d"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "seated-band-hamstring-curl",
   "source_id": "Seated_Band_Hamstring_Curl",
   "created_at": "2026-08-15T19:33:41.360809Z",
-  "updated_at": "2026-08-15T19:33:41.360809Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c63f4dab-ea36-4042-a5af-768f43567a48",
-      "license": "Unlicense"
+      "id": "c63f4dab-ea36-4042-a5af-768f43567a48"
     },
     {
-      "id": "6e33017d-5b2d-403a-9cc1-c91c499b0ab4",
-      "license": "Unlicense"
+      "id": "6e33017d-5b2d-403a-9cc1-c91c499b0ab4"
     }
   ],
   "translations": {

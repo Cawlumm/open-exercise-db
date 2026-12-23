@@ -3,7 +3,7 @@
   "slug": "open-palm-kettlebell-clean",
   "source_id": "Open_Palm_Kettlebell_Clean",
   "created_at": "2026-08-15T19:31:20.461846Z",
-  "updated_at": "2026-08-15T19:31:20.461846Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "glutes",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8bb5bff6-5dac-4745-9d33-2d37f193efb5",
-      "license": "Unlicense"
+      "id": "8bb5bff6-5dac-4745-9d33-2d37f193efb5"
     },
     {
-      "id": "ee837b76-f7c4-42ce-84b4-69a4991bea86",
-      "license": "Unlicense"
+      "id": "ee837b76-f7c4-42ce-84b4-69a4991bea86"
     }
   ],
   "translations": {

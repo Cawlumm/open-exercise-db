@@ -3,7 +3,7 @@
   "slug": "single-leg-hop-progression",
   "source_id": "Single-Leg_Hop_Progression",
   "created_at": "2026-08-15T19:35:00.824145Z",
-  "updated_at": "2026-08-15T19:35:00.824145Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8e309cbe-b9b2-4db3-be7e-a4385f9d46b4",
-      "license": "Unlicense"
+      "id": "8e309cbe-b9b2-4db3-be7e-a4385f9d46b4"
     },
     {
-      "id": "6cbd5279-d40f-44bf-bbac-b4fbb4cfbf9e",
-      "license": "Unlicense"
+      "id": "6cbd5279-d40f-44bf-bbac-b4fbb4cfbf9e"
     }
   ],
   "translations": {

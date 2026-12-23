@@ -3,7 +3,7 @@
   "slug": "close-grip-front-lat-pulldown",
   "source_id": "Close-Grip_Front_Lat_Pulldown",
   "created_at": "2026-08-15T19:22:23.679702Z",
-  "updated_at": "2026-08-15T19:22:23.679702Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4e3b103b-dd66-48e8-9312-b0885829dc86",
-      "license": "Unlicense"
+      "id": "4e3b103b-dd66-48e8-9312-b0885829dc86"
     },
     {
-      "id": "4a8833bf-cf92-452a-bbf4-4d2264cf8b12",
-      "license": "Unlicense"
+      "id": "4a8833bf-cf92-452a-bbf4-4d2264cf8b12"
     }
   ],
   "translations": {

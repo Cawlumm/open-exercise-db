@@ -46,10 +46,10 @@ A locale file is `{"exercises":[...],"total":N}`, sorted by `id`, every exercise
   "images": [{
     "id": "347372d9-…",
     "url": "https://cawlumm.github.io/open-exercise-db/v1/images/347372d9-….jpg",
-    "width": 800, "height": 533, "content_type": "image/jpeg", "license": "Unlicense",
+    "width": 800, "height": 533, "content_type": "image/jpeg",
     "variants": [{ "name": "full", "url": "…same…", "width": 800, "height": 533, "content_type": "image/jpeg" }]
   }],
-  "video_ids": [], "license": "Unlicense", "source_url": "https://github.com/yuhonas/free-exercise-db",
+  "video_ids": [], "source_url": "https://github.com/yuhonas/free-exercise-db",
   "translation": {
     "requested_locale": "es",
     "name": "Abdominales 3/4", "name_locale": "es", "name_machine_origin": false,
@@ -66,6 +66,8 @@ A locale file is `{"exercises":[...],"total":N}`, sorted by `id`, every exercise
 - Image `url`s are absolute and immutable: a changed image gets a new id, so they can be cached
   forever. Images removed from the catalog stay published, so a URL you stored keeps working.
 - `mechanic`, `force`, `level`, `license`, `attribution_text` and `source_url` may be absent.
+- No `license` means none is known. The imported photos and instruction texts have none: see
+  [License](../README.md#license).
 - Fields are only ever added within `schema_version` 1. Ignore fields you do not know.
 
 `v1/taxonomy.json` lists the languages and the allowed value (`slug`, English `label`) of every

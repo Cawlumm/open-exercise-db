@@ -3,7 +3,7 @@
   "slug": "smith-machine-calf-raise",
   "source_id": "Smith_Machine_Calf_Raise",
   "created_at": "2026-08-15T19:35:29.949708Z",
-  "updated_at": "2026-08-15T19:35:29.949708Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6da060cd-6360-4ab6-b367-29fd217b3848",
-      "license": "Unlicense"
+      "id": "6da060cd-6360-4ab6-b367-29fd217b3848"
     },
     {
-      "id": "5998109c-467a-4ae2-aab8-530b512098d8",
-      "license": "Unlicense"
+      "id": "5998109c-467a-4ae2-aab8-530b512098d8"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "chest-push-from-3-point-stance",
   "source_id": "Chest_Push_from_3_point_stance",
   "created_at": "2026-08-15T19:21:41.543712Z",
-  "updated_at": "2026-08-15T19:21:41.543712Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "89c2f67e-fc34-4883-8a60-e9f14e0e016b",
-      "license": "Unlicense"
+      "id": "89c2f67e-fc34-4883-8a60-e9f14e0e016b"
     },
     {
-      "id": "4a8950f5-4869-4ae1-91eb-3fe6d949a4e4",
-      "license": "Unlicense"
+      "id": "4a8950f5-4869-4ae1-91eb-3fe6d949a4e4"
     }
   ],
   "translations": {

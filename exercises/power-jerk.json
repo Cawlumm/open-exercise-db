@@ -3,7 +3,7 @@
   "slug": "power-jerk",
   "source_id": "Power_Jerk",
   "created_at": "2026-08-15T19:32:03.367648Z",
-  "updated_at": "2026-08-15T19:32:03.367648Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ef0b611e-3962-46d9-9338-861ec6154687",
-      "license": "Unlicense"
+      "id": "ef0b611e-3962-46d9-9338-861ec6154687"
     },
     {
-      "id": "65eb5dbb-929c-42cb-b757-ac741f8d7f21",
-      "license": "Unlicense"
+      "id": "65eb5dbb-929c-42cb-b757-ac741f8d7f21"
     }
   ],
   "translations": {

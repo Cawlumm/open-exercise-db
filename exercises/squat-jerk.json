@@ -3,7 +3,7 @@
   "slug": "squat-jerk",
   "source_id": "Squat_Jerk",
   "created_at": "2026-08-15T19:36:16.134519Z",
-  "updated_at": "2026-08-15T19:36:16.134519Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2c22d854-6721-4300-b3cf-7f824d4170e8",
-      "license": "Unlicense"
+      "id": "2c22d854-6721-4300-b3cf-7f824d4170e8"
     },
     {
-      "id": "a8dd4d11-f031-44e9-b15e-2a81fabaec99",
-      "license": "Unlicense"
+      "id": "a8dd4d11-f031-44e9-b15e-2a81fabaec99"
     }
   ],
   "translations": {

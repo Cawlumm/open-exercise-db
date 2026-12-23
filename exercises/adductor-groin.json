@@ -3,23 +3,20 @@
   "slug": "adductor-groin",
   "source_id": "Adductor_Groin",
   "created_at": "2026-08-15T19:16:40.145442Z",
-  "updated_at": "2026-08-15T19:16:40.145442Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "none",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "72c42023-1296-4975-bf5e-2cf15e1bec71",
-      "license": "Unlicense"
+      "id": "72c42023-1296-4975-bf5e-2cf15e1bec71"
     },
     {
-      "id": "165b4dce-2727-46fc-8f4c-2be354d22840",
-      "license": "Unlicense"
+      "id": "165b4dce-2727-46fc-8f4c-2be354d22840"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "cable-shrugs",
   "source_id": "Cable_Shrugs",
   "created_at": "2026-08-15T19:20:58.270308Z",
-  "updated_at": "2026-08-15T19:20:58.270308Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e9eb0c77-711d-4268-9041-2f6b6c318ca8",
-      "license": "Unlicense"
+      "id": "e9eb0c77-711d-4268-9041-2f6b6c318ca8"
     },
     {
-      "id": "d466172f-2fe3-464a-8c7a-fdc18487ede5",
-      "license": "Unlicense"
+      "id": "d466172f-2fe3-464a-8c7a-fdc18487ede5"
     }
   ],
   "translations": {

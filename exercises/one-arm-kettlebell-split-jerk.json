@@ -3,7 +3,7 @@
   "slug": "one-arm-kettlebell-split-jerk",
   "source_id": "One-Arm_Kettlebell_Split_Jerk",
   "created_at": "2026-08-15T19:30:47.189685Z",
-  "updated_at": "2026-08-15T19:30:47.189685Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "glutes",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f793602b-7edc-4152-9a6f-3eaaab74770d",
-      "license": "Unlicense"
+      "id": "f793602b-7edc-4152-9a6f-3eaaab74770d"
     },
     {
-      "id": "a5677646-0d50-4a93-ba1f-2566e2706911",
-      "license": "Unlicense"
+      "id": "a5677646-0d50-4a93-ba1f-2566e2706911"
     }
   ],
   "translations": {

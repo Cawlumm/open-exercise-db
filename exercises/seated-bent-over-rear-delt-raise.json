@@ -3,7 +3,7 @@
   "slug": "seated-bent-over-rear-delt-raise",
   "source_id": "Seated_Bent-Over_Rear_Delt_Raise",
   "created_at": "2026-08-15T19:33:46.911571Z",
-  "updated_at": "2026-08-15T19:33:46.911571Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f71c9ab0-f7fb-4700-8aca-504106e9fe3a",
-      "license": "Unlicense"
+      "id": "f71c9ab0-f7fb-4700-8aca-504106e9fe3a"
     },
     {
-      "id": "425a8fe8-7f96-4633-8f18-624305107cf2",
-      "license": "Unlicense"
+      "id": "425a8fe8-7f96-4633-8f18-624305107cf2"
     }
   ],
   "translations": {

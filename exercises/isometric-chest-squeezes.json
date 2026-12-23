@@ -3,7 +3,7 @@
   "slug": "isometric-chest-squeezes",
   "source_id": "Isometric_Chest_Squeezes",
   "created_at": "2026-08-15T19:27:47.35308Z",
-  "updated_at": "2026-08-15T19:27:47.35308Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "68fe48c9-e2bd-4fa6-aad9-89cc1257324b",
-      "license": "Unlicense"
+      "id": "68fe48c9-e2bd-4fa6-aad9-89cc1257324b"
     },
     {
-      "id": "5ae366ec-07de-4e68-a1af-a8ebbefbd513",
-      "license": "Unlicense"
+      "id": "5ae366ec-07de-4e68-a1af-a8ebbefbd513"
     }
   ],
   "translations": {

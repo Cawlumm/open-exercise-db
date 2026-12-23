@@ -3,7 +3,7 @@
   "slug": "barbell-squat",
   "source_id": "Barbell_Squat",
   "created_at": "2026-08-15T19:18:37.451173Z",
-  "updated_at": "2026-08-15T19:18:37.451173Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "04c1c936-8e87-4743-afb8-0f34ae6cd731",
-      "license": "Unlicense"
+      "id": "04c1c936-8e87-4743-afb8-0f34ae6cd731"
     },
     {
-      "id": "96f865ce-504a-46e0-a6f8-9a5869c7b054",
-      "license": "Unlicense"
+      "id": "96f865ce-504a-46e0-a6f8-9a5869c7b054"
     }
   ],
   "translations": {

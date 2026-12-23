@@ -3,7 +3,7 @@
   "slug": "rocky-pull-ups-pulldowns",
   "source_id": "Rocky_Pull-Ups_Pulldowns",
   "created_at": "2026-08-15T19:33:20.726963Z",
-  "updated_at": "2026-08-15T19:33:20.726963Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "12ed9b71-8b42-4f7b-a426-08c0f420598b",
-      "license": "Unlicense"
+      "id": "12ed9b71-8b42-4f7b-a426-08c0f420598b"
     },
     {
-      "id": "db572756-3736-42ae-aa86-6f3d3c75ae67",
-      "license": "Unlicense"
+      "id": "db572756-3736-42ae-aa86-6f3d3c75ae67"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "alternating-kettlebell-row",
   "source_id": "Alternating_Kettlebell_Row",
   "created_at": "2026-08-15T19:17:07.381632Z",
-  "updated_at": "2026-08-15T19:17:07.381632Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "add79c60-f951-4f93-80b1-a8877cdb9940",
-      "license": "Unlicense"
+      "id": "add79c60-f951-4f93-80b1-a8877cdb9940"
     },
     {
-      "id": "e6c7238f-573c-4074-afb5-7d51e9800f61",
-      "license": "Unlicense"
+      "id": "e6c7238f-573c-4074-afb5-7d51e9800f61"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "clean-and-press",
   "source_id": "Clean_and_Press",
   "created_at": "2026-08-15T19:22:08.622913Z",
-  "updated_at": "2026-08-15T19:22:08.622913Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals",
@@ -22,16 +22,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f9c26709-50d9-46c2-b09e-8a98a4317187",
-      "license": "Unlicense"
+      "id": "f9c26709-50d9-46c2-b09e-8a98a4317187"
     },
     {
-      "id": "bc56fc57-aed5-4207-b5a2-bf8abb84d470",
-      "license": "Unlicense"
+      "id": "bc56fc57-aed5-4207-b5a2-bf8abb84d470"
     }
   ],
   "translations": {

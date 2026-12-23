@@ -3,7 +3,7 @@
   "slug": "upper-back-leg-grab",
   "source_id": "Upper_Back-Leg_Grab",
   "created_at": "2026-08-15T19:38:34.125484Z",
-  "updated_at": "2026-08-15T19:38:34.125484Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "lower-back",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "29af4e77-779c-4a70-8c9a-aac48627c5c4",
-      "license": "Unlicense"
+      "id": "29af4e77-779c-4a70-8c9a-aac48627c5c4"
     },
     {
-      "id": "4f89aaf7-6f48-46f4-9f54-6009ace7171e",
-      "license": "Unlicense"
+      "id": "4f89aaf7-6f48-46f4-9f54-6009ace7171e"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "muscle-up",
   "source_id": "Muscle_Up",
   "created_at": "2026-08-15T19:30:13.800311Z",
-  "updated_at": "2026-08-15T19:30:13.800311Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "abdominals",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4234c8b9-f744-48e4-9777-12bcf0d8c9a3",
-      "license": "Unlicense"
+      "id": "4234c8b9-f744-48e4-9777-12bcf0d8c9a3"
     },
     {
-      "id": "763ec645-947b-48a3-8fce-d1f895dfb86d",
-      "license": "Unlicense"
+      "id": "763ec645-947b-48a3-8fce-d1f895dfb86d"
     }
   ],
   "translations": {

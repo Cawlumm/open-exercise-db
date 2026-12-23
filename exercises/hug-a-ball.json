@@ -3,7 +3,7 @@
   "slug": "hug-a-ball",
   "source_id": "Hug_A_Ball",
   "created_at": "2026-08-15T19:27:03.736619Z",
-  "updated_at": "2026-08-15T19:27:03.736619Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "417828f4-3fb7-47ef-8f62-4eddfc043b6c",
-      "license": "Unlicense"
+      "id": "417828f4-3fb7-47ef-8f62-4eddfc043b6c"
     },
     {
-      "id": "c148dcad-5fa6-40db-b278-88fa554f329a",
-      "license": "Unlicense"
+      "id": "c148dcad-5fa6-40db-b278-88fa554f329a"
     }
   ],
   "translations": {

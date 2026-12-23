@@ -3,7 +3,7 @@
   "slug": "weighted-pull-ups",
   "source_id": "Weighted_Pull_Ups",
   "created_at": "2026-08-15T19:38:54.565298Z",
-  "updated_at": "2026-08-15T19:38:54.565298Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "67d63a40-5583-4e37-b888-94099e580e49",
-      "license": "Unlicense"
+      "id": "67d63a40-5583-4e37-b888-94099e580e49"
     },
     {
-      "id": "7c4d82a7-f3ca-477f-b4c6-10c49ff436d0",
-      "license": "Unlicense"
+      "id": "7c4d82a7-f3ca-477f-b4c6-10c49ff436d0"
     }
   ],
   "translations": {

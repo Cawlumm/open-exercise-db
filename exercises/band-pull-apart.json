@@ -3,7 +3,7 @@
   "slug": "band-pull-apart",
   "source_id": "Band_Pull_Apart",
   "created_at": "2026-08-15T19:17:49.152678Z",
-  "updated_at": "2026-08-15T19:17:49.152678Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "middle-back",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "78d91e91-8a34-402d-a34d-119977f411e2",
-      "license": "Unlicense"
+      "id": "78d91e91-8a34-402d-a34d-119977f411e2"
     },
     {
-      "id": "c163406f-f7b6-4d0d-92dd-8190ddeee566",
-      "license": "Unlicense"
+      "id": "c163406f-f7b6-4d0d-92dd-8190ddeee566"
     }
   ],
   "translations": {

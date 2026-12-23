@@ -3,7 +3,7 @@
   "slug": "power-clean-from-blocks",
   "source_id": "Power_Clean_from_Blocks",
   "created_at": "2026-08-15T19:32:02.028654Z",
-  "updated_at": "2026-08-15T19:32:02.028654Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "quadriceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8fa37284-520c-43c8-8d79-b3a950b1d2c4",
-      "license": "Unlicense"
+      "id": "8fa37284-520c-43c8-8d79-b3a950b1d2c4"
     },
     {
-      "id": "559c61a6-7394-45bb-8a09-93ab6e28f53f",
-      "license": "Unlicense"
+      "id": "559c61a6-7394-45bb-8a09-93ab6e28f53f"
     }
   ],
   "translations": {

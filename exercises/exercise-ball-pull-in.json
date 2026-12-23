@@ -3,7 +3,7 @@
   "slug": "exercise-ball-pull-in",
   "source_id": "Exercise_Ball_Pull-In",
   "created_at": "2026-08-15T19:25:13.458089Z",
-  "updated_at": "2026-08-15T19:25:13.458089Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2a374268-cd86-452d-abab-661d1b42794e",
-      "license": "Unlicense"
+      "id": "2a374268-cd86-452d-abab-661d1b42794e"
     },
     {
-      "id": "09b9a2b0-afd0-4fd4-9eac-0bb55882664c",
-      "license": "Unlicense"
+      "id": "09b9a2b0-afd0-4fd4-9eac-0bb55882664c"
     }
   ],
   "translations": {

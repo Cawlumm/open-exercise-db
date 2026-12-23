@@ -3,7 +3,7 @@
   "slug": "kettlebell-figure-8",
   "source_id": "Kettlebell_Figure_8",
   "created_at": "2026-08-15T19:28:05.489416Z",
-  "updated_at": "2026-08-15T19:28:05.489416Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "hamstrings",
@@ -13,16 +13,13 @@
   "equipment": "kettlebells",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "45e0cce9-a5a5-4674-8588-b744e2a32a09",
-      "license": "Unlicense"
+      "id": "45e0cce9-a5a5-4674-8588-b744e2a32a09"
     },
     {
-      "id": "fe5eed6e-8f8e-4ed5-9c18-8cf2a04aba00",
-      "license": "Unlicense"
+      "id": "fe5eed6e-8f8e-4ed5-9c18-8cf2a04aba00"
     }
   ],
   "translations": {

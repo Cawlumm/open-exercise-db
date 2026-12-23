@@ -3,7 +3,7 @@
   "slug": "low-cable-triceps-extension",
   "source_id": "Low_Cable_Triceps_Extension",
   "created_at": "2026-08-15T19:29:18.290137Z",
-  "updated_at": "2026-08-15T19:29:18.290137Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4d5b5c8b-2283-4c00-8410-8c67d41f6e8a",
-      "license": "Unlicense"
+      "id": "4d5b5c8b-2283-4c00-8410-8c67d41f6e8a"
     },
     {
-      "id": "06ca9350-75c7-4b63-9375-c5764ad86baf",
-      "license": "Unlicense"
+      "id": "06ca9350-75c7-4b63-9375-c5764ad86baf"
     }
   ],
   "translations": {

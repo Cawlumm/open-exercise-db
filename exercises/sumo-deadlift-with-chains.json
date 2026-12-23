@@ -3,7 +3,7 @@
   "slug": "sumo-deadlift-with-chains",
   "source_id": "Sumo_Deadlift_with_Chains",
   "created_at": "2026-08-15T19:37:45.735571Z",
-  "updated_at": "2026-08-15T19:37:45.735571Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abductors",
@@ -20,16 +20,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8b641e41-a3ec-4afd-b82c-07ce18323849",
-      "license": "Unlicense"
+      "id": "8b641e41-a3ec-4afd-b82c-07ce18323849"
     },
     {
-      "id": "698d033d-4cd6-49ad-b40d-29ae5d52e0c7",
-      "license": "Unlicense"
+      "id": "698d033d-4cd6-49ad-b40d-29ae5d52e0c7"
     }
   ],
   "translations": {

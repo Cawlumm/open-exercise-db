@@ -3,7 +3,7 @@
   "slug": "advanced-kettlebell-windmill",
   "source_id": "Advanced_Kettlebell_Windmill",
   "created_at": "2026-08-15T19:16:42.460487Z",
-  "updated_at": "2026-08-15T19:16:42.460487Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "glutes",
@@ -15,16 +15,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a3ac01b4-6536-4769-a0cc-b6e57bcaf9ee",
-      "license": "Unlicense"
+      "id": "a3ac01b4-6536-4769-a0cc-b6e57bcaf9ee"
     },
     {
-      "id": "6fcb600e-3f2c-4a3b-9bae-ff58049a03fa",
-      "license": "Unlicense"
+      "id": "6fcb600e-3f2c-4a3b-9bae-ff58049a03fa"
     }
   ],
   "translations": {

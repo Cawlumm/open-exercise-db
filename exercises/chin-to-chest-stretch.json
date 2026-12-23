@@ -3,7 +3,7 @@
   "slug": "chin-to-chest-stretch",
   "source_id": "Chin_To_Chest_Stretch",
   "created_at": "2026-08-15T19:21:54.998529Z",
-  "updated_at": "2026-08-15T19:21:54.998529Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "neck",
   "secondary_muscles": [
     "traps"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "573641d3-040e-4495-a316-882ee352e67b",
-      "license": "Unlicense"
+      "id": "573641d3-040e-4495-a316-882ee352e67b"
     },
     {
-      "id": "d25eaf90-451f-464b-b424-2c634be67f28",
-      "license": "Unlicense"
+      "id": "d25eaf90-451f-464b-b424-2c634be67f28"
     }
   ],
   "translations": {

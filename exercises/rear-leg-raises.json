@@ -3,23 +3,20 @@
   "slug": "rear-leg-raises",
   "source_id": "Rear_Leg_Raises",
   "created_at": "2026-08-15T19:32:43.392538Z",
-  "updated_at": "2026-08-15T19:32:43.392538Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "body-only",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "48530da1-30b6-4204-beab-b76de79b5896",
-      "license": "Unlicense"
+      "id": "48530da1-30b6-4204-beab-b76de79b5896"
     },
     {
-      "id": "c3a3e45c-6625-4f64-9719-bf70290589a0",
-      "license": "Unlicense"
+      "id": "c3a3e45c-6625-4f64-9719-bf70290589a0"
     }
   ],
   "translations": {

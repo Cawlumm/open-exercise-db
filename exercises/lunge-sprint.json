@@ -3,7 +3,7 @@
   "slug": "lunge-sprint",
   "source_id": "Lunge_Sprint",
   "created_at": "2026-08-15T19:29:24.425376Z",
-  "updated_at": "2026-08-15T19:29:24.425376Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7b2fbc5d-e48d-41dc-8f7a-062cd7076334",
-      "license": "Unlicense"
+      "id": "7b2fbc5d-e48d-41dc-8f7a-062cd7076334"
     },
     {
-      "id": "a907e623-d1ea-48d4-97cc-e3770b89e153",
-      "license": "Unlicense"
+      "id": "a907e623-d1ea-48d4-97cc-e3770b89e153"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "sled-reverse-flye",
   "source_id": "Sled_Reverse_Flye",
   "created_at": "2026-08-15T19:35:20.793363Z",
-  "updated_at": "2026-08-15T19:35:20.793363Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "312f1566-fc1b-4c43-9ba6-a2e88304bf02",
-      "license": "Unlicense"
+      "id": "312f1566-fc1b-4c43-9ba6-a2e88304bf02"
     },
     {
-      "id": "56ee9dac-8116-4edf-bd3d-424043726a48",
-      "license": "Unlicense"
+      "id": "56ee9dac-8116-4edf-bd3d-424043726a48"
     }
   ],
   "translations": {

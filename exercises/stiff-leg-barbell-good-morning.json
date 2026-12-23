@@ -3,7 +3,7 @@
   "slug": "stiff-leg-barbell-good-morning",
   "source_id": "Stiff_Leg_Barbell_Good_Morning",
   "created_at": "2026-08-15T19:37:33.694733Z",
-  "updated_at": "2026-08-15T19:37:33.694733Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1dd538a2-ea60-4514-a86d-551bc049ba32",
-      "license": "Unlicense"
+      "id": "1dd538a2-ea60-4514-a86d-551bc049ba32"
     },
     {
-      "id": "c00f52a2-43c1-422c-9ff8-2af4ebc9522f",
-      "license": "Unlicense"
+      "id": "c00f52a2-43c1-422c-9ff8-2af4ebc9522f"
     }
   ],
   "translations": {

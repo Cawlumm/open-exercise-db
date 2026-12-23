@@ -3,7 +3,7 @@
   "slug": "machine-bicep-curl",
   "source_id": "Machine_Bicep_Curl",
   "created_at": "2026-08-15T19:29:55.056852Z",
-  "updated_at": "2026-08-15T19:29:55.056852Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "67662b55-5883-484a-a6e1-ec430f32fbce",
-      "license": "Unlicense"
+      "id": "67662b55-5883-484a-a6e1-ec430f32fbce"
     },
     {
-      "id": "6bd66668-f09f-4d5c-8aad-89537e7a5d23",
-      "license": "Unlicense"
+      "id": "6bd66668-f09f-4d5c-8aad-89537e7a5d23"
     }
   ],
   "translations": {

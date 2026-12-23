@@ -3,7 +3,7 @@
   "slug": "landmine-linear-jammer",
   "source_id": "Landmine_Linear_Jammer",
   "created_at": "2026-08-15T19:28:42.136199Z",
-  "updated_at": "2026-08-15T19:28:42.136199Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d72b4a17-3fed-464f-b2c5-3585cc25676b",
-      "license": "Unlicense"
+      "id": "d72b4a17-3fed-464f-b2c5-3585cc25676b"
     },
     {
-      "id": "02c4db7c-bbf4-4c85-98e2-b0fbfcd6a201",
-      "license": "Unlicense"
+      "id": "02c4db7c-bbf4-4c85-98e2-b0fbfcd6a201"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "heavy-bag-thrust",
   "source_id": "Heavy_Bag_Thrust",
   "created_at": "2026-08-15T19:26:55.382289Z",
-  "updated_at": "2026-08-15T19:26:55.382289Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d50f649e-dda0-424e-a2d5-4fc390cd7bc3",
-      "license": "Unlicense"
+      "id": "d50f649e-dda0-424e-a2d5-4fc390cd7bc3"
     },
     {
-      "id": "f40a8237-574e-4b0f-9dde-83c11d60fa8e",
-      "license": "Unlicense"
+      "id": "f40a8237-574e-4b0f-9dde-83c11d60fa8e"
     }
   ],
   "translations": {

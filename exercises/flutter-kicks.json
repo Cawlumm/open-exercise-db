@@ -3,7 +3,7 @@
   "slug": "flutter-kicks",
   "source_id": "Flutter_Kicks",
   "created_at": "2026-08-15T19:25:46.789434Z",
-  "updated_at": "2026-08-15T19:25:46.789434Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "95e54a12-0035-406d-a2ec-c570363f57fe",
-      "license": "Unlicense"
+      "id": "95e54a12-0035-406d-a2ec-c570363f57fe"
     },
     {
-      "id": "81597c9a-d4c0-4fdc-a467-959fe617dd41",
-      "license": "Unlicense"
+      "id": "81597c9a-d4c0-4fdc-a467-959fe617dd41"
     }
   ],
   "translations": {

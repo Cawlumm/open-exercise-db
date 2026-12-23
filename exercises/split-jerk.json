@@ -3,7 +3,7 @@
   "slug": "split-jerk",
   "source_id": "Split_Jerk",
   "created_at": "2026-08-15T19:36:09.660372Z",
-  "updated_at": "2026-08-15T19:36:09.660372Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "glutes",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d5333b54-6832-4fdc-bb62-cc07885a2cea",
-      "license": "Unlicense"
+      "id": "d5333b54-6832-4fdc-bb62-cc07885a2cea"
     },
     {
-      "id": "7b5eee7d-0813-42ed-bf2b-c0fb1a09b2fa",
-      "license": "Unlicense"
+      "id": "7b5eee7d-0813-42ed-bf2b-c0fb1a09b2fa"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "zercher-squats",
   "source_id": "Zercher_Squats",
   "created_at": "2026-08-15T19:39:20.71554Z",
-  "updated_at": "2026-08-15T19:39:20.71554Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "eb88844f-a8a4-4bd9-8cd7-2c310869b36a",
-      "license": "Unlicense"
+      "id": "eb88844f-a8a4-4bd9-8cd7-2c310869b36a"
     },
     {
-      "id": "98286ef1-1724-4098-afe5-0c7d801d4cde",
-      "license": "Unlicense"
+      "id": "98286ef1-1724-4098-afe5-0c7d801d4cde"
     }
   ],
   "translations": {

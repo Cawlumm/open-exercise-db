@@ -3,7 +3,7 @@
   "slug": "smith-machine-decline-press",
   "source_id": "Smith_Machine_Decline_Press",
   "created_at": "2026-08-15T19:35:32.723884Z",
-  "updated_at": "2026-08-15T19:35:32.723884Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -13,16 +13,13 @@
   "equipment": "machine",
   "mechanic": "compound",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f5307de6-486c-486d-9683-a5d935dfec75",
-      "license": "Unlicense"
+      "id": "f5307de6-486c-486d-9683-a5d935dfec75"
     },
     {
-      "id": "6aa8d5cd-0563-4e7a-b837-1e7223710f15",
-      "license": "Unlicense"
+      "id": "6aa8d5cd-0563-4e7a-b837-1e7223710f15"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "two-arm-kettlebell-clean",
   "source_id": "Two-Arm_Kettlebell_Clean",
   "created_at": "2026-08-15T19:38:27.606409Z",
-  "updated_at": "2026-08-15T19:38:27.606409Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "33d3d68f-2232-4378-9671-a39df8dd60a7",
-      "license": "Unlicense"
+      "id": "33d3d68f-2232-4378-9671-a39df8dd60a7"
     },
     {
-      "id": "d3d579b8-2e23-4fe8-9965-b3e7a390c6c2",
-      "license": "Unlicense"
+      "id": "d3d579b8-2e23-4fe8-9965-b3e7a390c6c2"
     }
   ],
   "translations": {

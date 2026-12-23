@@ -3,7 +3,7 @@
   "slug": "groiners",
   "source_id": "Groiners",
   "created_at": "2026-08-15T19:26:35.682523Z",
-  "updated_at": "2026-08-15T19:26:35.682523Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "62c8549b-74fd-4837-a680-4003138a8103",
-      "license": "Unlicense"
+      "id": "62c8549b-74fd-4837-a680-4003138a8103"
     },
     {
-      "id": "cd8b1393-be52-451e-a6de-00804f02450a",
-      "license": "Unlicense"
+      "id": "cd8b1393-be52-451e-a6de-00804f02450a"
     }
   ],
   "translations": {
