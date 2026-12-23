@@ -3,7 +3,7 @@
   "slug": "machine-shoulder-military-press",
   "source_id": "Machine_Shoulder_Military_Press",
   "created_at": "2026-08-15T19:29:57.696716Z",
-  "updated_at": "2026-08-15T19:29:57.696716Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e55b0ade-0bab-4fdc-a0c0-07ba74a2edae",
-      "license": "Unlicense"
+      "id": "e55b0ade-0bab-4fdc-a0c0-07ba74a2edae"
     },
     {
-      "id": "57984947-20d3-4ef3-8480-67e2d86efbf7",
-      "license": "Unlicense"
+      "id": "57984947-20d3-4ef3-8480-67e2d86efbf7"
     }
   ],
   "translations": {

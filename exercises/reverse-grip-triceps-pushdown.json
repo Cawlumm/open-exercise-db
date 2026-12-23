@@ -3,7 +3,7 @@
   "slug": "reverse-grip-triceps-pushdown",
   "source_id": "Reverse_Grip_Triceps_Pushdown",
   "created_at": "2026-08-15T19:33:06.089462Z",
-  "updated_at": "2026-08-15T19:33:06.089462Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2239d58c-a08e-4ccf-b35e-2de5465a2192",
-      "license": "Unlicense"
+      "id": "2239d58c-a08e-4ccf-b35e-2de5465a2192"
     },
     {
-      "id": "b09731d1-4cee-4f9e-aa63-0a2690c43955",
-      "license": "Unlicense"
+      "id": "b09731d1-4cee-4f9e-aa63-0a2690c43955"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "parallel-bar-dip",
   "source_id": "Parallel_Bar_Dip",
   "created_at": "2026-08-15T19:31:39.203674Z",
-  "updated_at": "2026-08-15T19:31:39.203674Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1ac1ef8e-5369-4aec-9108-39946173ad16",
-      "license": "Unlicense"
+      "id": "1ac1ef8e-5369-4aec-9108-39946173ad16"
     },
     {
-      "id": "093bda8c-399d-4c3c-9cdc-af607212c4fe",
-      "license": "Unlicense"
+      "id": "093bda8c-399d-4c3c-9cdc-af607212c4fe"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "dynamic-chest-stretch",
   "source_id": "Dynamic_Chest_Stretch",
   "created_at": "2026-08-15T19:24:53.049427Z",
-  "updated_at": "2026-08-15T19:24:53.049427Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "middle-back"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9a135d41-4c3a-4779-9732-b7697d881d9a",
-      "license": "Unlicense"
+      "id": "9a135d41-4c3a-4779-9732-b7697d881d9a"
     },
     {
-      "id": "5a2bac31-c9dd-4555-bbb2-b111c51593bb",
-      "license": "Unlicense"
+      "id": "5a2bac31-c9dd-4555-bbb2-b111c51593bb"
     }
   ],
   "translations": {

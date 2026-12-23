@@ -3,7 +3,7 @@
   "slug": "barbell-side-split-squat",
   "source_id": "Barbell_Side_Split_Squat",
   "created_at": "2026-08-15T19:18:35.417683Z",
-  "updated_at": "2026-08-15T19:18:35.417683Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "025b461a-0580-4af7-8f0d-51ef4201abc9",
-      "license": "Unlicense"
+      "id": "025b461a-0580-4af7-8f0d-51ef4201abc9"
     },
     {
-      "id": "ce212b98-2b67-4a61-93ec-127bb9956d58",
-      "license": "Unlicense"
+      "id": "ce212b98-2b67-4a61-93ec-127bb9956d58"
     }
   ],
   "translations": {

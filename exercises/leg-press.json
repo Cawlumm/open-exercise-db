@@ -3,7 +3,7 @@
   "slug": "leg-press",
   "source_id": "Leg_Press",
   "created_at": "2026-08-15T19:28:55.361146Z",
-  "updated_at": "2026-08-15T19:28:55.361146Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e9b45068-18b0-4096-ae30-24d7b3ba3f6f",
-      "license": "Unlicense"
+      "id": "e9b45068-18b0-4096-ae30-24d7b3ba3f6f"
     },
     {
-      "id": "79d4bb30-ff9a-4888-a88d-1ecb62c8ad25",
-      "license": "Unlicense"
+      "id": "79d4bb30-ff9a-4888-a88d-1ecb62c8ad25"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "standing-dumbbell-upright-row",
   "source_id": "Standing_Dumbbell_Upright_Row",
   "created_at": "2026-08-15T19:36:48.257792Z",
-  "updated_at": "2026-08-15T19:36:48.257792Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b72c750b-a856-420d-8609-4b3ef82be7f7",
-      "license": "Unlicense"
+      "id": "b72c750b-a856-420d-8609-4b3ef82be7f7"
     },
     {
-      "id": "6b7c189c-9ffb-478b-b7c7-9fc12d55e656",
-      "license": "Unlicense"
+      "id": "6b7c189c-9ffb-478b-b7c7-9fc12d55e656"
     }
   ],
   "translations": {

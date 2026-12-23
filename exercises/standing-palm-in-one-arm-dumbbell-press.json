@@ -3,7 +3,7 @@
   "slug": "standing-palm-in-one-arm-dumbbell-press",
   "source_id": "Standing_Palm-In_One-Arm_Dumbbell_Press",
   "created_at": "2026-08-15T19:37:14.286796Z",
-  "updated_at": "2026-08-15T19:37:14.286796Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d8fc2479-d891-42b1-9f58-d0bbc964f936",
-      "license": "Unlicense"
+      "id": "d8fc2479-d891-42b1-9f58-d0bbc964f936"
     },
     {
-      "id": "3799b8c0-92c8-41df-bd8f-348564a4f255",
-      "license": "Unlicense"
+      "id": "3799b8c0-92c8-41df-bd8f-348564a4f255"
     }
   ],
   "translations": {

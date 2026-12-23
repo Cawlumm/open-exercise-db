@@ -3,7 +3,7 @@
   "slug": "romanian-deadlift",
   "source_id": "Romanian_Deadlift",
   "created_at": "2026-08-15T19:33:21.980654Z",
-  "updated_at": "2026-08-15T19:33:21.980654Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "89e0630f-596d-4f70-8b1a-1ae259ca9376",
-      "license": "Unlicense"
+      "id": "89e0630f-596d-4f70-8b1a-1ae259ca9376"
     },
     {
-      "id": "c6b32701-4c28-4a32-8c75-63f2acd12425",
-      "license": "Unlicense"
+      "id": "c6b32701-4c28-4a32-8c75-63f2acd12425"
     }
   ],
   "translations": {

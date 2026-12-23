@@ -3,7 +3,7 @@
   "slug": "iron-cross",
   "source_id": "Iron_Cross",
   "created_at": "2026-08-15T19:27:44.8161Z",
-  "updated_at": "2026-08-15T19:27:44.8161Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a511927b-bd3b-4cf8-8901-c2079a959918",
-      "license": "Unlicense"
+      "id": "a511927b-bd3b-4cf8-8901-c2079a959918"
     },
     {
-      "id": "65854393-177a-4901-8607-c20d7532ac10",
-      "license": "Unlicense"
+      "id": "65854393-177a-4901-8607-c20d7532ac10"
     }
   ],
   "translations": {

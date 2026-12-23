@@ -3,7 +3,7 @@
   "slug": "thigh-adductor",
   "source_id": "Thigh_Adductor",
   "created_at": "2026-08-15T19:38:07.183387Z",
-  "updated_at": "2026-08-15T19:38:07.183387Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "842ad18d-db06-4116-a72b-f1889dc53bd6",
-      "license": "Unlicense"
+      "id": "842ad18d-db06-4116-a72b-f1889dc53bd6"
     },
     {
-      "id": "5c627323-921a-48fc-b709-0fbe6d74c018",
-      "license": "Unlicense"
+      "id": "5c627323-921a-48fc-b709-0fbe6d74c018"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "overhead-slam",
   "source_id": "Overhead_Slam",
   "created_at": "2026-08-15T19:31:25.783805Z",
-  "updated_at": "2026-08-15T19:31:25.783805Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [],
   "category": "plyometrics",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4b14eb2b-51a0-4d12-bdac-cac07844a907",
-      "license": "Unlicense"
+      "id": "4b14eb2b-51a0-4d12-bdac-cac07844a907"
     },
     {
-      "id": "cab6cbe5-609d-46a6-a6af-81bf3029d8ff",
-      "license": "Unlicense"
+      "id": "cab6cbe5-609d-46a6-a6af-81bf3029d8ff"
     }
   ],
   "translations": {

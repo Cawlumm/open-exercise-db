@@ -3,7 +3,7 @@
   "slug": "lying-high-bench-barbell-curl",
   "source_id": "Lying_High_Bench_Barbell_Curl",
   "created_at": "2026-08-15T19:29:41.528742Z",
-  "updated_at": "2026-08-15T19:29:41.528742Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "adf55f36-c266-475b-9f1f-ddf0f983f6bb",
-      "license": "Unlicense"
+      "id": "adf55f36-c266-475b-9f1f-ddf0f983f6bb"
     },
     {
-      "id": "38a579b9-c94a-48c1-98da-a4267412f8f1",
-      "license": "Unlicense"
+      "id": "38a579b9-c94a-48c1-98da-a4267412f8f1"
     }
   ],
   "translations": {

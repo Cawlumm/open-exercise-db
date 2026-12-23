@@ -3,7 +3,7 @@
   "slug": "dumbbell-clean",
   "source_id": "Dumbbell_Clean",
   "created_at": "2026-08-15T19:23:59.927422Z",
-  "updated_at": "2026-08-15T19:23:59.927422Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "52da08ca-dd9f-4bc7-9b48-15857a405297",
-      "license": "Unlicense"
+      "id": "52da08ca-dd9f-4bc7-9b48-15857a405297"
     },
     {
-      "id": "48942fdf-7866-4390-992a-aa802c92a1f0",
-      "license": "Unlicense"
+      "id": "48942fdf-7866-4390-992a-aa802c92a1f0"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "supine-chest-throw",
   "source_id": "Supine_Chest_Throw",
   "created_at": "2026-08-15T19:37:48.593837Z",
-  "updated_at": "2026-08-15T19:37:48.593837Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "439f1e61-fdd3-4770-b4c0-b4fe01da769e",
-      "license": "Unlicense"
+      "id": "439f1e61-fdd3-4770-b4c0-b4fe01da769e"
     },
     {
-      "id": "33aed0fa-d0b6-4b2d-bcb7-e2006f0626dc",
-      "license": "Unlicense"
+      "id": "33aed0fa-d0b6-4b2d-bcb7-e2006f0626dc"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "crunch-legs-on-exercise-ball",
   "source_id": "Crunch_-_Legs_On_Exercise_Ball",
   "created_at": "2026-08-15T19:22:47.320368Z",
-  "updated_at": "2026-08-15T19:22:47.320368Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ad0bb746-e681-4e25-888b-3c35d714cea1",
-      "license": "Unlicense"
+      "id": "ad0bb746-e681-4e25-888b-3c35d714cea1"
     },
     {
-      "id": "bfb6db39-51ec-4784-87e0-1c85de7dff87",
-      "license": "Unlicense"
+      "id": "bfb6db39-51ec-4784-87e0-1c85de7dff87"
     }
   ],
   "translations": {

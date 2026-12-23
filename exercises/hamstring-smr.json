@@ -3,7 +3,7 @@
   "slug": "hamstring-smr",
   "source_id": "Hamstring-SMR",
   "created_at": "2026-08-15T19:26:41.118947Z",
-  "updated_at": "2026-08-15T19:26:41.118947Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "afc4ffce-a1c3-4561-bc8d-11d36e062ce1",
-      "license": "Unlicense"
+      "id": "afc4ffce-a1c3-4561-bc8d-11d36e062ce1"
     },
     {
-      "id": "21808730-d754-4e79-9398-57119244199c",
-      "license": "Unlicense"
+      "id": "21808730-d754-4e79-9398-57119244199c"
     }
   ],
   "translations": {

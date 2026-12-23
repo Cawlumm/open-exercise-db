@@ -3,7 +3,7 @@
   "slug": "lying-dumbbell-tricep-extension",
   "source_id": "Lying_Dumbbell_Tricep_Extension",
   "created_at": "2026-08-15T19:29:34.85549Z",
-  "updated_at": "2026-08-15T19:29:34.85549Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d939417c-950b-4165-a769-46bdfa10123c",
-      "license": "Unlicense"
+      "id": "d939417c-950b-4165-a769-46bdfa10123c"
     },
     {
-      "id": "9c9585d0-4d63-4de2-8b7b-dec3650778b4",
-      "license": "Unlicense"
+      "id": "9c9585d0-4d63-4de2-8b7b-dec3650778b4"
     }
   ],
   "translations": {

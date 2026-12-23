@@ -3,7 +3,7 @@
   "slug": "london-bridges",
   "source_id": "London_Bridges",
   "created_at": "2026-08-15T19:29:14.400703Z",
-  "updated_at": "2026-08-15T19:29:14.400703Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "272dad8f-30a1-4159-9b74-87dc5f683a50",
-      "license": "Unlicense"
+      "id": "272dad8f-30a1-4159-9b74-87dc5f683a50"
     },
     {
-      "id": "1a30f1ff-9d4f-442a-8f98-c07fd14b56e3",
-      "license": "Unlicense"
+      "id": "1a30f1ff-9d4f-442a-8f98-c07fd14b56e3"
     }
   ],
   "translations": {

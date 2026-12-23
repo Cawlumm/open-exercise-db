@@ -3,7 +3,7 @@
   "slug": "speed-box-squat",
   "source_id": "Speed_Box_Squat",
   "created_at": "2026-08-15T19:36:00.3593Z",
-  "updated_at": "2026-08-15T19:36:00.3593Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "491121ba-9147-4e52-b579-80fe2f71067c",
-      "license": "Unlicense"
+      "id": "491121ba-9147-4e52-b579-80fe2f71067c"
     },
     {
-      "id": "8b3bc5ed-43a3-4d53-88ca-e551e658ae44",
-      "license": "Unlicense"
+      "id": "8b3bc5ed-43a3-4d53-88ca-e551e658ae44"
     }
   ],
   "translations": {

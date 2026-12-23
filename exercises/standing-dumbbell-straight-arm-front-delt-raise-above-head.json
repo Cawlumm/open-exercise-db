@@ -3,7 +3,7 @@
   "slug": "standing-dumbbell-straight-arm-front-delt-raise-above-head",
   "source_id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
   "created_at": "2026-08-15T19:36:45.584163Z",
-  "updated_at": "2026-08-15T19:36:45.584163Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b9f2acd1-db2b-44be-9c02-b09fbc5e7e99",
-      "license": "Unlicense"
+      "id": "b9f2acd1-db2b-44be-9c02-b09fbc5e7e99"
     },
     {
-      "id": "80b7c4df-29c3-4620-b1b0-f8dbe935c5a1",
-      "license": "Unlicense"
+      "id": "80b7c4df-29c3-4620-b1b0-f8dbe935c5a1"
     }
   ],
   "translations": {

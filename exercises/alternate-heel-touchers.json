@@ -3,7 +3,7 @@
   "slug": "alternate-heel-touchers",
   "source_id": "Alternate_Heel_Touchers",
   "created_at": "2026-08-15T19:16:50.568125Z",
-  "updated_at": "2026-08-15T19:16:50.568125Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e11edd1f-9e86-4829-88a8-c79fda1831b8",
-      "license": "Unlicense"
+      "id": "e11edd1f-9e86-4829-88a8-c79fda1831b8"
     },
     {
-      "id": "e24daf19-b2ff-48ed-bf11-cb07a773d3cd",
-      "license": "Unlicense"
+      "id": "e24daf19-b2ff-48ed-bf11-cb07a773d3cd"
     }
   ],
   "translations": {

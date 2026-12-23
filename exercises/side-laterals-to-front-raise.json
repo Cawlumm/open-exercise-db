@@ -3,7 +3,7 @@
   "slug": "side-laterals-to-front-raise",
   "source_id": "Side_Laterals_to_Front_Raise",
   "created_at": "2026-08-15T19:34:43.959516Z",
-  "updated_at": "2026-08-15T19:34:43.959516Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "traps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "586e52ab-e52b-4b96-a4c4-504c5814bd3a",
-      "license": "Unlicense"
+      "id": "586e52ab-e52b-4b96-a4c4-504c5814bd3a"
     },
     {
-      "id": "9d360176-6a5a-49b2-a133-73239504518b",
-      "license": "Unlicense"
+      "id": "9d360176-6a5a-49b2-a133-73239504518b"
     }
   ],
   "translations": {

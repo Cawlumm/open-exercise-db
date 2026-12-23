@@ -3,7 +3,7 @@
   "slug": "one-arm-lat-pulldown",
   "source_id": "One_Arm_Lat_Pulldown",
   "created_at": "2026-08-15T19:31:07.252707Z",
-  "updated_at": "2026-08-15T19:31:07.252707Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c9138427-743f-4189-9ecc-c9abc1808e59",
-      "license": "Unlicense"
+      "id": "c9138427-743f-4189-9ecc-c9abc1808e59"
     },
     {
-      "id": "9eccc11e-a768-4eb4-ab70-a46d972bd736",
-      "license": "Unlicense"
+      "id": "9eccc11e-a768-4eb4-ab70-a46d972bd736"
     }
   ],
   "translations": {

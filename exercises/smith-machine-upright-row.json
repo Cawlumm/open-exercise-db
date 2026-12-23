@@ -3,7 +3,7 @@
   "slug": "smith-machine-upright-row",
   "source_id": "Smith_Machine_Upright_Row",
   "created_at": "2026-08-15T19:35:47.885017Z",
-  "updated_at": "2026-08-15T19:35:47.885017Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "68b08351-45a0-4391-a6d5-51f5ab42659f",
-      "license": "Unlicense"
+      "id": "68b08351-45a0-4391-a6d5-51f5ab42659f"
     },
     {
-      "id": "651a6994-0e46-4879-898c-9686ae4c756b",
-      "license": "Unlicense"
+      "id": "651a6994-0e46-4879-898c-9686ae4c756b"
     }
   ],
   "translations": {

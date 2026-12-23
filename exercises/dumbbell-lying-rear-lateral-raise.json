@@ -3,7 +3,7 @@
   "slug": "dumbbell-lying-rear-lateral-raise",
   "source_id": "Dumbbell_Lying_Rear_Lateral_Raise",
   "created_at": "2026-08-15T19:24:15.699642Z",
-  "updated_at": "2026-08-15T19:24:15.699642Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "29b3ab4e-0c00-446b-8eb9-a86062eff025",
-      "license": "Unlicense"
+      "id": "29b3ab4e-0c00-446b-8eb9-a86062eff025"
     },
     {
-      "id": "2f796551-5634-4464-a87d-b579b4bb4cb8",
-      "license": "Unlicense"
+      "id": "2f796551-5634-4464-a87d-b579b4bb4cb8"
     }
   ],
   "translations": {

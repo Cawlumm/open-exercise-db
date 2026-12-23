@@ -3,7 +3,7 @@
   "slug": "barbell-curls-lying-against-an-incline",
   "source_id": "Barbell_Curls_Lying_Against_An_Incline",
   "created_at": "2026-08-15T19:18:01.224685Z",
-  "updated_at": "2026-08-15T19:18:01.224685Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6ae6f67d-5f7e-410d-881a-d45493d10284",
-      "license": "Unlicense"
+      "id": "6ae6f67d-5f7e-410d-881a-d45493d10284"
     },
     {
-      "id": "6b0acae4-3ccc-4771-a98c-628f5eb03eb6",
-      "license": "Unlicense"
+      "id": "6b0acae4-3ccc-4771-a98c-628f5eb03eb6"
     }
   ],
   "translations": {

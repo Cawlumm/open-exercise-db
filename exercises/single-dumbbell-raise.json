@@ -3,7 +3,7 @@
   "slug": "single-dumbbell-raise",
   "source_id": "Single_Dumbbell_Raise",
   "created_at": "2026-08-15T19:35:06.069597Z",
-  "updated_at": "2026-08-15T19:35:06.069597Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "forearms",
@@ -13,16 +13,13 @@
   "equipment": "dumbbell",
   "mechanic": "isolation",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7e4e89a2-6b21-4939-921b-bd6aacb2b982",
-      "license": "Unlicense"
+      "id": "7e4e89a2-6b21-4939-921b-bd6aacb2b982"
     },
     {
-      "id": "be1c094b-4f9e-4f54-8ac4-70990f8a887a",
-      "license": "Unlicense"
+      "id": "be1c094b-4f9e-4f54-8ac4-70990f8a887a"
     }
   ],
   "translations": {

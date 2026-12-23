@@ -3,7 +3,7 @@
   "slug": "alternating-floor-press",
   "source_id": "Alternating_Floor_Press",
   "created_at": "2026-08-15T19:17:00.192663Z",
-  "updated_at": "2026-08-15T19:17:00.192663Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "210754bb-4417-4914-a9ab-bb8f0261d704",
-      "license": "Unlicense"
+      "id": "210754bb-4417-4914-a9ab-bb8f0261d704"
     },
     {
-      "id": "bee64b89-a01f-4c18-919d-384966357e2b",
-      "license": "Unlicense"
+      "id": "bee64b89-a01f-4c18-919d-384966357e2b"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "front-raise-and-pullover",
   "source_id": "Front_Raise_And_Pullover",
   "created_at": "2026-08-15T19:26:18.372403Z",
-  "updated_at": "2026-08-15T19:26:18.372403Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "lats",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "056766c6-85dd-4fb9-bf40-dc19a2ca296d",
-      "license": "Unlicense"
+      "id": "056766c6-85dd-4fb9-bf40-dc19a2ca296d"
     },
     {
-      "id": "b40c67de-554f-4fdb-ac42-074638394bed",
-      "license": "Unlicense"
+      "id": "b40c67de-554f-4fdb-ac42-074638394bed"
     }
   ],
   "translations": {

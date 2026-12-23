@@ -3,7 +3,7 @@
   "slug": "external-rotation-with-cable",
   "source_id": "External_Rotation_with_Cable",
   "created_at": "2026-08-15T19:25:22.052053Z",
-  "updated_at": "2026-08-15T19:25:22.052053Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "81612b16-1b4f-4db5-84f8-6991acf86ce2",
-      "license": "Unlicense"
+      "id": "81612b16-1b4f-4db5-84f8-6991acf86ce2"
     },
     {
-      "id": "fd5da865-ed90-41d9-b067-611725cf4774",
-      "license": "Unlicense"
+      "id": "fd5da865-ed90-41d9-b067-611725cf4774"
     }
   ],
   "translations": {

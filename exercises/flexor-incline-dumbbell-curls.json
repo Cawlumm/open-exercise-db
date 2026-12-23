@@ -3,7 +3,7 @@
   "slug": "flexor-incline-dumbbell-curls",
   "source_id": "Flexor_Incline_Dumbbell_Curls",
   "created_at": "2026-08-15T19:25:38.843733Z",
-  "updated_at": "2026-08-15T19:25:38.843733Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3661ae3b-d462-4acb-a236-285726f6eb8f",
-      "license": "Unlicense"
+      "id": "3661ae3b-d462-4acb-a236-285726f6eb8f"
     },
     {
-      "id": "647de09b-25a2-4647-acd0-2a01df711378",
-      "license": "Unlicense"
+      "id": "647de09b-25a2-4647-acd0-2a01df711378"
     }
   ],
   "translations": {

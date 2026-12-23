@@ -3,7 +3,7 @@
   "slug": "return-push-from-stance",
   "source_id": "Return_Push_from_Stance",
   "created_at": "2026-08-15T19:32:46.618058Z",
-  "updated_at": "2026-08-15T19:32:46.618058Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "537d6e98-7f3b-4ae9-bf27-7ef0a68294ed",
-      "license": "Unlicense"
+      "id": "537d6e98-7f3b-4ae9-bf27-7ef0a68294ed"
     },
     {
-      "id": "f3d3bcc0-a328-4b50-a3de-b718303df22f",
-      "license": "Unlicense"
+      "id": "f3d3bcc0-a328-4b50-a3de-b718303df22f"
     }
   ],
   "translations": {

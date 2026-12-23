@@ -3,7 +3,7 @@
   "slug": "gorilla-chin-crunch",
   "source_id": "Gorilla_Chin_Crunch",
   "created_at": "2026-08-15T19:26:33.049156Z",
-  "updated_at": "2026-08-15T19:26:33.049156Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e5720e56-0e35-4274-91b8-073a8e643370",
-      "license": "Unlicense"
+      "id": "e5720e56-0e35-4274-91b8-073a8e643370"
     },
     {
-      "id": "5f354410-39d6-4418-b713-129d476f803f",
-      "license": "Unlicense"
+      "id": "5f354410-39d6-4418-b713-129d476f803f"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "bent-press",
   "source_id": "Bent_Press",
   "created_at": "2026-08-15T19:19:22.829809Z",
-  "updated_at": "2026-08-15T19:19:22.829809Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "glutes",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6f682a35-abae-44a8-87fb-4413747f7b55",
-      "license": "Unlicense"
+      "id": "6f682a35-abae-44a8-87fb-4413747f7b55"
     },
     {
-      "id": "e143d365-b973-4bcc-b539-6be083e43393",
-      "license": "Unlicense"
+      "id": "e143d365-b973-4bcc-b539-6be083e43393"
     }
   ],
   "translations": {

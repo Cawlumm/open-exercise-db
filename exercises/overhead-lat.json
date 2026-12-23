@@ -3,7 +3,7 @@
   "slug": "overhead-lat",
   "source_id": "Overhead_Lat",
   "created_at": "2026-08-15T19:31:24.22641Z",
-  "updated_at": "2026-08-15T19:31:24.22641Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "triceps"
@@ -12,16 +12,13 @@
   "equipment": "other",
   "force": "static",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "245d0538-81dc-4bc3-b704-deb298df75cd",
-      "license": "Unlicense"
+      "id": "245d0538-81dc-4bc3-b704-deb298df75cd"
     },
     {
-      "id": "c5a61b3b-d6ac-4da1-b3af-39c03efdbdf2",
-      "license": "Unlicense"
+      "id": "c5a61b3b-d6ac-4da1-b3af-39c03efdbdf2"
     }
   ],
   "translations": {

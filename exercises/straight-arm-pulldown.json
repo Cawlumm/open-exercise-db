@@ -3,7 +3,7 @@
   "slug": "straight-arm-pulldown",
   "source_id": "Straight-Arm_Pulldown",
   "created_at": "2026-08-15T19:37:37.816127Z",
-  "updated_at": "2026-08-15T19:37:37.816127Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f82caf15-407e-49df-b0b3-770d3e866452",
-      "license": "Unlicense"
+      "id": "f82caf15-407e-49df-b0b3-770d3e866452"
     },
     {
-      "id": "028ef731-e046-4243-9907-3e71c4230a53",
-      "license": "Unlicense"
+      "id": "028ef731-e046-4243-9907-3e71c4230a53"
     }
   ],
   "translations": {

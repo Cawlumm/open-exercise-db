@@ -3,7 +3,7 @@
   "slug": "decline-reverse-crunch",
   "source_id": "Decline_Reverse_Crunch",
   "created_at": "2026-08-15T19:23:19.349872Z",
-  "updated_at": "2026-08-15T19:23:19.349872Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ef4bd4ed-573a-49e7-be71-16962963ff79",
-      "license": "Unlicense"
+      "id": "ef4bd4ed-573a-49e7-be71-16962963ff79"
     },
     {
-      "id": "b020d5d7-8c61-49b3-8bce-d7a07b3bcbe0",
-      "license": "Unlicense"
+      "id": "b020d5d7-8c61-49b3-8bce-d7a07b3bcbe0"
     }
   ],
   "translations": {

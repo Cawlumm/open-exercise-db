@@ -3,7 +3,7 @@
   "slug": "bottoms-up",
   "source_id": "Bottoms_Up",
   "created_at": "2026-08-15T19:19:46.690616Z",
-  "updated_at": "2026-08-15T19:19:46.690616Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "69483f7f-dc42-4544-a74e-27b308140650",
-      "license": "Unlicense"
+      "id": "69483f7f-dc42-4544-a74e-27b308140650"
     },
     {
-      "id": "f501c74e-20aa-4f5f-848c-390ce08fe1cc",
-      "license": "Unlicense"
+      "id": "f501c74e-20aa-4f5f-848c-390ce08fe1cc"
     }
   ],
   "translations": {

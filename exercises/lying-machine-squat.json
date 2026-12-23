@@ -3,7 +3,7 @@
   "slug": "lying-machine-squat",
   "source_id": "Lying_Machine_Squat",
   "created_at": "2026-08-15T19:29:44.40425Z",
-  "updated_at": "2026-08-15T19:29:44.40425Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7c87615e-52ae-401f-8d35-8d8899929408",
-      "license": "Unlicense"
+      "id": "7c87615e-52ae-401f-8d35-8d8899929408"
     },
     {
-      "id": "56e6be3f-8502-42e4-a79d-1a1993cb9cc0",
-      "license": "Unlicense"
+      "id": "56e6be3f-8502-42e4-a79d-1a1993cb9cc0"
     }
   ],
   "translations": {

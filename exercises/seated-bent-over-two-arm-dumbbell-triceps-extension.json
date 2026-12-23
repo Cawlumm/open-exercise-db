@@ -3,7 +3,7 @@
   "slug": "seated-bent-over-two-arm-dumbbell-triceps-extension",
   "source_id": "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:33:48.24451Z",
-  "updated_at": "2026-08-15T19:33:48.24451Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "39042255-0d09-41da-8721-077f68352e23",
-      "license": "Unlicense"
+      "id": "39042255-0d09-41da-8721-077f68352e23"
     },
     {
-      "id": "cb3d1198-117c-4db0-a06d-99d1b7d2d768",
-      "license": "Unlicense"
+      "id": "cb3d1198-117c-4db0-a06d-99d1b7d2d768"
     }
   ],
   "translations": {

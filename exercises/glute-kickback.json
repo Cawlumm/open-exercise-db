@@ -3,7 +3,7 @@
   "slug": "glute-kickback",
   "source_id": "Glute_Kickback",
   "created_at": "2026-08-15T19:26:27.480768Z",
-  "updated_at": "2026-08-15T19:26:27.480768Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d407bfaa-941b-4865-a876-8e324c1c5b98",
-      "license": "Unlicense"
+      "id": "d407bfaa-941b-4865-a876-8e324c1c5b98"
     },
     {
-      "id": "b35ae0a1-12fb-4386-acf7-f20f6628dd03",
-      "license": "Unlicense"
+      "id": "b35ae0a1-12fb-4386-acf7-f20f6628dd03"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "chair-squat",
   "source_id": "Chair_Squat",
   "created_at": "2026-08-15T19:21:35.755179Z",
-  "updated_at": "2026-08-15T19:21:35.755179Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e93512e8-7449-49e8-9d11-f550767c949d",
-      "license": "Unlicense"
+      "id": "e93512e8-7449-49e8-9d11-f550767c949d"
     },
     {
-      "id": "6161c34a-2cde-475b-a789-7909f9fe7426",
-      "license": "Unlicense"
+      "id": "6161c34a-2cde-475b-a789-7909f9fe7426"
     }
   ],
   "translations": {

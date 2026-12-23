@@ -3,7 +3,7 @@
   "slug": "kettlebell-turkish-get-up-lunge-style",
   "source_id": "Kettlebell_Turkish_Get-Up_Lunge_style",
   "created_at": "2026-08-15T19:28:18.696357Z",
-  "updated_at": "2026-08-15T19:28:18.696357Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7c434159-1cb7-4c57-b37e-a8946168f7cc",
-      "license": "Unlicense"
+      "id": "7c434159-1cb7-4c57-b37e-a8946168f7cc"
     },
     {
-      "id": "26afb565-2e0c-4444-8f36-a7777626eb5d",
-      "license": "Unlicense"
+      "id": "26afb565-2e0c-4444-8f36-a7777626eb5d"
     }
   ],
   "translations": {

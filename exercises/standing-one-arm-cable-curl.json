@@ -3,7 +3,7 @@
   "slug": "standing-one-arm-cable-curl",
   "source_id": "Standing_One-Arm_Cable_Curl",
   "created_at": "2026-08-15T19:37:07.869205Z",
-  "updated_at": "2026-08-15T19:37:07.869205Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "21f3cfa9-e0c5-4993-9575-12ea25b50bf3",
-      "license": "Unlicense"
+      "id": "21f3cfa9-e0c5-4993-9575-12ea25b50bf3"
     },
     {
-      "id": "740c5e09-d04c-4455-850b-62cbb5a655be",
-      "license": "Unlicense"
+      "id": "740c5e09-d04c-4455-850b-62cbb5a655be"
     }
   ],
   "translations": {

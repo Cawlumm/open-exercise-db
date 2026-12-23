@@ -3,7 +3,7 @@
   "slug": "dumbbell-squat-to-a-bench",
   "source_id": "Dumbbell_Squat_To_A_Bench",
   "created_at": "2026-08-15T19:24:45.047265Z",
-  "updated_at": "2026-08-15T19:24:45.047265Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ea39fb32-c4e4-41b1-aa96-892f38e3d21c",
-      "license": "Unlicense"
+      "id": "ea39fb32-c4e4-41b1-aa96-892f38e3d21c"
     },
     {
-      "id": "6089eedc-bcea-4f03-bd04-527254f02261",
-      "license": "Unlicense"
+      "id": "6089eedc-bcea-4f03-bd04-527254f02261"
     }
   ],
   "translations": {

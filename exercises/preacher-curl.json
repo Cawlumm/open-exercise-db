@@ -3,7 +3,7 @@
   "slug": "preacher-curl",
   "source_id": "Preacher_Curl",
   "created_at": "2026-08-15T19:32:10.401386Z",
-  "updated_at": "2026-08-15T19:32:10.401386Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "47c9068b-36d0-447b-81e3-d0a00c0ba558",
-      "license": "Unlicense"
+      "id": "47c9068b-36d0-447b-81e3-d0a00c0ba558"
     },
     {
-      "id": "dd6917ec-0c1a-428d-a495-26011e2b51fa",
-      "license": "Unlicense"
+      "id": "dd6917ec-0c1a-428d-a495-26011e2b51fa"
     }
   ],
   "translations": {

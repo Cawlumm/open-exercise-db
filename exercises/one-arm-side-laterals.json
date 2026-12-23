@@ -3,7 +3,7 @@
   "slug": "one-arm-side-laterals",
   "source_id": "One-Arm_Side_Laterals",
   "created_at": "2026-08-15T19:30:57.74493Z",
-  "updated_at": "2026-08-15T19:30:57.74493Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4d9e1cc4-2927-4e79-a4eb-6e39397cef39",
-      "license": "Unlicense"
+      "id": "4d9e1cc4-2927-4e79-a4eb-6e39397cef39"
     },
     {
-      "id": "e885b877-c2f9-4566-8ae0-56f52cf215dc",
-      "license": "Unlicense"
+      "id": "e885b877-c2f9-4566-8ae0-56f52cf215dc"
     }
   ],
   "translations": {

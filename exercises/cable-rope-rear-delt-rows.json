@@ -3,7 +3,7 @@
   "slug": "cable-rope-rear-delt-rows",
   "source_id": "Cable_Rope_Rear-Delt_Rows",
   "created_at": "2026-08-15T19:20:47.760658Z",
-  "updated_at": "2026-08-15T19:20:47.760658Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d3c3d6e5-dbe6-4da1-ad8d-1930c480ba89",
-      "license": "Unlicense"
+      "id": "d3c3d6e5-dbe6-4da1-ad8d-1930c480ba89"
     },
     {
-      "id": "1cdb9bb6-363c-496c-9e28-86994a1af167",
-      "license": "Unlicense"
+      "id": "1cdb9bb6-363c-496c-9e28-86994a1af167"
     }
   ],
   "translations": {

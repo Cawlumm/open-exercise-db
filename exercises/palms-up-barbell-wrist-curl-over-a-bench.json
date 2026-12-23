@@ -3,7 +3,7 @@
   "slug": "palms-up-barbell-wrist-curl-over-a-bench",
   "source_id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
   "created_at": "2026-08-15T19:31:36.444332Z",
-  "updated_at": "2026-08-15T19:31:36.444332Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1902c230-ed1f-4ddc-83e2-aa13ac77bfa7",
-      "license": "Unlicense"
+      "id": "1902c230-ed1f-4ddc-83e2-aa13ac77bfa7"
     },
     {
-      "id": "8f567922-0441-4ddf-be40-14edcccfab9b",
-      "license": "Unlicense"
+      "id": "8f567922-0441-4ddf-be40-14edcccfab9b"
     }
   ],
   "translations": {

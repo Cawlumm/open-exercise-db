@@ -3,7 +3,7 @@
   "slug": "external-rotation-with-band",
   "source_id": "External_Rotation_with_Band",
   "created_at": "2026-08-15T19:25:19.779834Z",
-  "updated_at": "2026-08-15T19:25:19.779834Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5e6177c9-5f4a-4714-8d46-497cda824798",
-      "license": "Unlicense"
+      "id": "5e6177c9-5f4a-4714-8d46-497cda824798"
     },
     {
-      "id": "2036e1e4-9819-4397-9ece-58b9fc33ab77",
-      "license": "Unlicense"
+      "id": "2036e1e4-9819-4397-9ece-58b9fc33ab77"
     }
   ],
   "translations": {

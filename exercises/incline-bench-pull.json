@@ -3,7 +3,7 @@
   "slug": "incline-bench-pull",
   "source_id": "Incline_Bench_Pull",
   "created_at": "2026-08-15T19:27:17.463355Z",
-  "updated_at": "2026-08-15T19:27:17.463355Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "lats",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "28102132-8388-42f8-badb-9b55347440ab",
-      "license": "Unlicense"
+      "id": "28102132-8388-42f8-badb-9b55347440ab"
     },
     {
-      "id": "de3b4d53-f1eb-42d2-becc-45c055bcd776",
-      "license": "Unlicense"
+      "id": "de3b4d53-f1eb-42d2-becc-45c055bcd776"
     }
   ],
   "translations": {

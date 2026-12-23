@@ -3,7 +3,7 @@
   "slug": "barbell-walking-lunge",
   "source_id": "Barbell_Walking_Lunge",
   "created_at": "2026-08-15T19:18:43.738016Z",
-  "updated_at": "2026-08-15T19:18:43.738016Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "48bf0f21-b94d-4efb-a696-8fb0d7bad6b3",
-      "license": "Unlicense"
+      "id": "48bf0f21-b94d-4efb-a696-8fb0d7bad6b3"
     },
     {
-      "id": "23030f73-72e3-41e9-86ca-45cef4fcc97d",
-      "license": "Unlicense"
+      "id": "23030f73-72e3-41e9-86ca-45cef4fcc97d"
     }
   ],
   "translations": {

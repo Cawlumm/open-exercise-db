@@ -3,7 +3,7 @@
   "slug": "isometric-wipers",
   "source_id": "Isometric_Wipers",
   "created_at": "2026-08-15T19:27:51.249764Z",
-  "updated_at": "2026-08-15T19:27:51.249764Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7fdb16c2-68f2-402a-bfa1-4071dad9df91",
-      "license": "Unlicense"
+      "id": "7fdb16c2-68f2-402a-bfa1-4071dad9df91"
     },
     {
-      "id": "3c358b2c-5e65-4b61-94f2-e7ca0e42cd0b",
-      "license": "Unlicense"
+      "id": "3c358b2c-5e65-4b61-94f2-e7ca0e42cd0b"
     }
   ],
   "translations": {

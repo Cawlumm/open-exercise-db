@@ -3,7 +3,7 @@
   "slug": "bench-jump",
   "source_id": "Bench_Jump",
   "created_at": "2026-08-15T19:18:53.338968Z",
-  "updated_at": "2026-08-15T19:18:53.338968Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "62eeade2-23fb-4dad-8fff-6af0e755ffdf",
-      "license": "Unlicense"
+      "id": "62eeade2-23fb-4dad-8fff-6af0e755ffdf"
     },
     {
-      "id": "96ded4b7-40d6-473e-aac6-f438bf690e1b",
-      "license": "Unlicense"
+      "id": "96ded4b7-40d6-473e-aac6-f438bf690e1b"
     }
   ],
   "translations": {

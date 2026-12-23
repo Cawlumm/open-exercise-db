@@ -3,7 +3,7 @@
   "slug": "double-leg-butt-kick",
   "source_id": "Double_Leg_Butt_Kick",
   "created_at": "2026-08-15T19:23:44.429499Z",
-  "updated_at": "2026-08-15T19:23:44.429499Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3271393e-4872-4134-8dbc-084c1d767349",
-      "license": "Unlicense"
+      "id": "3271393e-4872-4134-8dbc-084c1d767349"
     },
     {
-      "id": "6df13431-3a26-4905-bd7f-84769b20a0c2",
-      "license": "Unlicense"
+      "id": "6df13431-3a26-4905-bd7f-84769b20a0c2"
     }
   ],
   "translations": {

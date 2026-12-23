@@ -3,7 +3,7 @@
   "slug": "standing-barbell-press-behind-neck",
   "source_id": "Standing_Barbell_Press_Behind_Neck",
   "created_at": "2026-08-15T19:36:26.759594Z",
-  "updated_at": "2026-08-15T19:36:26.759594Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ee7e1861-0192-4876-b46d-94eb8f0a026d",
-      "license": "Unlicense"
+      "id": "ee7e1861-0192-4876-b46d-94eb8f0a026d"
     },
     {
-      "id": "b974c9bd-6892-4cdc-b428-8759b9f7483d",
-      "license": "Unlicense"
+      "id": "b974c9bd-6892-4cdc-b428-8759b9f7483d"
     }
   ],
   "translations": {

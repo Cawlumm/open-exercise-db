@@ -3,7 +3,7 @@
   "slug": "front-barbell-squat",
   "source_id": "Front_Barbell_Squat",
   "created_at": "2026-08-15T19:26:00.973932Z",
-  "updated_at": "2026-08-15T19:26:00.973932Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5d60caa3-a8a7-48d4-a47a-0ba67f24d274",
-      "license": "Unlicense"
+      "id": "5d60caa3-a8a7-48d4-a47a-0ba67f24d274"
     },
     {
-      "id": "5fab47ac-56ed-441d-b467-37f6d051b3e3",
-      "license": "Unlicense"
+      "id": "5fab47ac-56ed-441d-b467-37f6d051b3e3"
     }
   ],
   "translations": {

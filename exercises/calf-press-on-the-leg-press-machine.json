@@ -3,7 +3,7 @@
   "slug": "calf-press-on-the-leg-press-machine",
   "source_id": "Calf_Press_On_The_Leg_Press_Machine",
   "created_at": "2026-08-15T19:21:06.378928Z",
-  "updated_at": "2026-08-15T19:21:06.378928Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "35c0750e-ad1a-4a92-98b4-0ab8276a2e80",
-      "license": "Unlicense"
+      "id": "35c0750e-ad1a-4a92-98b4-0ab8276a2e80"
     },
     {
-      "id": "505fef1c-f8a5-4f63-9c4c-6c10504cb99f",
-      "license": "Unlicense"
+      "id": "505fef1c-f8a5-4f63-9c4c-6c10504cb99f"
     }
   ],
   "translations": {

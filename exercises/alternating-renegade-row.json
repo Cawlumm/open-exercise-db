@@ -3,7 +3,7 @@
   "slug": "alternating-renegade-row",
   "source_id": "Alternating_Renegade_Row",
   "created_at": "2026-08-15T19:17:09.562365Z",
-  "updated_at": "2026-08-15T19:17:09.562365Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "abdominals",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e04c721b-138f-44d7-85f7-3c9c29d804d1",
-      "license": "Unlicense"
+      "id": "e04c721b-138f-44d7-85f7-3c9c29d804d1"
     },
     {
-      "id": "fb08d0aa-ffae-4303-9db1-6b5fa01140eb",
-      "license": "Unlicense"
+      "id": "fb08d0aa-ffae-4303-9db1-6b5fa01140eb"
     }
   ],
   "translations": {

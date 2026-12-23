@@ -3,7 +3,7 @@
   "slug": "seated-dumbbell-inner-biceps-curl",
   "source_id": "Seated_Dumbbell_Inner_Biceps_Curl",
   "created_at": "2026-08-15T19:33:59.207967Z",
-  "updated_at": "2026-08-15T19:33:59.207967Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d86fe191-654e-4473-bd27-aa49592b0cac",
-      "license": "Unlicense"
+      "id": "d86fe191-654e-4473-bd27-aa49592b0cac"
     },
     {
-      "id": "7ddf3fed-6df9-4c99-8a56-0fbff2192e70",
-      "license": "Unlicense"
+      "id": "7ddf3fed-6df9-4c99-8a56-0fbff2192e70"
     }
   ],
   "translations": {

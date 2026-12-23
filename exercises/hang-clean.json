@@ -3,7 +3,7 @@
   "slug": "hang-clean",
   "source_id": "Hang_Clean",
   "created_at": "2026-08-15T19:26:45.207976Z",
-  "updated_at": "2026-08-15T19:26:45.207976Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "156a9b10-61d0-4921-98a8-78316e38972c",
-      "license": "Unlicense"
+      "id": "156a9b10-61d0-4921-98a8-78316e38972c"
     },
     {
-      "id": "abbc1fd6-253e-489c-9a4c-93fb5de20b02",
-      "license": "Unlicense"
+      "id": "abbc1fd6-253e-489c-9a4c-93fb5de20b02"
     }
   ],
   "translations": {

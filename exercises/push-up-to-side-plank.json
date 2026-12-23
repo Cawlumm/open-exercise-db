@@ -3,7 +3,7 @@
   "slug": "push-up-to-side-plank",
   "source_id": "Push_Up_to_Side_Plank",
   "created_at": "2026-08-15T19:32:28.045085Z",
-  "updated_at": "2026-08-15T19:32:28.045085Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2facb791-7cfd-40c9-8831-57a35d9fb31a",
-      "license": "Unlicense"
+      "id": "2facb791-7cfd-40c9-8831-57a35d9fb31a"
     },
     {
-      "id": "77a3d863-a643-4cc5-9ff6-5034009e81d3",
-      "license": "Unlicense"
+      "id": "77a3d863-a643-4cc5-9ff6-5034009e81d3"
     }
   ],
   "translations": {

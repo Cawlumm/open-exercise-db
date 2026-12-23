@@ -3,7 +3,7 @@
   "slug": "one-arm-pronated-dumbbell-triceps-extension",
   "source_id": "One_Arm_Pronated_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:31:08.507361Z",
-  "updated_at": "2026-08-15T19:31:08.507361Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "27270da8-bb5d-44cf-8514-6bf98475fb2b",
-      "license": "Unlicense"
+      "id": "27270da8-bb5d-44cf-8514-6bf98475fb2b"
     },
     {
-      "id": "9d07a4e6-b22b-4b9e-be38-9596f54f0a14",
-      "license": "Unlicense"
+      "id": "9d07a4e6-b22b-4b9e-be38-9596f54f0a14"
     }
   ],
   "translations": {

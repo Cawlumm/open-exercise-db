@@ -3,7 +3,7 @@
   "slug": "tricep-dumbbell-kickback",
   "source_id": "Tricep_Dumbbell_Kickback",
   "created_at": "2026-08-15T19:38:15.592247Z",
-  "updated_at": "2026-08-15T19:38:15.592247Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6a2be68a-0053-4639-9f1a-4c985e9c9929",
-      "license": "Unlicense"
+      "id": "6a2be68a-0053-4639-9f1a-4c985e9c9929"
     },
     {
-      "id": "937aff97-9650-4321-bcdd-1144f518ecba",
-      "license": "Unlicense"
+      "id": "937aff97-9650-4321-bcdd-1144f518ecba"
     }
   ],
   "translations": {

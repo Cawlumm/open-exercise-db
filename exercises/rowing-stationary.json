@@ -3,7 +3,7 @@
   "slug": "rowing-stationary",
   "source_id": "Rowing_Stationary",
   "created_at": "2026-08-15T19:33:30.971434Z",
-  "updated_at": "2026-08-15T19:33:30.971434Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "biceps",
@@ -16,16 +16,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "959dc701-38d2-4584-b40c-d028086f904b",
-      "license": "Unlicense"
+      "id": "959dc701-38d2-4584-b40c-d028086f904b"
     },
     {
-      "id": "b64c1f69-b54b-4cfe-b195-aa9d3322cf6d",
-      "license": "Unlicense"
+      "id": "b64c1f69-b54b-4cfe-b195-aa9d3322cf6d"
     }
   ],
   "translations": {

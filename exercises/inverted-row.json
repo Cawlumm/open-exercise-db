@@ -3,7 +3,7 @@
   "slug": "inverted-row",
   "source_id": "Inverted_Row",
   "created_at": "2026-08-15T19:27:42.08406Z",
-  "updated_at": "2026-08-15T19:27:42.08406Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "lats"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "01a9aa15-23c9-4c91-a6be-a69fbe1aeb28",
-      "license": "Unlicense"
+      "id": "01a9aa15-23c9-4c91-a6be-a69fbe1aeb28"
     },
     {
-      "id": "7e89ccd9-800d-4803-b813-728d2290cd44",
-      "license": "Unlicense"
+      "id": "7e89ccd9-800d-4803-b813-728d2290cd44"
     }
   ],
   "translations": {

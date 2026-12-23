@@ -3,7 +3,7 @@
   "slug": "jerk-balance",
   "source_id": "Jerk_Balance",
   "created_at": "2026-08-15T19:27:57.779599Z",
-  "updated_at": "2026-08-15T19:27:57.779599Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "glutes",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3e80ce1b-3849-46ae-84b4-86e6a63823e9",
-      "license": "Unlicense"
+      "id": "3e80ce1b-3849-46ae-84b4-86e6a63823e9"
     },
     {
-      "id": "28128ac9-bab2-4afa-aaca-c07d52ef107e",
-      "license": "Unlicense"
+      "id": "28128ac9-bab2-4afa-aaca-c07d52ef107e"
     }
   ],
   "translations": {

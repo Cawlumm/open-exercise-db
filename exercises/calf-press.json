@@ -3,7 +3,7 @@
   "slug": "calf-press",
   "source_id": "Calf_Press",
   "created_at": "2026-08-15T19:21:04.392148Z",
-  "updated_at": "2026-08-15T19:21:04.392148Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1da529e3-a469-414e-abc9-180da2351d40",
-      "license": "Unlicense"
+      "id": "1da529e3-a469-414e-abc9-180da2351d40"
     },
     {
-      "id": "5d4d636c-9c38-4f5b-9cac-a91ffad62a28",
-      "license": "Unlicense"
+      "id": "5d4d636c-9c38-4f5b-9cac-a91ffad62a28"
     }
   ],
   "translations": {

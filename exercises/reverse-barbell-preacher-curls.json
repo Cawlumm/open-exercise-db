@@ -3,7 +3,7 @@
   "slug": "reverse-barbell-preacher-curls",
   "source_id": "Reverse_Barbell_Preacher_Curls",
   "created_at": "2026-08-15T19:32:57.840601Z",
-  "updated_at": "2026-08-15T19:32:57.840601Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6c8eee43-fd8d-49af-bfcc-453878f3a51c",
-      "license": "Unlicense"
+      "id": "6c8eee43-fd8d-49af-bfcc-453878f3a51c"
     },
     {
-      "id": "7de4fe29-4cf3-4116-a1bf-a1a96eb0c07b",
-      "license": "Unlicense"
+      "id": "7de4fe29-4cf3-4116-a1bf-a1a96eb0c07b"
     }
   ],
   "translations": {

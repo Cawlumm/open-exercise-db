@@ -3,7 +3,7 @@
   "slug": "back-flyes-with-bands",
   "source_id": "Back_Flyes_-_With_Bands",
   "created_at": "2026-08-15T19:17:31.288181Z",
-  "updated_at": "2026-08-15T19:17:31.288181Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "middle-back",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "234f8686-319d-4fb5-9903-8305be03f19b",
-      "license": "Unlicense"
+      "id": "234f8686-319d-4fb5-9903-8305be03f19b"
     },
     {
-      "id": "6a117691-10d1-44c0-a2ae-dc529fb11ecb",
-      "license": "Unlicense"
+      "id": "6a117691-10d1-44c0-a2ae-dc529fb11ecb"
     }
   ],
   "translations": {

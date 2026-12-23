@@ -3,7 +3,7 @@
   "slug": "sled-push",
   "source_id": "Sled_Push",
   "created_at": "2026-08-15T19:35:19.457729Z",
-  "updated_at": "2026-08-15T19:35:19.457729Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "96259733-7194-4510-aced-413755851edd",
-      "license": "Unlicense"
+      "id": "96259733-7194-4510-aced-413755851edd"
     },
     {
-      "id": "2656f23c-fa48-4964-8556-4fb920a755e9",
-      "license": "Unlicense"
+      "id": "2656f23c-fa48-4964-8556-4fb920a755e9"
     }
   ],
   "translations": {

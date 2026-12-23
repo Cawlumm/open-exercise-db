@@ -3,7 +3,7 @@
   "slug": "leg-up-hamstring-stretch",
   "source_id": "Leg-Up_Hamstring_Stretch",
   "created_at": "2026-08-15T19:28:51.34407Z",
-  "updated_at": "2026-08-15T19:28:51.34407Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d98d2b1e-ce87-4d57-a0bf-d1408dcbd86c",
-      "license": "Unlicense"
+      "id": "d98d2b1e-ce87-4d57-a0bf-d1408dcbd86c"
     },
     {
-      "id": "3257f664-f0f4-4823-951c-e0376c7ee365",
-      "license": "Unlicense"
+      "id": "3257f664-f0f4-4823-951c-e0376c7ee365"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "two-arm-kettlebell-jerk",
   "source_id": "Two-Arm_Kettlebell_Jerk",
   "created_at": "2026-08-15T19:38:28.921409Z",
-  "updated_at": "2026-08-15T19:38:28.921409Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "38671a14-5661-4436-b237-6d99497dfc18",
-      "license": "Unlicense"
+      "id": "38671a14-5661-4436-b237-6d99497dfc18"
     },
     {
-      "id": "e83ebf06-4b4c-4375-8813-b9b79cfcff41",
-      "license": "Unlicense"
+      "id": "e83ebf06-4b4c-4375-8813-b9b79cfcff41"
     }
   ],
   "translations": {

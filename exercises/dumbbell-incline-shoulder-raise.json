@@ -3,7 +3,7 @@
   "slug": "dumbbell-incline-shoulder-raise",
   "source_id": "Dumbbell_Incline_Shoulder_Raise",
   "created_at": "2026-08-15T19:24:07.500389Z",
-  "updated_at": "2026-08-15T19:24:07.500389Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2f621a22-484f-4c3e-a0f5-358461cc4ac0",
-      "license": "Unlicense"
+      "id": "2f621a22-484f-4c3e-a0f5-358461cc4ac0"
     },
     {
-      "id": "0c743a6a-bfbd-4e8d-91a7-f7b8dc4996a9",
-      "license": "Unlicense"
+      "id": "0c743a6a-bfbd-4e8d-91a7-f7b8dc4996a9"
     }
   ],
   "translations": {

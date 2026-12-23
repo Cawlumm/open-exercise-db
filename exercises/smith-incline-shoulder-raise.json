@@ -3,7 +3,7 @@
   "slug": "smith-incline-shoulder-raise",
   "source_id": "Smith_Incline_Shoulder_Raise",
   "created_at": "2026-08-15T19:35:24.89861Z",
-  "updated_at": "2026-08-15T19:35:24.89861Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "chest"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7ea4fe4d-eb71-489b-a4e4-ce6602b0e244",
-      "license": "Unlicense"
+      "id": "7ea4fe4d-eb71-489b-a4e4-ce6602b0e244"
     },
     {
-      "id": "166e93c6-88e8-4b86-9786-a220c9793912",
-      "license": "Unlicense"
+      "id": "166e93c6-88e8-4b86-9786-a220c9793912"
     }
   ],
   "translations": {

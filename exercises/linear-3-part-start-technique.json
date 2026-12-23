@@ -3,7 +3,7 @@
   "slug": "linear-3-part-start-technique",
   "source_id": "Linear_3-Part_Start_Technique",
   "created_at": "2026-08-15T19:29:08.852211Z",
-  "updated_at": "2026-08-15T19:29:08.852211Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f302499a-53c7-415a-9a94-8bb61e492da7",
-      "license": "Unlicense"
+      "id": "f302499a-53c7-415a-9a94-8bb61e492da7"
     },
     {
-      "id": "5dfff18e-c411-4256-9fa3-55b405fcf876",
-      "license": "Unlicense"
+      "id": "5dfff18e-c411-4256-9fa3-55b405fcf876"
     }
   ],
   "translations": {

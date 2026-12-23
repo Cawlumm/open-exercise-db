@@ -3,7 +3,7 @@
   "slug": "smith-machine-incline-bench-press",
   "source_id": "Smith_Machine_Incline_Bench_Press",
   "created_at": "2026-08-15T19:35:36.954066Z",
-  "updated_at": "2026-08-15T19:35:36.954066Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bff49f58-c541-4add-9a18-e11184af94fc",
-      "license": "Unlicense"
+      "id": "bff49f58-c541-4add-9a18-e11184af94fc"
     },
     {
-      "id": "cb2fe0cb-e554-41d6-a872-2de6a3d48b26",
-      "license": "Unlicense"
+      "id": "cb2fe0cb-e554-41d6-a872-2de6a3d48b26"
     }
   ],
   "translations": {

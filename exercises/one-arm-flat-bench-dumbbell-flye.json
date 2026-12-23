@@ -3,7 +3,7 @@
   "slug": "one-arm-flat-bench-dumbbell-flye",
   "source_id": "One-Arm_Flat_Bench_Dumbbell_Flye",
   "created_at": "2026-08-15T19:30:31.211662Z",
-  "updated_at": "2026-08-15T19:30:31.211662Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e4cc2822-ebb3-4164-9b53-bb808ffe08ec",
-      "license": "Unlicense"
+      "id": "e4cc2822-ebb3-4164-9b53-bb808ffe08ec"
     },
     {
-      "id": "9d841074-e33d-4297-aaf4-e18ea03dd0c7",
-      "license": "Unlicense"
+      "id": "9d841074-e33d-4297-aaf4-e18ea03dd0c7"
     }
   ],
   "translations": {

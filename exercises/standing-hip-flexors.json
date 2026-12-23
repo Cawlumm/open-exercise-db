@@ -3,7 +3,7 @@
   "slug": "standing-hip-flexors",
   "source_id": "Standing_Hip_Flexors",
   "created_at": "2026-08-15T19:36:55.872442Z",
-  "updated_at": "2026-08-15T19:36:55.872442Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ab556f25-f543-4495-9bc3-3be601267757",
-      "license": "Unlicense"
+      "id": "ab556f25-f543-4495-9bc3-3be601267757"
     },
     {
-      "id": "132eafde-9505-4693-b64a-5949cbe32352",
-      "license": "Unlicense"
+      "id": "132eafde-9505-4693-b64a-5949cbe32352"
     }
   ],
   "translations": {

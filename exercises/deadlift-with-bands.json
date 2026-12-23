@@ -3,7 +3,7 @@
   "slug": "deadlift-with-bands",
   "source_id": "Deadlift_with_Bands",
   "created_at": "2026-08-15T19:22:56.952697Z",
-  "updated_at": "2026-08-15T19:22:56.952697Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "forearms",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1a47dee3-545e-4ff3-ad67-4c2fcbefba2b",
-      "license": "Unlicense"
+      "id": "1a47dee3-545e-4ff3-ad67-4c2fcbefba2b"
     },
     {
-      "id": "34a05485-321e-476c-ad21-e6aa8f8bb6b7",
-      "license": "Unlicense"
+      "id": "34a05485-321e-476c-ad21-e6aa8f8bb6b7"
     }
   ],
   "translations": {

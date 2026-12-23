@@ -3,7 +3,7 @@
   "slug": "front-squats-with-two-kettlebells",
   "source_id": "Front_Squats_With_Two_Kettlebells",
   "created_at": "2026-08-15T19:26:20.793485Z",
-  "updated_at": "2026-08-15T19:26:20.793485Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b09e4448-0572-467b-90ba-0dc4c46bb9db",
-      "license": "Unlicense"
+      "id": "b09e4448-0572-467b-90ba-0dc4c46bb9db"
     },
     {
-      "id": "d46fda4f-85b0-457e-9fe6-5faa3ecd1a66",
-      "license": "Unlicense"
+      "id": "d46fda4f-85b0-457e-9fe6-5faa3ecd1a66"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "standing-one-arm-dumbbell-triceps-extension",
   "source_id": "Standing_One-Arm_Dumbbell_Triceps_Extension",
   "created_at": "2026-08-15T19:37:10.788219Z",
-  "updated_at": "2026-08-15T19:37:10.788219Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0d6bdc40-b826-4eca-9af2-d588bf3cd802",
-      "license": "Unlicense"
+      "id": "0d6bdc40-b826-4eca-9af2-d588bf3cd802"
     },
     {
-      "id": "74505d8e-3c1b-4d3a-98ca-91ac546dc83a",
-      "license": "Unlicense"
+      "id": "74505d8e-3c1b-4d3a-98ca-91ac546dc83a"
     }
   ],
   "translations": {

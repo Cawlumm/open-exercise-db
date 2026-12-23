@@ -3,7 +3,7 @@
   "slug": "cable-chest-press",
   "source_id": "Cable_Chest_Press",
   "created_at": "2026-08-15T19:20:08.193151Z",
-  "updated_at": "2026-08-15T19:20:08.193151Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fbd1abb0-4257-42a6-a3a2-680371bfe06b",
-      "license": "Unlicense"
+      "id": "fbd1abb0-4257-42a6-a3a2-680371bfe06b"
     },
     {
-      "id": "732d42cc-d0a4-472a-ae88-1c488367ddfa",
-      "license": "Unlicense"
+      "id": "732d42cc-d0a4-472a-ae88-1c488367ddfa"
     }
   ],
   "translations": {

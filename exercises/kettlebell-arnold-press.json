@@ -3,7 +3,7 @@
   "slug": "kettlebell-arnold-press",
   "source_id": "Kettlebell_Arnold_Press",
   "created_at": "2026-08-15T19:28:02.927192Z",
-  "updated_at": "2026-08-15T19:28:02.927192Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7704e8e0-54ec-4ca0-bf93-d5ef86f6542d",
-      "license": "Unlicense"
+      "id": "7704e8e0-54ec-4ca0-bf93-d5ef86f6542d"
     },
     {
-      "id": "37e0d62c-428c-493a-9d12-0e32eb4b01f4",
-      "license": "Unlicense"
+      "id": "37e0d62c-428c-493a-9d12-0e32eb4b01f4"
     }
   ],
   "translations": {

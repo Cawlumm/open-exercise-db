@@ -3,23 +3,20 @@
   "slug": "inchworm",
   "source_id": "Inchworm",
   "created_at": "2026-08-15T19:27:14.671921Z",
-  "updated_at": "2026-08-15T19:27:14.671921Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "body-only",
   "mechanic": "compound",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "eb39719c-cbc3-4732-b734-70712b1a4a80",
-      "license": "Unlicense"
+      "id": "eb39719c-cbc3-4732-b734-70712b1a4a80"
     },
     {
-      "id": "814dff76-f5b8-45bf-b34c-cc50bc098c93",
-      "license": "Unlicense"
+      "id": "814dff76-f5b8-45bf-b34c-cc50bc098c93"
     }
   ],
   "translations": {

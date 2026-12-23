@@ -3,7 +3,7 @@
   "slug": "axle-deadlift",
   "source_id": "Axle_Deadlift",
   "created_at": "2026-08-15T19:17:29.449282Z",
-  "updated_at": "2026-08-15T19:17:29.449282Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "forearms",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "86727a46-461c-4496-b909-9514d765dee7",
-      "license": "Unlicense"
+      "id": "86727a46-461c-4496-b909-9514d765dee7"
     },
     {
-      "id": "b8aec8ab-b359-4010-ac6c-a4d3ebb02456",
-      "license": "Unlicense"
+      "id": "b8aec8ab-b359-4010-ac6c-a4d3ebb02456"
     }
   ],
   "translations": {

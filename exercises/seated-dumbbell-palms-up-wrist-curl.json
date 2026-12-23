@@ -3,7 +3,7 @@
   "slug": "seated-dumbbell-palms-up-wrist-curl",
   "source_id": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
   "created_at": "2026-08-15T19:34:01.837864Z",
-  "updated_at": "2026-08-15T19:34:01.837864Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "998a5be0-4da2-407b-a498-fa852a880856",
-      "license": "Unlicense"
+      "id": "998a5be0-4da2-407b-a498-fa852a880856"
     },
     {
-      "id": "1931ebd7-762b-4044-b073-c466c359714b",
-      "license": "Unlicense"
+      "id": "1931ebd7-762b-4044-b073-c466c359714b"
     }
   ],
   "translations": {

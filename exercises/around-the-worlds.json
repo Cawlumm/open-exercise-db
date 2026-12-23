@@ -3,7 +3,7 @@
   "slug": "around-the-worlds",
   "source_id": "Around_The_Worlds",
   "created_at": "2026-08-15T19:17:23.559166Z",
-  "updated_at": "2026-08-15T19:17:23.559166Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f75c505a-eec5-4041-8020-4b5f89af6c8a",
-      "license": "Unlicense"
+      "id": "f75c505a-eec5-4041-8020-4b5f89af6c8a"
     },
     {
-      "id": "49aab810-a84e-413a-b963-2a487fb3e1b4",
-      "license": "Unlicense"
+      "id": "49aab810-a84e-413a-b963-2a487fb3e1b4"
     }
   ],
   "translations": {

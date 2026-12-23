@@ -3,7 +3,7 @@
   "slug": "upright-barbell-row",
   "source_id": "Upright_Barbell_Row",
   "created_at": "2026-08-15T19:38:36.885572Z",
-  "updated_at": "2026-08-15T19:38:36.885572Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "traps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "19758bb6-72bf-4921-a8bc-9bd406dd0ce9",
-      "license": "Unlicense"
+      "id": "19758bb6-72bf-4921-a8bc-9bd406dd0ce9"
     },
     {
-      "id": "034560e7-5a4d-45aa-b1aa-f9ea27dd7c02",
-      "license": "Unlicense"
+      "id": "034560e7-5a4d-45aa-b1aa-f9ea27dd7c02"
     }
   ],
   "translations": {

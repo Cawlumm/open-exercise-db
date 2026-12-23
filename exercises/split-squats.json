@@ -3,7 +3,7 @@
   "slug": "split-squats",
   "source_id": "Split_Squats",
   "created_at": "2026-08-15T19:36:14.87435Z",
-  "updated_at": "2026-08-15T19:36:14.87435Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "equipment": "none",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "069762e2-9fba-441d-8f85-180f3f96641b",
-      "license": "Unlicense"
+      "id": "069762e2-9fba-441d-8f85-180f3f96641b"
     },
     {
-      "id": "393971c0-ab0a-444e-808d-429dd190dce6",
-      "license": "Unlicense"
+      "id": "393971c0-ab0a-444e-808d-429dd190dce6"
     }
   ],
   "translations": {

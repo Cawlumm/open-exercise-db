@@ -3,7 +3,7 @@
   "slug": "crucifix",
   "source_id": "Crucifix",
   "created_at": "2026-08-15T19:22:43.245423Z",
-  "updated_at": "2026-08-15T19:22:43.245423Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f1f54828-254c-4d70-80fc-339b53d0fbdf",
-      "license": "Unlicense"
+      "id": "f1f54828-254c-4d70-80fc-339b53d0fbdf"
     },
     {
-      "id": "29a44f6d-ad03-429b-8c3f-dd679443167e",
-      "license": "Unlicense"
+      "id": "29a44f6d-ad03-429b-8c3f-dd679443167e"
     }
   ],
   "translations": {

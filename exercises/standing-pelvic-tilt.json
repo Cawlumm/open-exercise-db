@@ -3,7 +3,7 @@
   "slug": "standing-pelvic-tilt",
   "source_id": "Standing_Pelvic_Tilt",
   "created_at": "2026-08-15T19:37:18.857042Z",
-  "updated_at": "2026-08-15T19:37:18.857042Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "glutes"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "00fc706a-7207-4407-ba1a-932c45e82e8b",
-      "license": "Unlicense"
+      "id": "00fc706a-7207-4407-ba1a-932c45e82e8b"
     },
     {
-      "id": "86c02649-9c92-4a0e-99af-814a39c66ffe",
-      "license": "Unlicense"
+      "id": "86c02649-9c92-4a0e-99af-814a39c66ffe"
     }
   ],
   "translations": {

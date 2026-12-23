@@ -3,7 +3,7 @@
   "slug": "calf-raise-on-a-dumbbell",
   "source_id": "Calf_Raise_On_A_Dumbbell",
   "created_at": "2026-08-15T19:21:08.180445Z",
-  "updated_at": "2026-08-15T19:21:08.180445Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "aa06061d-5e0f-434e-961a-1a13d89a7fbd",
-      "license": "Unlicense"
+      "id": "aa06061d-5e0f-434e-961a-1a13d89a7fbd"
     },
     {
-      "id": "95265bce-4be7-47b7-81ce-99a19869c12d",
-      "license": "Unlicense"
+      "id": "95265bce-4be7-47b7-81ce-99a19869c12d"
     }
   ],
   "translations": {

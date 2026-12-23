@@ -3,7 +3,7 @@
   "slug": "smith-machine-bench-press",
   "source_id": "Smith_Machine_Bench_Press",
   "created_at": "2026-08-15T19:35:27.478889Z",
-  "updated_at": "2026-08-15T19:35:27.478889Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "172a55cd-9e6b-498f-a371-98c386fb94c8",
-      "license": "Unlicense"
+      "id": "172a55cd-9e6b-498f-a371-98c386fb94c8"
     },
     {
-      "id": "6a60a84b-462e-4b07-9195-60481f8d68e4",
-      "license": "Unlicense"
+      "id": "6a60a84b-462e-4b07-9195-60481f8d68e4"
     }
   ],
   "translations": {

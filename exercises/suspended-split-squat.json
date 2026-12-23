@@ -3,7 +3,7 @@
   "slug": "suspended-split-squat",
   "source_id": "Suspended_Split_Squat",
   "created_at": "2026-08-15T19:37:58.48408Z",
-  "updated_at": "2026-08-15T19:37:58.48408Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5bc51c5e-6641-4fe5-8eac-50fd9c9b1301",
-      "license": "Unlicense"
+      "id": "5bc51c5e-6641-4fe5-8eac-50fd9c9b1301"
     },
     {
-      "id": "4709900f-efbe-44dc-9740-d7e92b1f2183",
-      "license": "Unlicense"
+      "id": "4709900f-efbe-44dc-9740-d7e92b1f2183"
     }
   ],
   "translations": {

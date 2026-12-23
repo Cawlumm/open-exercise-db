@@ -3,7 +3,7 @@
   "slug": "dumbbell-shoulder-press",
   "source_id": "Dumbbell_Shoulder_Press",
   "created_at": "2026-08-15T19:24:37.228212Z",
-  "updated_at": "2026-08-15T19:24:37.228212Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8ef1c942-3c04-47e0-ae34-726da2e58024",
-      "license": "Unlicense"
+      "id": "8ef1c942-3c04-47e0-ae34-726da2e58024"
     },
     {
-      "id": "777ec9d4-33ad-4f5d-add7-92f1d67ebc6c",
-      "license": "Unlicense"
+      "id": "777ec9d4-33ad-4f5d-add7-92f1d67ebc6c"
     }
   ],
   "translations": {

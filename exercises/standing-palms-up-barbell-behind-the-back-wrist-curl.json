@@ -3,7 +3,7 @@
   "slug": "standing-palms-up-barbell-behind-the-back-wrist-curl",
   "source_id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
   "created_at": "2026-08-15T19:37:17.581019Z",
-  "updated_at": "2026-08-15T19:37:17.581019Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fa350744-6594-4857-9aff-0b877d4d1a5b",
-      "license": "Unlicense"
+      "id": "fa350744-6594-4857-9aff-0b877d4d1a5b"
     },
     {
-      "id": "5249b03b-6829-4d84-b0dc-7bafbae62233",
-      "license": "Unlicense"
+      "id": "5249b03b-6829-4d84-b0dc-7bafbae62233"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "reverse-hyperextension",
   "source_id": "Reverse_Hyperextension",
   "created_at": "2026-08-15T19:33:07.521193Z",
-  "updated_at": "2026-08-15T19:33:07.521193Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "equipment": "machine",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0cb47960-c191-4fd5-8820-cc7273b07382",
-      "license": "Unlicense"
+      "id": "0cb47960-c191-4fd5-8820-cc7273b07382"
     },
     {
-      "id": "712e8912-fa03-49cc-a419-75cb20208f49",
-      "license": "Unlicense"
+      "id": "712e8912-fa03-49cc-a419-75cb20208f49"
     }
   ],
   "translations": {

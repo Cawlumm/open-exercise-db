@@ -3,7 +3,7 @@
   "slug": "band-skull-crusher",
   "source_id": "Band_Skull_Crusher",
   "created_at": "2026-08-15T19:17:51.181733Z",
-  "updated_at": "2026-08-15T19:17:51.181733Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5bdb01c5-0d27-4658-84ff-9d9ef99d849d",
-      "license": "Unlicense"
+      "id": "5bdb01c5-0d27-4658-84ff-9d9ef99d849d"
     },
     {
-      "id": "db0e4fa6-4282-4953-8673-297aad60f7ea",
-      "license": "Unlicense"
+      "id": "db0e4fa6-4282-4953-8673-297aad60f7ea"
     }
   ],
   "translations": {

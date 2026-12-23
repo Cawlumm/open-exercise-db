@@ -3,7 +3,7 @@
   "slug": "standing-cable-wood-chop",
   "source_id": "Standing_Cable_Wood_Chop",
   "created_at": "2026-08-15T19:36:37.80546Z",
-  "updated_at": "2026-08-15T19:36:37.80546Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "60ead138-561c-422d-9162-1a686895229b",
-      "license": "Unlicense"
+      "id": "60ead138-561c-422d-9162-1a686895229b"
     },
     {
-      "id": "f7af1642-ad09-418c-af53-24af317243a7",
-      "license": "Unlicense"
+      "id": "f7af1642-ad09-418c-af53-24af317243a7"
     }
   ],
   "translations": {

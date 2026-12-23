@@ -3,7 +3,7 @@
   "slug": "hyperextensions-back-extensions",
   "source_id": "Hyperextensions_Back_Extensions",
   "created_at": "2026-08-15T19:27:08.344435Z",
-  "updated_at": "2026-08-15T19:27:08.344435Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bdc32b4d-72da-4260-8434-50d4af77bae9",
-      "license": "Unlicense"
+      "id": "bdc32b4d-72da-4260-8434-50d4af77bae9"
     },
     {
-      "id": "1572a08a-d0d3-4645-9c48-e1a432d826c1",
-      "license": "Unlicense"
+      "id": "1572a08a-d0d3-4645-9c48-e1a432d826c1"
     }
   ],
   "translations": {

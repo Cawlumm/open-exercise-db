@@ -3,7 +3,7 @@
   "slug": "incline-push-up-wide",
   "source_id": "Incline_Push-Up_Wide",
   "created_at": "2026-08-15T19:27:36.813155Z",
-  "updated_at": "2026-08-15T19:27:36.813155Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5883e55d-109b-49de-b8c5-bf1f2fcdfebe",
-      "license": "Unlicense"
+      "id": "5883e55d-109b-49de-b8c5-bf1f2fcdfebe"
     },
     {
-      "id": "7345e2ef-145a-43e0-ae2e-e9862f63bdec",
-      "license": "Unlicense"
+      "id": "7345e2ef-145a-43e0-ae2e-e9862f63bdec"
     }
   ],
   "translations": {

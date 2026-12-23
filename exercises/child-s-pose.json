@@ -3,7 +3,7 @@
   "slug": "child-s-pose",
   "source_id": "Childs_Pose",
   "created_at": "2026-08-15T19:21:51.141252Z",
-  "updated_at": "2026-08-15T19:21:51.141252Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "glutes",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f67526c9-2eae-426d-b557-fb448f49aeed",
-      "license": "Unlicense"
+      "id": "f67526c9-2eae-426d-b557-fb448f49aeed"
     },
     {
-      "id": "14b2fe0f-102b-4917-af20-92401b0017dd",
-      "license": "Unlicense"
+      "id": "14b2fe0f-102b-4917-af20-92401b0017dd"
     }
   ],
   "translations": {

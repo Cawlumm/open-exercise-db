@@ -3,7 +3,7 @@
   "slug": "carioca-quick-step",
   "source_id": "Carioca_Quick_Step",
   "created_at": "2026-08-15T19:21:21.861385Z",
-  "updated_at": "2026-08-15T19:21:21.861385Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [
     "abdominals",
@@ -16,16 +16,13 @@
   "category": "plyometrics",
   "equipment": "none",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "dd258d0d-cf63-40f5-a329-b20c1a69db2a",
-      "license": "Unlicense"
+      "id": "dd258d0d-cf63-40f5-a329-b20c1a69db2a"
     },
     {
-      "id": "1e555f90-496d-4bce-9227-43559b8d8788",
-      "license": "Unlicense"
+      "id": "1e555f90-496d-4bce-9227-43559b8d8788"
     }
   ],
   "translations": {

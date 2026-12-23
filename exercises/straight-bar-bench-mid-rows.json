@@ -3,7 +3,7 @@
   "slug": "straight-bar-bench-mid-rows",
   "source_id": "Straight_Bar_Bench_Mid_Rows",
   "created_at": "2026-08-15T19:37:39.132233Z",
-  "updated_at": "2026-08-15T19:37:39.132233Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ce064876-bc0b-4097-ab07-413c6818b688",
-      "license": "Unlicense"
+      "id": "ce064876-bc0b-4097-ab07-413c6818b688"
     },
     {
-      "id": "ee9cd66f-c212-40fa-a260-b537d62d4aa8",
-      "license": "Unlicense"
+      "id": "ee9cd66f-c212-40fa-a260-b537d62d4aa8"
     }
   ],
   "translations": {

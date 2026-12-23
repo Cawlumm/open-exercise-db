@@ -3,7 +3,7 @@
   "slug": "external-rotation",
   "source_id": "External_Rotation",
   "created_at": "2026-08-15T19:25:17.736233Z",
-  "updated_at": "2026-08-15T19:25:17.736233Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "14a836bb-5ee0-46cd-881d-4cdb704c2f6c",
-      "license": "Unlicense"
+      "id": "14a836bb-5ee0-46cd-881d-4cdb704c2f6c"
     },
     {
-      "id": "17e31672-af5e-4db4-a45e-4efd9a30f308",
-      "license": "Unlicense"
+      "id": "17e31672-af5e-4db4-a45e-4efd9a30f308"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "elbow-circles",
   "source_id": "Elbow_Circles",
   "created_at": "2026-08-15T19:24:58.88348Z",
-  "updated_at": "2026-08-15T19:24:58.88348Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "traps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "047ced55-040c-4f62-a7d5-c6a79b507c03",
-      "license": "Unlicense"
+      "id": "047ced55-040c-4f62-a7d5-c6a79b507c03"
     },
     {
-      "id": "ca1f86b7-0bbd-442c-bc0c-20e7c178a62b",
-      "license": "Unlicense"
+      "id": "ca1f86b7-0bbd-442c-bc0c-20e7c178a62b"
     }
   ],
   "translations": {

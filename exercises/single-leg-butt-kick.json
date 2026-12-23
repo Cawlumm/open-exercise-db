@@ -3,7 +3,7 @@
   "slug": "single-leg-butt-kick",
   "source_id": "Single_Leg_Butt_Kick",
   "created_at": "2026-08-15T19:35:07.489375Z",
-  "updated_at": "2026-08-15T19:35:07.489375Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c2397bad-45d4-48af-b7cf-7c83a2ad90c3",
-      "license": "Unlicense"
+      "id": "c2397bad-45d4-48af-b7cf-7c83a2ad90c3"
     },
     {
-      "id": "5357066b-9e10-4774-b2aa-eb78d8a8dc6b",
-      "license": "Unlicense"
+      "id": "5357066b-9e10-4774-b2aa-eb78d8a8dc6b"
     }
   ],
   "translations": {

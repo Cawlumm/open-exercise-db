@@ -3,7 +3,7 @@
   "slug": "lying-cambered-barbell-row",
   "source_id": "Lying_Cambered_Barbell_Row",
   "created_at": "2026-08-15T19:29:28.331281Z",
-  "updated_at": "2026-08-15T19:29:28.331281Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d27fd81b-06f5-4933-9b8c-30e80a4261e9",
-      "license": "Unlicense"
+      "id": "d27fd81b-06f5-4933-9b8c-30e80a4261e9"
     },
     {
-      "id": "a6dfa9cf-ee20-48f9-80a8-f7e4354e356e",
-      "license": "Unlicense"
+      "id": "a6dfa9cf-ee20-48f9-80a8-f7e4354e356e"
     }
   ],
   "translations": {

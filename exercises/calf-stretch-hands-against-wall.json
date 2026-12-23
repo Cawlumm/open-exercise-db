@@ -3,7 +3,7 @@
   "slug": "calf-stretch-hands-against-wall",
   "source_id": "Calf_Stretch_Hands_Against_Wall",
   "created_at": "2026-08-15T19:21:14.140191Z",
-  "updated_at": "2026-08-15T19:21:14.140191Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8aff20c0-b5e6-4fc7-af5b-53b3a86d0db2",
-      "license": "Unlicense"
+      "id": "8aff20c0-b5e6-4fc7-af5b-53b3a86d0db2"
     },
     {
-      "id": "8f4411d0-0613-4217-a48a-7b364dd30641",
-      "license": "Unlicense"
+      "id": "8f4411d0-0613-4217-a48a-7b364dd30641"
     }
   ],
   "translations": {

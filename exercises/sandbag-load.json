@@ -3,7 +3,7 @@
   "slug": "sandbag-load",
   "source_id": "Sandbag_Load",
   "created_at": "2026-08-15T19:33:36.241127Z",
-  "updated_at": "2026-08-15T19:33:36.241127Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -22,16 +22,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "43169af3-2b3e-447c-bd02-d3c91afe616d",
-      "license": "Unlicense"
+      "id": "43169af3-2b3e-447c-bd02-d3c91afe616d"
     },
     {
-      "id": "c9598101-55df-4ebb-83ba-ad87f875bf52",
-      "license": "Unlicense"
+      "id": "c9598101-55df-4ebb-83ba-ad87f875bf52"
     }
   ],
   "translations": {

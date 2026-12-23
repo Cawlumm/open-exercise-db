@@ -3,7 +3,7 @@
   "slug": "dead-bug",
   "source_id": "Dead_Bug",
   "created_at": "2026-08-15T19:22:55.029653Z",
-  "updated_at": "2026-08-15T19:22:55.029653Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9a7f4368-013a-4b92-a07e-c8a314571304",
-      "license": "Unlicense"
+      "id": "9a7f4368-013a-4b92-a07e-c8a314571304"
     },
     {
-      "id": "f9766154-acb8-4433-aaf8-3fd994234750",
-      "license": "Unlicense"
+      "id": "f9766154-acb8-4433-aaf8-3fd994234750"
     }
   ],
   "translations": {

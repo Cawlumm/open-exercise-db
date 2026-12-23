@@ -3,7 +3,7 @@
   "slug": "split-clean",
   "source_id": "Split_Clean",
   "created_at": "2026-08-15T19:36:08.340486Z",
-  "updated_at": "2026-08-15T19:36:08.340486Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d10c46c9-3745-4291-b4fb-a16e6857398f",
-      "license": "Unlicense"
+      "id": "d10c46c9-3745-4291-b4fb-a16e6857398f"
     },
     {
-      "id": "a260cdb9-a091-42e1-b2e6-cdb65548bed0",
-      "license": "Unlicense"
+      "id": "a260cdb9-a091-42e1-b2e6-cdb65548bed0"
     }
   ],
   "translations": {

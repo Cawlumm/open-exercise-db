@@ -120,11 +120,18 @@ in either case contrary to Affirmer's express Statement of Purpose.
 
 ---
 
-This is the CC0 1.0 Universal (CC0 1.0) Public Domain Dedication, applied to
-the exercise *data* in this project (database contents, API responses, and
-exports) — not the code, which is licensed separately under MIT (see
-LICENSE). Individual entries may carry additional attribution metadata for
-provenance/courtesy even though attribution is not legally required under
-CC0; see each exercise revision's `attribution_text`/`source_url` fields.
+WHAT THIS APPLIES TO
+
+This is the CC0 1.0 Universal (CC0 1.0) Public Domain Dedication. In this
+project it applies to what contributors made themselves and gave under it, and
+to any right the project itself has in how the data is organized.
+
+It does NOT apply to the photos and instruction texts of the exercises imported
+from free-exercise-db (see `source_url` on each exercise), nor to translations
+of those texts. Earlier versions of this file said it did. That was a mistake:
+the project cannot show that it, or the dataset it took them from, had the
+right to give them away. No license is given for them here.
+
+The code is licensed separately under MIT (see LICENSE).
 
 Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode

@@ -3,7 +3,7 @@
   "slug": "lateral-box-jump",
   "source_id": "Lateral_Box_Jump",
   "created_at": "2026-08-15T19:28:44.837108Z",
-  "updated_at": "2026-08-15T19:28:44.837108Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "adductors",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fef8bfbc-6664-4598-bc89-3ea37e7aa33b",
-      "license": "Unlicense"
+      "id": "fef8bfbc-6664-4598-bc89-3ea37e7aa33b"
     },
     {
-      "id": "3d4916d5-da3c-4bc2-8be7-c88dfc416a55",
-      "license": "Unlicense"
+      "id": "3d4916d5-da3c-4bc2-8be7-c88dfc416a55"
     }
   ],
   "translations": {

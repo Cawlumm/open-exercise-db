@@ -3,7 +3,7 @@
   "slug": "hip-extension-with-bands",
   "source_id": "Hip_Extension_with_Bands",
   "created_at": "2026-08-15T19:26:59.43407Z",
-  "updated_at": "2026-08-15T19:26:59.43407Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "455a036a-e012-430a-a58d-8e69214ff9de",
-      "license": "Unlicense"
+      "id": "455a036a-e012-430a-a58d-8e69214ff9de"
     },
     {
-      "id": "5b43461d-3fa1-4546-9da5-06eeda967ba5",
-      "license": "Unlicense"
+      "id": "5b43461d-3fa1-4546-9da5-06eeda967ba5"
     }
   ],
   "translations": {

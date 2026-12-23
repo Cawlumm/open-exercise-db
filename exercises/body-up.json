@@ -3,7 +3,7 @@
   "slug": "body-up",
   "source_id": "Body-Up",
   "created_at": "2026-08-15T19:19:30.615178Z",
-  "updated_at": "2026-08-15T19:19:30.615178Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "abdominals",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fe637fc8-3e7a-4182-be97-ed5c4b328b31",
-      "license": "Unlicense"
+      "id": "fe637fc8-3e7a-4182-be97-ed5c4b328b31"
     },
     {
-      "id": "8a468a16-efe7-4062-adba-2ee09ab6679b",
-      "license": "Unlicense"
+      "id": "8a468a16-efe7-4062-adba-2ee09ab6679b"
     }
   ],
   "translations": {

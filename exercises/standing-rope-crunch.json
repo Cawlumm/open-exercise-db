@@ -3,7 +3,7 @@
   "slug": "standing-rope-crunch",
   "source_id": "Standing_Rope_Crunch",
   "created_at": "2026-08-15T19:37:20.147593Z",
-  "updated_at": "2026-08-15T19:37:20.147593Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e299b585-8297-4784-b579-1b099004bfc5",
-      "license": "Unlicense"
+      "id": "e299b585-8297-4784-b579-1b099004bfc5"
     },
     {
-      "id": "4afc47aa-926e-4715-b849-c699faeb24ee",
-      "license": "Unlicense"
+      "id": "4afc47aa-926e-4715-b849-c699faeb24ee"
     }
   ],
   "translations": {

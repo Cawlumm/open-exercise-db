@@ -3,7 +3,7 @@
   "slug": "barbell-deadlift",
   "source_id": "Barbell_Deadlift",
   "created_at": "2026-08-15T19:18:02.961918Z",
-  "updated_at": "2026-08-15T19:18:02.961918Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "calves",
@@ -20,16 +20,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ecdb6556-35c2-4477-935c-8d61ecba6726",
-      "license": "Unlicense"
+      "id": "ecdb6556-35c2-4477-935c-8d61ecba6726"
     },
     {
-      "id": "f1955736-93b4-481c-b273-32a482f41aee",
-      "license": "Unlicense"
+      "id": "f1955736-93b4-481c-b273-32a482f41aee"
     }
   ],
   "translations": {

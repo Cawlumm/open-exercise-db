@@ -3,7 +3,7 @@
   "slug": "sled-overhead-triceps-extension",
   "source_id": "Sled_Overhead_Triceps_Extension",
   "created_at": "2026-08-15T19:35:18.126327Z",
-  "updated_at": "2026-08-15T19:35:18.126327Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a4f594b4-927e-4ea9-abe1-4aef9e1f32ac",
-      "license": "Unlicense"
+      "id": "a4f594b4-927e-4ea9-abe1-4aef9e1f32ac"
     },
     {
-      "id": "7ad02d96-b6c0-4e03-b5f2-7a25707f19e8",
-      "license": "Unlicense"
+      "id": "7ad02d96-b6c0-4e03-b5f2-7a25707f19e8"
     }
   ],
   "translations": {

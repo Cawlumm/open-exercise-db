@@ -3,7 +3,7 @@
   "slug": "middle-back-stretch",
   "source_id": "Middle_Back_Stretch",
   "created_at": "2026-08-15T19:30:05.981763Z",
-  "updated_at": "2026-08-15T19:30:05.981763Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bf9b3ed1-faec-4e7f-9e36-c3c61fff9134",
-      "license": "Unlicense"
+      "id": "bf9b3ed1-faec-4e7f-9e36-c3c61fff9134"
     },
     {
-      "id": "59972625-de3f-4617-9061-7dc849d06937",
-      "license": "Unlicense"
+      "id": "59972625-de3f-4617-9061-7dc849d06937"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "romanian-deadlift-from-deficit",
   "source_id": "Romanian_Deadlift_from_Deficit",
   "created_at": "2026-08-15T19:33:23.251239Z",
-  "updated_at": "2026-08-15T19:33:23.251239Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "forearms",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0732a26d-255c-4d32-bd82-016816b6d19a",
-      "license": "Unlicense"
+      "id": "0732a26d-255c-4d32-bd82-016816b6d19a"
     },
     {
-      "id": "ef661b58-6343-47fe-a9eb-d992acb6210f",
-      "license": "Unlicense"
+      "id": "ef661b58-6343-47fe-a9eb-d992acb6210f"
     }
   ],
   "translations": {

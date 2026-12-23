@@ -3,7 +3,7 @@
   "slug": "hurdle-hops",
   "source_id": "Hurdle_Hops",
   "created_at": "2026-08-15T19:27:06.66447Z",
-  "updated_at": "2026-08-15T19:27:06.66447Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2d8613a5-c847-478c-9976-372e9a52a807",
-      "license": "Unlicense"
+      "id": "2d8613a5-c847-478c-9976-372e9a52a807"
     },
     {
-      "id": "551a43fe-dfe5-43a2-9756-359201a57882",
-      "license": "Unlicense"
+      "id": "551a43fe-dfe5-43a2-9756-359201a57882"
     }
   ],
   "translations": {

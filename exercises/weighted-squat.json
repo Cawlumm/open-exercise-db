@@ -3,7 +3,7 @@
   "slug": "weighted-squat",
   "source_id": "Weighted_Squat",
   "created_at": "2026-08-15T19:38:58.649042Z",
-  "updated_at": "2026-08-15T19:38:58.649042Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "763eb1c0-4e78-49f3-8d6c-2f96ec0cc416",
-      "license": "Unlicense"
+      "id": "763eb1c0-4e78-49f3-8d6c-2f96ec0cc416"
     },
     {
-      "id": "84752501-4433-40b2-8673-c3448b7c42e0",
-      "license": "Unlicense"
+      "id": "84752501-4433-40b2-8673-c3448b7c42e0"
     }
   ],
   "translations": {

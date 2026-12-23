@@ -3,7 +3,7 @@
   "slug": "dumbbell-tricep-extension-pronated-grip",
   "source_id": "Dumbbell_Tricep_Extension_-Pronated_Grip",
   "created_at": "2026-08-15T19:24:49.225109Z",
-  "updated_at": "2026-08-15T19:24:49.225109Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4bbbaf66-b977-461e-aaa3-0b466f5dbb39",
-      "license": "Unlicense"
+      "id": "4bbbaf66-b977-461e-aaa3-0b466f5dbb39"
     },
     {
-      "id": "708fd200-4c7c-4810-a91c-6f0f1ca88bfe",
-      "license": "Unlicense"
+      "id": "708fd200-4c7c-4810-a91c-6f0f1ca88bfe"
     }
   ],
   "translations": {

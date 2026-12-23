@@ -3,7 +3,7 @@
   "slug": "underhand-cable-pulldowns",
   "source_id": "Underhand_Cable_Pulldowns",
   "created_at": "2026-08-15T19:38:32.723381Z",
-  "updated_at": "2026-08-15T19:38:32.723381Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ba9f1ffd-e759-4599-9071-c06a54ed9f34",
-      "license": "Unlicense"
+      "id": "ba9f1ffd-e759-4599-9071-c06a54ed9f34"
     },
     {
-      "id": "218b7772-d782-4506-9cc1-58718e5f3404",
-      "license": "Unlicense"
+      "id": "218b7772-d782-4506-9cc1-58718e5f3404"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "push-press-behind-the-neck",
   "source_id": "Push_Press_-_Behind_the_Neck",
   "created_at": "2026-08-15T19:32:26.625865Z",
-  "updated_at": "2026-08-15T19:32:26.625865Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "230f4bae-93c1-422c-bdae-63e31ef69cd3",
-      "license": "Unlicense"
+      "id": "230f4bae-93c1-422c-bdae-63e31ef69cd3"
     },
     {
-      "id": "f41030ac-5513-4aac-ade2-0d08d6096902",
-      "license": "Unlicense"
+      "id": "f41030ac-5513-4aac-ade2-0d08d6096902"
     }
   ],
   "translations": {

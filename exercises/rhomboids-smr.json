@@ -3,7 +3,7 @@
   "slug": "rhomboids-smr",
   "source_id": "Rhomboids-SMR",
   "created_at": "2026-08-15T19:33:12.994042Z",
-  "updated_at": "2026-08-15T19:33:12.994042Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "traps"
@@ -12,16 +12,13 @@
   "equipment": "foam-roll",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ba242ada-f1de-45d2-8b64-8580eb6d5c34",
-      "license": "Unlicense"
+      "id": "ba242ada-f1de-45d2-8b64-8580eb6d5c34"
     },
     {
-      "id": "b965815a-d93b-4bd2-a74b-3725ebdaf7a4",
-      "license": "Unlicense"
+      "id": "b965815a-d93b-4bd2-a74b-3725ebdaf7a4"
     }
   ],
   "translations": {

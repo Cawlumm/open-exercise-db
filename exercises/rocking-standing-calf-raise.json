@@ -3,7 +3,7 @@
   "slug": "rocking-standing-calf-raise",
   "source_id": "Rocking_Standing_Calf_Raise",
   "created_at": "2026-08-15T19:33:19.554147Z",
-  "updated_at": "2026-08-15T19:33:19.554147Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "92ab8029-1f2c-47ad-b216-bd08a623d9d7",
-      "license": "Unlicense"
+      "id": "92ab8029-1f2c-47ad-b216-bd08a623d9d7"
     },
     {
-      "id": "89fd7fc6-bb96-4269-988c-a44cea66d08c",
-      "license": "Unlicense"
+      "id": "89fd7fc6-bb96-4269-988c-a44cea66d08c"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "cable-russian-twists",
   "source_id": "Cable_Russian_Twists",
   "created_at": "2026-08-15T19:20:49.994461Z",
-  "updated_at": "2026-08-15T19:20:49.994461Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d8f38b4c-ceaa-4dbc-abe4-0b4adacf8283",
-      "license": "Unlicense"
+      "id": "d8f38b4c-ceaa-4dbc-abe4-0b4adacf8283"
     },
     {
-      "id": "27106187-6542-4360-9f49-0b0714d967e7",
-      "license": "Unlicense"
+      "id": "27106187-6542-4360-9f49-0b0714d967e7"
     }
   ],
   "translations": {

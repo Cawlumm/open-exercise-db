@@ -3,7 +3,7 @@
   "slug": "triceps-overhead-extension-with-rope",
   "source_id": "Triceps_Overhead_Extension_with_Rope",
   "created_at": "2026-08-15T19:38:18.201832Z",
-  "updated_at": "2026-08-15T19:38:18.201832Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "66b52f9e-ea57-47a9-b9a3-209f4d2d0bb2",
-      "license": "Unlicense"
+      "id": "66b52f9e-ea57-47a9-b9a3-209f4d2d0bb2"
     },
     {
-      "id": "654ccda5-1017-4fe2-bf86-57f65d9daa1d",
-      "license": "Unlicense"
+      "id": "654ccda5-1017-4fe2-bf86-57f65d9daa1d"
     }
   ],
   "translations": {

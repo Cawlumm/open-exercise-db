@@ -3,7 +3,7 @@
   "slug": "cable-incline-pushdown",
   "source_id": "Cable_Incline_Pushdown",
   "created_at": "2026-08-15T19:20:20.37955Z",
-  "updated_at": "2026-08-15T19:20:20.37955Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f709f220-f2d0-47aa-aebe-2820deb95c33",
-      "license": "Unlicense"
+      "id": "f709f220-f2d0-47aa-aebe-2820deb95c33"
     },
     {
-      "id": "9762c80e-0c85-4b63-b02a-a43eadce552d",
-      "license": "Unlicense"
+      "id": "9762c80e-0c85-4b63-b02a-a43eadce552d"
     }
   ],
   "translations": {

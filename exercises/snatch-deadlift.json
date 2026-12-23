@@ -3,7 +3,7 @@
   "slug": "snatch-deadlift",
   "source_id": "Snatch_Deadlift",
   "created_at": "2026-08-15T19:35:53.565035Z",
-  "updated_at": "2026-08-15T19:35:53.565035Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "forearms",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "582cec0e-33c0-4fec-953e-b74269272006",
-      "license": "Unlicense"
+      "id": "582cec0e-33c0-4fec-953e-b74269272006"
     },
     {
-      "id": "d57d71f8-eec0-4e83-bbb9-b960aa549a16",
-      "license": "Unlicense"
+      "id": "d57d71f8-eec0-4e83-bbb9-b960aa549a16"
     }
   ],
   "translations": {

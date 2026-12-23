@@ -3,7 +3,7 @@
   "slug": "wide-grip-lat-pulldown",
   "source_id": "Wide-Grip_Lat_Pulldown",
   "created_at": "2026-08-15T19:39:03.877475Z",
-  "updated_at": "2026-08-15T19:39:03.877475Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "96eb157e-8503-4be4-bcb3-ec76f8a05f43",
-      "license": "Unlicense"
+      "id": "96eb157e-8503-4be4-bcb3-ec76f8a05f43"
     },
     {
-      "id": "58d50fe6-4d45-4997-9d3a-4319422f1dff",
-      "license": "Unlicense"
+      "id": "58d50fe6-4d45-4997-9d3a-4319422f1dff"
     }
   ],
   "translations": {

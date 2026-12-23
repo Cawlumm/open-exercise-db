@@ -3,7 +3,7 @@
   "slug": "barbell-hip-thrust",
   "source_id": "Barbell_Hip_Thrust",
   "created_at": "2026-08-15T19:18:12.938249Z",
-  "updated_at": "2026-08-15T19:18:12.938249Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5c584847-f76a-43d7-b85b-3cc6212be322",
-      "license": "Unlicense"
+      "id": "5c584847-f76a-43d7-b85b-3cc6212be322"
     },
     {
-      "id": "507afe0b-315f-4975-b4be-0bb3d4ad2824",
-      "license": "Unlicense"
+      "id": "507afe0b-315f-4975-b4be-0bb3d4ad2824"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "chair-upper-body-stretch",
   "source_id": "Chair_Upper_Body_Stretch",
   "created_at": "2026-08-15T19:21:37.800377Z",
-  "updated_at": "2026-08-15T19:21:37.800377Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "biceps",
@@ -13,16 +13,13 @@
   "equipment": "other",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "848f5941-bb22-4ae6-8d34-8b130d8bb563",
-      "license": "Unlicense"
+      "id": "848f5941-bb22-4ae6-8d34-8b130d8bb563"
     },
     {
-      "id": "f2fce20b-be4e-41e6-af3b-ec69f174b742",
-      "license": "Unlicense"
+      "id": "f2fce20b-be4e-41e6-af3b-ec69f174b742"
     }
   ],
   "translations": {

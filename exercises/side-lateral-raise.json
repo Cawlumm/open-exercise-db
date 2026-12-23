@@ -3,7 +3,7 @@
   "slug": "side-lateral-raise",
   "source_id": "Side_Lateral_Raise",
   "created_at": "2026-08-15T19:34:42.702712Z",
-  "updated_at": "2026-08-15T19:34:42.702712Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "daf16e9e-29bf-4993-8131-a815a90f9db1",
-      "license": "Unlicense"
+      "id": "daf16e9e-29bf-4993-8131-a815a90f9db1"
     },
     {
-      "id": "6581c450-6ce1-48e3-bfaa-14ffcaac86c8",
-      "license": "Unlicense"
+      "id": "6581c450-6ce1-48e3-bfaa-14ffcaac86c8"
     }
   ],
   "translations": {

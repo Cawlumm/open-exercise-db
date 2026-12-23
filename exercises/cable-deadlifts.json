@@ -3,7 +3,7 @@
   "slug": "cable-deadlifts",
   "source_id": "Cable_Deadlifts",
   "created_at": "2026-08-15T19:20:14.429074Z",
-  "updated_at": "2026-08-15T19:20:14.429074Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "forearms",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "961e40dd-ef94-4484-b86d-37eee73349ed",
-      "license": "Unlicense"
+      "id": "961e40dd-ef94-4484-b86d-37eee73349ed"
     },
     {
-      "id": "58915bea-3e45-4505-8dcd-8e107b9f58b0",
-      "license": "Unlicense"
+      "id": "58915bea-3e45-4505-8dcd-8e107b9f58b0"
     }
   ],
   "translations": {

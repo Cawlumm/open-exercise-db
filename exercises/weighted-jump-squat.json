@@ -3,7 +3,7 @@
   "slug": "weighted-jump-squat",
   "source_id": "Weighted_Jump_Squat",
   "created_at": "2026-08-15T19:38:53.15177Z",
-  "updated_at": "2026-08-15T19:38:53.15177Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "35aa7b53-59f4-471b-a110-36f23ab97c29",
-      "license": "Unlicense"
+      "id": "35aa7b53-59f4-471b-a110-36f23ab97c29"
     },
     {
-      "id": "25351c62-44d9-4f92-9bb7-eecb89e9cfe2",
-      "license": "Unlicense"
+      "id": "25351c62-44d9-4f92-9bb7-eecb89e9cfe2"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "cable-hip-adduction",
   "source_id": "Cable_Hip_Adduction",
   "created_at": "2026-08-15T19:20:18.33578Z",
-  "updated_at": "2026-08-15T19:20:18.33578Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "db10e3ea-e7d9-4a0c-a104-7a32b82bef5f",
-      "license": "Unlicense"
+      "id": "db10e3ea-e7d9-4a0c-a104-7a32b82bef5f"
     },
     {
-      "id": "ccc3b883-9b51-4345-bdea-f9f5e0734b04",
-      "license": "Unlicense"
+      "id": "ccc3b883-9b51-4345-bdea-f9f5e0734b04"
     }
   ],
   "translations": {

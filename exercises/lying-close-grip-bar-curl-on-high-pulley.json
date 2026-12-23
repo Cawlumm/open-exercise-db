@@ -3,7 +3,7 @@
   "slug": "lying-close-grip-bar-curl-on-high-pulley",
   "source_id": "Lying_Close-Grip_Bar_Curl_On_High_Pulley",
   "created_at": "2026-08-15T19:29:29.588047Z",
-  "updated_at": "2026-08-15T19:29:29.588047Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9b9f7846-f480-4983-b062-41a93c2b0c66",
-      "license": "Unlicense"
+      "id": "9b9f7846-f480-4983-b062-41a93c2b0c66"
     },
     {
-      "id": "397ff069-9310-4b7a-b885-ea572b1307bd",
-      "license": "Unlicense"
+      "id": "397ff069-9310-4b7a-b885-ea572b1307bd"
     }
   ],
   "translations": {

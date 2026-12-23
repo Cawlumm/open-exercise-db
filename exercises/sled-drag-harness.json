@@ -3,7 +3,7 @@
   "slug": "sled-drag-harness",
   "source_id": "Sled_Drag_-_Harness",
   "created_at": "2026-08-15T19:35:15.418803Z",
-  "updated_at": "2026-08-15T19:35:15.418803Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "efc83b20-e8c5-4151-a656-4a3def90df71",
-      "license": "Unlicense"
+      "id": "efc83b20-e8c5-4151-a656-4a3def90df71"
     },
     {
-      "id": "ffa1ab16-db99-46d9-b277-cd1d4ecfa4ca",
-      "license": "Unlicense"
+      "id": "ffa1ab16-db99-46d9-b277-cd1d4ecfa4ca"
     }
   ],
   "translations": {

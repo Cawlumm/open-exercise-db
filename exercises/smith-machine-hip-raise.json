@@ -3,7 +3,7 @@
   "slug": "smith-machine-hip-raise",
   "source_id": "Smith_Machine_Hip_Raise",
   "created_at": "2026-08-15T19:35:35.68201Z",
-  "updated_at": "2026-08-15T19:35:35.68201Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f340796b-f9c4-4400-a845-9398badd209e",
-      "license": "Unlicense"
+      "id": "f340796b-f9c4-4400-a845-9398badd209e"
     },
     {
-      "id": "d38d4c7b-edb0-40cf-9dbd-1839af1c3381",
-      "license": "Unlicense"
+      "id": "d38d4c7b-edb0-40cf-9dbd-1839af1c3381"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "single-leg-stride-jump",
   "source_id": "Single-Leg_Stride_Jump",
   "created_at": "2026-08-15T19:35:04.931615Z",
-  "updated_at": "2026-08-15T19:35:04.931615Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4f708052-4d2c-48fe-8452-53a2d055d680",
-      "license": "Unlicense"
+      "id": "4f708052-4d2c-48fe-8452-53a2d055d680"
     },
     {
-      "id": "cde8ea0a-f3c9-448d-86d7-f92971bb6153",
-      "license": "Unlicense"
+      "id": "cde8ea0a-f3c9-448d-86d7-f92971bb6153"
     }
   ],
   "translations": {

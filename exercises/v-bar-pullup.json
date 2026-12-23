@@ -3,7 +3,7 @@
   "slug": "v-bar-pullup",
   "source_id": "V-Bar_Pullup",
   "created_at": "2026-08-15T19:38:43.647954Z",
-  "updated_at": "2026-08-15T19:38:43.647954Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2b74276a-4b40-4587-a033-a6aa0f2535be",
-      "license": "Unlicense"
+      "id": "2b74276a-4b40-4587-a033-a6aa0f2535be"
     },
     {
-      "id": "d43a7405-2171-484a-8ee5-ab47e0a3ab06",
-      "license": "Unlicense"
+      "id": "d43a7405-2171-484a-8ee5-ab47e0a3ab06"
     }
   ],
   "translations": {

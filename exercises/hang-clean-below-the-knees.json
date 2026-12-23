@@ -3,7 +3,7 @@
   "slug": "hang-clean-below-the-knees",
   "source_id": "Hang_Clean_-_Below_the_Knees",
   "created_at": "2026-08-15T19:26:46.471712Z",
-  "updated_at": "2026-08-15T19:26:46.471712Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2de4081b-1019-4679-9ff5-0f0c23b3a1be",
-      "license": "Unlicense"
+      "id": "2de4081b-1019-4679-9ff5-0f0c23b3a1be"
     },
     {
-      "id": "9056bc32-a530-4266-baf4-284f25fd2fbd",
-      "license": "Unlicense"
+      "id": "9056bc32-a530-4266-baf4-284f25fd2fbd"
     }
   ],
   "translations": {

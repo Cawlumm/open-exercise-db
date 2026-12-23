@@ -3,7 +3,7 @@
   "slug": "plyo-kettlebell-pushups",
   "source_id": "Plyo_Kettlebell_Pushups",
   "created_at": "2026-08-15T19:31:56.665385Z",
-  "updated_at": "2026-08-15T19:31:56.665385Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "647ac1b9-4ca7-46a9-a94d-fb775e74f258",
-      "license": "Unlicense"
+      "id": "647ac1b9-4ca7-46a9-a94d-fb775e74f258"
     },
     {
-      "id": "a1904d38-d8c9-46ee-8997-2aef02d89d35",
-      "license": "Unlicense"
+      "id": "a1904d38-d8c9-46ee-8997-2aef02d89d35"
     }
   ],
   "translations": {

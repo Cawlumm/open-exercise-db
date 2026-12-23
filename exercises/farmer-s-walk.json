@@ -3,7 +3,7 @@
   "slug": "farmer-s-walk",
   "source_id": "Farmers_Walk",
   "created_at": "2026-08-15T19:25:26.671969Z",
-  "updated_at": "2026-08-15T19:25:26.671969Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [
     "abdominals",
@@ -17,16 +17,13 @@
   "equipment": "other",
   "mechanic": "compound",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "92e5d0f1-613a-42ec-bc89-071d2ba450c2",
-      "license": "Unlicense"
+      "id": "92e5d0f1-613a-42ec-bc89-071d2ba450c2"
     },
     {
-      "id": "30248acc-85ba-406b-b6ae-d0d9a18461b6",
-      "license": "Unlicense"
+      "id": "30248acc-85ba-406b-b6ae-d0d9a18461b6"
     }
   ],
   "translations": {

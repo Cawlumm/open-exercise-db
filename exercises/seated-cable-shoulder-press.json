@@ -3,7 +3,7 @@
   "slug": "seated-cable-shoulder-press",
   "source_id": "Seated_Cable_Shoulder_Press",
   "created_at": "2026-08-15T19:33:52.61717Z",
-  "updated_at": "2026-08-15T19:33:52.61717Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "add493c0-be40-4f23-bbbe-fa53fa27226d",
-      "license": "Unlicense"
+      "id": "add493c0-be40-4f23-bbbe-fa53fa27226d"
     },
     {
-      "id": "bd0e6bfa-4eb1-4093-a6db-2138378337f2",
-      "license": "Unlicense"
+      "id": "bd0e6bfa-4eb1-4093-a6db-2138378337f2"
     }
   ],
   "translations": {

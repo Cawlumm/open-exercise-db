@@ -3,7 +3,7 @@
   "slug": "trap-bar-deadlift",
   "source_id": "Trap_Bar_Deadlift",
   "created_at": "2026-08-15T19:38:14.164886Z",
-  "updated_at": "2026-08-15T19:38:14.164886Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "glutes",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d9c639fb-41f2-4a2e-85ee-2c2f41940cba",
-      "license": "Unlicense"
+      "id": "d9c639fb-41f2-4a2e-85ee-2c2f41940cba"
     },
     {
-      "id": "b7ea9e8d-eaf8-4a76-bddf-f52400a80590",
-      "license": "Unlicense"
+      "id": "b7ea9e8d-eaf8-4a76-bddf-f52400a80590"
     }
   ],
   "translations": {

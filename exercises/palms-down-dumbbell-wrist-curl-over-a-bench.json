@@ -3,7 +3,7 @@
   "slug": "palms-down-dumbbell-wrist-curl-over-a-bench",
   "source_id": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
   "created_at": "2026-08-15T19:31:33.770302Z",
-  "updated_at": "2026-08-15T19:31:33.770302Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7d16e59a-d98e-4757-b68c-69b2519d8cea",
-      "license": "Unlicense"
+      "id": "7d16e59a-d98e-4757-b68c-69b2519d8cea"
     },
     {
-      "id": "fd3c5252-1422-4bc5-bd7e-887ffc77c72b",
-      "license": "Unlicense"
+      "id": "fd3c5252-1422-4bc5-bd7e-887ffc77c72b"
     }
   ],
   "translations": {

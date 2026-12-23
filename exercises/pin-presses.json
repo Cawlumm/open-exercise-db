@@ -3,7 +3,7 @@
   "slug": "pin-presses",
   "source_id": "Pin_Presses",
   "created_at": "2026-08-15T19:31:46.623548Z",
-  "updated_at": "2026-08-15T19:31:46.623548Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bc494802-37e1-4d16-8080-fa3ccd8dc2c9",
-      "license": "Unlicense"
+      "id": "bc494802-37e1-4d16-8080-fa3ccd8dc2c9"
     },
     {
-      "id": "0f8df442-eed0-4ca1-869a-5c590aa5bfab",
-      "license": "Unlicense"
+      "id": "0f8df442-eed0-4ca1-869a-5c590aa5bfab"
     }
   ],
   "translations": {

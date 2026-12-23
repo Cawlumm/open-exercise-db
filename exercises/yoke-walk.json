@@ -3,7 +3,7 @@
   "slug": "yoke-walk",
   "source_id": "Yoke_Walk",
   "created_at": "2026-08-15T19:39:19.367266Z",
-  "updated_at": "2026-08-15T19:39:19.367266Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abdominals",
@@ -18,16 +18,13 @@
   "equipment": "other",
   "mechanic": "compound",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6a4be940-0c94-4dd2-8d50-4d9eedcb5e74",
-      "license": "Unlicense"
+      "id": "6a4be940-0c94-4dd2-8d50-4d9eedcb5e74"
     },
     {
-      "id": "6bf18422-8389-4b7a-ae23-fb5efdecf8d5",
-      "license": "Unlicense"
+      "id": "6bf18422-8389-4b7a-ae23-fb5efdecf8d5"
     }
   ],
   "translations": {

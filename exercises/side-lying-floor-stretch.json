@@ -3,23 +3,20 @@
   "slug": "side-lying-floor-stretch",
   "source_id": "Side-Lying_Floor_Stretch",
   "created_at": "2026-08-15T19:34:37.275266Z",
-  "updated_at": "2026-08-15T19:34:37.275266Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4f2dabaf-4076-414f-be92-54813995e79c",
-      "license": "Unlicense"
+      "id": "4f2dabaf-4076-414f-be92-54813995e79c"
     },
     {
-      "id": "7a4befaa-c93d-4fad-9728-aa09d6ddcdf5",
-      "license": "Unlicense"
+      "id": "7a4befaa-c93d-4fad-9728-aa09d6ddcdf5"
     }
   ],
   "translations": {

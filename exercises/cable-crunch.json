@@ -3,7 +3,7 @@
   "slug": "cable-crunch",
   "source_id": "Cable_Crunch",
   "created_at": "2026-08-15T19:20:12.390732Z",
-  "updated_at": "2026-08-15T19:20:12.390732Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3a6c3891-bd84-494d-9d06-d505e182cf4f",
-      "license": "Unlicense"
+      "id": "3a6c3891-bd84-494d-9d06-d505e182cf4f"
     },
     {
-      "id": "4085db2d-a617-432e-8710-4fedb51b9092",
-      "license": "Unlicense"
+      "id": "4085db2d-a617-432e-8710-4fedb51b9092"
     }
   ],
   "translations": {

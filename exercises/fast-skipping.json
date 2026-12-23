@@ -3,7 +3,7 @@
   "slug": "fast-skipping",
   "source_id": "Fast_Skipping",
   "created_at": "2026-08-15T19:25:28.706925Z",
-  "updated_at": "2026-08-15T19:25:28.706925Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e2919062-58a9-4a06-ba33-a504ac0b5089",
-      "license": "Unlicense"
+      "id": "e2919062-58a9-4a06-ba33-a504ac0b5089"
     },
     {
-      "id": "d231a245-1c09-40e2-85dc-c08bf95caa91",
-      "license": "Unlicense"
+      "id": "d231a245-1c09-40e2-85dc-c08bf95caa91"
     }
   ],
   "translations": {

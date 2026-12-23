@@ -3,7 +3,7 @@
   "slug": "ez-bar-curl",
   "source_id": "EZ-Bar_Curl",
   "created_at": "2026-08-15T19:24:55.022873Z",
-  "updated_at": "2026-08-15T19:24:55.022873Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b467e419-2225-4561-8300-03b8a99b5194",
-      "license": "Unlicense"
+      "id": "b467e419-2225-4561-8300-03b8a99b5194"
     },
     {
-      "id": "ef912f07-2776-4456-8fcb-2ef7c91d60cd",
-      "license": "Unlicense"
+      "id": "ef912f07-2776-4456-8fcb-2ef7c91d60cd"
     }
   ],
   "translations": {

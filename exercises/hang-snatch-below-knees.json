@@ -3,7 +3,7 @@
   "slug": "hang-snatch-below-knees",
   "source_id": "Hang_Snatch_-_Below_Knees",
   "created_at": "2026-08-15T19:26:49.030021Z",
-  "updated_at": "2026-08-15T19:26:49.030021Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abdominals",
@@ -20,16 +20,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "aa7af964-ccac-4e1b-8fe0-80be1d2fb609",
-      "license": "Unlicense"
+      "id": "aa7af964-ccac-4e1b-8fe0-80be1d2fb609"
     },
     {
-      "id": "64381d32-9384-4438-9ee0-cef4c4e5a5a6",
-      "license": "Unlicense"
+      "id": "64381d32-9384-4438-9ee0-cef4c4e5a5a6"
     }
   ],
   "translations": {

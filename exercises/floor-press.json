@@ -3,7 +3,7 @@
   "slug": "floor-press",
   "source_id": "Floor_Press",
   "created_at": "2026-08-15T19:25:42.990173Z",
-  "updated_at": "2026-08-15T19:25:42.990173Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4b135a7c-37fd-4c22-ba19-16bf11a7bdf7",
-      "license": "Unlicense"
+      "id": "4b135a7c-37fd-4c22-ba19-16bf11a7bdf7"
     },
     {
-      "id": "e777c846-7ec1-448e-ab75-8f8d4797e131",
-      "license": "Unlicense"
+      "id": "e777c846-7ec1-448e-ab75-8f8d4797e131"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "triceps-pushdown",
   "source_id": "Triceps_Pushdown",
   "created_at": "2026-08-15T19:38:19.560774Z",
-  "updated_at": "2026-08-15T19:38:19.560774Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e3828483-e4e0-4bfd-8223-510a05d9f320",
-      "license": "Unlicense"
+      "id": "e3828483-e4e0-4bfd-8223-510a05d9f320"
     },
     {
-      "id": "12734479-ea58-4cbc-8ab9-e164af97c981",
-      "license": "Unlicense"
+      "id": "12734479-ea58-4cbc-8ab9-e164af97c981"
     }
   ],
   "translations": {

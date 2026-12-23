@@ -3,7 +3,7 @@
   "slug": "one-arm-kettlebell-clean-and-jerk",
   "source_id": "One-Arm_Kettlebell_Clean_and_Jerk",
   "created_at": "2026-08-15T19:30:36.501079Z",
-  "updated_at": "2026-08-15T19:30:36.501079Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b0a97aaf-30bb-4c7e-ad83-c0ed64af0c16",
-      "license": "Unlicense"
+      "id": "b0a97aaf-30bb-4c7e-ad83-c0ed64af0c16"
     },
     {
-      "id": "db66b8b8-b611-4519-86f6-d079cba61a04",
-      "license": "Unlicense"
+      "id": "db66b8b8-b611-4519-86f6-d079cba61a04"
     }
   ],
   "translations": {

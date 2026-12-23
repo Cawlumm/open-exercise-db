@@ -3,7 +3,7 @@
   "slug": "chin-up",
   "source_id": "Chin-Up",
   "created_at": "2026-08-15T19:21:53.051172Z",
-  "updated_at": "2026-08-15T19:21:53.051172Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2941d461-4a22-4e7c-8be9-14cc14bcce2c",
-      "license": "Unlicense"
+      "id": "2941d461-4a22-4e7c-8be9-14cc14bcce2c"
     },
     {
-      "id": "4d8781a4-ba1b-4697-995d-577fdce69a61",
-      "license": "Unlicense"
+      "id": "4d8781a4-ba1b-4697-995d-577fdce69a61"
     }
   ],
   "translations": {

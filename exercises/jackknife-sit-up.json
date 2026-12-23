@@ -3,7 +3,7 @@
   "slug": "jackknife-sit-up",
   "source_id": "Jackknife_Sit-Up",
   "created_at": "2026-08-15T19:27:53.696756Z",
-  "updated_at": "2026-08-15T19:27:53.696756Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a14621c5-993a-4587-ab31-3d59b370adb5",
-      "license": "Unlicense"
+      "id": "a14621c5-993a-4587-ab31-3d59b370adb5"
     },
     {
-      "id": "c5ef96b8-c5b7-4754-9dde-b77c1f306aa5",
-      "license": "Unlicense"
+      "id": "c5ef96b8-c5b7-4754-9dde-b77c1f306aa5"
     }
   ],
   "translations": {

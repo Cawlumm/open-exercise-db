@@ -3,7 +3,7 @@
   "slug": "hang-snatch",
   "source_id": "Hang_Snatch",
   "created_at": "2026-08-15T19:26:47.779804Z",
-  "updated_at": "2026-08-15T19:26:47.779804Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "abdominals",
@@ -20,16 +20,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3de7a9f9-d043-4c7c-b351-32dddd133530",
-      "license": "Unlicense"
+      "id": "3de7a9f9-d043-4c7c-b351-32dddd133530"
     },
     {
-      "id": "bb7ddf71-77cb-46b5-86f1-920a6965806f",
-      "license": "Unlicense"
+      "id": "bb7ddf71-77cb-46b5-86f1-920a6965806f"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "step-mill",
   "source_id": "Step_Mill",
   "created_at": "2026-08-15T19:37:29.421977Z",
-  "updated_at": "2026-08-15T19:37:29.421977Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "af740067-944c-40e1-9ea9-77cff306cb87",
-      "license": "Unlicense"
+      "id": "af740067-944c-40e1-9ea9-77cff306cb87"
     },
     {
-      "id": "0fcab508-655c-428a-a7d2-7f56d851273c",
-      "license": "Unlicense"
+      "id": "0fcab508-655c-428a-a7d2-7f56d851273c"
     }
   ],
   "translations": {

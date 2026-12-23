@@ -3,7 +3,7 @@
   "slug": "leverage-decline-chest-press",
   "source_id": "Leverage_Decline_Chest_Press",
   "created_at": "2026-08-15T19:29:00.476657Z",
-  "updated_at": "2026-08-15T19:29:00.476657Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "69e8cacb-38bc-463e-8b99-263510b68d98",
-      "license": "Unlicense"
+      "id": "69e8cacb-38bc-463e-8b99-263510b68d98"
     },
     {
-      "id": "dc593dbd-11c8-48c8-b4b2-5b95c2a52d22",
-      "license": "Unlicense"
+      "id": "dc593dbd-11c8-48c8-b4b2-5b95c2a52d22"
     }
   ],
   "translations": {

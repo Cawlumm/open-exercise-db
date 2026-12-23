@@ -3,7 +3,7 @@
   "slug": "goblet-squat",
   "source_id": "Goblet_Squat",
   "created_at": "2026-08-15T19:26:28.756006Z",
-  "updated_at": "2026-08-15T19:26:28.756006Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "810238a1-8d72-4f13-886a-314c301aae32",
-      "license": "Unlicense"
+      "id": "810238a1-8d72-4f13-886a-314c301aae32"
     },
     {
-      "id": "608a64dd-c6ad-4e4a-8cc1-762a6f80b037",
-      "license": "Unlicense"
+      "id": "608a64dd-c6ad-4e4a-8cc1-762a6f80b037"
     }
   ],
   "translations": {

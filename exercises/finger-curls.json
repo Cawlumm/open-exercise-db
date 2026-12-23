@@ -3,7 +3,7 @@
   "slug": "finger-curls",
   "source_id": "Finger_Curls",
   "created_at": "2026-08-15T19:25:30.617706Z",
-  "updated_at": "2026-08-15T19:25:30.617706Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "74a48234-0f6d-4a2f-aaa4-7ad51a279e6c",
-      "license": "Unlicense"
+      "id": "74a48234-0f6d-4a2f-aaa4-7ad51a279e6c"
     },
     {
-      "id": "08a3e742-7c3c-4801-833b-41b3113e95e3",
-      "license": "Unlicense"
+      "id": "08a3e742-7c3c-4801-833b-41b3113e95e3"
     }
   ],
   "translations": {

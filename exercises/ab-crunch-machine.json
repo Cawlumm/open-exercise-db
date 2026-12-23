@@ -3,7 +3,7 @@
   "slug": "ab-crunch-machine",
   "source_id": "Ab_Crunch_Machine",
   "created_at": "2026-08-15T19:16:11.143181Z",
-  "updated_at": "2026-08-15T19:16:11.143181Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b686adb7-dbae-4d86-9941-0c1e7f60aa7a",
-      "license": "Unlicense"
+      "id": "b686adb7-dbae-4d86-9941-0c1e7f60aa7a"
     },
     {
-      "id": "de8176c7-e2e0-486c-9b2e-3150c95fe9b8",
-      "license": "Unlicense"
+      "id": "de8176c7-e2e0-486c-9b2e-3150c95fe9b8"
     }
   ],
   "translations": {

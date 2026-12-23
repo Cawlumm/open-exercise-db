@@ -3,23 +3,20 @@
   "slug": "anterior-tibialis-smr",
   "source_id": "Anterior_Tibialis-SMR",
   "created_at": "2026-08-15T19:17:15.616183Z",
-  "updated_at": "2026-08-15T19:17:15.616183Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "other",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b45e823d-780a-4bf5-9ffd-8ec4b2e0f8a6",
-      "license": "Unlicense"
+      "id": "b45e823d-780a-4bf5-9ffd-8ec4b2e0f8a6"
     },
     {
-      "id": "8605fd8e-7a9f-4594-a3f3-22c4963c5f35",
-      "license": "Unlicense"
+      "id": "8605fd8e-7a9f-4594-a3f3-22c4963c5f35"
     }
   ],
   "translations": {

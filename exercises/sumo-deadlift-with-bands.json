@@ -3,7 +3,7 @@
   "slug": "sumo-deadlift-with-bands",
   "source_id": "Sumo_Deadlift_with_Bands",
   "created_at": "2026-08-15T19:37:44.518821Z",
-  "updated_at": "2026-08-15T19:37:44.518821Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "adductors",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2fb65f6d-c9de-4137-9e95-03c3a2a7f935",
-      "license": "Unlicense"
+      "id": "2fb65f6d-c9de-4137-9e95-03c3a2a7f935"
     },
     {
-      "id": "5c69ab61-0c8b-4ca5-8009-793b0ba7936f",
-      "license": "Unlicense"
+      "id": "5c69ab61-0c8b-4ca5-8009-793b0ba7936f"
     }
   ],
   "translations": {

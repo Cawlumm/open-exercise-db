@@ -3,7 +3,7 @@
   "slug": "close-grip-ez-bar-press",
   "source_id": "Close-Grip_EZ-Bar_Press",
   "created_at": "2026-08-15T19:22:19.889591Z",
-  "updated_at": "2026-08-15T19:22:19.889591Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9848df25-76f8-412a-93f7-32f326c377cf",
-      "license": "Unlicense"
+      "id": "9848df25-76f8-412a-93f7-32f326c377cf"
     },
     {
-      "id": "c86138d0-e006-4749-ba54-1a3e50798507",
-      "license": "Unlicense"
+      "id": "c86138d0-e006-4749-ba54-1a3e50798507"
     }
   ],
   "translations": {

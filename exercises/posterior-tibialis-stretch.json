@@ -3,23 +3,20 @@
   "slug": "posterior-tibialis-stretch",
   "source_id": "Posterior_Tibialis_Stretch",
   "created_at": "2026-08-15T19:31:59.186799Z",
-  "updated_at": "2026-08-15T19:31:59.186799Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "calves",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "other",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "48fe6ee6-f6e4-4d8b-9be5-a235eb8ca7e5",
-      "license": "Unlicense"
+      "id": "48fe6ee6-f6e4-4d8b-9be5-a235eb8ca7e5"
     },
     {
-      "id": "af625cf4-821e-4c04-8b47-1252cfd3ff5d",
-      "license": "Unlicense"
+      "id": "af625cf4-821e-4c04-8b47-1252cfd3ff5d"
     }
   ],
   "translations": {

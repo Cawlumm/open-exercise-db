@@ -3,7 +3,7 @@
   "slug": "bench-dips",
   "source_id": "Bench_Dips",
   "created_at": "2026-08-15T19:18:51.554557Z",
-  "updated_at": "2026-08-15T19:18:51.554557Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "40bae934-b124-4b2a-835c-26d88b529e17",
-      "license": "Unlicense"
+      "id": "40bae934-b124-4b2a-835c-26d88b529e17"
     },
     {
-      "id": "c28d1eb4-1f03-4017-af88-67faba4b3d5e",
-      "license": "Unlicense"
+      "id": "c28d1eb4-1f03-4017-af88-67faba4b3d5e"
     }
   ],
   "translations": {

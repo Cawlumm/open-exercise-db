@@ -3,7 +3,7 @@
   "slug": "quick-leap",
   "source_id": "Quick_Leap",
   "created_at": "2026-08-15T19:32:37.348608Z",
-  "updated_at": "2026-08-15T19:32:37.348608Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7323d0a5-7c67-488e-9393-ebc906f39d2d",
-      "license": "Unlicense"
+      "id": "7323d0a5-7c67-488e-9393-ebc906f39d2d"
     },
     {
-      "id": "0d1d8754-4ee6-4fae-95a9-badcbc5cb101",
-      "license": "Unlicense"
+      "id": "0d1d8754-4ee6-4fae-95a9-badcbc5cb101"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "bear-crawl-sled-drags",
   "source_id": "Bear_Crawl_Sled_Drags",
   "created_at": "2026-08-15T19:18:47.50065Z",
-  "updated_at": "2026-08-15T19:18:47.50065Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e88c4bb1-987e-4ac5-8eb8-bf89645108a6",
-      "license": "Unlicense"
+      "id": "e88c4bb1-987e-4ac5-8eb8-bf89645108a6"
     },
     {
-      "id": "f36346be-0ce2-4e96-94d7-73d2748b8e4c",
-      "license": "Unlicense"
+      "id": "f36346be-0ce2-4e96-94d7-73d2748b8e4c"
     }
   ],
   "translations": {

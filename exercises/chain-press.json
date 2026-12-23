@@ -3,7 +3,7 @@
   "slug": "chain-press",
   "source_id": "Chain_Press",
   "created_at": "2026-08-15T19:21:30.003938Z",
-  "updated_at": "2026-08-15T19:21:30.003938Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "799ae6f5-93de-4350-b0b0-652c8ed6c543",
-      "license": "Unlicense"
+      "id": "799ae6f5-93de-4350-b0b0-652c8ed6c543"
     },
     {
-      "id": "a999f0e7-9dac-42f5-b9e5-15e458ba8618",
-      "license": "Unlicense"
+      "id": "a999f0e7-9dac-42f5-b9e5-15e458ba8618"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "barbell-curl",
   "source_id": "Barbell_Curl",
   "created_at": "2026-08-15T19:17:59.355997Z",
-  "updated_at": "2026-08-15T19:17:59.355997Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ad2ca269-da74-419c-873c-b20e0397d4cc",
-      "license": "Unlicense"
+      "id": "ad2ca269-da74-419c-873c-b20e0397d4cc"
     },
     {
-      "id": "906c2402-6cb5-458f-b6e3-02f91a69e4d6",
-      "license": "Unlicense"
+      "id": "906c2402-6cb5-458f-b6e3-02f91a69e4d6"
     }
   ],
   "translations": {

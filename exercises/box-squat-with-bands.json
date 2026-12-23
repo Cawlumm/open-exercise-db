@@ -3,7 +3,7 @@
   "slug": "box-squat-with-bands",
   "source_id": "Box_Squat_with_Bands",
   "created_at": "2026-08-15T19:19:54.578271Z",
-  "updated_at": "2026-08-15T19:19:54.578271Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -18,16 +18,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4cd16ae8-6749-4bd9-b552-b28dba370ef2",
-      "license": "Unlicense"
+      "id": "4cd16ae8-6749-4bd9-b552-b28dba370ef2"
     },
     {
-      "id": "f4e8393d-b03a-4fb2-8589-dd302e385aa7",
-      "license": "Unlicense"
+      "id": "f4e8393d-b03a-4fb2-8589-dd302e385aa7"
     }
   ],
   "translations": {

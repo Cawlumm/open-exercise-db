@@ -3,7 +3,7 @@
   "slug": "cable-incline-triceps-extension",
   "source_id": "Cable_Incline_Triceps_Extension",
   "created_at": "2026-08-15T19:20:22.53073Z",
-  "updated_at": "2026-08-15T19:20:22.53073Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d77e2ed7-39cd-4286-8c46-fe92975c06c1",
-      "license": "Unlicense"
+      "id": "d77e2ed7-39cd-4286-8c46-fe92975c06c1"
     },
     {
-      "id": "ff04c9b1-f652-4fbf-a5e8-b94859731753",
-      "license": "Unlicense"
+      "id": "ff04c9b1-f652-4fbf-a5e8-b94859731753"
     }
   ],
   "translations": {

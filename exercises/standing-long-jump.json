@@ -3,7 +3,7 @@
   "slug": "standing-long-jump",
   "source_id": "Standing_Long_Jump",
   "created_at": "2026-08-15T19:37:01.015864Z",
-  "updated_at": "2026-08-15T19:37:01.015864Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b2a7828b-2866-4165-b407-dfa87da15507",
-      "license": "Unlicense"
+      "id": "b2a7828b-2866-4165-b407-dfa87da15507"
     },
     {
-      "id": "5472c8e6-bc86-4a62-9f9c-cae1b0a80888",
-      "license": "Unlicense"
+      "id": "5472c8e6-bc86-4a62-9f9c-cae1b0a80888"
     }
   ],
   "translations": {

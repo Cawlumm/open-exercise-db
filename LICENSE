@@ -22,6 +22,5 @@ SOFTWARE.
 
 ---
 
-This license covers the code in this repository. The exercise *data* served by
-this project (the contents of the database, exports, and API responses) is
-licensed separately under CC0 1.0 — see DATA_LICENSE.
+This license covers the code in this repository, not the exercise data. See
+DATA_LICENSE and the License section of README.md for the data.

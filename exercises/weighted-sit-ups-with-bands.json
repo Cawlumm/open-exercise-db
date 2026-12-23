@@ -3,7 +3,7 @@
   "slug": "weighted-sit-ups-with-bands",
   "source_id": "Weighted_Sit-Ups_-_With_Bands",
   "created_at": "2026-08-15T19:38:57.335369Z",
-  "updated_at": "2026-08-15T19:38:57.335369Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e0abd255-fff0-40ec-a7c0-abe106518ab5",
-      "license": "Unlicense"
+      "id": "e0abd255-fff0-40ec-a7c0-abe106518ab5"
     },
     {
-      "id": "b6ed5c61-58ab-410d-82c3-6130a8ad6076",
-      "license": "Unlicense"
+      "id": "b6ed5c61-58ab-410d-82c3-6130a8ad6076"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "barbell-ab-rollout-on-knees",
   "source_id": "Barbell_Ab_Rollout_-_On_Knees",
   "created_at": "2026-08-15T19:17:55.337188Z",
-  "updated_at": "2026-08-15T19:17:55.337188Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "lower-back",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bec4c0d1-6711-43ae-8f9d-f64557acf767",
-      "license": "Unlicense"
+      "id": "bec4c0d1-6711-43ae-8f9d-f64557acf767"
     },
     {
-      "id": "4c0a8d03-d248-40ec-bdd5-d6d4d7b01511",
-      "license": "Unlicense"
+      "id": "4c0a8d03-d248-40ec-bdd5-d6d4d7b01511"
     }
   ],
   "translations": {

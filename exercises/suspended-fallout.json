@@ -3,7 +3,7 @@
   "slug": "suspended-fallout",
   "source_id": "Suspended_Fallout",
   "created_at": "2026-08-15T19:37:52.879879Z",
-  "updated_at": "2026-08-15T19:37:52.879879Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "01be6cf1-57b1-488e-94c8-6188945bf487",
-      "license": "Unlicense"
+      "id": "01be6cf1-57b1-488e-94c8-6188945bf487"
     },
     {
-      "id": "0df58637-b744-49c9-971b-848e2e684196",
-      "license": "Unlicense"
+      "id": "0df58637-b744-49c9-971b-848e2e684196"
     }
   ],
   "translations": {

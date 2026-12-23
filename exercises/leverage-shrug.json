@@ -3,7 +3,7 @@
   "slug": "leverage-shrug",
   "source_id": "Leverage_Shrug",
   "created_at": "2026-08-15T19:29:07.436785Z",
-  "updated_at": "2026-08-15T19:29:07.436785Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0187521a-cd51-4939-8a11-e643d36faf46",
-      "license": "Unlicense"
+      "id": "0187521a-cd51-4939-8a11-e643d36faf46"
     },
     {
-      "id": "5d0a5a06-f260-404b-b3a8-1639ee5d3aae",
-      "license": "Unlicense"
+      "id": "5d0a5a06-f260-404b-b3a8-1639ee5d3aae"
     }
   ],
   "translations": {

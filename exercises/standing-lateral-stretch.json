@@ -3,23 +3,20 @@
   "slug": "standing-lateral-stretch",
   "source_id": "Standing_Lateral_Stretch",
   "created_at": "2026-08-15T19:36:58.478776Z",
-  "updated_at": "2026-08-15T19:36:58.478776Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8b453d37-f979-4ace-b801-db3c3e558721",
-      "license": "Unlicense"
+      "id": "8b453d37-f979-4ace-b801-db3c3e558721"
     },
     {
-      "id": "dd445047-9743-45fc-975e-fd1f872ea242",
-      "license": "Unlicense"
+      "id": "dd445047-9743-45fc-975e-fd1f872ea242"
     }
   ],
   "translations": {

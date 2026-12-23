@@ -3,7 +3,7 @@
   "slug": "dumbbell-squat",
   "source_id": "Dumbbell_Squat",
   "created_at": "2026-08-15T19:24:43.159642Z",
-  "updated_at": "2026-08-15T19:24:43.159642Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "71d4a37f-ff6a-4ff2-b49f-7f7fee13fa4c",
-      "license": "Unlicense"
+      "id": "71d4a37f-ff6a-4ff2-b49f-7f7fee13fa4c"
     },
     {
-      "id": "90d27fd2-11dc-497f-a94e-f42e258a4ae4",
-      "license": "Unlicense"
+      "id": "90d27fd2-11dc-497f-a94e-f42e258a4ae4"
     }
   ],
   "translations": {

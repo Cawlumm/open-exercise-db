@@ -3,7 +3,7 @@
   "slug": "otis-up",
   "source_id": "Otis-Up",
   "created_at": "2026-08-15T19:31:21.731044Z",
-  "updated_at": "2026-08-15T19:31:21.731044Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d9b1ee7c-0859-4e76-86fd-e3148d066a9f",
-      "license": "Unlicense"
+      "id": "d9b1ee7c-0859-4e76-86fd-e3148d066a9f"
     },
     {
-      "id": "14efde1d-ca05-474b-8711-561570f73893",
-      "license": "Unlicense"
+      "id": "14efde1d-ca05-474b-8711-561570f73893"
     }
   ],
   "translations": {

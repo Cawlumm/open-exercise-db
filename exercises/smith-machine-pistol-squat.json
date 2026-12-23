@@ -3,7 +3,7 @@
   "slug": "smith-machine-pistol-squat",
   "source_id": "Smith_Machine_Pistol_Squat",
   "created_at": "2026-08-15T19:35:42.499966Z",
-  "updated_at": "2026-08-15T19:35:42.499966Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c6ff2983-834d-4543-bda7-46fb309b9055",
-      "license": "Unlicense"
+      "id": "c6ff2983-834d-4543-bda7-46fb309b9055"
     },
     {
-      "id": "33b93305-743b-4b0b-8b05-a56220ef4583",
-      "license": "Unlicense"
+      "id": "33b93305-743b-4b0b-8b05-a56220ef4583"
     }
   ],
   "translations": {

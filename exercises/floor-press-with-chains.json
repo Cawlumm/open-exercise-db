@@ -3,7 +3,7 @@
   "slug": "floor-press-with-chains",
   "source_id": "Floor_Press_with_Chains",
   "created_at": "2026-08-15T19:25:44.893814Z",
-  "updated_at": "2026-08-15T19:25:44.893814Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e6aae2eb-6268-4a28-9566-c50b6bdaaedc",
-      "license": "Unlicense"
+      "id": "e6aae2eb-6268-4a28-9566-c50b6bdaaedc"
     },
     {
-      "id": "18275526-aa7a-42cf-8321-df77affe83f0",
-      "license": "Unlicense"
+      "id": "18275526-aa7a-42cf-8321-df77affe83f0"
     }
   ],
   "translations": {

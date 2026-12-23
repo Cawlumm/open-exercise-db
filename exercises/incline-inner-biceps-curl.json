@@ -3,23 +3,20 @@
   "slug": "incline-inner-biceps-curl",
   "source_id": "Incline_Inner_Biceps_Curl",
   "created_at": "2026-08-15T19:27:29.157574Z",
-  "updated_at": "2026-08-15T19:27:29.157574Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [],
   "category": "strength",
   "equipment": "dumbbell",
   "mechanic": "isolation",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "57460fed-d46d-4b40-9eb4-cf15332fd6c3",
-      "license": "Unlicense"
+      "id": "57460fed-d46d-4b40-9eb4-cf15332fd6c3"
     },
     {
-      "id": "a088864f-6053-43c5-82f7-3745a32471b1",
-      "license": "Unlicense"
+      "id": "a088864f-6053-43c5-82f7-3745a32471b1"
     }
   ],
   "translations": {

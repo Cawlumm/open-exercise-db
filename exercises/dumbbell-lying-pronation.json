@@ -3,7 +3,7 @@
   "slug": "dumbbell-lying-pronation",
   "source_id": "Dumbbell_Lying_Pronation",
   "created_at": "2026-08-15T19:24:13.420178Z",
-  "updated_at": "2026-08-15T19:24:13.420178Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "68f4dcc4-6d00-432e-8462-5c79cf9df475",
-      "license": "Unlicense"
+      "id": "68f4dcc4-6d00-432e-8462-5c79cf9df475"
     },
     {
-      "id": "021b2bb2-c5c8-4e20-88ad-01f2d9d76683",
-      "license": "Unlicense"
+      "id": "021b2bb2-c5c8-4e20-88ad-01f2d9d76683"
     }
   ],
   "translations": {

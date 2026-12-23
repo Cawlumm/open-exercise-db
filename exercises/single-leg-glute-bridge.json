@@ -3,7 +3,7 @@
   "slug": "single-leg-glute-bridge",
   "source_id": "Single_Leg_Glute_Bridge",
   "created_at": "2026-08-15T19:35:08.738966Z",
-  "updated_at": "2026-08-15T19:35:08.738966Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9444aa67-58a5-4148-9f5d-cf66223ac88e",
-      "license": "Unlicense"
+      "id": "9444aa67-58a5-4148-9f5d-cf66223ac88e"
     },
     {
-      "id": "0655ba4c-a5b5-445e-a2c1-eeee1a528f85",
-      "license": "Unlicense"
+      "id": "0655ba4c-a5b5-445e-a2c1-eeee1a528f85"
     }
   ],
   "translations": {

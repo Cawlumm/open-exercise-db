@@ -3,7 +3,7 @@
   "slug": "straight-raises-on-incline-bench",
   "source_id": "Straight_Raises_on_Incline_Bench",
   "created_at": "2026-08-15T19:37:40.385975Z",
-  "updated_at": "2026-08-15T19:37:40.385975Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "traps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a8bb60d3-4dd6-4f0e-9007-3d7a694a9bb3",
-      "license": "Unlicense"
+      "id": "a8bb60d3-4dd6-4f0e-9007-3d7a694a9bb3"
     },
     {
-      "id": "50cdff77-9483-41e6-8cdb-26eddbf3f7c8",
-      "license": "Unlicense"
+      "id": "50cdff77-9483-41e6-8cdb-26eddbf3f7c8"
     }
   ],
   "translations": {

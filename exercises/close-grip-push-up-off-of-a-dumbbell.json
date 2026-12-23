@@ -3,7 +3,7 @@
   "slug": "close-grip-push-up-off-of-a-dumbbell",
   "source_id": "Close-Grip_Push-Up_off_of_a_Dumbbell",
   "created_at": "2026-08-15T19:22:25.437425Z",
-  "updated_at": "2026-08-15T19:22:25.437425Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "c8e2e0cd-fae0-47fe-bbd0-d16d2452e9b3",
-      "license": "Unlicense"
+      "id": "c8e2e0cd-fae0-47fe-bbd0-d16d2452e9b3"
     },
     {
-      "id": "482273b1-827e-49d7-a7dd-eec62f5230a3",
-      "license": "Unlicense"
+      "id": "482273b1-827e-49d7-a7dd-eec62f5230a3"
     }
   ],
   "translations": {

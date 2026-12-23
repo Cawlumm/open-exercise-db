@@ -3,7 +3,7 @@
   "slug": "landmine-180-s",
   "source_id": "Landmine_180s",
   "created_at": "2026-08-15T19:28:40.512077Z",
-  "updated_at": "2026-08-15T19:28:40.512077Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "glutes",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3429e432-b145-46f5-8413-82cf17e2526c",
-      "license": "Unlicense"
+      "id": "3429e432-b145-46f5-8413-82cf17e2526c"
     },
     {
-      "id": "65d33be2-e715-428e-8533-b1ec055d9ea5",
-      "license": "Unlicense"
+      "id": "65d33be2-e715-428e-8533-b1ec055d9ea5"
     }
   ],
   "translations": {

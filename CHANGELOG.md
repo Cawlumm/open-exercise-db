@@ -22,6 +22,10 @@ the static catalog keep working.
 
 ### Changed
 
+- **License correction.** The photos and instruction texts imported from free-exercise-db are no
+  longer described as public domain: the README, `DATA_LICENSE` and the `license` field on every
+  exercise and image said so without proof. The field is removed from them. Nothing else in the
+  data changed.
 - The data lives in the repository: `exercises/<slug>.json`, `images/<id>.jpg` and
   `taxonomy.json`, exported from the production database on 2026-12-08. Contributions are pull
   requests to these files (`CONTRIBUTING.md`).

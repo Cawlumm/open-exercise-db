@@ -3,7 +3,7 @@
   "slug": "shoulder-circles",
   "source_id": "Shoulder_Circles",
   "created_at": "2026-08-15T19:34:32.183382Z",
-  "updated_at": "2026-08-15T19:34:32.183382Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "traps"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "17d845fb-5278-4c9b-9feb-1712e12256a0",
-      "license": "Unlicense"
+      "id": "17d845fb-5278-4c9b-9feb-1712e12256a0"
     },
     {
-      "id": "95cc3673-198a-4d78-9d59-8bde372fd3b9",
-      "license": "Unlicense"
+      "id": "95cc3673-198a-4d78-9d59-8bde372fd3b9"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "seated-floor-hamstring-stretch",
   "source_id": "Seated_Floor_Hamstring_Stretch",
   "created_at": "2026-08-15T19:34:05.740302Z",
-  "updated_at": "2026-08-15T19:34:05.740302Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a3f05fb5-1c48-46b0-a5c1-58b105503a43",
-      "license": "Unlicense"
+      "id": "a3f05fb5-1c48-46b0-a5c1-58b105503a43"
     },
     {
-      "id": "52adba6c-bbe5-483b-aa10-d466ae01756d",
-      "license": "Unlicense"
+      "id": "52adba6c-bbe5-483b-aa10-d466ae01756d"
     }
   ],
   "translations": {

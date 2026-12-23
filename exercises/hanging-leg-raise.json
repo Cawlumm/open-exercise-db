@@ -3,7 +3,7 @@
   "slug": "hanging-leg-raise",
   "source_id": "Hanging_Leg_Raise",
   "created_at": "2026-08-15T19:26:51.496719Z",
-  "updated_at": "2026-08-15T19:26:51.496719Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1180ac25-2008-46ad-ad01-6088cca2c02e",
-      "license": "Unlicense"
+      "id": "1180ac25-2008-46ad-ad01-6088cca2c02e"
     },
     {
-      "id": "07b7ecd5-7f9d-4514-81e6-1428bd54fec4",
-      "license": "Unlicense"
+      "id": "07b7ecd5-7f9d-4514-81e6-1428bd54fec4"
     }
   ],
   "translations": {

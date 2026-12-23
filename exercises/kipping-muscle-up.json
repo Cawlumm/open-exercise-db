@@ -3,7 +3,7 @@
   "slug": "kipping-muscle-up",
   "source_id": "Kipping_Muscle_Up",
   "created_at": "2026-08-15T19:28:22.569695Z",
-  "updated_at": "2026-08-15T19:28:22.569695Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "abdominals",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "89357d57-ff3a-43e7-aacd-81ef49853a15",
-      "license": "Unlicense"
+      "id": "89357d57-ff3a-43e7-aacd-81ef49853a15"
     },
     {
-      "id": "cd21cf4f-efe1-4fed-a7d2-58bbfa908930",
-      "license": "Unlicense"
+      "id": "cd21cf4f-efe1-4fed-a7d2-58bbfa908930"
     }
   ],
   "translations": {

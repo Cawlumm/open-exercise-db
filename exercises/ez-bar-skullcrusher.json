@@ -3,7 +3,7 @@
   "slug": "ez-bar-skullcrusher",
   "source_id": "EZ-Bar_Skullcrusher",
   "created_at": "2026-08-15T19:24:56.961787Z",
-  "updated_at": "2026-08-15T19:24:56.961787Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fa7bdf77-85c7-4ede-a3a5-2e79320cd1ff",
-      "license": "Unlicense"
+      "id": "fa7bdf77-85c7-4ede-a3a5-2e79320cd1ff"
     },
     {
-      "id": "0028b973-e464-4a92-9814-9ad359e7d1af",
-      "license": "Unlicense"
+      "id": "0028b973-e464-4a92-9814-9ad359e7d1af"
     }
   ],
   "translations": {

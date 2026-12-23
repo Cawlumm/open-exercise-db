@@ -3,7 +3,7 @@
   "slug": "cable-crossover",
   "source_id": "Cable_Crossover",
   "created_at": "2026-08-15T19:20:10.247552Z",
-  "updated_at": "2026-08-15T19:20:10.247552Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6c675cbd-39e7-4eaf-911d-f27bf45f05d5",
-      "license": "Unlicense"
+      "id": "6c675cbd-39e7-4eaf-911d-f27bf45f05d5"
     },
     {
-      "id": "1fde3412-1d10-442b-b3cd-90650a5575e0",
-      "license": "Unlicense"
+      "id": "1fde3412-1d10-442b-b3cd-90650a5575e0"
     }
   ],
   "translations": {

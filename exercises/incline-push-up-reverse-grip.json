@@ -3,7 +3,7 @@
   "slug": "incline-push-up-reverse-grip",
   "source_id": "Incline_Push-Up_Reverse_Grip",
   "created_at": "2026-08-15T19:27:35.445685Z",
-  "updated_at": "2026-08-15T19:27:35.445685Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "75cbb149-789e-4d38-8fb3-97729f5495fe",
-      "license": "Unlicense"
+      "id": "75cbb149-789e-4d38-8fb3-97729f5495fe"
     },
     {
-      "id": "d086772c-196b-4aa1-8bb8-635698777bb1",
-      "license": "Unlicense"
+      "id": "d086772c-196b-4aa1-8bb8-635698777bb1"
     }
   ],
   "translations": {

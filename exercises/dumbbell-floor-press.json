@@ -3,7 +3,7 @@
   "slug": "dumbbell-floor-press",
   "source_id": "Dumbbell_Floor_Press",
   "created_at": "2026-08-15T19:24:01.805282Z",
-  "updated_at": "2026-08-15T19:24:01.805282Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3c9b6a16-eca9-45e8-9627-ae9fc1e488b6",
-      "license": "Unlicense"
+      "id": "3c9b6a16-eca9-45e8-9627-ae9fc1e488b6"
     },
     {
-      "id": "39b72663-525b-4bac-9e2e-407fbd14270b",
-      "license": "Unlicense"
+      "id": "39b72663-525b-4bac-9e2e-407fbd14270b"
     }
   ],
   "translations": {

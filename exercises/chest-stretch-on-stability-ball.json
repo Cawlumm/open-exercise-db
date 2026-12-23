@@ -3,7 +3,7 @@
   "slug": "chest-stretch-on-stability-ball",
   "source_id": "Chest_Stretch_on_Stability_Ball",
   "created_at": "2026-08-15T19:21:49.337717Z",
-  "updated_at": "2026-08-15T19:21:49.337717Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5cbe0d62-ffef-4ac9-8efa-d8c59dc00ef4",
-      "license": "Unlicense"
+      "id": "5cbe0d62-ffef-4ac9-8efa-d8c59dc00ef4"
     },
     {
-      "id": "5e7673d4-5404-471d-8106-e3393111d6b2",
-      "license": "Unlicense"
+      "id": "5e7673d4-5404-471d-8106-e3393111d6b2"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "kneeling-hip-flexor",
   "source_id": "Kneeling_Hip_Flexor",
   "created_at": "2026-08-15T19:28:35.589019Z",
-  "updated_at": "2026-08-15T19:28:35.589019Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "quadriceps"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "31ef789c-8e4f-495c-82ec-0529de8bee45",
-      "license": "Unlicense"
+      "id": "31ef789c-8e4f-495c-82ec-0529de8bee45"
     },
     {
-      "id": "86c23712-ad0e-4f3b-9d28-ba2b499039f2",
-      "license": "Unlicense"
+      "id": "86c23712-ad0e-4f3b-9d28-ba2b499039f2"
     }
   ],
   "translations": {

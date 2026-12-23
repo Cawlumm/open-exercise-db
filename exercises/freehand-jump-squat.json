@@ -3,7 +3,7 @@
   "slug": "freehand-jump-squat",
   "source_id": "Freehand_Jump_Squat",
   "created_at": "2026-08-15T19:25:54.92648Z",
-  "updated_at": "2026-08-15T19:25:54.92648Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fe3f4f87-b4f0-48a4-acd2-60babcfdbe4a",
-      "license": "Unlicense"
+      "id": "fe3f4f87-b4f0-48a4-acd2-60babcfdbe4a"
     },
     {
-      "id": "11a92a82-9e52-46ec-864f-1fc84cb58ff2",
-      "license": "Unlicense"
+      "id": "11a92a82-9e52-46ec-864f-1fc84cb58ff2"
     }
   ],
   "translations": {

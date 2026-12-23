@@ -3,7 +3,7 @@
   "slug": "standing-toe-touches",
   "source_id": "Standing_Toe_Touches",
   "created_at": "2026-08-15T19:37:22.943971Z",
-  "updated_at": "2026-08-15T19:37:22.943971Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves"
@@ -12,16 +12,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7c5bb182-442f-47cc-9956-a0b221dd71ec",
-      "license": "Unlicense"
+      "id": "7c5bb182-442f-47cc-9956-a0b221dd71ec"
     },
     {
-      "id": "532ac2f1-5303-4540-ada1-cac5cfbf20d9",
-      "license": "Unlicense"
+      "id": "532ac2f1-5303-4540-ada1-cac5cfbf20d9"
     }
   ],
   "translations": {

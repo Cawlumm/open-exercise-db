@@ -3,7 +3,7 @@
   "slug": "hip-circles-prone",
   "source_id": "Hip_Circles_prone",
   "created_at": "2026-08-15T19:26:58.009764Z",
-  "updated_at": "2026-08-15T19:26:58.009764Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [
     "adductors"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "492f2039-7f4c-4b74-9def-ef635a5e1833",
-      "license": "Unlicense"
+      "id": "492f2039-7f4c-4b74-9def-ef635a5e1833"
     },
     {
-      "id": "18ec6060-dbf0-4e18-bf7d-22ac89ab690b",
-      "license": "Unlicense"
+      "id": "18ec6060-dbf0-4e18-bf7d-22ac89ab690b"
     }
   ],
   "translations": {

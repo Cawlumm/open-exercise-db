@@ -3,7 +3,7 @@
   "slug": "double-kettlebell-alternating-hang-clean",
   "source_id": "Double_Kettlebell_Alternating_Hang_Clean",
   "created_at": "2026-08-15T19:23:34.988088Z",
-  "updated_at": "2026-08-15T19:23:34.988088Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "biceps",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "11a44d5b-fc9d-474f-8e12-0697b0e0e91e",
-      "license": "Unlicense"
+      "id": "11a44d5b-fc9d-474f-8e12-0697b0e0e91e"
     },
     {
-      "id": "eeb6f49a-3ceb-44f9-bc6a-570b773ed75c",
-      "license": "Unlicense"
+      "id": "eeb6f49a-3ceb-44f9-bc6a-570b773ed75c"
     }
   ],
   "translations": {

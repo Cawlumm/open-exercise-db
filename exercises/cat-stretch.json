@@ -3,7 +3,7 @@
   "slug": "cat-stretch",
   "source_id": "Cat_Stretch",
   "created_at": "2026-08-15T19:21:23.850332Z",
-  "updated_at": "2026-08-15T19:21:23.850332Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lower-back",
   "secondary_muscles": [
     "middle-back",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fc3ef203-11f7-49c5-abbf-8604058504b6",
-      "license": "Unlicense"
+      "id": "fc3ef203-11f7-49c5-abbf-8604058504b6"
     },
     {
-      "id": "5cb9bb3e-4716-4ef6-b0ea-7b9f32531e96",
-      "license": "Unlicense"
+      "id": "5cb9bb3e-4716-4ef6-b0ea-7b9f32531e96"
     }
   ],
   "translations": {

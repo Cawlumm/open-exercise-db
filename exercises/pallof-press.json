@@ -3,7 +3,7 @@
   "slug": "pallof-press",
   "source_id": "Pallof_Press",
   "created_at": "2026-08-15T19:31:30.831703Z",
-  "updated_at": "2026-08-15T19:31:30.831703Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7863a47e-5581-4d62-bb7b-84092dea8343",
-      "license": "Unlicense"
+      "id": "7863a47e-5581-4d62-bb7b-84092dea8343"
     },
     {
-      "id": "65ebff85-d8f6-4233-be95-d15cb1f299d5",
-      "license": "Unlicense"
+      "id": "65ebff85-d8f6-4233-be95-d15cb1f299d5"
     }
   ],
   "translations": {

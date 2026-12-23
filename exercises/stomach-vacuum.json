@@ -3,7 +3,7 @@
   "slug": "stomach-vacuum",
   "source_id": "Stomach_Vacuum",
   "created_at": "2026-08-15T19:37:35.040331Z",
-  "updated_at": "2026-08-15T19:37:35.040331Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "3e0c9418-4d20-4250-be37-7f6c378b2a66",
-      "license": "Unlicense"
+      "id": "3e0c9418-4d20-4250-be37-7f6c378b2a66"
     },
     {
-      "id": "7c2ddee8-d21c-46b5-98cd-23b7f3d87019",
-      "license": "Unlicense"
+      "id": "7c2ddee8-d21c-46b5-98cd-23b7f3d87019"
     }
   ],
   "translations": {

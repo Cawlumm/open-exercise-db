@@ -3,7 +3,7 @@
   "slug": "smith-single-leg-split-squat",
   "source_id": "Smith_Single-Leg_Split_Squat",
   "created_at": "2026-08-15T19:35:49.188071Z",
-  "updated_at": "2026-08-15T19:35:49.188071Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a0c345fb-72e9-4cb1-bbb1-f57e8c3ca32e",
-      "license": "Unlicense"
+      "id": "a0c345fb-72e9-4cb1-bbb1-f57e8c3ca32e"
     },
     {
-      "id": "0d8bce8c-9b17-4fb3-b7ee-72575c04eb48",
-      "license": "Unlicense"
+      "id": "0d8bce8c-9b17-4fb3-b7ee-72575c04eb48"
     }
   ],
   "translations": {

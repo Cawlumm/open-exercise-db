@@ -3,7 +3,7 @@
   "slug": "barbell-shrug",
   "source_id": "Barbell_Shrug",
   "created_at": "2026-08-15T19:18:29.345564Z",
-  "updated_at": "2026-08-15T19:18:29.345564Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "87fb4057-3559-4e4c-8d22-1f5468b8564f",
-      "license": "Unlicense"
+      "id": "87fb4057-3559-4e4c-8d22-1f5468b8564f"
     },
     {
-      "id": "0eb37461-a5c1-45bc-bd89-9fd4cbc65db1",
-      "license": "Unlicense"
+      "id": "0eb37461-a5c1-45bc-bd89-9fd4cbc65db1"
     }
   ],
   "translations": {

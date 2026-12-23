@@ -3,7 +3,7 @@
   "slug": "bent-arm-barbell-pullover",
   "source_id": "Bent-Arm_Barbell_Pullover",
   "created_at": "2026-08-15T19:19:03.037484Z",
-  "updated_at": "2026-08-15T19:19:03.037484Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "chest",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e5b4f8b0-df90-499f-bc55-375080be188a",
-      "license": "Unlicense"
+      "id": "e5b4f8b0-df90-499f-bc55-375080be188a"
     },
     {
-      "id": "559c9cbb-9419-439b-80ca-139953e339fb",
-      "license": "Unlicense"
+      "id": "559c9cbb-9419-439b-80ca-139953e339fb"
     }
   ],
   "translations": {

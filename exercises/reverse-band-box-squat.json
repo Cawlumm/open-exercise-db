@@ -3,7 +3,7 @@
   "slug": "reverse-band-box-squat",
   "source_id": "Reverse_Band_Box_Squat",
   "created_at": "2026-08-15T19:32:49.800282Z",
-  "updated_at": "2026-08-15T19:32:49.800282Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bda252ec-79b7-4c7b-b0c4-2817b30a4fa6",
-      "license": "Unlicense"
+      "id": "bda252ec-79b7-4c7b-b0c4-2817b30a4fa6"
     },
     {
-      "id": "cd2eaeb1-e00c-4294-82a3-3175d45877ec",
-      "license": "Unlicense"
+      "id": "cd2eaeb1-e00c-4294-82a3-3175d45877ec"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "cable-reverse-crunch",
   "source_id": "Cable_Reverse_Crunch",
   "created_at": "2026-08-15T19:20:43.831703Z",
-  "updated_at": "2026-08-15T19:20:43.831703Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "fc41a91e-4d30-4e79-ad3e-3183314a9fef",
-      "license": "Unlicense"
+      "id": "fc41a91e-4d30-4e79-ad3e-3183314a9fef"
     },
     {
-      "id": "9eccf79e-760a-4594-943e-b171933746e3",
-      "license": "Unlicense"
+      "id": "9eccf79e-760a-4594-943e-b171933746e3"
     }
   ],
   "translations": {

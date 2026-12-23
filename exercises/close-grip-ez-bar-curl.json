@@ -3,7 +3,7 @@
   "slug": "close-grip-ez-bar-curl",
   "source_id": "Close-Grip_EZ_Bar_Curl",
   "created_at": "2026-08-15T19:22:21.794077Z",
-  "updated_at": "2026-08-15T19:22:21.794077Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "e7cf4693-b38f-491c-a34c-3f38c7295a25",
-      "license": "Unlicense"
+      "id": "e7cf4693-b38f-491c-a34c-3f38c7295a25"
     },
     {
-      "id": "9a6ceedb-7b4f-4541-bfa0-1157a4f407b6",
-      "license": "Unlicense"
+      "id": "9a6ceedb-7b4f-4541-bfa0-1157a4f407b6"
     }
   ],
   "translations": {

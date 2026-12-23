@@ -3,7 +3,7 @@
   "slug": "crunch-hands-overhead",
   "source_id": "Crunch_-_Hands_Overhead",
   "created_at": "2026-08-15T19:22:45.386418Z",
-  "updated_at": "2026-08-15T19:22:45.386418Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bcf029df-ce8f-47c9-ae23-a8045b8e8adb",
-      "license": "Unlicense"
+      "id": "bcf029df-ce8f-47c9-ae23-a8045b8e8adb"
     },
     {
-      "id": "66527e1b-4ed6-4407-8026-140aeeda1e49",
-      "license": "Unlicense"
+      "id": "66527e1b-4ed6-4407-8026-140aeeda1e49"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "squat-with-plate-movers",
   "source_id": "Squat_with_Plate_Movers",
   "created_at": "2026-08-15T19:36:20.141495Z",
-  "updated_at": "2026-08-15T19:36:20.141495Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a5a7ee95-af5e-4dd9-8a42-c96c0d84e415",
-      "license": "Unlicense"
+      "id": "a5a7ee95-af5e-4dd9-8a42-c96c0d84e415"
     },
     {
-      "id": "a48995e5-23a2-4fbd-8a8c-0f01856513a8",
-      "license": "Unlicense"
+      "id": "a48995e5-23a2-4fbd-8a8c-0f01856513a8"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "rickshaw-carry",
   "source_id": "Rickshaw_Carry",
   "created_at": "2026-08-15T19:33:14.294962Z",
-  "updated_at": "2026-08-15T19:33:14.294962Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "forearms",
   "secondary_muscles": [
     "abdominals",
@@ -18,16 +18,13 @@
   "equipment": "other",
   "mechanic": "compound",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5149797f-f387-4378-8b79-af5782d473f4",
-      "license": "Unlicense"
+      "id": "5149797f-f387-4378-8b79-af5782d473f4"
     },
     {
-      "id": "f3347171-ceb9-4f40-8b56-3a6e44f3b97c",
-      "license": "Unlicense"
+      "id": "f3347171-ceb9-4f40-8b56-3a6e44f3b97c"
     }
   ],
   "translations": {

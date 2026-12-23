@@ -3,7 +3,7 @@
   "slug": "latissimus-dorsi-smr",
   "source_id": "Latissimus_Dorsi-SMR",
   "created_at": "2026-08-15T19:28:48.703116Z",
-  "updated_at": "2026-08-15T19:28:48.703116Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9ab8214e-8b80-486f-be71-7950d3c105fa",
-      "license": "Unlicense"
+      "id": "9ab8214e-8b80-486f-be71-7950d3c105fa"
     },
     {
-      "id": "8a7a9729-f113-43d4-8215-86cc2fb6869b",
-      "license": "Unlicense"
+      "id": "8a7a9729-f113-43d4-8215-86cc2fb6869b"
     }
   ],
   "translations": {

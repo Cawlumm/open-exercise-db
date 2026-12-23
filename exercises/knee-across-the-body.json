@@ -3,7 +3,7 @@
   "slug": "knee-across-the-body",
   "source_id": "Knee_Across_The_Body",
   "created_at": "2026-08-15T19:28:23.833217Z",
-  "updated_at": "2026-08-15T19:28:23.833217Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "abductors",
@@ -13,16 +13,13 @@
   "equipment": "none",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1a80ae50-6adc-4f3e-9969-09f1d1fde5a3",
-      "license": "Unlicense"
+      "id": "1a80ae50-6adc-4f3e-9969-09f1d1fde5a3"
     },
     {
-      "id": "8c94512d-53d3-430a-9a91-0489363a4ba0",
-      "license": "Unlicense"
+      "id": "8c94512d-53d3-430a-9a91-0489363a4ba0"
     }
   ],
   "translations": {

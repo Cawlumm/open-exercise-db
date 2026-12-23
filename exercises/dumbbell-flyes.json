@@ -3,7 +3,7 @@
   "slug": "dumbbell-flyes",
   "source_id": "Dumbbell_Flyes",
   "created_at": "2026-08-15T19:24:03.747682Z",
-  "updated_at": "2026-08-15T19:24:03.747682Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1da116e1-29c9-4e4d-a534-8c697fc5194f",
-      "license": "Unlicense"
+      "id": "1da116e1-29c9-4e4d-a534-8c697fc5194f"
     },
     {
-      "id": "a178cfb4-8527-428f-88d3-fc5f7edd0d1e",
-      "license": "Unlicense"
+      "id": "a178cfb4-8527-428f-88d3-fc5f7edd0d1e"
     }
   ],
   "translations": {

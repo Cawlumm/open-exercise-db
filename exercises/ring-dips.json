@@ -3,7 +3,7 @@
   "slug": "ring-dips",
   "source_id": "Ring_Dips",
   "created_at": "2026-08-15T19:33:16.991711Z",
-  "updated_at": "2026-08-15T19:33:16.991711Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1d74f78f-247e-41df-a0cc-d1584aacfb22",
-      "license": "Unlicense"
+      "id": "1d74f78f-247e-41df-a0cc-d1584aacfb22"
     },
     {
-      "id": "4d7c8760-e444-4ceb-a83d-136f6c7a8975",
-      "license": "Unlicense"
+      "id": "4d7c8760-e444-4ceb-a83d-136f6c7a8975"
     }
   ],
   "translations": {

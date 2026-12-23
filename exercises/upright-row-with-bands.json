@@ -3,7 +3,7 @@
   "slug": "upright-row-with-bands",
   "source_id": "Upright_Row_-_With_Bands",
   "created_at": "2026-08-15T19:38:39.552786Z",
-  "updated_at": "2026-08-15T19:38:39.552786Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "shoulders"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "b03d209a-02a4-4224-8180-2f9ed64d7fa3",
-      "license": "Unlicense"
+      "id": "b03d209a-02a4-4224-8180-2f9ed64d7fa3"
     },
     {
-      "id": "a8dfd270-cf23-4a34-a562-7a8093c7dcb4",
-      "license": "Unlicense"
+      "id": "a8dfd270-cf23-4a34-a562-7a8093c7dcb4"
     }
   ],
   "translations": {

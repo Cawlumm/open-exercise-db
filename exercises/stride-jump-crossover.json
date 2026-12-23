@@ -3,7 +3,7 @@
   "slug": "stride-jump-crossover",
   "source_id": "Stride_Jump_Crossover",
   "created_at": "2026-08-15T19:37:41.726923Z",
-  "updated_at": "2026-08-15T19:37:41.726923Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4bec7b67-a5c6-48d9-b6f8-46ddf7650ba2",
-      "license": "Unlicense"
+      "id": "4bec7b67-a5c6-48d9-b6f8-46ddf7650ba2"
     },
     {
-      "id": "f7a8302e-16f7-4584-a821-27084fbd18a2",
-      "license": "Unlicense"
+      "id": "f7a8302e-16f7-4584-a821-27084fbd18a2"
     }
   ],
   "translations": {

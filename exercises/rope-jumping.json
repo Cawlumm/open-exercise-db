@@ -3,7 +3,7 @@
   "slug": "rope-jumping",
   "source_id": "Rope_Jumping",
   "created_at": "2026-08-15T19:33:27.243743Z",
-  "updated_at": "2026-08-15T19:33:27.243743Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -12,16 +12,13 @@
   "category": "cardio",
   "equipment": "other",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d49822cd-e5d5-41bb-be3a-71ee191d0168",
-      "license": "Unlicense"
+      "id": "d49822cd-e5d5-41bb-be3a-71ee191d0168"
     },
     {
-      "id": "dbb818df-9cf4-40b9-86c4-a8f59235b9a4",
-      "license": "Unlicense"
+      "id": "dbb818df-9cf4-40b9-86c4-a8f59235b9a4"
     }
   ],
   "translations": {

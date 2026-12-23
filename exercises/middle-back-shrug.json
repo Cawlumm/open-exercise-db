@@ -3,7 +3,7 @@
   "slug": "middle-back-shrug",
   "source_id": "Middle_Back_Shrug",
   "created_at": "2026-08-15T19:30:04.721185Z",
-  "updated_at": "2026-08-15T19:30:04.721185Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7b13c3bb-b7d5-47d9-995f-e8228031a931",
-      "license": "Unlicense"
+      "id": "7b13c3bb-b7d5-47d9-995f-e8228031a931"
     },
     {
-      "id": "a5aa21e4-6da8-4529-831f-b6298f24ad0c",
-      "license": "Unlicense"
+      "id": "a5aa21e4-6da8-4529-831f-b6298f24ad0c"
     }
   ],
   "translations": {

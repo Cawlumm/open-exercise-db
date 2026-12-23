@@ -3,7 +3,7 @@
   "slug": "prowler-sprint",
   "source_id": "Prowler_Sprint",
   "created_at": "2026-08-15T19:32:16.057051Z",
-  "updated_at": "2026-08-15T19:32:16.057051Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "69327d22-9284-4539-bc8c-2f283249c235",
-      "license": "Unlicense"
+      "id": "69327d22-9284-4539-bc8c-2f283249c235"
     },
     {
-      "id": "804090f3-aa09-482d-94a5-9f3abb2113f4",
-      "license": "Unlicense"
+      "id": "804090f3-aa09-482d-94a5-9f3abb2113f4"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "snatch-shrug",
   "source_id": "Snatch_Shrug",
   "created_at": "2026-08-15T19:35:56.334475Z",
-  "updated_at": "2026-08-15T19:35:56.334475Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "forearms",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "582aa82c-749d-4d4a-9da2-7f442431bdf3",
-      "license": "Unlicense"
+      "id": "582aa82c-749d-4d4a-9da2-7f442431bdf3"
     },
     {
-      "id": "65ba61b8-8abc-4b7a-97c7-87f2aef2867f",
-      "license": "Unlicense"
+      "id": "65ba61b8-8abc-4b7a-97c7-87f2aef2867f"
     }
   ],
   "translations": {

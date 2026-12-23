@@ -3,7 +3,7 @@
   "slug": "squats-with-bands",
   "source_id": "Squats_-_With_Bands",
   "created_at": "2026-08-15T19:36:21.426758Z",
-  "updated_at": "2026-08-15T19:36:21.426758Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "462e14b5-104d-4791-bff4-171e3cf7add5",
-      "license": "Unlicense"
+      "id": "462e14b5-104d-4791-bff4-171e3cf7add5"
     },
     {
-      "id": "4514757e-f11a-488b-87b5-90987b3f9168",
-      "license": "Unlicense"
+      "id": "4514757e-f11a-488b-87b5-90987b3f9168"
     }
   ],
   "translations": {

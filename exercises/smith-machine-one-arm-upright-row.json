@@ -3,7 +3,7 @@
   "slug": "smith-machine-one-arm-upright-row",
   "source_id": "Smith_Machine_One-Arm_Upright_Row",
   "created_at": "2026-08-15T19:35:39.926876Z",
-  "updated_at": "2026-08-15T19:35:39.926876Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "biceps",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f85160e9-5a8b-49af-8fd4-d0cca4b79fa9",
-      "license": "Unlicense"
+      "id": "f85160e9-5a8b-49af-8fd4-d0cca4b79fa9"
     },
     {
-      "id": "bea66707-d515-4555-884a-bcf688395526",
-      "license": "Unlicense"
+      "id": "bea66707-d515-4555-884a-bcf688395526"
     }
   ],
   "translations": {

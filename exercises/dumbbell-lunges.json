@@ -3,7 +3,7 @@
   "slug": "dumbbell-lunges",
   "source_id": "Dumbbell_Lunges",
   "created_at": "2026-08-15T19:24:09.541669Z",
-  "updated_at": "2026-08-15T19:24:09.541669Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "8705c739-15f3-4214-bcec-495dce759d50",
-      "license": "Unlicense"
+      "id": "8705c739-15f3-4214-bcec-495dce759d50"
     },
     {
-      "id": "db9dc426-5707-486a-aa82-d4db32920840",
-      "license": "Unlicense"
+      "id": "db9dc426-5707-486a-aa82-d4db32920840"
     }
   ],
   "translations": {

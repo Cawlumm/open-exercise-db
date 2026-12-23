@@ -3,7 +3,7 @@
   "slug": "prone-manual-hamstring",
   "source_id": "Prone_Manual_Hamstring",
   "created_at": "2026-08-15T19:32:14.738503Z",
-  "updated_at": "2026-08-15T19:32:14.738503Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d93f374d-f761-410e-a9b6-c2b9ef015704",
-      "license": "Unlicense"
+      "id": "d93f374d-f761-410e-a9b6-c2b9ef015704"
     },
     {
-      "id": "823b0c80-b2e0-4d96-9368-790826c2c16f",
-      "license": "Unlicense"
+      "id": "823b0c80-b2e0-4d96-9368-790826c2c16f"
     }
   ],
   "translations": {

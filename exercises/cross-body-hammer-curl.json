@@ -3,7 +3,7 @@
   "slug": "cross-body-hammer-curl",
   "source_id": "Cross_Body_Hammer_Curl",
   "created_at": "2026-08-15T19:22:37.490819Z",
-  "updated_at": "2026-08-15T19:22:37.490819Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "809b04dd-0c0a-4332-9d31-87b113be202f",
-      "license": "Unlicense"
+      "id": "809b04dd-0c0a-4332-9d31-87b113be202f"
     },
     {
-      "id": "8da37ce6-c8ac-4dab-9a20-60763a233fb8",
-      "license": "Unlicense"
+      "id": "8da37ce6-c8ac-4dab-9a20-60763a233fb8"
     }
   ],
   "translations": {

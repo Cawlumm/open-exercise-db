@@ -3,7 +3,7 @@
   "slug": "barbell-step-ups",
   "source_id": "Barbell_Step_Ups",
   "created_at": "2026-08-15T19:18:41.802003Z",
-  "updated_at": "2026-08-15T19:18:41.802003Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7f171fd7-f77b-4f66-bc36-678b8400f23f",
-      "license": "Unlicense"
+      "id": "7f171fd7-f77b-4f66-bc36-678b8400f23f"
     },
     {
-      "id": "cc7bb148-845f-4b83-b63a-81da38b833bc",
-      "license": "Unlicense"
+      "id": "cc7bb148-845f-4b83-b63a-81da38b833bc"
     }
   ],
   "translations": {

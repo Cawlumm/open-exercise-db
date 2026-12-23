@@ -3,7 +3,7 @@
   "slug": "standing-palms-in-dumbbell-press",
   "source_id": "Standing_Palms-In_Dumbbell_Press",
   "created_at": "2026-08-15T19:37:16.005621Z",
-  "updated_at": "2026-08-15T19:37:16.005621Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7af184eb-cc46-460b-94db-80bf2680ea29",
-      "license": "Unlicense"
+      "id": "7af184eb-cc46-460b-94db-80bf2680ea29"
     },
     {
-      "id": "a965fa4c-e7ad-447b-bf52-50b6173b4ea8",
-      "license": "Unlicense"
+      "id": "a965fa4c-e7ad-447b-bf52-50b6173b4ea8"
     }
   ],
   "translations": {

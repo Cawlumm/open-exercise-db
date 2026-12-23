@@ -3,7 +3,7 @@
   "slug": "decline-close-grip-bench-to-skull-crusher",
   "source_id": "Decline_Close-Grip_Bench_To_Skull_Crusher",
   "created_at": "2026-08-15T19:23:02.605661Z",
-  "updated_at": "2026-08-15T19:23:02.605661Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "18c838db-042f-4ab0-af65-577bc5688663",
-      "license": "Unlicense"
+      "id": "18c838db-042f-4ab0-af65-577bc5688663"
     },
     {
-      "id": "8dee6614-4efc-4f35-81f4-bd0453a80a29",
-      "license": "Unlicense"
+      "id": "8dee6614-4efc-4f35-81f4-bd0453a80a29"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "side-standing-long-jump",
   "source_id": "Side_Standing_Long_Jump",
   "created_at": "2026-08-15T19:34:49.11174Z",
-  "updated_at": "2026-08-15T19:34:49.11174Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bec6af40-b955-4cb8-b6f0-d329882b455a",
-      "license": "Unlicense"
+      "id": "bec6af40-b955-4cb8-b6f0-d329882b455a"
     },
     {
-      "id": "9a94968e-a73f-4b7a-8fbc-e29a907eb16c",
-      "license": "Unlicense"
+      "id": "9a94968e-a73f-4b7a-8fbc-e29a907eb16c"
     }
   ],
   "translations": {

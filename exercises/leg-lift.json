@@ -3,7 +3,7 @@
   "slug": "leg-lift",
   "source_id": "Leg_Lift",
   "created_at": "2026-08-15T19:28:54.020515Z",
-  "updated_at": "2026-08-15T19:28:54.020515Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f5729e7a-e829-4639-a215-47df73d9befc",
-      "license": "Unlicense"
+      "id": "f5729e7a-e829-4639-a215-47df73d9befc"
     },
     {
-      "id": "bd17523d-6eaf-4b25-af61-d457feab6037",
-      "license": "Unlicense"
+      "id": "bd17523d-6eaf-4b25-af61-d457feab6037"
     }
   ],
   "translations": {

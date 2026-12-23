@@ -3,7 +3,7 @@
   "slug": "thigh-abductor",
   "source_id": "Thigh_Abductor",
   "created_at": "2026-08-15T19:38:05.654195Z",
-  "updated_at": "2026-08-15T19:38:05.654195Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [
     "glutes"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ccce9c08-91e6-4b04-837f-cf83521f32df",
-      "license": "Unlicense"
+      "id": "ccce9c08-91e6-4b04-837f-cf83521f32df"
     },
     {
-      "id": "a5c38fbf-5edc-40c9-97b2-332afaf83344",
-      "license": "Unlicense"
+      "id": "a5c38fbf-5edc-40c9-97b2-332afaf83344"
     }
   ],
   "translations": {

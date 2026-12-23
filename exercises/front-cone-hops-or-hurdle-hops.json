@@ -3,7 +3,7 @@
   "slug": "front-cone-hops-or-hurdle-hops",
   "source_id": "Front_Cone_Hops_or_hurdle_hops",
   "created_at": "2026-08-15T19:26:09.374152Z",
-  "updated_at": "2026-08-15T19:26:09.374152Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "abductors",
@@ -17,16 +17,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2250898e-ee43-4a57-a586-ac8d9f6bb888",
-      "license": "Unlicense"
+      "id": "2250898e-ee43-4a57-a586-ac8d9f6bb888"
     },
     {
-      "id": "9871a9ae-0dd5-4dc4-a340-91513ac51658",
-      "license": "Unlicense"
+      "id": "9871a9ae-0dd5-4dc4-a340-91513ac51658"
     }
   ],
   "translations": {

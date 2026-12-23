@@ -3,7 +3,7 @@
   "slug": "alternate-hammer-curl",
   "source_id": "Alternate_Hammer_Curl",
   "created_at": "2026-08-15T19:16:48.645344Z",
-  "updated_at": "2026-08-15T19:16:48.645344Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7fafede5-c450-4192-b649-a4178a05bd00",
-      "license": "Unlicense"
+      "id": "7fafede5-c450-4192-b649-a4178a05bd00"
     },
     {
-      "id": "dcc284c9-81f5-45d9-99b6-2dae4db08a10",
-      "license": "Unlicense"
+      "id": "dcc284c9-81f5-45d9-99b6-2dae4db08a10"
     }
   ],
   "translations": {

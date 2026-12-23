@@ -3,7 +3,7 @@
   "slug": "step-up-with-knee-raise",
   "source_id": "Step-up_with_Knee_Raise",
   "created_at": "2026-08-15T19:37:28.023808Z",
-  "updated_at": "2026-08-15T19:37:28.023808Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "ec82d855-fd0f-4cbf-93ad-aea3b10b9fcc",
-      "license": "Unlicense"
+      "id": "ec82d855-fd0f-4cbf-93ad-aea3b10b9fcc"
     },
     {
-      "id": "4a0584dc-e663-4325-b19c-f4e60c1bc51e",
-      "license": "Unlicense"
+      "id": "4a0584dc-e663-4325-b19c-f4e60c1bc51e"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "overhead-triceps",
   "source_id": "Overhead_Triceps",
   "created_at": "2026-08-15T19:31:29.434867Z",
-  "updated_at": "2026-08-15T19:31:29.434867Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "lats"
@@ -12,16 +12,13 @@
   "equipment": "body-only",
   "force": "static",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f6fe1193-90b0-4279-b520-66c47ecd997a",
-      "license": "Unlicense"
+      "id": "f6fe1193-90b0-4279-b520-66c47ecd997a"
     },
     {
-      "id": "3745dd95-8018-447c-8c00-94558bf7a2ea",
-      "license": "Unlicense"
+      "id": "3745dd95-8018-447c-8c00-94558bf7a2ea"
     }
   ],
   "translations": {

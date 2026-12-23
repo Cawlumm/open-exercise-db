@@ -3,7 +3,7 @@
   "slug": "recumbent-bike",
   "source_id": "Recumbent_Bike",
   "created_at": "2026-08-15T19:32:44.740263Z",
-  "updated_at": "2026-08-15T19:32:44.740263Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -13,16 +13,13 @@
   "category": "cardio",
   "equipment": "machine",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "4a4984b6-4d7c-4b99-aa24-f785406f3216",
-      "license": "Unlicense"
+      "id": "4a4984b6-4d7c-4b99-aa24-f785406f3216"
     },
     {
-      "id": "7ef3f4f6-a60a-4e91-a72b-80e9a2c56c9e",
-      "license": "Unlicense"
+      "id": "7ef3f4f6-a60a-4e91-a72b-80e9a2c56c9e"
     }
   ],
   "translations": {

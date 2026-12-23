@@ -3,7 +3,7 @@
   "slug": "bent-over-low-pulley-side-lateral",
   "source_id": "Bent_Over_Low-Pulley_Side_Lateral",
   "created_at": "2026-08-15T19:19:12.983453Z",
-  "updated_at": "2026-08-15T19:19:12.983453Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "lower-back",
@@ -15,16 +15,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "87efc49d-5e0c-4a38-b922-d5dd58257922",
-      "license": "Unlicense"
+      "id": "87efc49d-5e0c-4a38-b922-d5dd58257922"
     },
     {
-      "id": "5a1aec30-ff1a-420e-9aa0-a3471022d503",
-      "license": "Unlicense"
+      "id": "5a1aec30-ff1a-420e-9aa0-a3471022d503"
     }
   ],
   "translations": {

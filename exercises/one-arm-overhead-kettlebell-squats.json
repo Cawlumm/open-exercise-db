@@ -3,7 +3,7 @@
   "slug": "one-arm-overhead-kettlebell-squats",
   "source_id": "One-Arm_Overhead_Kettlebell_Squats",
   "created_at": "2026-08-15T19:30:54.962321Z",
-  "updated_at": "2026-08-15T19:30:54.962321Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -16,16 +16,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "a9bbbd16-3902-4c10-a9d6-b3adbea158ce",
-      "license": "Unlicense"
+      "id": "a9bbbd16-3902-4c10-a9d6-b3adbea158ce"
     },
     {
-      "id": "6049cf6b-3666-434e-be40-72891abff0fa",
-      "license": "Unlicense"
+      "id": "6049cf6b-3666-434e-be40-72891abff0fa"
     }
   ],
   "translations": {

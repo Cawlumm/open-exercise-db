@@ -3,7 +3,7 @@
   "slug": "floor-glute-ham-raise",
   "source_id": "Floor_Glute-Ham_Raise",
   "created_at": "2026-08-15T19:25:40.864671Z",
-  "updated_at": "2026-08-15T19:25:40.864671Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "calves",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5e0e326e-d335-4967-8967-5cec19f961e0",
-      "license": "Unlicense"
+      "id": "5e0e326e-d335-4967-8967-5cec19f961e0"
     },
     {
-      "id": "5c85e996-e62b-459c-9ad8-6421e0405ef8",
-      "license": "Unlicense"
+      "id": "5c85e996-e62b-459c-9ad8-6421e0405ef8"
     }
   ],
   "translations": {

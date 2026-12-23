@@ -3,7 +3,7 @@
   "slug": "seated-overhead-stretch",
   "source_id": "Seated_Overhead_Stretch",
   "created_at": "2026-08-15T19:34:21.761021Z",
-  "updated_at": "2026-08-15T19:34:21.761021Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "stretching",
@@ -11,16 +11,13 @@
   "mechanic": "isolation",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "245dd98a-f22a-4db9-a7de-2cb9bcbc4199",
-      "license": "Unlicense"
+      "id": "245dd98a-f22a-4db9-a7de-2cb9bcbc4199"
     },
     {
-      "id": "1877cba0-f397-4907-9513-7357bbd13955",
-      "license": "Unlicense"
+      "id": "1877cba0-f397-4907-9513-7357bbd13955"
     }
   ],
   "translations": {

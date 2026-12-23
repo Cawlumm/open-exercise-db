@@ -3,7 +3,7 @@
   "slug": "medicine-ball-scoop-throw",
   "source_id": "Medicine_Ball_Scoop_Throw",
   "created_at": "2026-08-15T19:30:03.144682Z",
-  "updated_at": "2026-08-15T19:30:03.144682Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9c0481c8-ef1d-46a9-8ac7-1365632aba1b",
-      "license": "Unlicense"
+      "id": "9c0481c8-ef1d-46a9-8ac7-1365632aba1b"
     },
     {
-      "id": "ccd7d564-e912-46b3-8473-e12b65a707ed",
-      "license": "Unlicense"
+      "id": "ccd7d564-e912-46b3-8473-e12b65a707ed"
     }
   ],
   "translations": {

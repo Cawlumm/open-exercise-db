@@ -3,7 +3,7 @@
   "slug": "scapular-pull-up",
   "source_id": "Scapular_Pull-Up",
   "created_at": "2026-08-15T19:33:37.517928Z",
-  "updated_at": "2026-08-15T19:33:37.517928Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "traps",
   "secondary_muscles": [
     "lats",
@@ -14,16 +14,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "357f14a7-a01e-48ce-be5c-8e559c6cc6c7",
-      "license": "Unlicense"
+      "id": "357f14a7-a01e-48ce-be5c-8e559c6cc6c7"
     },
     {
-      "id": "6e40cffc-761c-4a55-8888-0fcbdcd92026",
-      "license": "Unlicense"
+      "id": "6e40cffc-761c-4a55-8888-0fcbdcd92026"
     }
   ],
   "translations": {

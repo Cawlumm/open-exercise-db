@@ -3,7 +3,7 @@
   "slug": "barbell-ab-rollout",
   "source_id": "Barbell_Ab_Rollout",
   "created_at": "2026-08-15T19:17:53.331732Z",
-  "updated_at": "2026-08-15T19:17:53.331732Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "lower-back",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "42a7e6fc-74cd-4ccf-9f3b-2ca8f4f0d738",
-      "license": "Unlicense"
+      "id": "42a7e6fc-74cd-4ccf-9f3b-2ca8f4f0d738"
     },
     {
-      "id": "c6e40add-06d7-43f6-a9ed-2c22d6755a0a",
-      "license": "Unlicense"
+      "id": "c6e40add-06d7-43f6-a9ed-2c22d6755a0a"
     }
   ],
   "translations": {

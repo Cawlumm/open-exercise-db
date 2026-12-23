@@ -3,7 +3,7 @@
   "slug": "frog-hops",
   "source_id": "Frog_Hops",
   "created_at": "2026-08-15T19:25:56.869635Z",
-  "updated_at": "2026-08-15T19:25:56.869635Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1728ee05-c4e9-4400-b45b-9cb8a9cabeac",
-      "license": "Unlicense"
+      "id": "1728ee05-c4e9-4400-b45b-9cb8a9cabeac"
     },
     {
-      "id": "f37a8fda-8d71-413c-a959-eab44bde966f",
-      "license": "Unlicense"
+      "id": "f37a8fda-8d71-413c-a959-eab44bde966f"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "reverse-grip-bent-over-rows",
   "source_id": "Reverse_Grip_Bent-Over_Rows",
   "created_at": "2026-08-15T19:33:04.600728Z",
-  "updated_at": "2026-08-15T19:33:04.600728Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "37722693-69b2-43ee-9730-5c5c00ededa0",
-      "license": "Unlicense"
+      "id": "37722693-69b2-43ee-9730-5c5c00ededa0"
     },
     {
-      "id": "397a979a-a926-46cd-9ff9-019221dd787b",
-      "license": "Unlicense"
+      "id": "397a979a-a926-46cd-9ff9-019221dd787b"
     }
   ],
   "translations": {

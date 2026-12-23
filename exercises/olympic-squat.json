@@ -3,7 +3,7 @@
   "slug": "olympic-squat",
   "source_id": "Olympic_Squat",
   "created_at": "2026-08-15T19:30:25.875091Z",
-  "updated_at": "2026-08-15T19:30:25.875091Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6c90ec6a-2e46-4f32-a6e6-d98b97f44f52",
-      "license": "Unlicense"
+      "id": "6c90ec6a-2e46-4f32-a6e6-d98b97f44f52"
     },
     {
-      "id": "388dbdbe-c3fa-430c-b53a-e048552302df",
-      "license": "Unlicense"
+      "id": "388dbdbe-c3fa-430c-b53a-e048552302df"
     }
   ],
   "translations": {

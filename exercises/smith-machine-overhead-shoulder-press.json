@@ -3,7 +3,7 @@
   "slug": "smith-machine-overhead-shoulder-press",
   "source_id": "Smith_Machine_Overhead_Shoulder_Press",
   "created_at": "2026-08-15T19:35:41.371351Z",
-  "updated_at": "2026-08-15T19:35:41.371351Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "triceps"
@@ -13,16 +13,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "d8461f29-d611-4408-b27b-1edfea7e23bd",
-      "license": "Unlicense"
+      "id": "d8461f29-d611-4408-b27b-1edfea7e23bd"
     },
     {
-      "id": "9a1b4057-a3c8-4a3f-96f7-e2961b4ba465",
-      "license": "Unlicense"
+      "id": "9a1b4057-a3c8-4a3f-96f7-e2961b4ba465"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "anti-gravity-press",
   "source_id": "Anti-Gravity_Press",
   "created_at": "2026-08-15T19:17:17.549234Z",
-  "updated_at": "2026-08-15T19:17:17.549234Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "shoulders",
   "secondary_muscles": [
     "middle-back",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f38a69c9-ae79-4aa7-8212-80c8c9535854",
-      "license": "Unlicense"
+      "id": "f38a69c9-ae79-4aa7-8212-80c8c9535854"
     },
     {
-      "id": "a38fc0bc-cbeb-4d2b-a8fe-1f7cc63b49f0",
-      "license": "Unlicense"
+      "id": "a38fc0bc-cbeb-4d2b-a8fe-1f7cc63b49f0"
     }
   ],
   "translations": {

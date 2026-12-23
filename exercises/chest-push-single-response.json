@@ -3,7 +3,7 @@
   "slug": "chest-push-single-response",
   "source_id": "Chest_Push_single_response",
   "created_at": "2026-08-15T19:21:45.500464Z",
-  "updated_at": "2026-08-15T19:21:45.500464Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "chest",
   "secondary_muscles": [
     "abdominals",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "0c20c256-eec6-4800-b9b4-8d4eaaf8afd9",
-      "license": "Unlicense"
+      "id": "0c20c256-eec6-4800-b9b4-8d4eaaf8afd9"
     },
     {
-      "id": "d5355e05-37bc-4c43-928e-d978171b2795",
-      "license": "Unlicense"
+      "id": "d5355e05-37bc-4c43-928e-d978171b2795"
     }
   ],
   "translations": {

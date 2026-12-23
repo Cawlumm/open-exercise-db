@@ -3,7 +3,7 @@
   "slug": "one-leg-barbell-squat",
   "source_id": "One_Leg_Barbell_Squat",
   "created_at": "2026-08-15T19:31:19.151547Z",
-  "updated_at": "2026-08-15T19:31:19.151547Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "quadriceps",
   "secondary_muscles": [
     "calves",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "5bc418ec-f057-4a50-a12d-501e604254f1",
-      "license": "Unlicense"
+      "id": "5bc418ec-f057-4a50-a12d-501e604254f1"
     },
     {
-      "id": "6b37b036-1600-46a2-aa4d-2942087c6a1e",
-      "license": "Unlicense"
+      "id": "6b37b036-1600-46a2-aa4d-2942087c6a1e"
     }
   ],
   "translations": {

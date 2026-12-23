@@ -3,7 +3,7 @@
   "slug": "wide-grip-pulldown-behind-the-neck",
   "source_id": "Wide-Grip_Pulldown_Behind_The_Neck",
   "created_at": "2026-08-15T19:39:05.222582Z",
-  "updated_at": "2026-08-15T19:39:05.222582Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "lats",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "f4f3ef82-bc20-43c6-8a30-96d6c0e71df3",
-      "license": "Unlicense"
+      "id": "f4f3ef82-bc20-43c6-8a30-96d6c0e71df3"
     },
     {
-      "id": "56f09889-9bfa-4dd1-b111-fc5c7d42d704",
-      "license": "Unlicense"
+      "id": "56f09889-9bfa-4dd1-b111-fc5c7d42d704"
     }
   ],
   "translations": {

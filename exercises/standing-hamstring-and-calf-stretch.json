@@ -3,23 +3,20 @@
   "slug": "standing-hamstring-and-calf-stretch",
   "source_id": "Standing_Hamstring_and_Calf_Stretch",
   "created_at": "2026-08-15T19:36:53.372448Z",
-  "updated_at": "2026-08-15T19:36:53.372448Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "other",
   "force": "static",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "9fefced1-8817-40ac-a68c-96cc520f2f94",
-      "license": "Unlicense"
+      "id": "9fefced1-8817-40ac-a68c-96cc520f2f94"
     },
     {
-      "id": "1a3e3e0f-0405-4203-a476-56071595a876",
-      "license": "Unlicense"
+      "id": "1a3e3e0f-0405-4203-a476-56071595a876"
     }
   ],
   "translations": {

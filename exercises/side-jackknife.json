@@ -3,7 +3,7 @@
   "slug": "side-jackknife",
   "source_id": "Side_Jackknife",
   "created_at": "2026-08-15T19:34:41.373457Z",
-  "updated_at": "2026-08-15T19:34:41.373457Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [],
   "category": "strength",
@@ -11,16 +11,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "11e643e8-2250-4f71-a217-d1c87500f165",
-      "license": "Unlicense"
+      "id": "11e643e8-2250-4f71-a217-d1c87500f165"
     },
     {
-      "id": "b0a4cdf7-1af8-4ffe-ad82-0121a65cb728",
-      "license": "Unlicense"
+      "id": "b0a4cdf7-1af8-4ffe-ad82-0121a65cb728"
     }
   ],
   "translations": {

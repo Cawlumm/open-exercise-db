@@ -3,7 +3,7 @@
   "slug": "barbell-side-bend",
   "source_id": "Barbell_Side_Bend",
   "created_at": "2026-08-15T19:18:33.314783Z",
-  "updated_at": "2026-08-15T19:18:33.314783Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abdominals",
   "secondary_muscles": [
     "lower-back"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "cd5d4909-aca4-44c7-8b4e-589414aed7de",
-      "license": "Unlicense"
+      "id": "cd5d4909-aca4-44c7-8b4e-589414aed7de"
     },
     {
-      "id": "c129cd7e-33f2-4313-bae0-5197e4853e21",
-      "license": "Unlicense"
+      "id": "c129cd7e-33f2-4313-bae0-5197e4853e21"
     }
   ],
   "translations": {

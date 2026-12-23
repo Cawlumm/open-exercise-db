@@ -3,7 +3,7 @@
   "slug": "seated-one-arm-cable-pulley-rows",
   "source_id": "Seated_One-arm_Cable_Pulley_Rows",
   "created_at": "2026-08-15T19:34:20.235383Z",
-  "updated_at": "2026-08-15T19:34:20.235383Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "middle-back",
   "secondary_muscles": [
     "biceps",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7b857d6d-6e58-4efc-8140-a691f93c771d",
-      "license": "Unlicense"
+      "id": "7b857d6d-6e58-4efc-8140-a691f93c771d"
     },
     {
-      "id": "ba2fe8f3-2b11-402c-ac8e-fba1d16735bd",
-      "license": "Unlicense"
+      "id": "ba2fe8f3-2b11-402c-ac8e-fba1d16735bd"
     }
   ],
   "translations": {

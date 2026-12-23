@@ -3,7 +3,7 @@
   "slug": "cable-preacher-curl",
   "source_id": "Cable_Preacher_Curl",
   "created_at": "2026-08-15T19:20:39.8377Z",
-  "updated_at": "2026-08-15T19:20:39.8377Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "biceps",
   "secondary_muscles": [
     "forearms"
@@ -13,16 +13,13 @@
   "mechanic": "isolation",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "1f870316-9991-4fd0-861c-691d4287c292",
-      "license": "Unlicense"
+      "id": "1f870316-9991-4fd0-861c-691d4287c292"
     },
     {
-      "id": "08037210-07f7-4fc0-a9cb-3d0c151833d4",
-      "license": "Unlicense"
+      "id": "08037210-07f7-4fc0-a9cb-3d0c151833d4"
     }
   ],
   "translations": {

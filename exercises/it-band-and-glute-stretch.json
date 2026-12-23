@@ -3,23 +3,20 @@
   "slug": "it-band-and-glute-stretch",
   "source_id": "IT_Band_and_Glute_Stretch",
   "created_at": "2026-08-15T19:27:11.600494Z",
-  "updated_at": "2026-08-15T19:27:11.600494Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "abductors",
   "secondary_muscles": [],
   "category": "stretching",
   "equipment": "other",
   "force": "static",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "6ae6934b-01ac-48fc-8027-e0d1497c45fb",
-      "license": "Unlicense"
+      "id": "6ae6934b-01ac-48fc-8027-e0d1497c45fb"
     },
     {
-      "id": "ba543cb5-26d2-4e6e-9902-1bf85dfc3752",
-      "license": "Unlicense"
+      "id": "ba543cb5-26d2-4e6e-9902-1bf85dfc3752"
     }
   ],
   "translations": {

@@ -3,7 +3,7 @@
   "slug": "bench-press-with-chains",
   "source_id": "Bench_Press_with_Chains",
   "created_at": "2026-08-15T19:18:59.181403Z",
-  "updated_at": "2026-08-15T19:18:59.181403Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -15,16 +15,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "expert",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "bb739eba-1fb4-4fef-8b03-9b2c0727a7c1",
-      "license": "Unlicense"
+      "id": "bb739eba-1fb4-4fef-8b03-9b2c0727a7c1"
     },
     {
-      "id": "e3df324a-fe82-4682-8009-ff6f5b92da43",
-      "license": "Unlicense"
+      "id": "e3df324a-fe82-4682-8009-ff6f5b92da43"
     }
   ],
   "translations": {

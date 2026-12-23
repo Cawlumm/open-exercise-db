@@ -3,7 +3,7 @@
   "slug": "sumo-deadlift",
   "source_id": "Sumo_Deadlift",
   "created_at": "2026-08-15T19:37:43.114991Z",
-  "updated_at": "2026-08-15T19:37:43.114991Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "hamstrings",
   "secondary_muscles": [
     "adductors",
@@ -19,16 +19,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "intermediate",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "334ce160-03f2-4c95-9173-ad1b23d96845",
-      "license": "Unlicense"
+      "id": "334ce160-03f2-4c95-9173-ad1b23d96845"
     },
     {
-      "id": "566e91a4-4f53-4304-9a66-f31fd5a9be21",
-      "license": "Unlicense"
+      "id": "566e91a4-4f53-4304-9a66-f31fd5a9be21"
     }
   ],
   "translations": {

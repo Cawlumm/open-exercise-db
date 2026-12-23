@@ -3,7 +3,7 @@
   "slug": "smith-machine-close-grip-bench-press",
   "source_id": "Smith_Machine_Close-Grip_Bench_Press",
   "created_at": "2026-08-15T19:35:31.352765Z",
-  "updated_at": "2026-08-15T19:35:31.352765Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "triceps",
   "secondary_muscles": [
     "chest",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "push",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "7937782f-afd5-42fa-900d-7550651ea23e",
-      "license": "Unlicense"
+      "id": "7937782f-afd5-42fa-900d-7550651ea23e"
     },
     {
-      "id": "329ef0df-0820-4306-9337-5c3e8f092c86",
-      "license": "Unlicense"
+      "id": "329ef0df-0820-4306-9337-5c3e8f092c86"
     }
   ],
   "translations": {

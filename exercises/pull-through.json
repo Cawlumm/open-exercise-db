@@ -3,7 +3,7 @@
   "slug": "pull-through",
   "source_id": "Pull_Through",
   "created_at": "2026-08-15T19:32:17.315709Z",
-  "updated_at": "2026-08-15T19:32:17.315709Z",
+  "updated_at": "2026-12-23T17:23:48Z",
   "muscle_group": "glutes",
   "secondary_muscles": [
     "hamstrings",
@@ -14,16 +14,13 @@
   "mechanic": "compound",
   "force": "pull",
   "level": "beginner",
-  "license": "Unlicense",
   "source_url": "https://github.com/yuhonas/free-exercise-db",
   "images": [
     {
-      "id": "2211775a-4c29-4929-bc53-18e196ddb9bc",
-      "license": "Unlicense"
+      "id": "2211775a-4c29-4929-bc53-18e196ddb9bc"
     },
     {
-      "id": "e56239dd-4ed3-429b-ae65-f036e94fa27e",
-      "license": "Unlicense"
+      "id": "e56239dd-4ed3-429b-ae65-f036e94fa27e"
     }
   ],
   "translations": {
